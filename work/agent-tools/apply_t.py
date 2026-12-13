@@ -1,3 +1,4 @@
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 """Build bNNN_out.json from bNNN_in.json plus translations in tNNN.py.
 
 tNNN.py defines:
@@ -13,7 +14,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = r"F:\Opencode Projects\ff7rebirth-es\work\batches\8200-JUNOE_TxtRes"
+BASE = os.path.join(ROOT, 'work', 'batches', '8200-JUNOE_TxtRes')
 
 sys.path.insert(0, HERE)
 from actors import ACTOR  # noqa: E402
@@ -63,8 +64,9 @@ def build(n):
         print("MISSING TRANSLATIONS:")
         for m in missing:
             print("  ", m)
-    json.dump(out, open(f"{BASE}/b{n:03d}_out.json", "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
+        sys.exit(1)
+    with open(f"{BASE}/b{n:03d}_out.json", "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"b{n:03d}_out.json written ({len(out['entries'])} entries)")
 
 

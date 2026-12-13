@@ -1,8 +1,10 @@
 """Print a batch in readable form: python show.py N [M ...]"""
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 import json
 import sys
 
-BASE = r"F:\Opencode Projects\ff7rebirth-es\work\batches\8200-JUNOE_TxtRes"
+BASE = os.path.join(ROOT, 'work', 'batches', '8200-JUNOE_TxtRes')
 
 for arg in sys.argv[1:]:
     n = int(arg)

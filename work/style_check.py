@@ -1,5 +1,7 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, os
-d = r'F:\Opencode Projects\ff7rebirth-es\work\batches\Resident_TxtRes'
+d = os.path.join(ROOT, 'work', 'batches', 'Resident_TxtRes')
 bad = 0
 for n in list(range(908, 1000)) + list(range(1000, 1020)):
     t = json.load(open(os.path.join(d, f'b{n:03d}_out.json'), encoding='utf-8'))

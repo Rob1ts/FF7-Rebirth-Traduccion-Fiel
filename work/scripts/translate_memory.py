@@ -62,16 +62,27 @@ def load_memory(path):
     if os.path.exists(path):
         with open(path, encoding='utf-8') as f:
             for line in f.read().split('\n'):
-                if '\t' in line:
-                    k, v = line.split('\t', 1)
-                    mem[k] = v
+                if '\t' not in line:
+                    continue
+                k, v = line.split('\t', 1)
+                # Keys are stored JSON-escaped so that tabs/newlines in the
+                # Japanese text cannot break the TSV format.
+                if k.startswith('"'):
+                    try:
+                        k = json.loads(k)
+                    except ValueError:
+                        continue
+                mem[k] = v
     return mem
 
 
 def save_memory(path, mem):
     with open(path, 'w', encoding='utf-8', newline='\n') as f:
         for k in sorted(mem):
-            f.write('%s\t%s\n' % (k, mem[k]))
+            v = mem[k]
+            if '\n' in v or '\t' in v:
+                raise SystemExit('traduccion con salto de linea o tabulador: %r' % v)
+            f.write('%s\t%s\n' % (json.dumps(k, ensure_ascii=False), v))
 
 
 def run(provider, model, prompt):
@@ -93,15 +104,36 @@ def run(provider, model, prompt):
     return p.stdout
 
 
+def parse_args(argv):
+    """Positionals plus --max N / --extra FILE, whatever their order."""
+    positionals, options = [], {}
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a in ('--max', '--extra'):
+            if i + 1 >= len(argv):
+                raise SystemExit('%s necesita un valor' % a)
+            options[a] = argv[i + 1]
+            i += 2
+            continue
+        if a.startswith('--'):
+            options[a] = True
+            i += 1
+            continue
+        positionals.append(a)
+        i += 1
+    return positionals, options
+
+
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    dir_batches, dir_tr, provider, model = args[:4]
+    positionals, options = parse_args(sys.argv[1:])
+    dir_batches, dir_tr, provider, model = positionals[:4]
     maxc = 6000
     extra = ''
-    if '--max' in sys.argv:
-        maxc = int(sys.argv[sys.argv.index('--max') + 1])
-    if '--extra' in sys.argv:
-        with open(sys.argv[sys.argv.index('--extra') + 1], encoding='utf-8') as f:
+    if '--max' in options:
+        maxc = int(options['--max'])
+    if '--extra' in options:
+        with open(options['--extra'], encoding='utf-8') as f:
             extra = f.read()
     mem_path = os.path.join(dir_tr, 'memoria.tsv')
     mem = load_memory(mem_path)

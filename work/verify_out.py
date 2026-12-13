@@ -1,5 +1,7 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, re, glob, os
-D = r"F:\Opencode Projects\ff7rebirth-es\work\batches\8300-CORLE_TxtRes"
+D = os.path.join(ROOT, 'work', 'batches', '8300-CORLE_TxtRes')
 JA = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 TAG = re.compile(r"<[^>]*>")
 bad = 0

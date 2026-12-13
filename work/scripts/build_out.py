@@ -131,14 +131,13 @@ def actor_defaults(dir_batches):
     return {k: next(iter(v)) for k, v in values.items() if len(v) == 1}
 
 
-def build(dir_batches, dir_tr, nnn):
+def build(dir_batches, dir_tr, nnn, defaults):
     in_path = os.path.join(dir_batches, 'b%s_in.json' % nnn)
     out_path = os.path.join(dir_batches, 'b%s_out.json' % nnn)
     tr_path = os.path.join(dir_tr, 'b%s_tr.txt' % nnn)
     with open(in_path, encoding='utf-8') as f:
         data = json.load(f)
     entries = data['entries']
-    defaults = actor_defaults(dir_batches)
 
     explicit = {}
     mem = {}
@@ -189,8 +188,6 @@ def build(dir_batches, dir_tr, nnn):
                 str_ = defaults[sjp]
             else:
                 str_ = ''
-            if s['id'] == 'ACTOR' and sjp in CANON_ACTOR:
-                str_ = CANON_ACTOR[sjp]
             check(problems, e['id'], s['id'], sjp, str_)
             if sjp and not str_:
                 problems.append('%s %s: falta traduccion (L%d: %s)'
@@ -199,8 +196,8 @@ def build(dir_batches, dir_tr, nnn):
         new['subs'] = subs
         out_entries.append(new)
 
-    for ln in sorted(set(explicit) - used):
-        problems.append('L%d sobra (no existe ese slot o ya estaba vacio)' % ln)
+    for extra_ln in sorted(set(explicit) - used):
+        problems.append('L%d sobra (no existe ese slot o ya estaba vacio)' % extra_ln)
 
     if problems:
         print('b%s: INCIDENCIAS:' % nnn)
@@ -225,12 +222,15 @@ def build(dir_batches, dir_tr, nnn):
 
     with open(out_path, encoding='utf-8') as f:
         chk = json.load(f)
-    assert len(chk['entries']) == len(entries)
+    if len(chk['entries']) != len(entries):
+        raise SystemExit('b%s: el _out tiene %d entradas y el _in %d'
+                         % (nnn, len(chk['entries']), len(entries)))
     for a, b in zip(entries, chk['entries']):
-        assert a['id'] == b['id']
-        assert len(a.get('subs', [])) == len(b['subs'])
+        if a['id'] != b['id'] or len(a.get('subs', [])) != len(b['subs']):
+            raise SystemExit('b%s: estructura del _out distinta en %s' % (nnn, a['id']))
         for sa, sb in zip(a.get('subs', []), b['subs']):
-            assert sa['id'] == sb['id']
+            if sa['id'] != sb['id']:
+                raise SystemExit('b%s: sub-entradas distintas en %s' % (nnn, a['id']))
     print('b%s: OK (%d entradas)' % (nnn, len(entries)))
 
 
@@ -247,4 +247,4 @@ def check(problems, eid, field, jp, tr):
 
 
 if __name__ == '__main__':
-    build(sys.argv[1], sys.argv[2], sys.argv[3])
+    build(sys.argv[1], sys.argv[2], sys.argv[3], actor_defaults(sys.argv[1]))

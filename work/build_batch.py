@@ -1,7 +1,9 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, os, sys
 
-d = r'F:\Opencode Projects\ff7rebirth-es\work\batches\Resident_TxtRes'
-tr = r'F:\Opencode Projects\ff7rebirth-es\work\tr'
+d = os.path.join(ROOT, 'work', 'batches', 'Resident_TxtRes')
+tr = os.path.join(ROOT, 'work', 'tr')
 
 def build(n):
     a = json.load(open(os.path.join(d, f'b{n:03d}_in.json'), encoding='utf-8'))

@@ -1,7 +1,9 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, re, sys
 
-BATCH_DIR = r"F:\Opencode Projects\ff7rebirth-es\work\batches\8300-CORLE_TxtRes"
-TR_DIR = r"F:\Opencode Projects\ff7rebirth-es\work\translations"
+BATCH_DIR = os.path.join(ROOT, 'work', 'batches', '8300-CORLE_TxtRes')
+TR_DIR = os.path.join(ROOT, 'work', 'translations')
 
 JA_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 TAG_RE = re.compile(r"<[^>]*>")

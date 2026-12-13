@@ -1,5 +1,7 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 import json
-BASE = r'F:\Opencode Projects\ff7rebirth-es\work\batches\8200-JUNOE_TxtRes'
+BASE = os.path.join(ROOT, 'work', 'batches', '8200-JUNOE_TxtRes')
 ids = [
     '$C2310_MAIN_1100_3300_00_ttv', '$C2310_MAIN_1100_3400_00_ttv', '$C2310_MAIN_1100_3500_00_ttv',
     '$C2310_MAIN_1100_3600_00_ttv', '$C2310_MAIN_1100_3700_00_ttv', '$C2310_MAIN_1100_3900_00_ttv',

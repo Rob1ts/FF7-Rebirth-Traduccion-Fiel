@@ -1,6 +1,8 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, os, re, sys
 
-d = r'F:\Opencode Projects\ff7rebirth-es\work\batches\Resident_TxtRes'
+d = os.path.join(ROOT, 'work', 'batches', 'Resident_TxtRes')
 JP = re.compile(r'[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]')
 TAG = re.compile(r'<[^>]*>')
 

@@ -1,6 +1,8 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, glob, collections
 
-w = r'F:\Opencode Projects\ff7rebirth-es'
+w = os.path.join(ROOT)
 chars = collections.Counter()
 for f in glob.glob(w + r'\work\json\ES\ES\*.json'):
     d = json.load(open(f, encoding='utf-8'))

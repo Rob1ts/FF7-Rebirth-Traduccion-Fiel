@@ -72,14 +72,20 @@ Para desinstalarlo, borra esos tres archivos: el juego vuelve a su texto origina
 
 ## Compilación del mod
 
-Requisitos: los archivos del juego extraídos (ver `work/README` interno), los `.json`
-traducidos de `work/out/ES` y las herramientas de `tools/`.
+Requisitos: los archivos del juego extraídos (ver `PROGRESS.md`), los `.json`
+traducidos de `work/out/ES` y las herramientas de `tools/` (no incluidas en el
+repositorio: retoc, repak y ff7r-text-tool).
+
+Los scripts de `work/` calculan la raíz del repositorio a partir de su propia
+ubicación, así que se pueden ejecutar desde cualquier directorio.
 
 ```pwsh
 python work\qa.py                                   # control de calidad
 python work\build_mod.py --install                   # empaqueta e instala en ~mods
 python work\verify_mod.py                           # verifica el contenedor
 ```
+
+La guía de estilo y el formato de los lotes están en `work/TRANSLATOR_GUIDE.md`.
 
 ## Aviso legal
 

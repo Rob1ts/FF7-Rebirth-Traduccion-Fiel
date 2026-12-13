@@ -1,7 +1,9 @@
+import os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import json, os, subprocess, sys
 
-d = r'F:\Opencode Projects\ff7rebirth-es\work\batches\Resident_TxtRes'
-work = r'F:\Opencode Projects\ff7rebirth-es\work'
+d = os.path.join(ROOT, 'work', 'batches', 'Resident_TxtRes')
+work = os.path.join(ROOT, 'work')
 for arg in sys.argv[1:]:
     n = int(arg)
     p = subprocess.run([sys.executable, os.path.join(work, 'build_batch.py'), arg], capture_output=True, text=True)

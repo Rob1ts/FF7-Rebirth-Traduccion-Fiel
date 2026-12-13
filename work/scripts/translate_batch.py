@@ -128,14 +128,33 @@ def run(provider, model, prompt):
     return p.stdout
 
 
+def parse_args(argv):
+    """Positionals plus --extra FILE / --judge / --redo, whatever their order."""
+    positionals, flags, extra = [], set(), None
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == '--extra':
+            if i + 1 >= len(argv):
+                raise SystemExit('--extra necesita un valor')
+            extra = argv[i + 1]
+            i += 2
+            continue
+        if a.startswith('--'):
+            flags.add(a)
+            i += 1
+            continue
+        positionals.append(a)
+        i += 1
+    return positionals, flags, extra
+
+
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    flags = {a for a in sys.argv[1:] if a.startswith('--')}
-    dir_batches, dir_tr, nnn, provider, model = args[:5]
+    positionals, flags, extra_path = parse_args(sys.argv[1:])
+    dir_batches, dir_tr, nnn, provider, model = positionals[:5]
     extra = ''
-    if '--extra' in flags:
-        i = sys.argv.index('--extra')
-        with open(sys.argv[i + 1], encoding='utf-8') as f:
+    if extra_path:
+        with open(extra_path, encoding='utf-8') as f:
             extra = f.read()
 
     expected = count_slots(dir_batches, nnn)
