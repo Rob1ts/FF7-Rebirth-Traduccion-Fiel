@@ -16,6 +16,7 @@ work/out/probe/
 screen.png
 testmod*/
 fakegame/
+release/
 
 # Python
 __pycache__/
