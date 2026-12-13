@@ -57,10 +57,16 @@ Avisos restantes (informativos): respuestas cortas «Sí/No», hablante
 «？？？？» -> «¿?», créditos con nombres propios y algunas líneas algo más
 largas que el español oficial porque recuperan detalles que este abreviaba.
 
+## Prueba en el juego
+
+- Verificada el 2026-12-13: el texto se muestra correctamente con el mod
+  instalado. El primer intento mostró todo el texto invisible porque los
+  assets se importaban con el código de idioma del japonés («JP») dentro del
+  paquete; ahora la fusión fija el idioma destino «ES» (`work/batches.py`) y el
+  QA lo exige (`work/qa.py`).
+
 ## Pendiente
 
-- Prueba en el juego: el juego no se mantiene abierto de forma estable en
-  este entorno, así que la verificación fue estructural, no visual.
 - Revisión humana del estilo: 78 000 líneas traducidas por lotes con LLM;
   se revisaron muestras y se corrigieron errores detectados, pero una
   lectura completa en contexto sigue siendo recomendable.
