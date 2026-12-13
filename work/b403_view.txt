@@ -1,0 +1,27 @@
+$UNDRS_NPC_10_0300_5800_00_sfa|魔導書店員|ワタシの店はどうでした　最高でしたよね？|¿Qué le ha parecido mi tienda? Una delicia, ¿verdad?
+$UNDRS_NPC_10_0300_6000_00_mma||サボテン大王の新刊はどこだ|¿Dónde está el último número de <i>Cactilius Rex</i>?
+$UNDRS_NPC_10_0300_6100_00_mma||ゲス様の自伝があるはずなんだが|Estoy buscando la autobiografía del señor Gas.
+$UNDRS_NPC_10_0300_6500_00_mfa||これこれ！
+ゲス様の『孤独のアウトロー』|¡Aquí está! ¡<i>El forajido solitario</i>!
+$UNDRS_NPC_10_0300_6600_00_mfa||本を盗んでも　すぐバレんのよ|No vale la pena robar libros. Siempre te pillan...
+$UNDRS_NPC_10_0300_7000_00_mma||いらっしゃい！|¡Muy buenas!
+$UNDRS_NPC_10_0300_7010_00_mma||ゲス様の自伝
+『孤独のアウトロー』が入荷したよ|Tenemos <i>El forajido solitario</i>, el libro del señor Gas.
+$UNDRS_NPC_10_0300_7100_00_mma||グリードのボス　ゲス様の自伝だよ|Es la autobiografía de Gas, nuestro jefazo.
+$UNDRS_NPC_10_0300_7110_00_mma||読んだだけで強くなれる
+保証モンの名著だ|Si te lees esta obra maestra, te entrarán ganas de comerte el mundo. ¡Palabrita!
+$UNDRS_NPC_10_0300_7200_00_mma||ゲス様の自伝『孤独のアウトロー』
+買ってって！|¡<i>El forajido solitario</i>, la autobiografía del señor Gas! ¡Ya a la venta!
+$UNDRS_NPC_10_0300_7300_00_mma||中身は単純明快！
+文字はわずか　誰でも読める|Es muy fácil de leer. Tiene pocas palabras y un montón de ilustraciones.
+$UNDRS_NPC_10_0300_7310_00_mma||ゲス様の自伝『孤独のアウトロー』
+よろしくね～！|<i>El forajido solitario</i>, la autobiografía del señor Gas. ¡De lectura obligada!
+$UNDRS_NPC_10_0300_7400_00_mma||なんで　グリードのオレが
+宣伝してんだ！|¡¿Por qué me ponen a promocionar esta mierda?!
+$UNDRS_NPC_10_0300_7500_00_mma||みかじめ料を取りにきたら
+店主に押しつけられて　このザマよ|Yo venía a cobrar en nombre del jefe, no a publicitar por ahí su libro.
+$UNDRS_NPC_10_0300_7600_00_sfa|チョコボショップ|うちはゲス様御用達の　チョコボショップだよ|El propio señor Gas también hace uso de nuestra chocobotienda.
+$UNDRS_NPC_10_0300_7800_00_sfa|チョコボショップ|チョコボも　目立っていかないとね|Un buen chocobo tiene que destacar.
+$UNDRS_NPC_10_0300_7900_00_sfa|チョコボショップ|しっかりチョコボを　着飾ってやるんだね|Ponle algo bonito a tu chocobo, anda.
+$UNDRS_NPC_10_0300_8100_00_sfa|チョコボショップ|ゲス様みたいに　ド派手にしてやんな|¡Que tenga tanto estilo como el señor Gas!
+$UNDRS_NPC_10_0300_8200_00_sma|アイテム屋|いらっしゃい|Muy buenas.

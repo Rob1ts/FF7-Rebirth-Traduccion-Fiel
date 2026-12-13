@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Y un animal.", "subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Recepcionista"}},
+ "2": {"text": "¿De qué animal se trataría, si son tan amables?", "subs": {"ACTOR": "Recepcionista"}},
+ "3": {"subs": {"ACTOR": "Barret"}},
+ "4": {"text": "Ha querido decir tres hombres y tres mujeres.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "De acuerdo, como gusten...", "subs": {"ACTOR": "Recepcionista"}},
+ "6": {"subs": {"ACTOR": "Recepcionista"}},
+ "7": {"text": "Vaya, siento comunicarles\r\nque hoy tenemos todo completo.", "subs": {"ACTOR": "Recepcionista"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Vaya tela... ¿Hay más hoteles?", "subs": {"ACTOR": "Barret"}},
+ "10": {"text": "Por desgracia...", "subs": {"ACTOR": "Recepcionista"}},
+ "11": {"text": "no hay ninguno disponible para hoy\r\nen el Gold Saucer.", "subs": {"ACTOR": "Recepcionista"}},
+ "12": {"subs": {"ACTOR": "Barret"}}
+}

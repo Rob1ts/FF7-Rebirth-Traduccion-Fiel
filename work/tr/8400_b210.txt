@@ -1,0 +1,7 @@
+1| Esa actriz era guapísima...
+2| Sí, y actuaba de maravilla.
+4| Me voy a quedar con el nombre de esa actriz.\nHa estado impresionante.
+5| Va a ser muy famosa, os lo digo yo.
+7| Bienvenidos a esta representación interactiva.
+8| Hoy tendrán la oportunidad de convertirse\nen los protagonistas de esta obra...
+9| derrotando al Rey Dragón y jurando amor eterno a la princesa.

@@ -1,0 +1,79 @@
+{
+ "0": {
+  "text": "Esta vez haré la vista gorda.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "1": {
+  "text": "Mejor andarse con cuidado por aquí.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Ni caso a Shinra. ¡Que estamos en una cita!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "3": {
+  "text": "Mejor no acercarse demasiado.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "4": {
+  "text": "¡Olvídate de Shinra!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "5": {
+  "text": "¿Quiere ponerse a prueba en el Musculiseo?",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "6": {
+  "text": "El Musculiseo le da la bienvenida.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "7": {
+  "text": "Para soltar tensiones,\r\n¿qué mejor que el Musculiseo?",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "8": {
+  "text": "Esperamos que vuelva a deleitarnos con su fuerza.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "9": {
+  "text": "Vuelva cuando quiera.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "10": {
+  "text": "Que disfrute del resto de su día en el Gold Saucer.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "11": {
+  "text": "Qué mujer tan guapa...",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

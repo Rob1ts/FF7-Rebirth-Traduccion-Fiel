@@ -1,0 +1,7 @@
+0| Zagales, os traigo el vehículo de la huida.
+1| ¡¿Director?!
+6| Los rastreadores llevaban micrófono integrado.\nLo he oído todo.
+7| Ahora sé que eres inocente. Siento haber sospechado de ti.
+8| Ese todoterreno es mi modo de disculparme.\nLleváoslo.
+11| Yo me encargo de zanjar este asunto.
+12| Se agradece.

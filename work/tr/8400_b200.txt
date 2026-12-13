@@ -1,0 +1,13 @@
+0| <button=RS> ¿Qué quieres preguntar al adivino?
+1| ¿Cuál es la debilidad de Varvados?
+2| ¿Cuál es la debilidad del sabueso Garm?
+3| ¿Qué me depara el futuro junto a Rosa?
+4| Para vencer a Varvados,\nel amor será la clave.
+5| Los dos juntos, enamorados.
+7| El amor de verdad corta, si cabe,\nmás profundo que el acero en la piel del rey malvado.
+8| Mi corazón...
+9| Lo que anhela el vil sabueso\nes mordisquear un hueso.
+11| Los colmillos se desgastan si muerde en exceso.
+12| Si queréis salir ileso,\ncon este truquillo os basta.
+13| ¡Ah, se me cae la baba\nde lo rico que estaba!
+14| El futuro es una senda que se bifurca al andar...

@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_2100_1200_00_chd": "Si es que así lo desean... claro está.",
+    "$CHADL_QST_02_2100_1300_00_tif": "La próxima vez que nos encontremos,\r\n¿serán enemigos o aliados?",
+    "$CHADL_QST_02_2100_1400_00_blt": "Toma, que la guarde yo bien.\r\n¡Que no te la robe nadie!",
+    "$FERRY_BOS_05_1100_0100_00_cld": "¡Está funcionando! ¡Seguimos así!",
+    "$FERRY_BOS_05_1100_0200_00_blt": "No es invulnerable. ¡Lo machacaremos las veces que haga falta!",
+    "$FERRY_BOS_05_1100_0300_00_tif": "Tiene que estar desgastándose. ¡Vamos otra vez!",
+    "$FERRY_BOS_05_1100_0400_00_cld": "No paremos.",
+    "$FERRY_BOS_05_1100_0500_00_cld": "Vamos por buen camino.",
+    "$FERRY_BOS_05_1100_0600_00_blt": "¡Te voy a agujerear hasta que no quede nada!",
+    "$FERRY_BOS_05_1100_0700_00_blt": "¡No vamos a parar aquí!",
+    "$FERRY_BOS_05_1100_0800_00_tif": "¡Ahora empieza lo de verdad!",
+    "$FERRY_BOS_05_1100_0900_00_tif": "¡No me rindo!",
+    "$FERRY_BOS_05_1100_1000_00_cld": "Esperaré la próxima oportunidad.",
+}

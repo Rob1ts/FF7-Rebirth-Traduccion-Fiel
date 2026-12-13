@@ -1,0 +1,13 @@
+$C2620_MAIN_5000_0200_00_cld|クラウド||
+$C2620_MAIN_5000_0300_00_yfi|ユフィ|なに　知ってるひと？|Anda, ¿la conoces?
+$C2620_MAIN_5000_0400_00_cld|クラウド|友達だ|Era una amiga.
+$C2620_MAIN_5000_0500_00_yfi|ユフィ|うそ～　クラウドに友達なんかいるんだ！|¡Qué me dices! ¡Cloud tiene amigos!
+$C2620_MAIN_5000_0600_00_cld|クラウド|勘違いかもしれないけどな|¿Por quién me tomas?
+$C2620_MAIN_5000_0700_00_yfi|ユフィ|ラッキーじゃん　こんな美人！|Pues qué suerte, es guapísima.
+$C2620_MAIN_5000_0800_00_cld|クラウド|そうだな|Y que lo digas.
+$C2620_MAIN_5000_0900_00_yfi|ユフィ|クラウドの周りはさ　美人が集まる運命なんだよ|Estás rodeado de auténticos bellezones, ¿eeeh?
+$C2620_MAIN_5000_0900_02_yfi|ユフィ||
+$C2620_MAIN_5000_0900_05_cld|クラウド||
+$C2620_MAIN_5000_1000_00_cld|クラウド|運命に感謝するか|El destino es muy generoso conmigo.
+$C2620_MAIN_5000_1100_00_yfi|ユフィ|行こうよ　クラウド|Bueno, vamos.
+$C2620_MAIN_5000_1200_00_cld|クラウド|ああ|Venga.

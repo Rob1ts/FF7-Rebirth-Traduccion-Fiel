@@ -1,0 +1,13 @@
+$C2630_MAIN_5130_0100_00_blt|バレット||¡Mirad!
+$C2630_MAIN_5130_0200_00_blt|バレット||¡Allá vamos!
+$C2630_MAIN_5130_0300_00_blt|バレット||¡¿Qué pasa?!
+$C2630_MAIN_5130_0400_00_blt|バレット||¡Ojo!
+$C2630_MAIN_5130_0500_00_blt|バレット||¡Arreando!
+$C2630_MAIN_5130_0600_00_blt|バレット||¡Toma esa!
+$C2630_MAIN_5140_0100_00_skm|追跡兵|これより戦闘に入る|Pasamos a la ofensiva.
+$C2630_MAIN_5140_0200_00_skm|追跡兵|逃げられはしないぞ！|¡No hay escapatoria!
+$C2630_MAIN_5140_0300_00_skm|追跡兵|いますぐ投降しろ！|¡Entregaos de inmediato!
+$C2630_MAIN_5140_0400_00_skm|追跡兵|行かせるか！|¡No podéis huir!
+$C2630_MAIN_5140_0500_00_skm|追跡兵|俺たちが相手だ！|¡No os vamos a dejar ir!
+$C2630_MAIN_5140_0600_00_skm|追跡兵|待て！|¡Alto!
+$C2630_MAIN_5140_0700_00_skm|追跡兵|集中攻撃　開始！|¡A por ellos!

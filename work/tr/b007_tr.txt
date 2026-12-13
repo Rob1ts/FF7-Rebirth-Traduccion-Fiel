@@ -1,0 +1,19 @@
+L1: ¿Qué pasa?
+L2: Barret
+L3: ¡Joven! ¡Tú eres el desafiante de esta noche!
+L4: ¿?
+L6: Cloud
+L9: Cloud
+L10: Bienvenido\nal paraíso dorado: ¡el Gold Saucer!
+L11: ¿?
+L12: Soy Dio, el director del parque
+L13: Dio
+L14: ¡Joven! ¿Cómo te llamas?
+L15: Dio
+L16: Cloud
+L17: Cloud
+L19: Cloud
+L21: Dio
+L22: Muy bien... ¡que dé comienzo el duelo!
+L23: Dio
+L25: Cloud

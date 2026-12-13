@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3000_0300_00_wis": "Psss... Psss...\r\nPuede que haya un fallo.",
+    "$C2310_MAIN_3000_0400_00_wis": "Todo en orden.\r\nBajemos el nivel de la partida.",
+    "$C2310_MAIN_3000_0500_00_wis": "¿Es... posible que esté ganando?",
+    "$C2310_MAIN_3000_0600_00_wis": "Qué situación tan bonita. ¡La victoria está cerca!",
+    "$C2310_MAIN_3000_0700_00_wis": "Aaaah...\r\nEsto va mal, ¡¿qué hago?!",
+    "$C2310_MAIN_3000_0800_00_wis": "¡Bip, grrrr! ¡Bip, grrrr!",
+    "$C2310_MAIN_3000_0900_00_wis": "Ayuda... Ayuda...",
+    "$C2310_MAIN_3100_0100_00_wis": "Señor Cloud, no me lo puedo creer.\r\n¡Es la primera victoria de Wize!",
+    "$C2310_MAIN_3100_0200_00_wis": "Wize ha perdido por completo.\r\n¡El señor Cloud es el más fuerte!",
+    "$C2310_MAIN_3200_0100_00_fre": "¡Hola! ¿Me acompañas?",
+    "$C2310_MAIN_3200_0110_00_fre": "Soy Félix. ¡Encantado!",
+    "$C2310_MAIN_3200_0200_00_fre": "¿Qué te pasa? Pareces muy serio.\r\n¡Anímate, hombre!",
+    "$C2310_MAIN_3200_0300_00_cld": "Juguemos de una vez.",
+}

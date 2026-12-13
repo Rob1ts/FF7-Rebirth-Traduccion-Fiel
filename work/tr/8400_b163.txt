@@ -1,0 +1,12 @@
+0| Primero hay que encontrar a Dio y la piedra.
+1| Ah, Cloud.\nNi rastro de Dio por aquí.
+2| Aquí nadie parece saber que está a punto de estallar una guerra.
+3| Mucha gente ve las guerras como algo lejano, que les sucede a otros.
+4| Hasta que se ven metidos en ella, claro.
+5| Oye, Cloud...
+7| Esperaba que pudiéramos lograr más cosas.
+8| Creía que podríamos luchar y protegerlo todo, hacernos oír y entender...
+9| Sin embargo... es un obstáculo tras otro.
+10| Intento abarcarlo todo, pero no puedo.
+11| Me siento tan inútil...
+12| Te entiendo. Pero no es miaulo\nconocer tus prrrpios límites.

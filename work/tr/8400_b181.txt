@@ -1,0 +1,11 @@
+0| Buenas.
+1| ¿Te he interrumpido la siesta?
+3| ¿Alguna novedad?
+4| Están echando un musical que se llama... LOVELESS.
+5| He conseguido entradas.
+6| Como es la obra en la que salía Jessie,\nme gustaría verla... ¿Quieres venir? Total, no tienes plan, ¿no?
+7| ¿Y por qué tengo que ir contigo?
+8| ¡No seas antipático y ven, mercenario!
+9| Te pienso cobrar por esto.
+10| Hola.
+11| Ah, ¿te he despertado?

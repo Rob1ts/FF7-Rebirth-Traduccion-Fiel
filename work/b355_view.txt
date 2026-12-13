@@ -1,0 +1,44 @@
+$GOLDS_NPC_10_0300_4800_00_mfa||ゴンドラに乗るなら　やっぱり
+カップルタイムを狙いたいよね|Para la noria, lo mejor es elegir la oferta para parejas.
+$GOLDS_NPC_10_0300_4900_00_mfa||ううう……ゴンドラに乗りたいけど
+ひとりで行く勇気はないよ～|Me encantaría probar la noria, pero no me atrevo a subirme sola.
+$GOLDS_NPC_10_0300_5000_00_mfa||ゴーストスクエアは静かだし
+人も少ないから　わりと好きなんだよね|Me encanta la plaza Fantasma. Es tranquilita y apenas hay gente.
+$GOLDS_NPC_10_0300_5100_00_mfa||ふふ　Ｇバイクにハマって
+このまえ大型バイクの免許を取ったの|Me aficioné tanto a la G-Bike que me he sacado el carné de verdad.
+$GOLDS_NPC_10_0300_5200_00_mfa||やっとワンダースクエアから解放された
+子供って本当にゲームが好きよね|Por fin he podido salir de la plaza Maravilla. ¡Cualquiera saca a los críos de allí!
+$GOLDS_NPC_10_0300_5300_00_mmk||ねえ　チョコボ見に行きた～い！|¡Vengaaa, que quiero ver a los chocobos!
+$GOLDS_NPC_10_0300_5400_00_mmk||次はワンダースクエアに行くからね
+絶対だからね！|¡Tenemos que ir a la plaza Maravilla! ¡Lo prometisteis!
+$GOLDS_NPC_10_0300_5500_00_mmk||やっぱ　宇宙で戦ったあとは
+ドリンクでカンパイしないと！|Una buena batalla intergaláctica se merece un brindis a la altura.
+$GOLDS_NPC_10_0300_5600_00_mfk||えっ　オバケのホテルに泊まるの？|¡¿En nuestro hotel hay fantasmas?!
+$GOLDS_NPC_10_0300_5700_00_mfk||ゴンドラはいつか恋人ができたら乗るの
+だからパパとは乗りません|Las norias son para parejas, no para subirse con tus padres.
+$GOLDS_NPC_10_0300_5800_00_mfk||ママはお芝居がみたいんだって
+しかたないから　つきあってあげるの|Mamá quiere ir al teatro, así que iré con ella para tenerla contenta.
+$GOLDS_NPC_10_0300_5900_00_mma||ウータイの放送　見たか？
+ったく　楽しい気分が台無しだよな|¿Has visto la emisión de Wutai? Qué bajona.
+$GOLDS_NPC_10_0300_6000_00_mma||ゴールドソーサーにも
+反神羅連絡会の連中がまぎれてたりして|Lo que nos faltaba era gente del comité anti-Shinra de incógnito en el Gold Saucer.
+$GOLDS_NPC_10_0300_6100_00_mma||宇宙戦争ならまだしも
+リアルな戦争なんて勘弁してくれよ|A ver, reconozco que la guerra espacial mola, pero nunca querría estar en una de verdad.
+$GOLDS_NPC_10_0300_6200_00_mma||こんな場所　ウータイにはないからな
+ヤツら嫉妬してやがんのさ|Wutai no tiene sitios así; seguro que están verdes de envidia.
+$GOLDS_NPC_10_0300_6300_00_mma||ウータイのことなんか忘れて
+遊びまわろうぜ|Olvidémonos de Wutai y vamos a pasarlo bien.
+$GOLDS_NPC_10_0300_6400_00_mfa||ねえ　戦争が始まるんでしょ？
+このまま遊んでていいのかな|La guerra está a la vuelta de la esquina y nosotros aquí divirtiéndonos. Fatal, ¿no?
+$GOLDS_NPC_10_0300_6500_00_mfa||戦争がちらついて
+スピードスクエアが楽しめないんだよね|La guerra me ha quitado las ganas de estar en la plaza Vórtice.
+$GOLDS_NPC_10_0300_6600_00_mfa||ウータイの人たちも
+ゴールドソーサーで遊べばいいのに|La gente de Wutai podría disfrutar del Gold Saucer también, ¿no?
+$GOLDS_NPC_10_0300_6700_00_mfa||ウータイのせいでここが閉鎖されたら
+わたし　絶対許さないから！|¡Pues vaya mojón como cierren el parque por culpa de Wutai!
+$GOLDS_NPC_10_0300_6800_00_mfa||いつかウータイと仲良くなったら
+シノビのスクエアとかできるのかな？|Lo mismo abren una plaza Ninja si hacemos las paces con Wutai.
+$GOLDS_NPC_10_0300_6900_00_mma||入場規制だってよ|Ya no dejan entrar a más gente.
+$GOLDS_NPC_10_0300_7000_00_mma||この混雑じゃ仕方ないな|Lo veo lógico con tanta aglomeración.
+$GOLDS_NPC_10_0300_7100_00_mma||ゴンドラに乗りたかったんだけどな|Ay, y yo que quería subirme a la noria...
+$GOLDS_NPC_10_0300_7200_00_mfa||え～　せっかく来たのに|¡Nos quedaba muy poco!

@@ -1,0 +1,21 @@
+$GOLDS_BOS_18_7100_1000_00_dio|ディオ|プロフェショナルだけが醸し出せる
+オーラが　彼にはあるね|Solo los profesionales de la lucha tienen semejante presencia.
+$GOLDS_BOS_18_7100_1100_00_koc|コッチ|ということは　このバトル
+どう予想されますか？|En vista de todo eso, ¿quién esperas que gane el enfrentamiento?
+$GOLDS_BOS_18_7100_1200_00_dio|ディオ|難しい試合になるだろうね|Estoy seguro de que va a estar muy reñido.
+$GOLDS_BOS_18_7100_1210_00_dio|ディオ|私が見込んだバトラーとはいえ
+連戦の疲れもある|Confío en la destreza de mis favoritos, pero luchar un combate tras otro es muy cansado.
+$GOLDS_BOS_18_7100_1300_00_dio|ディオ|数の優位性を　うまく活かせるか否か
+それがキーになるんじゃないかな？|Tienen la superioridad numérica, pero ¿serán capaces de aprovecharla?
+$GOLDS_BOS_18_7100_1310_00_koc|コッチ|な　る　ほ　ど！|¡Ojo! ¡Ojo, ojo!
+$GOLDS_BOS_18_7100_1400_00_koc|コッチ|ルード選手の全身に
+力がみなぎっていく！|¡Qué poderío tiene Rude! ¡Ahí lo estamos viendo!
+$GOLDS_BOS_18_7100_1500_00_soc|ソッチ|ルード選手　全神経を研ぎ澄まします！|¡Rude está concentradísimo!
+$GOLDS_BOS_18_7100_1600_00_dio|ディオ|ふむ　ルード君
+気合いが入っているね|Parece que Rude va muy en serio, ¿no?
+$GOLDS_BOS_18_7100_1700_00_koc|コッチ|ルード選手の攻撃が決まったー！|¡Rude no deja títere con cabeza!
+$GOLDS_BOS_18_7100_1800_00_koc|コッチ|ルード選手の痛烈な一撃！|¡Rude pega hostias como panes!
+$GOLDS_BOS_18_7100_1900_00_soc|ソッチ|屈強な肉体から放たれる容赦ない一撃が
+ディオ軍団へと襲いかかる！|¡Ese golpe va con premeditación y mala saña y directito a la tropa de Dio!
+$GOLDS_BOS_18_7100_2000_00_soc|ソッチ|さすがは神羅の暗躍部隊
+確実に標的を追い詰めていきます！|Ahí va la unidad secreta de Shinra. ¡Cumplen su misión cueste lo que cueste!

@@ -1,0 +1,13 @@
+$C3230_MAIN_1780_2100_15_yfi|ユフィ||
+$C3230_MAIN_1780_2100_16_yfi|ユフィ||
+$C3230_MAIN_1780_2100_19_cld|クラウド||
+$C3230_MAIN_1780_2100_21_yfi|ユフィ||
+$C3230_MAIN_1800_0110_00_cld|クラウド|ジェシー……俺よりうまいな|Jessie... baila mil veces mejor que yo.
+$C3230_MAIN_1800_0210_00_cld|クラウド||¿Eh?
+$C3230_MAIN_1800_0290_05_tif|ティファ||
+$C3230_MAIN_1800_0300_00_tif|ティファ|ジェシー　きれいだったね|Jessie... Estaba guapísima.
+$C3230_MAIN_1800_0400_00_cld|クラウド|ああ　世界一の女優だ|Sí. La mejor actriz del mundo.
+$C3230_MAIN_1800_0600_00_yfi|ユフィ|すごかったね！|¡Qué bien baila!
+$C3230_MAIN_1800_0710_00_cld|クラウド|ああ　俺よりうまいな|Sí, mucho mejor que yo.
+$C3230_MAIN_1800_0790_05_blt|バレット||
+$C3230_MAIN_1800_0800_00_blt|バレット|オレのぶんまで　拍手しといてくれ|Aplaude de más por mí.

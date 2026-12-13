@@ -1,0 +1,13 @@
+0| Y ahora también.\nSon buenos clientes, si sabes cómo tratar con ellos.
+1| No sé yo.\nQue sepas que nosotros nos oponemos a Shinra.
+2| A ver, yo lo que detesto es la autoridad.
+3| A mí nadie me habla con condescendencia.\n¡Es que la lío!
+4| Hum.
+5| Por eso me flipa el cielo:\n¡allí yo soy el rey!
+6| ¡Que me griten todo lo que quieran desde abajo,\nque allí no llega!
+7| Ojalá tuviese alas...
+8| Cait,\nháblanos de la piedra angular.
+9| Prrr supuesto.
+10| Hace unos veinte años, un aficionado a las antigüedades\nconvenció a la emprrrsa...
+11| para construir un miauseo: el Jardín de las Reliquias.
+12| Según los registros,\nahí es donde custodiaban la piedra angular.

@@ -1,0 +1,14 @@
+$C3210_MAIN_1900_0300_00_red|レッドXIII|もう飛べないからね|De aerolínea ya tiene poco.
+$C3210_MAIN_1900_0400_00_cid|シド||
+$C3210_MAIN_1900_0400_05_cld|クラウド||
+$C3210_MAIN_1900_0500_00_art|エアリス|シド　こんなにつきあってくれて　ありがとう|Cid, no sabes cuánto te lo agradecemos.
+$C3210_MAIN_1900_0600_00_cid|シド|なんの　なんの|No hay de qué.
+$C3210_MAIN_1900_0700_00_cid|シド|んで　ゴールドソーサー行くんだろ？
+オレもチクっと見学してくっかな|En realidad, me gustaría darme una vueltecilla por el Gold Saucer, ya que estoy.
+$C3210_MAIN_1900_0800_00_cid|シド|ついてっていいか|¿Puedo unirme?
+$C3210_MAIN_1900_0900_00_art|エアリス|もちろん|¡Claro que sí!
+$C3210_MAIN_1900_1000_00_cid|シド|エアリスはいつも返事がいいなあ|Mira que eres buena gente, Aeris.
+$C3210_MAIN_1900_1000_05_cld|クラウド||
+$C3210_MAIN_1900_1100_00_cid|シド|よろしくな！|Pues nada, vámonos.
+$C3210_MAIN_1900_1100_05_art|エアリス||
+$C3210_MAIN_1900_1100_07_tif|ティファ||

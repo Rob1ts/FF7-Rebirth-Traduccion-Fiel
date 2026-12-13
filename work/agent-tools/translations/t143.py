@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_10910_00_ttv": "¿Habrá alguien capaz\r\nde detenerla?",
+    "$C2310_MAIN_1100_11000_00_ttv": "¡Regina, increíble!",
+    "$C2310_MAIN_1100_1100_00_ttv": "El jugador Cloud\r\nestá acorralando a su rival.",
+    "$C2310_MAIN_1100_11010_00_ttv": "¡Nadie puede imitar\r\nsu manejo de las cartas tan preciso!",
+    "$C2310_MAIN_1100_11100_00_ttv": "¡Aeris ha perdido!\r\nParece que ha tenido problemas.",
+    "$C2310_MAIN_1100_11200_00_ttv": "¡Tifa ha perdido!",
+    "$C2310_MAIN_1100_11210_00_ttv": "¿Será que en el Sangre de la Reina\r\nno basta con jugar limpio?",
+    "$C2310_MAIN_1100_11300_00_ttv": "Ha perdido la jugadora Tifa.",
+    "$C2310_MAIN_1100_11310_00_ttv": "¡Me encantaría verla volver\r\ncon una victoria limpia la próxima vez!",
+    "$C2310_MAIN_1100_11400_00_ttv": "¡Derrota para Barret!\r\nLe han cortado el ritmo y se hunde en picado.",
+    "$C2310_MAIN_1100_11500_00_ttv": "¡Pierde Félix!\r\n¿Serán las reglas demasiado complicadas?",
+    "$C2310_MAIN_1100_11600_00_ttv": "Derrota de Madame M.\r\n¡Menudo rival le ha tocado!",
+    "$C2310_MAIN_1100_11700_00_ttv": "¡Qué pena, Madame M!\r\nHa bajado posiciones.",
+}

@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_2500_1000_00_skf": "No toleraré ni un retraso.\r\nCumplid la misión con todas vuestras fuerzas.",
+    "$C2210_MAIN_2500_1100_00_cld": "¡Sí, señor!",
+    "$C2210_MAIN_2500_1200_00_art": "¡Sí, señor!",
+    "$C2210_MAIN_2500_1300_00_tif": "¡Sí, señor!",
+    "$C2210_MAIN_2600_0100_00_skm": "Cumple como es debido con tus deberes de capitán.",
+    "$C2210_MAIN_2600_0200_00_skm": "Tenemos muchas esperanzas puestas en ti, ¿eh?",
+    "$C2210_MAIN_2700_0100_00_skf": "¿Qué pasa? ¿No encuentras soldados?",
+    "$C2210_MAIN_2700_0200_00_skf": "Puede que algunos estén por ahí echándose un trago.\r\nPrueba en las cantinas y en los bares.",
+    "$C2210_MAIN_2700_0400_00_skf": "Si están de turismo, no se perderán\r\nel símbolo de Junon.",
+    "$C2210_MAIN_2700_0500_00_skf": "Los que estén nerviosos\r\nestarán mirando el mar, ¿no?",
+    "$C2210_MAIN_2700_0600_00_skf": "¿Ya has mirado en el cuartel?",
+    "$C2210_MAIN_2700_0700_00_skf": "Tienen poco tiempo libre.\r\nHabrá quien esté de compras.",
+    "$C2210_MAIN_2700_0800_00_skf": "Dicen que hay un cartel del nuevo\r\npresidente Rufus por algún sitio. ¿Por qué no vas a verlo?",
+}

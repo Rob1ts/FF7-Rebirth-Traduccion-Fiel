@@ -1,0 +1,13 @@
+$C3230_MAIN_3300_0400_08_art|エアリス||
+$C3230_MAIN_3300_0400_09_cld|クラウド||
+$C3230_MAIN_3300_0400_11_art|エアリス||
+$C3230_MAIN_3300_0400_14_art|エアリス||
+$C3230_MAIN_3300_0500_00_art|エアリス|あれ　見て！|¡Mira allí!
+$C3230_MAIN_3300_0500_05_art|エアリス||
+$C3230_MAIN_3300_0600_00_art|エアリス|大迫力！|¡Qué intenso!
+$C3230_MAIN_3300_0700_00_cld|クラウド|チョコボの上は　こんなものじゃない|Desde allí abajo no es para tanto.
+$C3230_MAIN_3300_0800_00_art|エアリス|さすがは　経験者|¡Me lo creo, ha hablado el experto!
+$C3230_MAIN_3300_0800_05_art|エアリス||
+$C3230_MAIN_3300_0800_08_art|エアリス||
+$C3230_MAIN_3300_0900_00_art|エアリス|わあ　きれ～！|¡Qué bonitooo!
+$C3230_MAIN_3300_1000_00_art|エアリス|きれいだね|Es precioso...

@@ -1,0 +1,28 @@
+$GOLDS_NPC_10_0300_9400_00_mfa|スタッフ|ここから　どのスクエアへ向かうかは
+お客様次第です|Desde aquí pueden acceder a las distintas zonas.
+$GOLDS_NPC_10_0300_9500_00_mfa|スタッフ|ぜひ　好奇心のおもむくままに
+黄金の楽園を巡ってみてください|Les aconsejo que visiten nuestro paraíso dorado dejándose guiar por su propia curiosidad.
+$GOLDS_NPC_10_0300_9600_00_mma|スタッフ|ディオ軍団とコルネオファミリーによる
+歴史的な１戦のゴングが|El gong del encuentro entre la tropa de Dio y el clan Corneo...
+$GOLDS_NPC_10_0300_9610_00_mma|スタッフ|明日　バトルスクエアで鳴り響きます|sonará mañana en la plaza de Combate.
+$GOLDS_NPC_10_0300_9700_00_mma|スタッフ|皆様　決してお見逃しのないように|¡No se pierdan tan increíble evento!
+$GOLDS_NPC_10_0300_9800_00_mfa|スタッフ|注目のビッグイベントが　明日
+マッスルコロシアムで開催されます|El gran evento del año se celebrará mañana en el Musculiseo.
+$GOLDS_NPC_10_0300_9900_00_mfa|スタッフ|ディオ園長の熱き戦いを
+みんなで応援しましょう！|¡Hay que animar a nuestro director Dio, que va a estar muy reñido!
+$GOLDS_NPC_10_0400_0100_00_mma||サムのチョコボはオッズがな……|No sé si apostar por el chocobo de Sam...
+$GOLDS_NPC_10_0400_0200_00_mma||手堅くいくか　大穴を狙うか|¿Voy a lo seguro? ¿O me arriesgo?
+$GOLDS_NPC_10_0400_0300_00_mma||勝てる　今日は勝てる
+今日こそ勝てる！|Creo que hoy triunfo. ¡Tengo una buena corazonada!
+$GOLDS_NPC_10_0400_0400_00_mma||見てるだけでも　じゅうぶん面白いよ
+賭けるとさらに面白いけど|Te lo pasas muy bien de espectador, pero es mejor adivinar a ver quién gana.
+$GOLDS_NPC_10_0400_0500_00_mma||気の強いチョコボを探すのがコツさ|El truco está en elegir el chocobo que parezca más decidido.
+$GOLDS_NPC_10_0400_0600_00_mfa||サムのチョコボってツヤが違うんだよね|Los chocobos de Sam tienen mucha personalidad.
+$GOLDS_NPC_10_0400_0700_00_mfa||う～ん　騎手で選ぶか
+チョコボで選ぶか|No sé qué es mejor, si elegir al jinete o al chocobo...
+$GOLDS_NPC_10_0400_0800_00_mfa||ジョー騎手の
+トウホウフハイのファンなのよ|Me encanta Hiperión, el chocobo de Joe.
+$GOLDS_NPC_10_0400_0900_00_mfa||わかんないから可愛い子に賭けよ～|No me decido, así que me quedo con el más mono.
+$GOLDS_NPC_10_0400_1000_00_mfa||出走表を見ると
+勝つチョコボが光って見えるの|En los marcadores, los chocobos ganadores parecen tener un brillo propio.
+$GOLDS_NPC_10_0400_1100_00_mmk||どのチョコボもはやいね！|¡Estos chocobos son superrápidos!

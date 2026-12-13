@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_1800_0600_00_blt": {"text": "Algún día vendré aquí con Marlene\r\ny quiero contárselo todo.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_0700_00_cld": {"text": "¿Y eso está bien?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1800_0800_00_blt": {"text": "Es mi forma de expiar mis culpas.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_0900_00_cld": {"text": "Igual a ti te parece bien,\r\npero ¿a Marlene le sentará bien?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1800_1000_00_cld": {"text": "No lo sé.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1800_1000_05_blt": {"text": "", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_1100_00_blt": {"text": "¿Qué pasa?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_1200_00_mmk": {"text": "Papá dice que no me acerque a ti.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1800_1300_00_blt": {"text": "Ya... no me extraña.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_1400_00_blt": {"text": "Nosotros nos vamos. Juega con Cloudipico.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1800_1500_00_mmk": {"text": "¡A mí me caes bien, señor!", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1800_1600_00_blt": {"text": "Gracias, chaval.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1900_0100_00_mfk": {"text": "¡Que aproveche!", "subs": {"ACTOR": "Niña"}}
+}

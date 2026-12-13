@@ -1,0 +1,19 @@
+$C2630_MAIN_1800_0400_00_est|エスト|それじゃあ　私についてきて|Decidido. Vente conmigo.
+$C2630_MAIN_1900_0100_00_gas|ブラザー・ガス|おら　さっさと行け|Vamos, ¡arrea!
+$C2630_MAIN_1900_0200_00_gas|ブラザー・ガス|ほかのレーサーにナメめられんじゃねえぞ|No dejes que los otros jinetes se te adelanten.
+$C2630_MAIN_1950_0100_00_est|エスト|まさか　ピコちゃんが
+こんなに元気になっちゃうなんてね|Nunca pensé que vería a Piko en tan buena forma.
+$C2630_MAIN_1950_0200_00_est|エスト|プリズンに来た時は　ミイラ一歩手前って感じで
+子ネズミも脅せないようなか細い声で鳴いてたのに|Estaba en los huesos cuando llegó. Piaba tan flojito que daba lástima.
+$C2630_MAIN_1950_0300_00_est|エスト|すっかり　見違えちゃった
+これなら期待できそう|Ahora está irreconocible. Ya verás la pedazo de carrera que nos va a dar.
+$C2630_MAIN_1950_0400_00_est|エスト|ただ　チョコボがいくら優秀でも
+騎手がヘボだと　レースには勝てないわよ|Aunque de nada sirve tener un buen chocobo si el jinete no está a la altura.
+$C2630_MAIN_1950_0500_00_est|エスト|スピードもスタミナも申し分ない有望なチョコボが
+無能な騎手に潰されるのを　何度も見てきたわ|Cuántas veces habré visto chocobos rápidos que pierden por sus jinetes de pacotilla...
+$C2630_MAIN_1950_0600_00_est|エスト|チョコボを活かすも殺すも騎手次第
+さて　クラウドはどうかしら|Que el animal salga bien parado depende del jinete. A ver cómo se te da a ti, Cloud.
+$C2630_MAIN_2000_0100_00_est|エスト|どこ行くつもり？|¿Adónde vas?
+$C2630_MAIN_2000_0200_00_est|エスト|こっちよ|Es por aquí.
+$C2630_MAIN_2100_0100_00_est|エスト|ほら　乗った乗った|¡Al lío, al lío!
+$C2630_MAIN_2200_0100_00_mma|係員|レースの出場者だな？|Es usted jinete, ¿no?

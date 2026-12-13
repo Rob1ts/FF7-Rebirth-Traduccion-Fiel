@@ -1,0 +1,17 @@
+$C3230_MAIN_2600_0081_00_sfa|スタッフ|ゴンドラは　チケットをお持ちの方のみの
+ご乗車となります|No se puede subir a la noria sin entrada.
+$C3230_MAIN_2600_0090_00_sfa|スタッフ|お客様　特別公演のチケットをお持ちですね|Veo que traen entradas para el espectáculo de esta noche.
+$C3230_MAIN_2600_0091_00_sfa|スタッフ|イベントスクエアの劇場で『LOVELESS』を
+ご鑑賞後に　ご乗車のご案内となります|Podrán usarlas para subir a la noria tras la función de esta noche de <i>Loveless</i> en el teatro de la plaza de Eventos.
+$C3230_MAIN_2600_0092_00_sfa|スタッフ|まず先に　演劇をお楽しみください|Espero que disfruten de la actuación.
+$C3230_MAIN_2600_0100_00_sfa|スタッフ|ゴンドラをご利用ですね？|¿Desean subir a la noria?
+$C3230_MAIN_2600_0200_00_sys||ゴンドラに乗りますか？|¿Quieres subir a la noria?
+$C3230_MAIN_2600_0300_00_sys||はい|Sí.
+$C3230_MAIN_2600_0400_00_sys||いいえ|No.
+$C3230_MAIN_2700_0100_00_art|エアリス|きてきて！|¡Ven, corre!
+$C3230_MAIN_2700_0200_00_art|エアリス||Adentro.
+$C3230_MAIN_2700_0300_00_art|エアリス|ほら　はやく|¡Vamos, sube!
+$C3230_MAIN_2800_0100_00_tif|ティファ|ほら　クラウド
+ゴンドラが来ちゃうよ|Mira, Cloud. Ya viene la noria.
+$C3230_MAIN_2800_0200_00_tif|ティファ|クラウド　乗って？|Cloud, adelante.
+$C3230_MAIN_2800_0300_00_cld|クラウド|ティファから|Tú primero...

@@ -1,0 +1,12 @@
+0| ¿Dónde está vuestra ovación a estos titanes?
+1| ¡Venga,\nque os quiero dándolo todo!
+2| ¡A tope!\n¡Empecemos!
+3| ¡Divertíos hasta desfallecer,\ngritad hasta enronquecer!
+4| Ya está bien de rimas y pantomimas.
+5| ¡A calentar motores!
+7| ¡Comienza el combate por el nombre!\n¡Primera ronda!
+8| ¡¿De dónde salen tantos?!
+9| ¡Tú céntrate en los que tienes delante!
+10| ¡Estas monadas son auténticas tigresas!\nLa tropa de Dio no se anda con tonterías.
+11| Pero ¡el clan Corneo\nno está aquí para perder!
+12| Ya está bien de calentamientos.\n¡Ahora empieza el fiestón de verdad!

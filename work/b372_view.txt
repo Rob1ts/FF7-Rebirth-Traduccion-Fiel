@@ -1,0 +1,27 @@
+$GOLDS_NPC_10_0600_9900_00_mfa|スタッフ|『チョコサボトン』を連れて帰って
+ご自宅をゴールドソーサーにしませんか|Puede comprarse unos cactobos y decorar su casa como el Gold Saucer.
+$GOLDS_NPC_10_0700_0100_00_mma||電気系統のトラブルってなんだろ|¿Qué habrá sido la avería de la red eléctrica?
+$GOLDS_NPC_10_0700_0200_00_mma||ほかのスクエアはやってんのかな|Me pregunto si habrá afectado a otras zonas.
+$GOLDS_NPC_10_0700_0300_00_mma||これからどうする？|¿Y ahora qué hacemos?
+$GOLDS_NPC_10_0700_0400_00_mma||しかたないよ　また来ればいいさ|Ajo y agua. Venimos en otro momento y ya está.
+$GOLDS_NPC_10_0700_0500_00_mfa||せっかく並んだのに～|Después de hacer cola y todo...
+$GOLDS_NPC_10_0700_0600_00_mfa||いったん　ホテルに戻る？|¿Volvemos al hotel o qué?
+$GOLDS_NPC_10_0700_0700_00_mfa||いつごろ再開するのかな|¿A qué hora piensan reanudar el servicio?
+$GOLDS_NPC_10_0700_0800_00_mfa||電気系統のトラブルにしては
+ちょっと大げさすぎない？|Me parece un tanto excesivo. Que solo es un problemilla eléctrico...
+$GOLDS_NPC_10_0700_0900_00_mfa|スタッフ|申し訳ありません
+すみやかに　移動をお願いします|Por favor, procedan con cautela.
+$GOLDS_NPC_10_0700_1000_00_mfa|スタッフ|スタッフの誘導に従って　お進みください|Sigan las indicaciones del personal.
+$GOLDS_NPC_10_0700_1100_00_mma|スタッフ|ただいま　出入口が非常に混雑しています|Ahora mismo, las salidas y entradas se encuentran congestionadas.
+$GOLDS_NPC_10_0700_1110_00_mma|スタッフ|お急ぎの方は　Ｇモーグリをお使いください|Por favor, que usen la moguía aquellas personas con alguna urgencia.
+$GOLDS_NPC_10_0700_1200_00_mma|スタッフ|申し訳ありません
+Ｇモーグリでの移動をお願いします|Lo siento, pero use la moguía para los desplazamientos.
+$GOLDS_NPC_10_0700_1300_00_mma||うう　高いところ
+怖くないよな？|¿No tienes vértigo? Está altísimo.
+$GOLDS_NPC_10_0700_1400_00_mma||ゴンドラに乗るのって
+これで何度目だっけ？|¿Cuántas veces nos hemos subido ya a la noria?
+$GOLDS_NPC_10_0700_1500_00_mma||ふう　座ってゆっくりできそうだな|Esto va a ser la mar de relajante.
+$GOLDS_NPC_10_0700_1600_00_mma||ゴンドラに乗りながら
+次　どこ行くか決めようぜ|Podemos decidir qué hacer luego mientras estamos ahí arriba.
+$GOLDS_NPC_10_0700_1700_00_mma||ゴンドラって１周するのに
+どれぐらいかかるんだろ？|¿Cuánto tiempo tarda en dar la vuelta completa?

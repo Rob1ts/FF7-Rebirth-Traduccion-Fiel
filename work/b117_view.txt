@@ -1,0 +1,16 @@
+$C2630_MAIN_3800_0500_00_ges|ロンリー・ゲス|どうだ　クラウド
+オレ様の専属にならねえか？|¿No te gustaría trabajar para mí, Cloud? ¿Qué me dices?
+$C2630_MAIN_3800_0600_00_ges|ロンリー・ゲス|チョコボレースに　バトルグラウンド
+稼ぎまくれるぜ～？|Ganarías un buen dinero entre carreras y combates, ¿no?
+$C2630_MAIN_3850_0100_00_gas|ブラザー・ガス|なんでも屋じゃねえか　調子はどうよ|¡Anda, el mercenario! ¿Qué te cuentas?
+$C2630_MAIN_3850_0200_00_gas|ブラザー・ガス|ゲスさんの縄張りで　暴れんじゃねえぞ|¡Como la líes en el territorio de Gas, te crujo!
+$C2630_MAIN_3900_0100_00_grb|グリングリン|うちのチョコボがレースで勝つのは久しぶりなんだ
+じいちゃんとクリンも　喜んでると思う|Hacía mucho que no ganaba uno de nuestros chocobos. ¡Verá cuando se lo cuente al abuelo y a Cloe!
+$C2630_MAIN_3900_0200_00_grb|グリングリン|グリン牧場の名前を　もっと宣伝しないと|Voy a hacer que el rancho de Bill esté en boca de todos.
+$C2630_MAIN_3900_0300_00_grb|グリングリン|たまには　ピコに乗ってやってね|¡Piko le espera para competir otra vez!
+$C2630_MAIN_4000_0100_00_tif|ティファ|バレットじゃないよね？　捕まってる人……|Barret nunca haría algo así.
+$C2630_MAIN_4000_0200_00_yfi|ユフィ|でも　片腕が銃の男なんてほかにいる？|Pero ¿quién más tiene un arma por brazo?
+$C2630_MAIN_4000_0300_00_art|エアリス|ちがうって　信じよう|Estoy segura de que no ha sido él.
+$C2630_MAIN_4000_0400_00_cld|クラウド|ああ　もうすぐわかる|Pronto lo sabremos.
+$C2630_MAIN_4050_0100_00_anm|ハゲタカ|ピーーー！|
+$C2630_MAIN_4060_0100_00_anm|ハゲタカ|ピーーー！|

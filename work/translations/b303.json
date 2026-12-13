@@ -1,0 +1,17 @@
+{
+ "$COSTT_NPC_10_0600_16000_00_sfa": {"text": "Bienvenidos.\r\n¿Qué accesorios buscáis?", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_16200_00_sfa": {"text": "Combinan de maravilla\r\ncon la ropa de resort.", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_17000_00_mma": {"text": "¡Aquí hay materias!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17100_00_mma": {"text": "¡Tenemos materias buenísimas!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17200_00_sma": {"text": "¡Buenas!\r\n¿Qué desea hoy?", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17300_00_sma": {"text": "No me llame encargado,\r\nllámeme Materiador.", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17400_00_sma": {"text": "¿Qué le parecen\r\nlas materias de hoy?", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17500_00_sma": {"text": "¡Vuelva cuando quiera!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_17600_00_mma": {"text": "Cuando me lo recomienda el Materiador,\r\nno puedo resistirme."},
+ "$COSTT_NPC_10_0600_17700_00_mma": {"text": "Qué brillo tan bonito\r\ntienen estas materias."},
+ "$COSTT_NPC_10_0600_17900_00_mfa": {"text": "Las materias del Materiador\r\nson distintas a las demás."},
+ "$COSTT_NPC_10_0600_18000_00_mfa": {"text": "Es una tienda muy animada, ¿eh?"},
+ "$COSTT_NPC_10_0600_18200_00_mfa": {"text": "Si vais de paseo,\r\n¡id en chocobo!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18300_00_mfa": {"text": "¡Se alquilan chocobos!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18310_00_mfa": {"text": "¡Ahora está libre nuestra Kuema,\r\ntan popular!", "subs": {"ACTOR": "Moza de cuadra"}}
+}

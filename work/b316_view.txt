@@ -1,0 +1,17 @@
+$GOLDS_BOS_17_7100_9600_00_soc|ソッチ|燃えあがるドン！
+この展開を　誰が予想したでしょうか|¡Don Corneo está que echa chispas! ¡Menudo giro de los acontecimientos, señoras y señores!
+$GOLDS_BOS_17_7100_9700_00_soc|ソッチ|ますますヒートアップしてまいりました
+公開嫁オーディション後半戦！|¡El ambiente cada vez se caldea más! ¡Las pruebas de selección han entrado en su segunda fase!
+$GOLDS_BOS_17_7100_9800_00_koc|コッチ|ドンもまだ　誰をお嫁さんにするか
+決めかねている様子ですねえ|Don Corneo aún no ha elegido a la agraciada ganadora...
+$GOLDS_BOS_17_7100_9900_00_soc|ソッチ|さあ　今宵
+お嫁さんの座を射止めるのは誰なのか|¿Quién ocupará el lugar de chica de compañía esta noche?
+$GOLDS_BOS_18_1100_0100_00_lud|ルード|イリーナ　いけるな？|¡Elena! ¿Estás lista?
+$GOLDS_BOS_18_1100_0200_00_lud|ルード|派手にいくぞ|Que comience el espectáculo.
+$GOLDS_BOS_18_1100_0300_00_lud|ルード|ふん　盛りあげるぞ|Vamos a darle al público lo que quiere ver.
+$GOLDS_BOS_18_1100_0400_00_eln|イリーナ|先輩　やっちゃいましょう！|¡Ya los tenemos, Rude!
+$GOLDS_BOS_18_1100_0500_00_eln|イリーナ|先輩　出番です！|¡Rude, te toca!
+$GOLDS_BOS_18_1100_0600_00_eln|イリーナ|ルード　いくぜえ～！|¡Vamos allá, Rude!
+$GOLDS_BOS_18_1100_0610_00_lud|ルード|おお……お？|
+$GOLDS_BOS_18_1100_0700_00_lud|ルード|イリーナ　合わせろ|¡Elena! En formación.
+$GOLDS_BOS_18_1100_0800_00_eln|イリーナ|先輩　遅れないで！|¡Sígueme el ritmo, Rude!

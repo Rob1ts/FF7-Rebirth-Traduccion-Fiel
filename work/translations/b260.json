@@ -1,0 +1,15 @@
+{
+ "$CORLM_BOS_07_1100_0200_00_cld": {"text": "Tranquilos. Me zafo.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLM_BOS_07_1100_0300_00_cld": {"text": "¡Es ahora!", "subs": {"ACTOR": "Cloud"}},
+ "$CORLM_BOS_07_1100_0400_00_cld": {"text": "¡Le doy de lleno!", "subs": {"ACTOR": "Cloud"}},
+ "$CORLM_BOS_07_1100_0500_00_art": {"text": "Acabemos con esto.", "subs": {"ACTOR": "Aeris"}},
+ "$CORLM_BOS_07_1100_0600_00_art": {"text": "¡Rematemos!", "subs": {"ACTOR": "Aeris"}},
+ "$CORLM_BOS_07_1100_0700_00_red": {"text": "¡Acabemos de una vez!", "subs": {"ACTOR": "Red XIII"}},
+ "$CORLM_BOS_07_1100_0800_00_red": {"text": "No dejes escapar esta ocasión.", "subs": {"ACTOR": "Red XIII"}},
+ "$CORLM_BOS_08_1100_0100_00_blt": {"text": "¡Mirad, nos apunta directamente!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_0200_00_tif": {"text": "¡Es nuestra oportunidad!", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_0300_00_yfi": {"text": "¡Golpea primero, que no reaccione!", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLM_BOS_08_1100_0400_00_blt": {"text": "¡Eh, cuidado!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_0500_00_tif": {"text": "¡Que viene algo!", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_0600_00_yfi": {"text": "¡Uf, nos apunta a nosotros?", "subs": {"ACTOR": "Yuffie"}}
+}

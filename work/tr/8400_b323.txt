@@ -1,0 +1,13 @@
+0| ¡Barret está entre la espada y la pared!
+1| ¡Las muecas de dolor de Tifa son más que visibles!
+2| ¡Nuestro público está indignado\ncon el duro revés que ha sufrido Tifa!
+3| ¡Este Barret es imparable!
+4| ¡Eso ha tenido que doler, Tifa!
+5| ¡No sabemos cuánto más aguantará Tifa!
+6| ¡Aeris se ha metido en un buen apuro!
+7| ¡Me temo que nuestro público está abucheando\nesa duro golpe a Aeris!
+8| ¡Halaaa! ¿Será el fin para Aeris?
+9| ¡Aeris no ha sido lo bastante rápida para esquivar ese ataque!
+10| ¡A Red le han devuelto el mordisco!
+11| ¡Parece que han pillado a Red con la guardia bien baja!
+12| ¡Un despiste lo tiene cualquiera, Red!

@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Casi se me sale el corazón por la boca.", "subs": {"ACTOR": "Andreas"}},
+ "1": {"text": "Has estado arrebatador, como siempre.\r\n¡Tu actuación ha sido un gozo para los sentidos!", "subs": {"ACTOR": "Andreas"}},
+ "2": {"text": "¿Qué haces por aquí?", "subs": {"ACTOR": "Cloud"}},
+ "3": {"text": "Me han encargado que supervise...", "subs": {"ACTOR": "Andreas"}},
+ "4": {"subs": {"ACTOR": "Andreas"}},
+ "5": {"subs": {"ACTOR": "Andreas"}},
+ "6": {"subs": {"ACTOR": "Andreas"}},
+ "7": {"subs": {"ACTOR": "Andreas"}},
+ "8": {"subs": {"ACTOR": "Andreas"}},
+ "9": {"text": "la coreografía de un espectáculo.", "subs": {"ACTOR": "Andreas"}},
+ "10": {"text": "Hablando de bailes...", "subs": {"ACTOR": "Andreas"}},
+ "11": {"text": "Ni en broma.", "subs": {"ACTOR": "Cloud"}},
+ "12": {"text": "La cortesía sigue sin ser tu punto fuerte.", "subs": {"ACTOR": "Andreas"}}
+}

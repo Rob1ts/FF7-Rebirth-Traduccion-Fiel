@@ -1,0 +1,16 @@
+$C2620_MAIN_4000_1600_00_cld|クラウド|そうか　それならいいんだ|Bueno, en ese caso...
+$C2620_MAIN_4000_1700_00_art|エアリス|でも　心配してくれてありがとう
+デート　楽しんでね|Pero gracias por preocuparte. ¡Divertíos!
+$C2620_MAIN_4100_0100_00_art|エアリス|あっ　クラウド！|¡Cloud!
+$C2620_MAIN_4100_0200_00_art|エアリス|うん？　ううん　う～～～ん？|
+$C2620_MAIN_4100_0300_00_cld|クラウド|なんだ？|¿Qué?
+$C2620_MAIN_4100_0400_00_art|エアリス|もしかして　デート？|Uy, ¿una cita?
+$C2620_MAIN_4100_0500_00_cld|クラウド|そんなんじゃない|¡Qué va!
+$C2620_MAIN_4100_0600_00_yfi|ユフィ|え～　もうクラウドったら照れちゃってえ
+本当はこんな美少女に誘われて嬉しいくせに～！|Jolín, pues que un bellezón te saque a pasear... ¡Yo en tu lugar, estaría rojo como un tomate!
+$C2620_MAIN_4100_0700_00_yfi|ユフィ|もっと素直になって　マテリアのひとつぐらい
+プレゼントしてくれてもいいんだよ？|Yo sé que eres un buenazo y me vas a regalar una materia o dos, ¿a que sí?
+$C2620_MAIN_4100_0800_00_cld|クラウド|強引に連れ出されたんだ|¡Ha sido a la fuerza!
+$C2620_MAIN_4100_0900_00_yfi|ユフィ|美少女に振り回されるなんて　最高じゃん！|Qué quejica. ¡Estás en la mejor compañía!
+$C2620_MAIN_4100_1000_00_cld|クラウド|目が回るだけだ|Es que ya me tiene mareado.
+$C2620_MAIN_4100_1100_00_art|エアリス|楽しそうだね|Yo os veo muy bien.

@@ -1,0 +1,15 @@
+$C2630_MAIN_4700_1500_00_dyn|ダイン|でもよ　頭の中で声が響くんだよな|¿Sabes?... En mi cabeza... aún oigo su voz.
+$C2630_MAIN_4700_1510_00_dyn|ダイン|エレノアの声がよ|La voz de Eleanor.
+$C2630_MAIN_4700_1600_00_dyn|ダイン|あんた　バレットを恨んじゃダメ
+あのひとに罪はない……|"No odies... a Barret. Él es inocente"...
+$C2630_MAIN_4700_1700_00_dyn|ダイン|じゃあ　誰が償ってくれるんだ？|Entonces, ¡¿de quién es la culpa?!
+$C2630_MAIN_4700_1800_00_dyn|ダイン|神羅か　神羅しかねえよな！|¡¿De Shinra?! ¡Sí! ¡Siempre es de Shinra!
+$C2630_MAIN_4700_1800_02_blt|バレット||
+$C2630_MAIN_4700_1800_04_cld|クラウド||
+$C2630_MAIN_4700_1800_05_skm|||
+$C2630_MAIN_4700_1800_06_cld|クラウド||
+$C2630_MAIN_4700_1800_07_skm|||
+$C2630_MAIN_4700_1800_08_skm|バレット||
+$C2630_MAIN_4700_1800_09_blt|バレット||
+$C2630_MAIN_4700_1800_13_cld|クラウド||
+$C2630_MAIN_4700_1900_00_dyn|ダイン|俺は　壊れちまった|Estoy destrozado...

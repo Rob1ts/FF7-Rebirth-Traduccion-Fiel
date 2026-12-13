@@ -1,0 +1,15 @@
+[
+ {"t": "Es Sephiroth.", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "¿De verdad?", "s": ["Tifa"]},
+ {"t": "¡A por él!", "s": ["Cloud"]},
+ {"t": "Sephiroth no está por aquí.", "s": ["Barret"]},
+ {"t": "Sí, tienes razón...", "s": ["Tifa"]},
+ {"t": "Ya se ve la meta.", "s": ["Aeris"]},
+ {"t": "¡Démonos prisa!", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Barret"]}
+]

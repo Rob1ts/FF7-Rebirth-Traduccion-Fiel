@@ -1,0 +1,13 @@
+$C3230_MAIN_5900_1100_13_red|レッドXIII||
+$C3230_MAIN_5900_1100_15_eln|イリーナ||
+$C3230_MAIN_5900_1100_17_red|レッドXIII||
+$C3230_MAIN_5900_1100_19_red|レッドXIII||
+$C3230_MAIN_5900_1190_00_eln|イリーナ||
+$C3230_MAIN_5900_1190_05_red|レッドXIII||
+$C3230_MAIN_5900_1200_00_eln|イリーナ|先輩　パス！|¡Cógela, Rude!
+$C3230_MAIN_5900_1200_05_lud|ルード||
+$C3230_MAIN_5900_1200_10_lud|ルード||
+$C3230_MAIN_5900_1300_00_art|エアリス|タークスが　どろぼう？|¿Ahora sois ladrones?
+$C3230_MAIN_5900_1300_05_lud|ルード||
+$C3230_MAIN_5900_1400_00_lud|ルード|これは　うちの資産だ|Esto ya era nuestro.
+$C3230_MAIN_5900_1500_00_cld|クラウド|黙れ　泥棒！|No te lo crees ni tú, ladrón.

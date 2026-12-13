@@ -1,0 +1,14 @@
+[
+ {"t": "¿Podremos montarlo?", "s": ["Cloud"]},
+ {"t": "Ahora está hambriento y nervioso, así que no creo.", "s": ["Guringurin"]},
+ {"t": "Pero si come bien\r\ny se tranquiliza, seguro que sí.", "s": ["Guringurin"]},
+ {"t": "", "s": ["Guringurin"]},
+ {"t": "Lo preparo para que se pueda montar,\r\nasí que esperad fuera mientras tanto.", "s": ["Guringurin"]},
+ {"t": "Piko se pone nervioso si hay gente cerca,\r\nesperad fuera, por favor.", "s": ["Guringurin"]},
+ {"t": "Creo que tardará un poco más.", "s": ["Guringurin"]},
+ {"t": "Gracias por traernos de vuelta a Piko.", "s": ["Krin"]},
+ {"t": "¡Cloud!", "s": ["????"]}, {"t": "Tú eras...", "s": ["Cloud"]},
+ {"t": "¡Soy yo, Chadley!", "s": ["Chadley"]},
+ {"t": "Vaya...\r\n¿No me recuerdas?", "s": ["Chadley"]},
+ {"t": "", "s": ["Cloud"]}
+]

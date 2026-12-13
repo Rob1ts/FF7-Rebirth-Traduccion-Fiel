@@ -1,0 +1,21 @@
+$GOLDE_QST_02_0400_0500_00_grb|グリングリン|クラウド　チョコボの調整はバッチリだから
+あとは――|Cloud, el chocobo está en plena forma. Solo hay que...
+$GOLDE_QST_02_0400_0500_05_grb|グリングリン||
+$GOLDE_QST_02_0400_0600_00_sum|サム|八百長だ？　馬鹿らしい|¿Quién dice que hay tongo? Menuda gilipollez.
+$GOLDE_QST_02_0400_0700_00_sum|サム|負けたヤツらが　腹いせに言いふらしてるんだろ
+正式に否定コメントを出しとけ|La gente tiene muy mal perder; por eso se inventan rumores. Emite un comunicado negándolo todo.
+$GOLDE_QST_02_0400_0800_00_sum|サム|『サムズデリバリーが強いのは
+　チョコボ愛のたまものだ』ってな|Pon que Sam gana porque quiere con locura a sus chocobos.
+$GOLDE_QST_02_0400_0900_00_sum|サム|よお　なんでも屋
+それに　ティファちゃん|Anda, pero si es el mercenario. ¡Y la buena de Tifa!
+$GOLDE_QST_02_0400_1000_00_sum|サム|来るなら言ってくれよ
+ＶＩＰ席を用意したのに|Si hubiera sabido que veníais, os habría conseguido asientos de primera.
+$GOLDE_QST_02_0400_1100_00_tif|ティファ|こんにちは|Muy buenas.
+$GOLDE_QST_02_0400_1100_05_sum|サム||
+$GOLDE_QST_02_0400_1200_00_sum|サム|エントリー表に名前を見たときは驚いたぜ
+まさか　チョコボ乗りになってるとはな|La verdad es que me sorprendió verte en la lista de participantes. No te hacía yo de jinete.
+$GOLDE_QST_02_0400_1300_00_cld|クラウド|なりゆきだ|Me adapto a todo.
+$GOLDE_QST_02_0400_1400_00_sum|サム|なりゆきで　うちのエースを負かしやがって
+無敗記録が途絶えちまったじゃねえか|Pues sí que te has adaptado bien, porque menuda paliza le has dado a mi mejor jinete. Es la primera vez que pierde.
+$GOLDE_QST_02_0400_1500_00_joe|ジョー|あれは　ただの調整レース
+負けに勘定するなんてナンセンスだ|Aquella carrera fue más bien un calentamiento. Yo no la contaría como una derrota.

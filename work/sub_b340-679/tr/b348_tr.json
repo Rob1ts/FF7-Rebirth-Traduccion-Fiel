@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0100_1300_00_art": {"text": "Oye, ¿no pasamos por la torre de comunicaciones?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0100_1400_00_art": {"text": "¡Venga, vamos a investigar un poco el planeta!", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0100_1500_00_art": {"text": "¡A explorar, a explorar!", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0100_1600_00_red": {"text": "La torre de comunicaciones nos espera.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_1700_00_red": {"text": "Ya falta poco para la torre de comunicaciones.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_1800_00_red": {"text": "Vamos a despertar a esa torre dormida.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_1900_00_red": {"text": "¿Echamos una carrera hasta la torre de comunicaciones?", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_2000_00_red": {"text": "La torre de comunicaciones nos está esperando.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_2100_00_red": {"text": "Cuando encuentro una torre de comunicaciones me emociono.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0100_2200_00_yfi": {"text": "¡Torre de comunicaciones a la vista!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0100_2300_00_yfi": {"text": "Es que me encantan los sitios altos.", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0100_2400_00_yfi": {"text": "¡Torrecita de comunicaciones, espérame!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0100_2500_00_yfi": {"text": "Je, je, je... ¿y si lanzo ondas por ahí?", "subs": ["Yuffie"]}
+}

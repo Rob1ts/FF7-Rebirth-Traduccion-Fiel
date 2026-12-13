@@ -1,0 +1,18 @@
+$GOLDE_QST_02_1000_4000_05_sum|サム||
+$GOLDE_QST_02_1000_4100_00_sum|サム|がんこなところは　父親似
+気が強いところは　母親似だな|Eres cabezota como tu padre y decidido como tu madre.
+$GOLDE_QST_02_1000_4100_05_grb|グリングリン||
+$GOLDE_QST_02_1000_4100_08_grb|グリングリン||
+$GOLDE_QST_02_1000_4200_00_grb|グリングリン|ぼく　もっともっと頑張ります
+父さんと母さんの想い　大切にしなくちゃ|Haré todo lo que esté en mi mano para que perviva el legado de mis padres.
+$GOLDE_QST_02_1000_4200_05_tif|ティファ||
+$GOLDE_QST_02_1000_4200_09_tif|ティファ||
+$GOLDE_QST_02_1000_4300_00_grb|グリングリン|でも　どうしてじいちゃんは
+サムが悪いみたいな話をしたんだろう|¿Por qué el abuelo me lo contó como si todo fuera culpa de Sam?
+$GOLDE_QST_02_1000_4400_00_tif|ティファ|コルネオや神羅のような　危険な相手に
+あなたの憎しみが向かわないように|Supongo que no quería que fueras contra Don Corneo y Shinra. Son demasiado peligrosos.
+$GOLDE_QST_02_1000_4500_00_tif|ティファ|それにサムなら　ぜんぶ受け止めてくれるって
+そう考えたんじゃないかな|Sabía que Sam estaría dispuesto a cargar con el odio que le profesaras.
+$GOLDE_QST_02_1000_4500_05_grb|グリングリン||
+$GOLDE_QST_02_1000_4600_00_cld|クラウド|親の仇討ちとか　バカなことは考えるなよ|No hagas ninguna locura. Deja la venganza a un lado.
+$GOLDE_QST_02_1000_4700_00_grb|グリングリン|うん……|Sí...

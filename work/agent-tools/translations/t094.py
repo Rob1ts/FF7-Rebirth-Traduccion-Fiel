@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_5659_0800_00_mfa": "No respiran al unísono.",
+    "$C2210_MAIN_5659_0900_00_mfa": "Esto es malísimo.",
+    "$C2210_MAIN_5659_1000_00_mfa": "¡Nada mal!",
+    "$C2210_MAIN_5659_1100_00_mfa": "Movimientos firmes.",
+    "$C2210_MAIN_5659_1200_00_mfa": "Todavía pueden dar mucho más.",
+    "$C2210_MAIN_5659_1300_00_mfa": "Aquí prometen cosas grandes.",
+    "$C2210_MAIN_5659_1400_00_mfa": "No tienen mala pinta.",
+    "$C2210_MAIN_5659_1500_00_mfa": "Creo que son capaces de más.",
+    "$C2210_MAIN_5659_1600_00_mfa": "A veces los veo algo rígidos.",
+    "$C2210_MAIN_5659_1700_00_mfa": "¿Serán los nervios?",
+    "$C2210_MAIN_5659_1800_00_mfa": "Pasable, sin más.",
+    "$C2210_MAIN_5659_1900_00_mfa": "¡Están perfectamente sincronizados!",
+    "$C2210_MAIN_5659_2000_00_mfa": "¡El capitán da las órdenes a la perfección!",
+}

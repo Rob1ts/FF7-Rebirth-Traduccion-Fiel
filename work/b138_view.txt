@@ -1,0 +1,15 @@
+$C2630_MAIN_4900_1000_00_plm|パルマー|コロシアムは襲撃で中止
+チョコボレースは　大負け～|<i>Encima, cierran el coliseo por un tiroteo, ¡y el chocobo por el que había apostado pierde la carrera!</i>
+$C2630_MAIN_4900_1000_05_cld|クラウド||
+$C2630_MAIN_4900_1000_07_tif|ティファ||
+$C2630_MAIN_4900_1100_00_plm|パルマー|うひょー！　わし　もう怒ったもんね|¡Estoy que me pinchan y no sangro!
+$C2630_MAIN_4900_1200_00_plm|パルマー|アタマきたもんね　暴れちゃうもんね！|<i>¡Ya estoy hasta la coronilla! ¡Se van a enteraaar!</i>
+$C2630_MAIN_4910_0100_00_plm|パルマー|うひょ～！|
+$C2630_MAIN_4910_0200_00_plm|パルマー|この　ポンコツガエルが～！|¡Chatarra asquerosa!
+$C2630_MAIN_4910_0300_00_mfa|アナウンス|搭乗者とのフロッグリンクを確認
+兵装の最適化　完了しました|<i>Enlace con el piloto comprobado. Arsenal optimizado.</i>
+$C2630_MAIN_4910_0300_05_plm|パルマー||
+$C2630_MAIN_4910_0300_11_plm|パルマー|ゲコゲコ～！|
+$C2630_MAIN_4910_0500_00_cld|クラウド||
+$C2630_MAIN_4910_0600_00_plm|パルマー|わし　本気出しちゃうもんね！|<i>¡Ahora sí que voy en serio!</i>
+$C2630_MAIN_5000_0100_00_plm|パルマー|うひょ　うひょひょひょ？|

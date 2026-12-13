@@ -1,0 +1,14 @@
+$C3230_MAIN_6710_0000_05_cat|ケット・シー||
+$C3230_MAIN_6710_0100_00_cat|ケット・シー|ごめんやで～！|¡Se sienteee!
+$C3230_MAIN_6710_0200_00_art|エアリス|急いで　追いかけよ！|Venga. ¡Tras él!
+$C3230_MAIN_6730_0100_00_tif|ティファ|どこかに隠れてるはず|Seguro que se ha escondido en algún sitio.
+$C3230_MAIN_6730_0200_00_art|エアリス|どこだろ？　意外と見えるとこにいたりして|A ver... Lo mismo está escondido a la vista.
+$C3230_MAIN_6730_0300_00_tif|ティファ|このあたりにいるはずだよ|No puede andar muy lejos.
+$C3230_MAIN_6740_0100_00_cat|ケット・シー|にゃにゃ！|¡Marramiau!
+$C3230_MAIN_6740_0200_00_cat|ケット・シー|カンニンしてや～！|¡Prrrdoncitooo!
+$C3230_MAIN_6740_0300_00_cld|クラウド||
+$C3230_MAIN_6800_0100_00_art|エアリス|見て！|¡Ahí!
+$C3230_MAIN_6800_0200_00_art|エアリス|追いかけよう！|¡Tras él!
+$C3230_MAIN_6900_0100_00_yfi|ユフィ|クラウド
+ケット・シー　どっか行っちゃったよ？|¡Cloud! A Cait parece que se lo ha tragado la tierra...
+$C3230_MAIN_6900_0200_00_yfi|ユフィ|ドロボー猫め～　どこ行きやがった～|¡Cleptogatooo! ¿Dónde te has metidooo?

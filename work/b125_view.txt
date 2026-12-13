@@ -1,0 +1,15 @@
+$C2630_MAIN_4400_0600_00_cld|クラウド|ダインも　同じか|Dyne debió elegir igual.
+$C2630_MAIN_4400_0700_00_blt|バレット|そういうことらしい|Sí, supongo que sí.
+$C2630_MAIN_4400_0800_00_blt|バレット|まさか　生きてるなんてな
+それを知っていりゃあ……|Estaba convencido de que no había sobrevivido. De haberlo sabido...
+$C2630_MAIN_4400_0900_00_tif|ティファ|ダインも　神羅に復讐してるってこと？|¿Así que Dyne también quería vengarse de Shinra?
+$C2630_MAIN_4400_0900_05_blt|バレット||
+$C2630_MAIN_4400_1000_00_blt|バレット|わからねえ|Yo qué sé...
+$C2630_MAIN_4400_1100_00_blt|バレット|ダインが現場から立ち去るところを見たが
+誰彼かまわず　巻き込むようなヤツじゃねえ|Lo vi alejándose del lugar del tiroteo, pero, aun así, no me cabe en la cabeza que fuera él.
+$C2630_MAIN_4400_1200_00_blt|バレット|復讐だってんなら　なおさらだ！|Esa no es forma de vengarse.
+$C2630_MAIN_4400_1300_00_blt|バレット|とりあえず　会って話してえ|Tengo que hablar cara a cara con él.
+$C2630_MAIN_4400_1310_00_blt|バレット|伝えたいことがあるんだ|Tengo cosas que contarle.
+$C2630_MAIN_4400_1400_00_yfi|ユフィ|じゃあ　さっそく行く？|¡Pues vámonos!
+$C2630_MAIN_4400_1400_05_cld|クラウド||
+$C2630_MAIN_4400_1500_00_cld|クラウド|あそこが　牢獄らしい|Se supone que está ahí encerrado.

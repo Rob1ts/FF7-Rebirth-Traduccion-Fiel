@@ -1,0 +1,37 @@
+$C3230_MAIN_1555_0700_07_art|エアリス||
+$C3230_MAIN_1555_0730_00_mfa|アナウンス|お客様のお呼び出しをいたします|<i>Atención. Tenemos un mensaje para una espectadora.</i>
+$C3230_MAIN_1555_0740_00_mfa|アナウンス|フラワー・キーパー様
+フラワー・キーパー様|<i>Llamando a... Flora de la Guardia... Flora de la Guardia...</i>
+$C3230_MAIN_1555_0750_00_mma|スタッフ|おめでとうございます|¡Enhorabuena!
+$C3230_MAIN_1555_0800_00_mma|スタッフ|ご自分で歌われますか？|¿Va a cantarla usted?
+$C3230_MAIN_1555_0900_00_art|エアリス||¿Eh?
+$C3230_MAIN_1600_0100_00_crs|||<>
+$C3230_MAIN_1600_0200_00_crs||<i>世界の終わりに女神が舞い降りる
+至福へと導く『女神の贈り物』とともに</i>|<i>Al fin del mundo, la diosa
+bajó desde el firmamento
+para otorgar con su aliento
+la dicha al más valedero.</i>
+$C3230_MAIN_1600_0300_00_crs||<i>『女神の贈り物』を手にする者は　英雄となる
+３人の戦士が旅立った</i>|<i>Por ganar tal sacramento
+emprendieron tres guerreros
+una odisea azarosa...</i>
+$C3230_MAIN_1600_0400_00_crs||<i>ひとり死に　またひとり死に
+残ったひとりは囚われの身となった</i>|<i>y en aquellos derroteros
+a dos los llevó la muerte,
+y preso cayó el tercero.</i>
+$C3230_MAIN_1600_0500_00_crs||<i>誇りの翼は折れ　ついに倒れたとき
+戦士は女神に愛され　英雄となった</i>|<i>Este, orgulloso y fuerte, al caer perdió sus alas,
+mas ganó el amor de su diosa, que lo proclamó un héroe.</i>
+$C3230_MAIN_1600_0600_00_crs||<i>英雄は旅立つのか？
+われらを憎む世界へと</i>|<i>Mas en este mundo cruento,
+que nos odia y odia la suerte,
+¿adónde irá nuestro héroe?...</i>
+$C3230_MAIN_1700_0100_00_cat|道化師|ここは　血と歯車によって組み上げられた機械都市
+ガルディアでございます|Guardia: ciudad de máquinas alzada
+en cimientos de sangre y de hollín.
+$C3230_MAIN_1700_0200_00_cat|道化師|このガルディアという巨大な獣は|Cual bestia voraz, fijó su mirada...
+$C3230_MAIN_1700_0300_00_cat|道化師|周囲の都市を侵略し　むさぼり食らい
+さらに大きく　強くなろうとしておりました|en tierras vecinas, rico botín,
+que devoró por engordar su hacienda.
+$C3230_MAIN_1700_0400_00_cat|道化師|そんな　戦争の狂乱に巻き込まれた青年がひとり|Mas nació del seno de aquella guerra
+un joven dispuesto a blandir la espada.

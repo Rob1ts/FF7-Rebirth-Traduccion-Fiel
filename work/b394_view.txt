@@ -1,0 +1,27 @@
+$UNDRS_ENM_00_1100_1400_00_tst|テスト０|テスト０です
+よろしくおねがいします！|$UNDRS_ENM_00_1100_1400_00_tst
+$UNDRS_NPC_10_0200_0100_00_mma||欲しいものは奪う　それがグリードよ|Aquí, cuando quieres algo, te lo agencias y listo.
+$UNDRS_NPC_10_0200_0200_00_mma||なんだコラ
+見せモンじゃねえぞ|¿Qué miras? ¿Tengo monos en la cara?
+$UNDRS_NPC_10_0200_0300_00_mma||また　馬鹿がカモられにきやがった|Otro pollo esperando a ser desplumado...
+$UNDRS_NPC_10_0200_0400_00_mma||いいナリしてんじゃねえか|Tú tienes pinta de tener pasta.
+$UNDRS_NPC_10_0200_0500_00_mma||くそ　ケツまでじゃりじゃりだぜ|¡Tengo arena hasta en los calzoncillos!
+$UNDRS_NPC_10_0200_10000_00_mma||コルネオの野郎が消えて
+ブツが　余ってるようです|Hay donde elegir, ahora que el capullo de Don Corneo está fuera del mapa.
+$UNDRS_NPC_10_0200_1000_00_mfa||あら　迷子かしら？|¿Te has perdido, vida mía?
+$UNDRS_NPC_10_0200_10100_00_mfa||へえ　面白いじゃないか|Oye, pues no es mala idea.
+$UNDRS_NPC_10_0200_10600_00_mfa||ゴールドソーサー潜入チャレンジ
+またも失敗……|Otro intento fracasado de colarme en el Gold Saucer...
+$UNDRS_NPC_10_0200_10800_00_mfa||次は　キグルミを着て
+忍びこんでみよっかな？|Quizá debería probar con un disfraz de mascota...
+$UNDRS_NPC_10_0200_1100_00_mfa||ここはクズの見本市さ|Este sitio es un auténtico basurero.
+$UNDRS_NPC_10_0200_11600_00_mfa|司会|プリズンオークションへ　ようこそ|¡Bienvenidos a la subasta!
+$UNDRS_NPC_10_0200_11610_00_mfa|司会|本日も　選りすぐりの商品を
+取りそろえております|Hoy también tenemos unas piezas de primera.
+$UNDRS_NPC_10_0200_11620_00_mfa|司会|ぜひ　お買い逃がしのないように|¡Que no se les escapen!
+$UNDRS_NPC_10_0200_11700_00_mfa|司会|それでは　まずは
+１０００ギルから始めましょう|Vamos a empezar con una puja inicial de 1000 guiles.
+$UNDRS_NPC_10_0200_11800_00_mfa|司会|皆様　暑い中
+よくいらっしゃいました|Agradecemos que nos acompañen con este calor que hace.
+$UNDRS_NPC_10_0200_11810_00_mfa|司会|本日の商品も
+すべて　ゲス様からの贈り物です|Las piezas de hoy son todas cortesía del señor Gas.

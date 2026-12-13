@@ -1,0 +1,16 @@
+0| ¡Ha sido un auténtico choque titánico de don jugones!
+1| ¿Qué se siente al tener el título de don jugón?
+2| ¡Me ha encantado el combate 3D!
+3| Me habéis puesto los pelos de punta.
+4| ¡Yo os considero ganadores a los dos!
+5| Cloud, ¡eres el nuevo Don Jugón!
+6| ¡Atención, reclutas!\nNuestra misión es destruir la nave nodriza enemiga.
+7| La paz del universo está en vuestras manos. ¡Buena suerte!
+8| ¡Atención, reclutas!\nRomped la línea de defensa enemiga y atacad la nave nodriza.
+9| Os recuerdo que la paz del universo está en vuestras manos.\nVamos, ¡adelante!
+10| Naves enemigas a la vista. ¡Disparad!
+11| ¡Que no mermen nuestras filas!
+12| Fuerzas enemigas a la vista. ¡Interceptadlas!
+13| Objetivos a la vista. ¡Que no escapen!
+14| ¡Una maniobra espectacular!
+15| Os habéis anticipado al enemigo a la perfección.

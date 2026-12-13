@@ -1,0 +1,21 @@
+$UNDRS_QST_03_0700_0200_00_mma|大言壮語のキョギ|ビーストバトルグラウンドに行ってみたか？
+『カロリー０』ってモンスターが強いんだよな|¿Has probado los desafíos de la palestra de las bestias? Hay un monstruo, el cero pelotero, que es brutal...
+$UNDRS_QST_03_0700_0300_00_mma|大言壮語のキョギ|地下にあるビーストバトルグラウンドには
+『テスト０』って名前のモンスターがいるんだと|Me han dicho que en la palestra de las bestias hay un monstruo llamado el espécimen cero.
+$UNDRS_QST_03_0700_0400_00_mma|大言壮語のキョギ|ビーストバトルグラウンドに出れば
+『テスト０』っていうレアモンスターと戦えるぜ|Si te atreves a luchar en la palestra de las bestias, te puedes enfrentar al espécimen cero.
+$UNDRS_QST_03_0700_0500_00_mma|大言壮語のキョギ|ふふ～ん|
+$UNDRS_QST_03_0700_0600_00_mma|大言壮語のキョギ|うっへへへー！|
+$UNDRS_QST_03_0800_0100_00_mma|詐欺師のカリオス|どなたが正直者か　わかりましたか？|¿Has adivinao quién te decía la verdá?
+$UNDRS_QST_03_0800_0200_00_sys||どなたが正直者か　わかりましたか？|¿Sabes qué aprendiz dice la verdad?
+$UNDRS_QST_03_0800_0300_00_sys||はい|Sí.
+$UNDRS_QST_03_0800_0400_00_sys||いいえ|No.
+$UNDRS_QST_03_0800_0500_00_mma|詐欺師のカリオス|手数料が足りませんね
+何事にもお金は必要です　出直してください|¡Qué chasco, te faltan perras pa pagar la contribución! Pos sin apoquinar no puedes participar.
+$UNDRS_QST_03_0800_0600_00_mma|詐欺師のカリオス|嘘か真実か　街を調べて確認されてもいいですよ|Si quieres, date un garbeo e investiga cada lugar, a ver quién t'ha mentío.
+$UNDRS_QST_03_0800_0700_00_sys||<button=RS> 正直者を選ぼう|<button=RS> ¿Quién dice la verdad?
+$UNDRS_QST_03_0800_0800_00_sys||酒浸りのウサン|Usain el Achispao.
+$UNDRS_QST_03_0800_0900_00_sys||百戦錬磨のトロイ|Trini la Curtida.
+$UNDRS_QST_03_0800_1000_00_sys||悪書家のソウ|Santi el Garabatos.
+$UNDRS_QST_03_0800_1100_00_sys||近視眼のラホ|Lena la Miope.
+$UNDRS_QST_03_0800_1200_00_sys||大言壮語のキョギ|Jorge el Fanfarrón.

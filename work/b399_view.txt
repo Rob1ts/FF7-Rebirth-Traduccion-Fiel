@@ -1,0 +1,39 @@
+$UNDRS_NPC_10_0200_7000_00_mma||こんにちはぁ　チョコボ人間さん|Bueeenas, chocombre.
+$UNDRS_NPC_10_0200_7100_00_mfa||そうだ　チョコボ人間さんに
+エサをあげなきゃ|Uy, seguro que tiene hambre, ¿no? ¡A ver qué le podemos dar!
+$UNDRS_NPC_10_0200_7200_00_mma||あは　あはははは|
+$UNDRS_NPC_10_0200_7300_00_mfa||うふ　うふふふふ
+どうぞぉ？|Buen chico.
+$UNDRS_NPC_10_0200_7400_00_mma||かあーっ　やっぱキくな|Buf, necesitaba esto.
+$UNDRS_NPC_10_0200_7500_00_mma||なにが入ってんのか
+わかんねえのが　最高だよな|Está riquísimo, pero a saber qué le ponen.
+$UNDRS_NPC_10_0200_7600_00_mma||へへへ　今日はアタリだぜ
+頭がクラクラしやがる|Hoy lo han puesto bien cargado. Estoy empezando a ver doble...
+$UNDRS_NPC_10_0200_7700_00_mma||だあ～　熱くなってきやがった|Qué calorcito me está entrando...
+$UNDRS_NPC_10_0200_7800_00_mma||そうか？　オレは
+なんか寒くなってきた|A mí creo que se me está subiendo demasiado...
+$UNDRS_NPC_10_0200_7900_00_mma||オレは　気持ち悪くなってきた……|Creo que voy a vomitar...
+$UNDRS_NPC_10_0200_8000_00_mma||この酒　なにが入ってんだ？|¿Qué mierdas le han puesto a esto?
+$UNDRS_NPC_10_0200_8900_00_mma||いいか新入り
+金だ　なにごとも金|Escucha bien, pipiolo. Aquí solo hablamos el idioma del guil. ¡G-U-I-L!
+$UNDRS_NPC_10_0200_9000_00_mfa||ここじゃ　お金がないと
+安全も買えないの　わかった？|Sin dinero no vas a ninguna parte. ¡Se te acabó la tranquilidad! ¿Me explico o no?
+$UNDRS_NPC_10_0200_9100_00_mma||わっ　わかったから
+もう殴らないでくれ！|¡Q-que s-sí! ¡Me he enterado! ¡No me peguéis más!
+$UNDRS_NPC_10_0200_9200_00_mfa||うふふ　でも
+痛い目をみないと覚えないでしょ？|Así no se te olvida. ¡Te hacemos un favor!
+$UNDRS_NPC_10_0200_9300_00_mma||よかったじゃねえか
+これでひとつ賢くなったろ|Te hemos enseñado una lección, así que deberías agradecérnoslo.
+$UNDRS_NPC_10_0200_9400_00_mma||それじゃあ
+安全を金で買ってもらおうか|Bueno, ¿nos vas a comprar algo de tranquilidad o qué?
+$UNDRS_NPC_10_0200_9500_00_mma||かっ　金はないんだ|P-pero es que no tengo ni un guil...
+$UNDRS_NPC_10_0200_9600_00_mfa||大丈夫　心配しないで
+お金を作る方法なら色々あるから|No te preocupes, que hay muchas formas de hacer dinero por estos lares.
+$UNDRS_NPC_10_0200_9700_00_mma||姐さん　次のヤマですが――|Jefa, para el próximo encargo...
+$UNDRS_NPC_10_0200_9800_00_mfa||しっ　声を落としな|Baja la voz.
+$UNDRS_NPC_10_0200_9900_00_mma||ミッドガルからの
+横流し品を狙います|Hagámonos con un cargamento del mercado negro de Midgar.
+$UNDRS_NPC_10_0300_0100_00_mma||金　落ちてねえか？|¿Ese dinero es tuyo?
+$UNDRS_NPC_10_0300_0200_00_mma||オレ　砂漠の砂を
+売ろうと思ってんだ|Tengo pensado ponerme a vender arena del desierto.
+$UNDRS_NPC_10_0300_0300_00_mma||クソ　また値上がりしてやがる|Madre mía, ¡cómo han subido los precios!

@@ -1,0 +1,11 @@
+0| ¡Así es!
+1| Nosotros nos ocupamos del chocobo.\nDiríjase a la sala de espera.
+2| Ah, y no deje que los espectadores le vean.
+3| ¿Un novato?
+5| ¡Pero si es Joe!
+6| Ay, Ester... ¡Cada vez más guapa!
+7| Ya, ya. Gracias.
+8| Os presento.
+9| Este es Joe, el jinete personal de Sam.
+11| Siento tener que decirlo...\npero es el mejor del circuito.
+12| Encantado de conocerte.

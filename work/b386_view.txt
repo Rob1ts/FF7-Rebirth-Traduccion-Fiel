@@ -1,0 +1,21 @@
+$GOLDS_NPC_10_1200_1900_00_mma||最高峰の遊び人バトル
+シビれたぜ！|¡Ha sido un auténtico choque titánico de don jugones!
+$GOLDS_NPC_10_1200_2000_00_mma||究極の遊び人になった気分はどうだ？|¿Qué se siente al tener el título de don jugón?
+$GOLDS_NPC_10_1200_2100_00_mma||すげえ３Ｄバトルだったな！|¡Me ha encantado el combate 3D!
+$GOLDS_NPC_10_1200_2200_00_mfa||ふたりの遊びっぷりに感動しちゃった|Me habéis puesto los pelos de punta.
+$GOLDS_NPC_10_1200_2300_00_mfa||クラウドと神羅課長　どっちも最高！|¡Yo os considero ganadores a los dos!
+$GOLDS_NPC_10_1200_2400_00_mfa||究極の遊び人・クラウドの誕生だね|Cloud, ¡eres el nuevo Don Jugón!
+$SHOOT_QST_01_0100_0100_00_mma|宇宙騎士|宇宙騎士団の諸君！
+本作戦の目的は　敵母艦の破壊だ|¡Atención, reclutas! Nuestra misión es destruir la nave nodriza enemiga.
+$SHOOT_QST_01_0100_0200_00_mma|宇宙騎士|宇宙の平和は君の手にかかっている
+健闘を祈るぞ！|La paz del universo está en vuestras manos. ¡Buena suerte!
+$SHOOT_QST_01_0100_0300_00_mma|宇宙騎士|宇宙騎士団の諸君！
+これより　敵の防衛ラインを突破し母艦を叩く|¡Atención, reclutas! Romped la línea de defensa enemiga y atacad la nave nodriza.
+$SHOOT_QST_01_0100_0400_00_mma|宇宙騎士|宇宙の平和は君の手にかかっている
+では　行くぞ！|Os recuerdo que la paz del universo está en vuestras manos. Vamos, ¡adelante!
+$SHOOT_QST_01_0200_0100_00_mma|宇宙騎士|敵機確認　撃ち落とせ！|Naves enemigas a la vista. ¡Disparad!
+$SHOOT_QST_01_0200_0200_00_mma|宇宙騎士|敵におくれをとるなよ！|¡Que no mermen nuestras filas!
+$SHOOT_QST_01_0200_0300_00_mma|宇宙騎士|敵部隊接近中　迎撃するぞ！|Fuerzas enemigas a la vista. ¡Interceptadlas!
+$SHOOT_QST_01_0200_0400_00_mma|宇宙騎士|ターゲット発見　１機たりとも逃がすな！|Objetivos a la vista. ¡Que no escapen!
+$SHOOT_QST_01_0200_0500_00_mma|宇宙騎士|見事な回避だ！|¡Una maniobra espectacular!
+$SHOOT_QST_01_0200_0600_00_mma|宇宙騎士|敵の動きが　よく見えているな|Os habéis anticipado al enemigo a la perfección.

@@ -1,0 +1,13 @@
+0| ¡Hala! Yuffie ha logrado ponerse en pie,\na pesar de sus heridas. ¡Aquí no hay quejas que valgan!
+1| Yuffie vuelve a la acción.\n¡Se le nota en los ojos que está deseando vengarse!
+2| ¡Quien tiene un amigo tiene un tesoro,\ny Aeris vale por dos!
+3| ¡Atención, público, que Cait Sith tenía más vidas!\n¡Los más pequeños saltan de alegría!
+4| Cait Sith tiene cuerda para rato.\n¿Conseguirá devolver los sueños y esperanzas al Gold Saucer?
+5| ¡Aeris va a tope con su peña!
+6| ¡Ole, Aeris! ¡Eso es apoyar al grupo y lo demás son tonterías!
+7| ¡Con esas garras que tiene,\nRed está listo para despedazar a su presa!
+8| ¡Red sabe dar donde duele!
+9| ¡Red va directo a la yugular, sí señor!
+10| ¡Atiza! ¡Red piensa ganar\nel encuentro a bocados!
+11| ¡Qué mal viaje está teniendo el rival de Yuffie!
+12| ¡Yuffie no sabe lo que es el miedo!

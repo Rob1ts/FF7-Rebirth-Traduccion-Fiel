@@ -1,0 +1,12 @@
+0| Qué alegría, Cloud.
+1| Totalmente.
+2| ¡Hacedme sitio!
+3| ¡No me lo creo!
+4| Ya ves.
+5| El Gold Saucer conservará su nombre gracias a vosotros.
+6| ¡Venid que os dé\nun buen abrazo para agradecéroslo!
+7| No hemos luchado por ti.
+8| Danos la piedra angular y estamos en paz.
+9| Claro, por supuesto.
+10| Al fin y al cabo, le toca estar con su legítima dueña.\nAquí tienes.
+12| ¿Qué pasa?

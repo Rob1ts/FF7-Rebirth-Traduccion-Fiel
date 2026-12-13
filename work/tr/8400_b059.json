@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "Pues al final el espacio no es lo tuyo...",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "1": {
+  "text": "¡No me creo que sea tu primera vez!",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "2": {
+  "text": "La verdad es que no está mal para un novato.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "3": {
+  "text": "Bueno, no se nace sabiendo...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "4": {
+  "text": "¡Qué pasada, Cloud!\r\nA ver si algún día me llevas al espacio de verdad.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "5": {
+  "text": "Lo mismo deberías practicar un pelín más con los reclutas.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "6": {
+  "text": "Ay... Novato de la cola del pelotón.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "7": {
+  "text": "¡Cloud!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "9": {
+  "text": "¿Qué?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "Me alegro.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "11": {
+  "text": "¿De qué?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "De que no estéis discutiendo.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "8": {
+  "text": "¿Mmm? ¿Nada? ¿Nadatita...?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+$UNDRS_NPC_10_0600_6200_00_mma||とどこおりなく　滞納している店も
+順次回収する予定です|No ha habido muchos rezagados. A los morosos ya les daremos un toquecillo.
+$UNDRS_NPC_10_0600_6300_00_mma||３ヶ月以上滞納した店は
+見せしめに　つぶせ|Deja bien claro lo que pasa cuando no pagas durante más de tres meses.
+$UNDRS_NPC_10_0600_6400_00_mma||了解しました|De acuerdo.
+$UNDRS_NPC_10_0600_7200_00_mfa||この子は『バルチャー』
+ゲス様のお気に入りなの|Este es Rapaz, la mascota del señor Gas.
+$UNDRS_NPC_10_0600_7210_00_mfa||砂漠の道案内が
+この子の得意技なのよ|Se orienta muy bien en el desierto.
+$UNDRS_NPC_10_0600_7300_00_mfa||砂漠でこの子を見つけたら
+ついていくといいよ|Si te pierdes en las dunas, síguelo para encontrar el camino de vuelta.
+$UNDRS_NPC_10_0600_7400_00_mfa||ああ　アタシもゲス様に
+かわいがってもらいたいわ|Ojalá el señor Gas me mimara tanto como a él...
+$UNDRS_NPC_10_0600_7500_00_mfa||ハゲタカのバルチャーなら
+砂漠に飛んでったよ|Si buscas a Rapaz, estará revoloteando por el desierto.
+$UNDRS_NPC_10_0600_7600_00_mfa||砂漠であの子を見つけたら
+ついていくといいよ|Si te pierdes en las dunas, síguelo para encontrar el camino de vuelta.
+$UNDRS_NPC_10_0600_7700_00_mfa||アタシも　あの子みたいに
+得意技を探さなきゃね|Debo encontrar la forma de ser tan útil como ese buitre.
+$UNDRS_NPC_10_0600_7800_00_mma||そこだ　行け行け行け！|¡Venga! ¡Vamos, vamos, vamooos!
+$UNDRS_NPC_10_0600_7900_00_mma||なにしてんだ　バカチョコボ！|¡¿Qué haces, pajarraco?!
+$UNDRS_NPC_10_0600_8000_00_mma||そこだそこ
+殴れ　蹴れ　潰せ！|¡A por ellos! ¡Dales fuerte! ¡Sin piedad!
+$UNDRS_NPC_10_0600_8300_00_mfa||なにしてんだい　突っ込むんだよ！|¡¿Qué haces?! ¡Ponle ganas!
+$UNDRS_NPC_10_0600_8400_00_mfa||ほらそこ　嚙みつきな！|¡Oye! ¡No te dejes pisotear!
+$UNDRS_NPC_10_0600_8500_00_mfa||ちょっと　野菜あげたのに
+この恩知らず！|Te doy todas las verduras que quieres ¡¿y así me lo pagas?!
+$UNDRS_QST_00_0100_0100_00_grb|グリングリン|野菜の状態は　まずまずかな|La verdura de esta zona no está tan mal...
+$UNDRS_QST_00_0100_0200_00_grb|グリングリン|グラスランドのとれたて野菜に比べると
+しなびてるし　色味も悪いけど|No tiene ni por asomo la calidad de los cultivos que tenemos en los pastizales, claro.
+$UNDRS_QST_00_0100_0300_00_grb|グリングリン|砂漠で贅沢は言えないしね|Pero no se pueden pedir milagros.
+$UNDRS_QST_00_0200_0100_00_grb|グリングリン|ねえ　知ってる？
+砂漠では　チョコボに砂あびをさせるんだって|¿Sabía que a los chocobos del desierto se los lava con baños de arena?
+$UNDRS_QST_00_0200_0200_00_grb|グリングリン|ブラッシングの代わりなのかな？
+今度　ピコにも試してみようかな|¿Será que les va mejor eso que el cepillado de toda la vida? Quizá debería probarlo con Piko.

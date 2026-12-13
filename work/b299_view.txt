@@ -1,0 +1,23 @@
+$GOLDE_QST_03_0300_1000_00_mfa||あたしも　挑戦してみようかな|A mí me apetecía un montón participar.
+$GOLDE_QST_03_0400_0100_00_snk|神羅課長|お待ちしておりました！|¡Ya me estaba cansando de esperar!
+$GOLDE_QST_03_0400_0200_00_snk|神羅課長|さて　究極の遊び人が叩きだしたスコアを
+打ち破ることができるか　レッツ・トラ～イ！|Bueno, ¡a ver si consigues batir los récords de Don Jugón! ¡Al líooo!
+$GOLDE_QST_03_0400_0300_00_snk|神羅課長|おっ　挑戦されますか～？|¿Ya estás preparado?
+$GOLDE_QST_03_0400_0400_00_snk|神羅課長|中間管理職の本気ってヤツを　見せてあげますよ|Verás de lo que somos capaces los funcionarios.
+$GOLDE_QST_03_0400_0500_00_sys||<color=yellow>【シューティングコースター】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al desafío del gerente de Shinra?
+$GOLDE_QST_03_0400_0600_00_sys||はい|Sí.
+$GOLDE_QST_03_0400_0700_00_sys||いいえ|No.
+$GOLDE_QST_03_0500_0100_00_snk|神羅課長|来ましたね～！|¡Aquí estás!
+$GOLDE_QST_03_0500_0200_00_snk|神羅課長|では早速　あたしが企画したバトルコースに
+挑戦してもらいましょうか|Veamos cómo te va con el programa de combates que he diseñado, ¿no?
+$GOLDE_QST_03_0500_0300_00_sys||<color=yellow>【マッスルコロシアム】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al desafío del gerente de Shinra?
+$GOLDE_QST_03_0500_0400_00_sys||はい|Sí.
+$GOLDE_QST_03_0500_0500_00_sys||いいえ|No.
+$GOLDE_QST_03_0600_0100_00_snk|神羅課長|ふふふ　待ってましたよ|¡Te estaba esperando!
+$GOLDE_QST_03_0600_0110_00_snk|神羅課長|それでは　このあたしと
+チョコボレースで対決です！|¡A ver si puedes superarme en la carrera de chocobos!
+$GOLDE_QST_03_0600_0200_00_sys||<color=yellow>【チョコボレース】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al desafío del gerente de Shinra?
+$GOLDE_QST_03_0600_0300_00_sys||はい|Sí.

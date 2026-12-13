@@ -1,0 +1,14 @@
+$C3210_MAIN_1500_0200_00_cid|シド|どんなもんよ！|Música para mis oídos.
+$C3210_MAIN_1500_0300_00_tif|ティファ|でも　翼が折れてる|Pero las alas están rotas.
+$C3210_MAIN_1500_0400_00_cid|シド|言ってなかったか？|¿No os lo dije?
+$C3210_MAIN_1500_0500_00_cid|シド|オレは　陸海空の三界すべてを制した男
+シド・ハイウインド様だ|Cid Highwind domina tierra, mar y cielo. ¡Soy todoterreno!
+$C3210_MAIN_1500_0600_00_cid|シド|覚えとけ！|Que no se os olvide.
+$C3210_MAIN_1500_0700_00_cld|クラウド|どうする気だ？|¿Cuál es el plan?
+$C3210_MAIN_1500_0800_00_cid|シド|いまから　オレ様のことは船長と呼んでくれ|Soy vuestro capitán a partir de ya.
+$C3210_MAIN_1500_0810_00_cid|シド|大船に乗った気で　ドーンとかまえてろ|Y este buque está a punto de zarpar, así que sujetaos bien.
+$C3210_MAIN_1500_0900_00_tif|ティファ＆エアリス|どーん……|La mar de bien.
+$C3210_MAIN_1500_0910_00_art|ティファ＆エアリス||¡La mar de bien!
+$C3210_MAIN_1500_0910_03_art|エアリス||
+$C3210_MAIN_1500_0910_05_tif|ティファ||
+$C3210_MAIN_1500_1000_00_cid|シド|んじゃ　行くか|A surcar los mares.

@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Don Cloud, ¿cuáles son sus predicciones?", "subs": {"ACTOR": "Aeris"}},
+ "1": {"text": "Si observas su plumaje y musculatura,\r\nes fácil saber quién se alzará con la victoria.", "subs": {"ACTOR": "Cloud"}},
+ "2": {"text": "Pues sí que es popular. ¡Y puede ser muy adictivo!", "subs": {"ACTOR": "Tifa"}},
+ "3": {"subs": {"ACTOR": "Cloud"}},
+ "4": {"text": "Todo con moderación.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "¡A toda lecheee! ¡Vamooos!", "subs": {"ACTOR": "Yuffie"}},
+ "6": {"text": "Jolín, pero si aún no he decidido mi favorito...", "subs": {"ACTOR": "Yuffie"}},
+ "7": {"subs": {"ACTOR": "Cloud"}},
+ "8": {"text": "¡Bienvenido al festival de los chocobos!\r\nEnséñeme su carné de socio, por favor.", "subs": {"ACTOR": "Recepcionista"}},
+ "9": {"text": "No tengo.", "subs": {"ACTOR": "Cloud"}},
+ "10": {"text": "En tal caso, no puedo dejarle pasar.", "subs": {"ACTOR": "Recepcionista"}},
+ "11": {"text": "Solo se permite la entrada a los socios.", "subs": {"ACTOR": "Recepcionista"}},
+ "12": {"text": "Qué maaal...", "subs": {"ACTOR": "Aeris"}}
+}

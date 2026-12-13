@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_10000_00_ttv": "¡El jugador Barret se lleva la victoria!",
+    "$C2310_MAIN_1100_1000_00_ttv": "¡El jugador Cloud no da respiro!",
+    "$C2310_MAIN_1100_10010_00_ttv": "¡¿Conseguirá mantener este ritmo\r\nhasta el final?!",
+    "$C2310_MAIN_1100_10100_00_ttv": "¡Victoria para la jugadora Tifa!\r\n¡No deja de escalar puestos!",
+    "$C2310_MAIN_1100_10200_00_ttv": "¡Gana el jugador Chadley!\r\nSu racha es sencillamente impresionante.",
+    "$C2310_MAIN_1100_10300_00_ttv": "El jugador Wize,\r\npese a las dificultades, sube posiciones.",
+    "$C2310_MAIN_1100_10310_00_ttv": "Parece que va a cortocircuitar de un momento a otro.",
+    "$C2310_MAIN_1100_10400_00_ttv": "¡Aplastante victoria del jugador Félix!\r\n¡Parece que no puede estar más radiante!",
+    "$C2310_MAIN_1100_10500_00_ttv": "¡Victoria cómoda para Madame M!\r\n¡Avanza despacio, afilando sus garras!",
+    "$C2310_MAIN_1100_10600_00_ttv": "¡Una victoria elegante del jugador Andreas!\r\n¡Arrasa con su técnica depurada!",
+    "$C2310_MAIN_1100_10700_00_ttv": "¡Gana la jugadora Regina!\r\n¡Una victoria digna de una genio!",
+    "$C2310_MAIN_1100_10800_00_ttv": "¡Regina es imparable!\r\n¡Qué jugadora!",
+    "$C2310_MAIN_1100_10900_00_ttv": "Regina sigue subiendo posiciones\r\ncon victorias apabullantes.",
+}

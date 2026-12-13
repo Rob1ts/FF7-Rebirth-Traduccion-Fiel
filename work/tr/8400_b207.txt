@@ -1,0 +1,13 @@
+0| ¿De veras debéis marcharos?
+1| ¿De veras debéis marcharos?
+2| ¿De veras debéis marcharos?
+3| Mi gente, ansiosa, me espera.
+4| ¿Por eso os vais\nde mi vera?
+5| Cuidaos, pues, de la muerte.
+6| ¿Por eso os vais\nde mi vera?
+7| Cuidaos, pues, de la muerte.
+8| ¿Por eso os vais\nde mi vera?
+9| Cuidaos, pues, de la muerte.
+10| Aun me abandone la suerte, sola no habré de dejaros.
+11| Creed en mí; si vos me esperáis aquí,\nregresaré a reencontraros.
+12| Tú puedes.

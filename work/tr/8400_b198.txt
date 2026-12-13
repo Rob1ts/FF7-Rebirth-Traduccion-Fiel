@@ -1,0 +1,14 @@
+0| <button=RS> Elige contra quién combatir.
+1| Contra el déspota Varvados.
+2| Contra su perro fiel, Garm.
+3| ¡Ja, ja, ja, ja!
+4| Heme aquí el dueño y señor de Guardia:\n¡el Rey Dragón, Varvados!
+5| La fiereza de mi férreo brazo os robará la esperanza.\nLuchemos, si osáis, a ultranza.
+6| ¡Yo soy Garm, el sabueso carmesí,\ndiabólico amigo del rey Varvados!
+7| Con mis garras haré trizas tu escudo,\n¡y tú, por testarudo, acabarás devorado!
+8| ¡Temblad ante la furia del dragón!
+9| ¡Viva el héroe Alfredo!
+10| Que esta lid tan pavorosa\nha librado con denuedo.
+11| ¿Será su fe en su diosa lo que impulsa su destreza?
+12| ¡No se hablará de otra cosa\nque de su afán y nobleza!
+13| ¡Una victoria eminente!

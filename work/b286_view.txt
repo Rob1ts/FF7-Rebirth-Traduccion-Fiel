@@ -1,0 +1,17 @@
+$GOLDE_QST_02_0400_1600_00_joe|ジョー|今回はゴールドカップ　このレースのために
+トウホウフハイを仕上げてきた|Pero la Copa de Oro son palabras mayores, y mi Hiperión lo va a bordar.
+$GOLDE_QST_02_0400_1700_00_joe|ジョー|俺たちが後れを取ることは　二度とない|No vas a volver a tomarnos la delantera.
+$GOLDE_QST_02_0400_1800_00_sum|サム|いいねえ
+ヒリついたレース　期待してるぜ|Vaya, vaya, va a estar muy reñido. Me muero de ganas.
+$GOLDE_QST_02_0400_1800_04_grb|グリングリン||
+$GOLDE_QST_02_0400_1800_05_grb|グリングリン||
+$GOLDE_QST_02_0400_1800_06_grb|グリングリン||
+$GOLDE_QST_02_0400_1800_07_grb|グリングリン||
+$GOLDE_QST_02_0400_1900_00_sum|サム|おまえは……|¿Y tú eres...?
+$GOLDE_QST_02_0400_2000_00_grb|グリングリン|グリン牧場の　グリングリンです|Soy Billy, del rancho de Bill.
+$GOLDE_QST_02_0400_2010_00_grb|グリングリン|あなたが殺した
+リングリンとチョイスの息子です|El hijo de Will y Clara. Aquella pareja que murió por tu culpa.
+$GOLDE_QST_02_0400_2100_00_sum|サム|ほう……？|
+$GOLDE_QST_02_0400_2200_00_grb|グリングリン|あなたは同業の　ぼくの両親が邪魔になった|Sé que no te hacía ni pizca de gracia que su negocio tuviera más éxito que el tuyo.
+$GOLDE_QST_02_0400_2300_00_grb|グリングリン|だから　ギャンブル漬けにして消したんだ
+そうでしょ！|Y los arruinaste con las apuestas. ¡No lo niegues!

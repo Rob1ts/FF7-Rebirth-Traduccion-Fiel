@@ -1,0 +1,14 @@
+$C2620_MAIN_4800_0200_05_art|エアリス||
+$C2620_MAIN_4800_0300_00_art|エアリス|知ってるひと？|¿La conoces?
+$C2620_MAIN_4800_0400_00_cld|クラウド|ジェシー|Es Jessie.
+$C2620_MAIN_4800_0410_00_cld|クラウド|アバランチの仲間で　七番街で死んだ|Una compañera de Avalancha. Murió en el sector 7.
+$C2620_MAIN_4800_0500_00_art|エアリス|女優さんだったんだね|Parece que se dedicaba a la actuación.
+$C2620_MAIN_4800_0600_00_cld|クラウド|ああ|Ajá.
+$C2620_MAIN_4800_0700_00_cld|クラウド|無愛想な俺と　友達になろうとしてくれた|Quería hacerse amiga mía a toda costa. Por aquel entonces, yo me cerraba en banda.
+$C2620_MAIN_4800_0800_00_art|エアリス|友達……恋人じゃなく？|¿Solo amiga? ¿Seguro?
+$C2620_MAIN_4800_0810_00_art|エアリス|クラウド　そういうの気づかないでしょ|Eres un poco cortito para esas cosas, ¿sabes?
+$C2620_MAIN_4800_0900_00_cld|クラウド|色々言われたけど　俺をからかってたんだ
+それくらい　わかるさ|Siempre andaba de broma. Hasta donde yo sé.
+$C2620_MAIN_4800_1000_00_art|エアリス|そんなに　単純かなあ|No me creo que seas tan inocente...
+$C2620_MAIN_4800_1100_00_cld|クラウド|どういうことだ|¿Por qué lo dices?
+$C2620_MAIN_4800_1200_00_art|エアリス|青年よ　もっと学びたまえ|Porque tienes que espabilar bastante, chavalín.

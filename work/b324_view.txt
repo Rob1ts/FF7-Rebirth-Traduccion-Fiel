@@ -1,0 +1,21 @@
+$GOLDS_BOS_18_7000_12000_00_soc|ソッチ|さあ　レッド選手
+ここは持ちこたえられるか！|¿Podrá Red nadar a contracorriente?
+$GOLDS_BOS_18_7000_1200_00_soc|ソッチ|バレット選手
+怒濤の攻めを見せております！|¡Cuidado con esta bestia de la barriada, que muerde!
+$GOLDS_BOS_18_7000_12100_00_koc|コッチ|ユフィ選手　これは油断してたか～？|¡Qué descuido ha tenido Yuffie!
+$GOLDS_BOS_18_7000_12200_00_koc|コッチ|ユフィ選手　なかなか厳しい状況です！|¡Yuffie está en una encrucijada del copón!
+$GOLDS_BOS_18_7000_12300_00_soc|ソッチ|ユフィ選手
+まんまと食らってしまった～！|¡A Yuffie le han dado una buena!
+$GOLDS_BOS_18_7000_12400_00_soc|ソッチ|あ～っと　ユフィ選手に強烈な一撃！|¡Halaaa! ¡¿Podrá Yuffie salir de esta?!
+$GOLDS_BOS_18_7000_12500_00_koc|コッチ|ケット・シー選手
+逃げそこねてしまったか～？|¡Cait Sith ya no puede darle más caña a las almohadillas!
+$GOLDS_BOS_18_7000_12600_00_koc|コッチ|ケット・シー選手への一撃が決まった！|¡Menudo sardinazo se ha llevado Cait Sith!
+$GOLDS_BOS_18_7000_12700_00_soc|ソッチ|ケット・シー選手
+これは躱しきれません！|Esta vez, ¡el instinto felino de Cait Sith ha fallado!
+$GOLDS_BOS_18_7000_12800_00_soc|ソッチ|ケット・シー選手
+このダメージは大きいか～？|¿Cuántas vidas le quedarán a este minino?
+$GOLDS_BOS_18_7000_12900_00_koc|コッチ|あ～っと　クラウド選手
+これは動けない！|¡Halaaa! ¡Cloud se ha quedado más tieso que un palo!
+$GOLDS_BOS_18_7000_13000_00_soc|ソッチ|うう～ん
+なす術なく固まるクラウド選手！|Uf... ¡Cloud se ha quedado hecho un bloque!
+$GOLDS_BOS_18_7000_1300_00_koc|コッチ|ティファ選手の鉄拳が炸裂！|¡Tifa y sus puños de hierro, señoras y señores!

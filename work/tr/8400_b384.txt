@@ -1,0 +1,13 @@
+0| ¿Hay nervios?
+1| ¡Pues sujetaos, porque nos vamos rumbo a las dunas!
+2| Érase una vez un goblin llamado el Niño G\nque emprendió un viaje hacia el Reino de los Cactilios.
+3| Tras caminar días y días por las dunas,\nlllegó finalmente a su destino.
+4| No obstante, ¡allí se encontró con cactilios\nde todos los colores que le cortaron el paso!
+5| El Niño G se frotó las manos enguantadas\nmientras sonreía con bravura.
+6| ¡Y el gong sonó a su alrededor!
+7| Los cactilios se movían a toda velocidad;\npero el Niño G aguantó el tipo, con su ágil juego de pies.
+8| ¡Un golpe, otro golpe! ¡Y un gancho!
+9| Uno tras otro, los noqueó.\n¡Todos acabaron fuera de combate! ¡Pim, pam, pum!
+10| Tras tan feroz contienda, frente al Niño G apareció\nCactilius Rex con su resplandeciente corona.
+11| El Niño G le dijo a Cactilius Rex que estaba allí para proteger\nla joya del desierto, tal y como le habían encomendado sus antepasados.
+12| A Cactilius Rex le sorprendió el valor del Niño G.

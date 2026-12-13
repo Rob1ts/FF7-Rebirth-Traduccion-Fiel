@@ -1,0 +1,15 @@
+{
+ "0": {"text": "\"Quien busca, encuentra,\r\npero pierde lo que más aprecia\".", "subs": {"ACTOR": "Barret"}},
+ "1": {"text": "¡Prrr, ja, ja! No sé si es bueno o miaulo...", "subs": {"ACTOR": "Cait Sith"}},
+ "2": {"subs": {"ACTOR": "Barret"}},
+ "3": {"text": "¿Qué?", "subs": {"ACTOR": "Barret"}},
+ "4": {"text": "¿Qué es lo que más aprecio? No lo sé...", "subs": {"ACTOR": "Cloud"}},
+ "5": {"subs": {"ACTOR": "Barret"}},
+ "6": {"text": "¡Nada más que dices chorradas!", "subs": {"ACTOR": "Barret"}},
+ "7": {"text": "Lo siento miaucho...", "subs": {"ACTOR": "Cait Sith"}},
+ "8": {"subs": {"ACTOR": "Barret"}},
+ "9": {"text": "Normiaulmente me va muy bien...", "subs": {"ACTOR": "Cait Sith"}},
+ "10": {"text": "Estoy prrrdiendo facultades.", "subs": {"ACTOR": "Cait Sith"}},
+ "11": {"text": "Bienvenidos al ascensor al infierno.", "subs": {"ACTOR": "Personal"}},
+ "12": {"text": "Al cuarto piso.", "subs": {"ACTOR": "Cloud"}}
+}

@@ -1,0 +1,13 @@
+0| ¡Red sigue la llamada de su instinto depredador!\n¡Ha enseñado los colmillos!
+1| Se va a cargar al rival de un zarpazo.\n¡Esta bestia parda no quita ojo a su presa!
+2| Yuffie siempre dispuesta a ayudar a los colegas.\n¡Eso sí, lo mismo les pide a cambio unas materias!
+3| ¡Yuffie es un excelente fichaje!\nY lo bueno se paga.
+4| ¡Esta temeraria muchacha de Wutai está fuera de control!\n¡No hay quien le tosa!
+5| ¡Las técnicas secretas de los ninjas\nle hielan la sangre a uno!
+6| Cait Sith va a por todas.\n¡Y parece que hoy la suerte le sonríe!
+7| Aunque no sepamos su prrrvenir,\n¡a Cait Sith le sigue la buena fortuna allá donde va!
+8| ¡Cait Sith ha tenido un golpe de suerte!
+9| Cait Sith atrae a la suerte como un imán.\n¡¿Saldrá hoy de aquí ronroneando?!
+10| Ahora pasamos a palabras mayores:\n¡nos acompaña una invocación, señoras y señores!
+11| ¿Con qué brutal ataque nos sorprenderá?
+12| ¡La invocación legendaria nos deja a todos patitiesos con su entrada!

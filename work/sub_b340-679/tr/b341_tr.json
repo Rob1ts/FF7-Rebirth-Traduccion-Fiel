@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0600_1300_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_1400_00_msg": {"text": "Como su nombre indica, el sahuagin del desierto\nes un pariente cercano del sahuagin\nque habita en el subsuelo de Midgar.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_1500_00_msg": {"text": "Aunque se ha adaptado a la arena y ha mutado,\ncomo el sahuagin, tiene vida social e inteligencia,\ny caza en grupo armado con sus propias armas.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_1600_00_msg": {"text": "Cuentan que antiguamente los guerreros\nde Cosmo Canyon aprovechaban el caparazón\ndel sahuagin del desierto como escudo.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_1700_00_msg": {"text": "Con lo fiero que es, seguro que\nno solo sirve para proteger, sino también para atacar.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_1800_00_msg": {"text": "El terreno juega a favor del sahuagin.\n¡Mantengámonos unidos para no convertirnos\nen su presa y sigamos con la investigación!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2200_00_msg": {"text": "Confirmada una variante rara de kikiachó.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2300_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2400_00_msg": {"text": "La variante rara de kikiachó, de plumaje\ndorado y reluciente, era tan hermosa que,\nsegún dicen, antes abundaban su caza indiscriminada\ny el mercado negro.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2500_00_msg": {"text": "Quizá por esa historia, la variante rara\nde kikiachó parece reaccionar con una defensa\nextremadamente intensa cuando siente\nque le quieren arrebatar a sus congéneres.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2600_00_msg": {"text": "No me hace gracia hacer sufrir\nal adorable kikiachó, pero\ntambién es por el bien de la ciencia. ¡A desentrañar su ecología!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2700_00_msg": {"text": "¡Proceded con mucho cuidado durante la investigación!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_2900_00_msg": {"text": "Confirmada una variante rara de grifo.", "subs": ["MAI"]}
+}

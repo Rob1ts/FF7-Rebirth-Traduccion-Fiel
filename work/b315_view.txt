@@ -1,0 +1,27 @@
+$GOLDS_BOS_17_7100_8300_00_soc|ソッチ|重量級の愛に押し潰されるディオ軍団！
+ドンも至近距離から
+お嫁さんを吟味します|¡Demasiado amor para la tropa de Dio! Eso sí, Don Corneo aprovecha para alegrarse la vista.
+$GOLDS_BOS_17_7100_8400_00_soc|ソッチ|のしかかるアプスちゃん
+さあ　愛の重さに耐えきれるか？|¡Apsito va a por todas! ¿Serán capaces de soportar tanto apego?
+$GOLDS_BOS_17_7100_8500_00_koc|コッチ|おっと　アプスちゃん
+動きが鈍ってきたか？|¡Hala! ¿Qué le pasará a Apsito?
+$GOLDS_BOS_17_7100_8600_00_koc|コッチ|アプスちゃん
+疲労が　蓄積しているようです！|¡Se ve que nuestro Apsito ya no puede con su alma!
+$GOLDS_BOS_17_7100_8700_00_soc|ソッチ|アプスちゃん
+疲れが出てきたのでしょうか？|Parece que Apsito empieza a cansarse, ¿no?
+$GOLDS_BOS_17_7100_8800_00_soc|ソッチ|あら～　アプスちゃん
+息切れ気味か～？|Uuuy... ¿Te has quedado sin aliento, Apsito?
+$GOLDS_BOS_17_7100_8900_00_koc|コッチ|あ～っと　アプスちゃん
+へたりこんでしまった～！|¡Halaaa! ¡Apsito ha caídooo!
+$GOLDS_BOS_17_7100_9000_00_koc|コッチ|アプスちゃん　大ピーンチ！
+こうなってはドンもフォローできません|¡Apsito ha mordido el polvo! ¡Don Corneo ya no puede contar con su apoyo!
+$GOLDS_BOS_17_7100_9100_00_soc|ソッチ|アプスちゃん　ダウーーーン！
+ディオ軍団のなすがままだ～～～！|¡Apsito cae a la lona! Ahora, ¡la tropa de Dio tiene vía libre!
+$GOLDS_BOS_17_7100_9200_00_soc|ソッチ|大きくよろけるアプスちゃん
+立ち上がることはできるのか～？|¡Apsito cae, y sacude el recinto con su peso! ¿Podrá recomponerse?
+$GOLDS_BOS_17_7100_9300_00_koc|コッチ|アツイ！
+熱すぎる展開となってまいりました|¡Esto está que echa chispas! Nos vamos a achicharrar.
+$GOLDS_BOS_17_7100_9400_00_soc|ソッチ|アプスちゃん大炎上！
+ドンの安否も気に掛かります|¡Están flambeando al pobre de Apsito! ¿Qué será de Don Corneo?
+$GOLDS_BOS_17_7100_9500_00_koc|コッチ|あ～っと　流れ弾が
+ドンに当たってしまった～！|¡Ostras! ¡Una bala perdida ha alcanzado a Don Corneo!

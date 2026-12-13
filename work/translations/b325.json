@@ -1,0 +1,16 @@
+{
+ "$COSTT_QST_02_0200_0200_00_cld": {"text": "Pues sí.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_02_0200_0200_05_leg": {"text": "", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0300_00_leg": {"text": "Pareja formada.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0310_00_leg": {"text": "Este evento tiene reglas especiales\r\ny se juega por equipos.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0400_00_leg": {"text": "Hay que ganar en pareja y a la vez,\r\nasí que yo sola no puedo participar.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0500_00_leg": {"text": "Y huelga decir\r\nque no voy a perder.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0600_00_leg": {"text": "Si tú eres mi pareja, esta partida está ganada.\r\nAcabemos cuanto antes.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0700_00_leg": {"text": "Aunque huelga decir que no pienso perder.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0800_00_leg": {"text": "No pienso consentir que mi pareja me hunda.\r\nDemuéstrame de lo que eres capaz.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0200_0900_00_mfa": {"text": "Bueno, ¿quiénes son los siguientes aspirantes?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_02_0200_1000_00_sys": {"text": "¿Participar en el Carnaval de Cartas?"},
+ "$COSTT_QST_02_0200_1100_00_sys": {"text": "Sí"},
+ "$COSTT_QST_02_0200_1200_00_sys": {"text": "No"},
+ "$COSTT_QST_02_0200_1300_00_mfa": {"text": "Cuando estéis listos, adelante.", "subs": {"ACTOR": "Personal"}}
+}

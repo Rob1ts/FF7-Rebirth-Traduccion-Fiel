@@ -1,0 +1,21 @@
+$UNDRS_QST_05_0100_0110_00_mma|カードコレクター|そこでだ　野菜を分けるかわりに
+ひとつ仕事を引き受けてくれないか？|Te propongo un trato: tú me haces un encarguillo y yo te doy la verdura. ¿Qué me dices?
+$UNDRS_QST_05_0100_0120_00_mma|カードコレクター|話は聞いてるよ　なんでも屋くん
+実は　きみに頼みたい仕事があるんだ|Me han hablado de ti, mercenario. Y resulta que tengo un encarguillo para ti.
+$UNDRS_QST_05_0100_0200_00_mma|カードコレクター|私が仕切っている広場のカジノに
+風変わりなカードバウターたちが居座っていてね|Resulta que en mi casino, que está en la plaza, hay una panda de tahúres singulares.
+$UNDRS_QST_05_0100_0300_00_mma|カードコレクター|彼らを倒してもらいたいんだ
+どうだろう　やってくれるかい？|Me gustaría que fueras a buscarlos y les ganaras una partida. ¿Qué me dices?
+$UNDRS_QST_05_0100_0500_00_cld|クラウド|引き受けよう|De acuerdo.
+$UNDRS_QST_05_0100_0600_00_mma|カードコレクター|助かる|Estupendo.
+$UNDRS_QST_05_0100_0610_00_mma|カードコレクター|変わった連中だが　腕は立つみたいでね
+挑戦者が減ってしまって　困っていたんだ|Son más raros que un perro verde, pero como juegan de maravilla ya nadie se atreve a retarlos.
+$UNDRS_QST_05_0100_0700_00_mma|カードコレクター|いちどでも勝ってみせれば　また盛りあがるだろう|Si consigues ganarles al menos una vez, seguro que otros se animan a probar suerte.
+$UNDRS_QST_05_0100_0710_00_mma|カードコレクター|カードバウターは３人
+広場のカジノにいるはずだ|Los tahúres en cuestión son tres y están en el casino de la plaza.
+$UNDRS_QST_05_0100_0800_00_mma|カードコレクター|よろしく頼むよ|¡Cuento contigo!
+$UNDRS_QST_05_0100_0900_00_mma|カードコレクター|それじゃあ　うちのカードを見ていってくれ
+カードバウトの役に立つかもしれない|Echa un vistazo a mi colección. No te vendría mal mejorar tu baraja.
+$UNDRS_QST_05_0200_0100_00_mma|カードコレクター|話は聞いたよ　なんでも屋くん|Mercenario, me ha dicho un pajarito...
+$UNDRS_QST_05_0200_0200_00_mma|カードコレクター|きみ　カジノにいたカードバウターを
+倒してくれたんだって？|que has ganado a los tahúres del casino. ¿Es eso cierto?

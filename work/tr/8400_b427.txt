@@ -1,0 +1,13 @@
+0| Me has ayudado un montón, así que toma un regalito.
+1| Hay cartas que serían idóneas para un jugador tan ducho como tú.
+2| Echa un vistazo.
+3| Todas y cada una de estas cartas serían el orgullo de cualquier baraja.
+4| ¿Qué tal tus últimas partidas?
+5| ¿Has visto las imágenes de Wutai? Se está poniendo la cosa emocionante.
+6| Espero que sigas teniendo presente mi encargo.
+7| ¿Ya has ido a retar a los tahúres del casino?
+8| Los campeones indiscutibles son malos para el negocio. Tienen que perder de vez en cuando.
+9| Ah, y no digas ni mu acerca del casino a nuestros vecinos de arriba si no quieres acabar pudriéndote en la cárcel.
+10| Si te apetece dar un poco de vidilla a las mesas del Sangre de Reina, adelante.
+11| No ganes demasiado dinero en mi casino, ¿eh?
+12| ¡Bienvenido a Libertad Provisional, el mejor bar de la cárcel!

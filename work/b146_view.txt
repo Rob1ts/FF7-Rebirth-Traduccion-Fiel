@@ -1,0 +1,16 @@
+$C2630_MAIN_5140_0800_00_skm|追跡兵|おとなしく投降しろ|¡Entregaos de inmediato!
+$C2630_MAIN_5140_0900_00_skm|追跡兵|貴様ら　逃げられると思うなよ|No penséis que vais a huir.
+$C2630_MAIN_5140_1000_00_skm|追跡兵|抵抗しても無駄だ|Es inútil resistiros.
+$C2630_MAIN_5140_1010_00_skm|追跡兵|ターゲットへの攻撃を開始する|Procedo a atacar al objetivo.
+$C2630_MAIN_5140_1100_00_skm|神羅ヘリ|アバランチに告ぐ
+ただちに抵抗をやめ　降伏せよ|<i>¡Avalancha! Parad el vehículo y salid con las manos en alto.</i>
+$C2630_MAIN_5140_1200_00_skf|神羅ヘリ|アバランチに告ぐ
+無駄な抵抗をやめ　ただちに投降せよ|<i>¡Avalancha! Entregaos y nadie saldrá herido.</i>
+$C2630_MAIN_5140_1300_00_skf|神羅ヘリ|ターゲット発見！
+これより戦闘に入る|<i>¡Objetivo avistado! Pasamos al ataque.</i>
+$C2630_MAIN_5140_1400_00_skm|神羅ヘリ|制御不能　このままでは墜落します！|<i>¡Señor, hay demasiadas turbulencias! ¡Nos vamos a estrellar!</i>
+$C2630_MAIN_5140_1500_00_skf|神羅ヘリ||
+$C2630_MAIN_5140_1600_00_skf|神羅ヘリ||
+$C2630_MAIN_5140_1700_00_skm|神羅ヘリ|撤収　撤収だ！|¡Retirada! ¡Retirada!
+$C2630_MAIN_5150_0100_00_blt|バレット||
+$C2630_MAIN_5150_0200_00_blt|バレット|どうよ？|¿Y bien?

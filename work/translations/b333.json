@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_04_0200_0700_00_tif": {"text": "¿Eso... es de Johnny?", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0200_0700_05_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_0700_07_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_0700_09_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_0800_00_jen": {"text": "Bueno, tampoco es nada del otro mundo.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_0900_00_jen": {"text": "No se parece en nada a lo que me contó Johnny.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1000_00_jen": {"text": "Yo me esperaba a una mujer despampanante\r\nde Midgar, brillante y elegante.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1000_05_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1100_00_jen": {"text": "No entiendo cómo puede rechazarme por ti.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1200_00_art": {"text": "Oye, un momento, ¿no te parece una falta de respeto?", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_04_0200_1300_00_tif": {"text": "Tranquila, tranquila.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0200_1400_00_tif": {"text": "Estas cosas pasan a menudo.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0200_1400_05_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}}
+}

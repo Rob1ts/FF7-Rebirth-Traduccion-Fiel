@@ -1,0 +1,30 @@
+$GOLDS_NPC_10_0900_2000_00_mfa|||<i>¿Están disfrutando de la plaza Maravilla?</i>
+$GOLDS_NPC_10_0900_2100_00_mfa|||<i>Si quieren desfogarse, les recomiendo el combate 3D.</i>
+$GOLDS_NPC_10_0900_2110_00_mfa|||<i>Pero si prefieren una buena carrera, ¡prueben el juego de la G-Bike!</i>
+$GOLDS_NPC_10_0900_2200_00_mfa|||<i>Si quieren darle al coco, ¿por qué no echan una partidita al sangre de la reina?</i>
+$GOLDS_NPC_10_0900_2210_00_mfa|||<i>¡Vamos, no hay tiempo que perder! ¡A darle caña a esos juegos!</i>
+$GOLDS_NPC_10_0900_2300_00_mfa||ここに今度
+新しいゲームができるんだって|Parece que van a construir una nueva atracción aquí.
+$GOLDS_NPC_10_0900_2310_00_mfa||噂ではスノー……
+いや　やっぱナイショ|Dicen que va a ser una pista de snowbo... Bueno, no estoy segura.
+$GOLDS_NPC_10_0900_2400_00_mfa||なに　教えてよ|¡Oye! ¡No te lo calles!
+$GOLDS_NPC_10_0900_2500_00_mfa||できてからのお楽しみ～！
+またいっしょに遊びにこようね|Ya nos enteraremos cuando esté lista. ¡Verás qué sorpresa!
+$GOLDS_NPC_10_0900_3000_00_mfa|キャスト|さあ　おえかきショータイムの始まりよ|Ahora va a empezar el espectáculo de pintura 3D.
+$GOLDS_NPC_10_0900_3010_00_mfa|キャスト|なにができあがるか　当ててみてね！|¡Hay que adivinar qué está pintando!
+$GOLDS_NPC_10_0900_3100_00_mfa|キャスト|は～い　これで完成！|¡Ea! ¡Ya está!
+$GOLDS_NPC_10_0900_3110_00_mfa|キャスト|ばうわう　ばうわう
+『忠犬スタンプ』のできあがり！|¡Guau, guau! Pero ¡si es el perrito Stamp!
+$GOLDS_NPC_10_0900_3200_00_mma||おっ　すげえコーナリング！|¡Mira cómo coge las curvas!
+$GOLDS_NPC_10_0900_3300_00_mma||スタートで
+もたついたのが響いてるな|Ha salido demasiado tarde.
+$GOLDS_NPC_10_0900_3400_00_mma||いまのライン取り　俺もマネしよう|Me vendría bien memorizar ese trazado.
+$GOLDS_NPC_10_0900_3500_00_mfa||Ｇバイク　かっこいいよね|La G-Bike es una chulada.
+$GOLDS_NPC_10_0900_3600_00_mfa||すっごく遅いけど
+安全運転って感じでイイね|Va muy lento, pero a paso seguro.
+$GOLDS_NPC_10_0900_3700_00_mfa||あらら～　ボロボロじゃん
+このバイカーの後ろは乗りたくないな|¡Conduce fatal! ¡No me gustaría ir sentada detrás!
+$GOLDS_NPC_10_0900_3800_00_mma||どうだった　オレの超絶コンボ！
+やばかったろ～|¿Has visto qué pedazo de combos he hecho?
+$GOLDS_NPC_10_0900_3900_00_mma||いや　せっかく仲良くなった女の子を
+ボコボコにしてどうすんだよ|Yo flipo contigo. Menuda paliza le has dado a la chavala que acabamos de conocer...

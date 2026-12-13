@@ -1,0 +1,10 @@
+0| ¿Qué haces aquí?
+2| Vine al Gold Saucer para entrar en la\ncompetición con Piko...
+3| ¡y estos tipos me secuestraron!
+4| Oye, tú, esas son palabras mayores.
+5| Te perdiste en el desierto\ny te rescatamos, ¿o no?
+8| ¿Voy a competir a lomos de Piko?
+9| ¡Muy avispado!
+10| ¿Podrá ganar?
+11| El desierto lo ha dejado exhausto.
+12| Lo veo crudo, como no coma y recupere\nsus fuerzas antes de la carrera.

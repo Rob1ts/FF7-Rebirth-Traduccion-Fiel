@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_6300_00_ttv": "Félix\r\n¡vaya, parece que se ha quedado dormido!",
+    "$C2310_MAIN_1100_6400_00_ttv": "¡Madame M está que se impacienta!",
+    "$C2310_MAIN_1100_6500_00_ttv": "Madame M ha chasqueado la lengua bien alto.",
+    "$C2310_MAIN_1100_6600_00_ttv": "¡El abanico de Madame M tiembla de rabia!",
+    "$C2310_MAIN_1100_6700_00_ttv": "Andreas\r\n¡ha soltado un suspiro!",
+    "$C2310_MAIN_1100_6800_00_ttv": "Andreas\r\narde de espíritu de lucha en silencio.",
+    "$C2310_MAIN_1100_6900_00_ttv": "Andreas\r\nestá en inferioridad, ¿pero tendrá algún recurso?",
+    "$C2310_MAIN_1100_7000_00_ttv": "¡Chadley ha calculado mal!",
+    "$C2310_MAIN_1100_7100_00_ttv": "Chadley\r\n¿qué le ha pasado? Es un fallo rarísimo.",
+    "$C2310_MAIN_1100_7200_00_ttv": "Chadley busca una oportunidad\r\npara remontar.",
+    "$C2310_MAIN_1100_7300_00_ttv": "¡Victoria de Cloud!\r\nVa subiendo en la clasificación.",
+    "$C2310_MAIN_1100_7400_00_ttv": "¡Victoria del jugador Cloud!\r\nUn manejo de las cartas espléndido.",
+    "$C2310_MAIN_1100_7500_00_ttv": "¡Cloud gana!\r\nSube posiciones a buen ritmo.",
+}

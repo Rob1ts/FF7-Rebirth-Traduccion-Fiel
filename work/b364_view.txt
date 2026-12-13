@@ -1,0 +1,40 @@
+$GOLDS_NPC_10_0500_2900_00_mfa|スタッフ|戦争を終わらせるために
+ともに戦いましょう|Juntos, pondremos fin a esta guerra.
+$GOLDS_NPC_10_0500_2910_00_mfa|スタッフ|宇宙騎士団に　栄光あれ！|¡Gloria a los cadetes espaciales!
+$GOLDS_NPC_10_0500_3000_00_mma||そもそも宇宙騎士団は
+ギルガメッシュ軍上層部の
+横暴なやりかたに反発し
+分離独立した派閥だからね|Los cadetes espaciales se rebelaron contra la tiranía de los altos cargos del batallón Gilgamesh y se convirtieron en una facción independiente.
+$GOLDS_NPC_10_0500_3200_00_mma||事の発端はギルガメッシュ軍の腐敗さ|Todo comenzó con la corrupción del batallón Gilgamesh.
+$GOLDS_NPC_10_0500_3300_00_mfa||そうかしら|No sé yo...
+$GOLDS_NPC_10_0500_3400_00_mfa||宇宙騎士団がクーデターを起こしたから
+ギルガメッシュ軍は防戦しているだけよ|Los cadetes se amotinaron; y, como es lógico, el ejército de Gilgamesh está defendiéndose.
+$GOLDS_NPC_10_0500_3500_00_mfa||宇宙の平和を乱しているのは
+むしろ　宇宙騎士団のほうじゃない？|Así que son los cadetes quienes destruyeron la paz galáctica, ¿no crees?
+$GOLDS_NPC_10_0500_3600_00_mfa||いや　宇宙全域を支配下に置こうとする
+ギルガメッシュ軍の思想は危険だよ|¿Qué dices? El batallón Gilgamesh es la verdadera amenaza; ¡quiere subyugar a todo el universo!
+$GOLDS_NPC_10_0500_3700_00_mfa||実際に　何度か行動も起こしているし|Ya lo ha demostrado muchas veces.
+$GOLDS_NPC_10_0500_3800_00_mma||ギルガメッシュ軍の目的は
+支配ではなく融和だよ|El batallón Gilgamesh no quiere subyugar a nadie; solo quiere la convivencia de todas las facciones.
+$GOLDS_NPC_10_0500_3900_00_mma||宇宙騎士団を設立した初代総統も
+任命式の際に　そう宣言してるだろ？|Así lo declaró el presidente y fundador de los cadetes durante su investidura.
+$GOLDS_NPC_10_0500_4000_00_mma||有名な『ギルガメッシュ宣言』だね|Hablas de la famosa Declaración de Gilgamesh, ¿no?
+$GOLDS_NPC_10_0500_4100_00_mma||とはいえ　いまのギルガメッシュ軍が
+あの宣言を履行できているかは疑問だね|Aunque esa fuera su intención, ahora no están actuando en concordancia, ¿no?
+$GOLDS_NPC_10_0500_4200_00_mmk||我こそは泣く子も黙る宇宙騎士！
+今日も宇宙の平和を守るために戦うのだ|¡Soy el cadete espacial más bravo de la galaxia! Y estoy aquí para luchar por la paz.
+$GOLDS_NPC_10_0500_4300_00_mma||おお　団長殿がいれば百人力です！|Con usted al mando, ¡somos imbatibles!
+$GOLDS_NPC_10_0500_4400_00_mma||ギルガメッシュ軍も恐れをなして
+逃げていくことでしょう！|¡El batallón Gilgamesh huirá aterrorizado!
+$GOLDS_NPC_10_0500_4500_00_mmk||うむ　まかせておけ！|¡Vaya que sí!
+$GOLDS_NPC_10_0500_4600_00_mfa||あらあら　昨日はすぐに撃墜されて
+大泣きしてたけど　大丈夫なの？|Uy, pero si ayer te derribaron rapidísimo. ¡Anda que no lloraste! ¿Ya estás bien?
+$GOLDS_NPC_10_0500_4700_00_mmk||お母さん　それは言っちゃダメ！|¡Calla, mamááá!
+$GOLDS_NPC_10_0500_4800_00_mma||この美しいフォルム
+いや～　機能美の極致だな|Qué silueta tan espectacular... Lo último en funcionalidad...
+$GOLDS_NPC_10_0500_4900_00_mfa||本当に宇宙で飛べるように
+設計されてるんだって|Parece diseñado expresamente para surcar el vacío del espacio.
+$GOLDS_NPC_10_0500_5000_00_mma||宇宙開発部門のエンジニアが
+監修したって聞いたな|He oído que se hizo bajo la supervisión del departamento de exploración espacial.
+$GOLDS_NPC_10_0500_5100_00_mfa||あ～あ　なんで神羅は
+宇宙開発を凍結しちゃったんだろ|Qué pena que Shinra haya paralizado sus planes espaciales.

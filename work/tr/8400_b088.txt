@@ -1,0 +1,5 @@
+0| ¿Ya hemos llegado...?
+1| Prrr, ¿no hay nadie?
+2| Nos están observando.
+4| No bajéis la guardia.
+5| ¡Allí!

@@ -1,0 +1,15 @@
+[
+ {"t": "Estorbas en la búsqueda. ¡Largo de aquí!", "s": ["Soldado de búsqueda"]},
+ {"t": "¿Habéis encontrado a Avalancha?", "s": ["Soldado de búsqueda"]},
+ {"t": "Estamos registrando los edificios uno por uno.", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Deprisa! ¡Que no se nos escape ni una rata!", "s": ["Soldado de búsqueda"]},
+ {"t": "Ha salido bien.", "s": ["Broden"]},
+ {"t": "Ya queda poco para el hostal. No bajéis la guardia.", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Broden"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "¿Y los demás?", "s": ["Aeris"]},
+ {"t": "Os esperan abajo.", "s": ["Broden"]}
+]

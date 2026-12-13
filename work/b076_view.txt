@@ -1,0 +1,17 @@
+$C2620_MAIN_6200_0100_05_tif|ティファ||
+$C2620_MAIN_6200_0110_00_mfa|乗客||¿Qué? ¿Qué pasa?
+$C2620_MAIN_6200_0120_00_mma|乗客||No tengo ni idea.
+$C2620_MAIN_6200_0130_00_mma|スタッフ|申し訳ございません|Disculpen las molestias.
+$C2620_MAIN_6200_0140_00_mma|スタッフ|ただいま　園内において
+電気系統のトラブルが発生いたしました|Acabamos de confirmar una avería en la red eléctrica del recinto.
+$C2620_MAIN_6200_0150_00_mma|スタッフ|現在　原因を調査中ですが　万がいちを考え|Estamos investigando las posibles causas, pero hasta solucionar el problema...
+$C2620_MAIN_6200_0160_00_mma|スタッフ|これよりお客様を　安全なところまで
+誘導させていただきます|rogamos que sigan las instrucciones de evacuación.
+$C2620_MAIN_6200_0170_00_sfa|スタッフ|こちらへどうぞ
+前にいるスタッフの誘導に従ってください|Por aquí, por favor. Mis compañeros les indicarán adónde dirigirse.
+$C2620_MAIN_6200_0180_00_mfa|スタッフ|こちらでーす
+あせらず　ゆっくりとお進みくださーい！|¡Por aquí, por favor! Que no cunda el pánico.
+$C2620_MAIN_6200_0200_00_cat|ケット・シー|クラウドはん　大変や～！|¡Cloud! ¡Prrr mis bigotes!
+$C2620_MAIN_6200_0300_00_tif|ティファ|えっ　ネコ？|¿Un gatete?
+$C2620_MAIN_6200_0310_00_cld|クラウド|どうした？|¿Qué quieres?
+$C2620_MAIN_6200_0400_00_cat|ケット・シー|大至急　コロシアムに来てください！|¡Tienes que venir al coliseo de inmiaudiato!

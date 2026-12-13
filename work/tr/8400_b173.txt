@@ -1,0 +1,11 @@
+0| Queremos la piedra a cambio. ¿Entendido?
+1| Os doy mi palabra.
+2| Pues decidido.
+3| Ya no hay vuelta atrás.
+5| Os alojaréis en mi hotel esta noche.\n¡Mañana os quiero frescos como una lechuga!
+6| ¡Felinástico!\nSe lo haré saber a los demás.
+8| El futuro del Gold Saucer está en vuestras manos.\n¡No me falléis!
+9| Vuestras habitaciones ya están listas.\nDescansad bien para mañana.
+10| Vamos, ¡a jugar!
+11| Te voy a dejar boquiabierto con mi pericia.
+12| Te voy a dejar boquiabierto con mi pericia.

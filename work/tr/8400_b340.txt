@@ -1,0 +1,13 @@
+0| ¡Hala! ¡Los Turcos se traen algo entre manos!\nY no cualquier cosa.
+1| A ver... Ahí van.
+2| El público aguanta la respiración.\n¿Está a punto de dar un vuelco el encuentro?
+3| ¡Los Turcos se colocan en el centro de la arena!\n¿Pretenden poner fin al combate de una vez por todas?
+4| ¡Los Turcos se preparan para lanzar\nuno de sus ataques combinados!
+5| Ojito: los Turcos se han puesto muy serios.
+6| ¡Increíbleee!\n¡Los Turcos han dejado para el arrastre a su oponente!
+7| ¡Los Turcos están a otro nivel!\n¡El poderío de Shinra se respira en el ambiente!
+8| ¡Bravísimo!\n¡No me gustaría que los Turcos me tuvieran enfilado, la verdad!
+9| ¡Halaaa! ¡Suena un teléfono!\n¿Es mío? ¿Tuyo? ¿De quién?
+10| ¿Sí, diga?\nAh, hola, señor presidente...
+11| Disculpad, me ha surgido un asunto y debo ausentarme.\nOs dejo todo el protagonismo.
+12| ¡Hala!\n¿Se habrá metido en algún lío nuestro director?

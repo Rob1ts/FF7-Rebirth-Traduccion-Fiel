@@ -1,0 +1,17 @@
+[
+ {"t": "¿Tienes dudas sobre los chocobos?", "s": []},
+ {"t": "Sobre dónde encontrarlos.", "s": []},
+ {"t": "Sobre cómo atraparlos.", "s": []},
+ {"t": "Sobre sus accesorios.", "s": []},
+ {"t": "No, ninguna.", "s": []},
+ {"t": "Lo primero al salir es buscar huellas de chocobo.\r\nSeguro que anda cerca.", "s": ["Guringurin"]},
+ {"t": "Los chocobos asilvestrados son muy desconfiados.", "s": ["Guringurin"]},
+ {"t": "El truco está en acercarse sigilosamente\r\nsin que te oiga.", "s": ["Guringurin"]},
+ {"t": "Te encomiendo lo de Piko.", "s": ["Guringurin"]},
+ {"t": "Si les pones accesorios a un chocobo, puedes hacer que luzca más guapo\r\ny potenciar sus aptitudes para las carreras.", "s": ["Guringurin"]},
+ {"t": "Los cambio por \"plumas de oro\",\r\nasí que contad conmigo.", "s": ["Guringurin"]},
+ {"t": "Perdón por mi hermano, que solo piensa en el dinero.", "s": ["Krin"]},
+ {"t": "Es que es su trabajo, no te preocupes.", "s": ["Aeris"]},
+ {"t": "Ya, pero desde que no están papá y mamá\r\nse ha vuelto muy tacaño con el dinero.", "s": ["Krin"]},
+ {"t": "", "s": ["Aeris"]}
+]

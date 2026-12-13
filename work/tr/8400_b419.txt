@@ -1,0 +1,13 @@
+0| En la armería está prohibido cuchichear.
+1| Así que si vas y te sorprende\nver que tienen elixires a la venta, no lo comentes allí mismo.
+2| Yo hice un apunte de nada cuando vi los elixires\ny el armero se enfadó conmigo por abrir la boca.
+3| Hum...
+4| Uaaaa...
+9| ¡Juajajá!
+10| ¡Fooou!
+5| Me muero de ganas de leer El forajido solitario,\npero en la librería no lo tienen.
+6| Por lo visto, la autobiografía del Hermano Gus,\nEl forajido solitario, ya está disponible en la librería.
+7| ¿Has leído la autobiografía de Gas el Ermitaño, El forajido solitario?\nEstá a la venta en la librería.
+8| Te recomiendo El forajido solitario, la autobiografía de Gas.\nLo venden en la librería.
+11| ¡Tienes buen ojo! Ese libro se está comentando mucho últimamente:\nEl forajido solitario, la autobiografía de Gas el Ermitaño.
+12| Cuenta sus proezas, desde sus comienzos\nhasta convertirse en señor de la cárcel.

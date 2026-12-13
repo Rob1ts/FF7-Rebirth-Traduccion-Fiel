@@ -1,0 +1,13 @@
+0| Pásate por el Libertad Provisional y pide\nuna copita de su especialidad: el licor casi virgen.
+1| Los bares de la cárcel son la hostia.\nComo sirven licores con poco alcohol, te puedes hartar de beber sin emborracharte.
+2| Ujujuju...
+3| Ujujuju...
+4| ¿Ah, sí?
+5| ¿Ah, sí?
+6| ¡Oye, tú tienes pinta de ser de buen beber!\nAcabas de probar nuestro famoso licor casi virgen.
+7| No lleva casi nada de alcohol. ¿A que está rico?
+8| Se le coge el gusto al licor casi virgen, ¿eh?
+9| Como casi no sabe a alcohol, entra suave, ¿eh?
+10| Al armero de la cárcel le falta un hervor...\n¿Dónde se ha visto que en una armería vendan pociones?
+11| ¿Has visitado la armería?\nSiempre hay alguien cuchicheando ahí, ¿a que sí?
+12| Venden pociones, así que voy cuando necesito curarme.

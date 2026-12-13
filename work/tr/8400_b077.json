@@ -1,0 +1,73 @@
+{
+ "0": {
+  "text": "Se han liado a tiros...\r\nen el vestíbulo.",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "1": {
+  "text": "Según los testigos,\r\n¡ha sido un menda con un arma en vez de brazo!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "4": {
+  "text": "Yo se lo digo a tus compis.\r\n¡Venga, dales caña a esas almohadillas!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "5": {
+  "text": "Tiene que ser un malentendido.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "6": {
+  "text": "¡Vamos a comprobarlo!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "¡Jolines! ¡Hay que ponerse en la cola ya!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "2": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Pasajera"
+  }
+ }
+}

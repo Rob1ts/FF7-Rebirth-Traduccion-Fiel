@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_06_0900_0210_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0900_0300_00_mma": {"text": "Como una ola que se mece, irregular,\r\npropia de una siesta de sobremesa... Digo...", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0400_00_mma": {"text": "¡Ha sido una melodía sanadora que se te mete en el alma!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0410_00_mma": {"text": "¡Señoras y señores, una vez más,\r\nun gran aplauso para la pianista!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0420_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0900_0500_00_mma": {"text": "Unos dedos que bailan sobre el teclado,\r\nun ritmo ligero pero lleno de emoción.", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0600_00_mma": {"text": "¡Una interpretación perfecta, sin tacha alguna!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0610_00_mma": {"text": "¡Señoras y señores, una vez más,\r\nun gran aplauso para la pianista!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0620_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0900_0700_00_mma": {"text": "¡Gracias a ti nos has salvado!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0800_00_mma": {"text": "Aquí tienes una carta de amor y un recuerdo\r\nque damos a los participantes en el concierto.", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0900_00_mma": {"text": "Y sobre la remuneración por la actuación...", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0990_00_mom": {"text": "", "subs": {"ACTOR": "Madame M"}}
+}

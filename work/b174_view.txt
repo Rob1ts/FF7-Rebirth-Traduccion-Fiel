@@ -1,0 +1,20 @@
+$C3210_MAIN_3415_0400_00_red|レッドXIII|完敗だ……クラウド　強いな|Menuda derrota... Eres muy fuerte, Cloud.
+$C3210_MAIN_3415_0500_00_red|レッドXIII|クラウド　弱いな|Eres débil, Cloud.
+$C3210_MAIN_3415_0600_00_red|レッドXIII|何度やっても　同じだろう|Por mucho que lo intentes, no vas a ganar.
+$C3210_MAIN_3415_0700_00_red|レッドXIII|気が済むまで　バウトするぞ|Estoy dispuesto a jugar las veces que quieras.
+$C3210_MAIN_3420_0100_00_mfa||う～ん……|
+$C3210_MAIN_3420_0200_00_mma||がんばれ！|¡Ánimo!
+$C3210_MAIN_3420_0300_00_mfa||僕は嫉妬する　君が触れたものすべてに
+ジリジリ――|Con cada roce de tus dedos, un chispazo de celos...
+$C3210_MAIN_3420_0400_00_mfa||ジリジリ　ヒリヒリ　ひいひい……
+うーん……|Ay, qué lelos... No. Ay, qué pelos... ¿Qué brazuelos?
+$C3210_MAIN_3420_0500_00_mfa||えっと　ララララ～からの
+シシシ～だっけ……|¿Rima o no rima? No me aclaro...
+$C3210_MAIN_3420_0600_00_mfa||意外と難しいなあ……|Esto es más difícil de lo que pensaba...
+$C3210_MAIN_3430_0100_00_art|エアリス|う～ん……|
+$C3210_MAIN_3430_0200_00_art|エアリス|ごめん　いま忙しいの|Lo siento, ahora no puedo hablar.
+$C3210_MAIN_3430_0300_00_art|エアリス|クラウド　はやく部屋に行ったら？|¿No deberías irte ya a la habitación?
+$C3210_MAIN_3430_0400_00_art|エアリス|しぃ～っ！|
+$C3210_MAIN_3440_0100_00_mfa|スタッフ|本日の『ルーザは私』コンテストの参加申し込みは
+たったいま　締め切りになりました|La inscripción para el concurso "Yo, Rosa" acaba de finalizar.
+$C3210_MAIN_3440_0200_00_mfa|スタッフ|申し訳ございません|Lo sentimos.

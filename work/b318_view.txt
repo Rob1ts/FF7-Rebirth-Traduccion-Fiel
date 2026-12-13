@@ -1,0 +1,13 @@
+$GOLDS_BOS_18_1100_2200_00_art|エアリス|邪魔　しちゃった？|¿Interrumpo algo?
+$GOLDS_BOS_18_1100_2300_00_art|エアリス|もっと　盛りあげなきゃ！|¡Esperaba más de vosotros!
+$GOLDS_BOS_18_1100_2400_00_lud|ルード|まだまだ！|¡No cantéis victoria aún!
+$GOLDS_BOS_18_1100_2500_00_lud|ルード|ふん　楽しくなってきた|Esto se está poniendo divertido.
+$GOLDS_BOS_18_1100_2600_00_lud|ルード|チッ……！|
+$GOLDS_BOS_18_1100_2700_00_eln|イリーナ|ずっこけー！|¡Vaya tela!
+$GOLDS_BOS_18_1100_2800_00_eln|イリーナ|リベンジするから！|¡Esta os la guardo!
+$GOLDS_BOS_18_1100_2900_00_eln|イリーナ|最っ低！|¡Que os den!
+$GOLDS_BOS_18_1100_3000_00_lud|ルード|イリーナ　決めるぞ！|¡Elena! ¡Ahora!
+$GOLDS_BOS_18_1100_3100_00_lud|ルード|イリーナ　いけるな？|Elena, ¿preparada?
+$GOLDS_BOS_18_1100_3200_00_lud|ルード|イリーナ　やるぞ|Vamos, Elena.
+$GOLDS_BOS_18_1100_3300_00_eln|イリーナ|了解！|¡Muy bien!
+$GOLDS_BOS_18_1100_3400_00_eln|イリーナ|はい！|¡Vale!

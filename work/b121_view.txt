@@ -1,0 +1,14 @@
+$C2630_MAIN_4300_0500_05_dyn|ダイン||
+$C2630_MAIN_4300_0600_00_dyn|ダイン|とにかく　村に戻ってみんなに報告しねえと|En cualquier caso, hay que avisar a todo el pueblo.
+$C2630_MAIN_4300_0700_00_dyn|ダイン|なんだよ　あれ|Pero ¿qué...?
+$C2630_MAIN_4300_0700_07_mma|村長||
+$C2630_MAIN_4300_0800_00_mma|村長|バレット　ダイン！|¡Barret! ¡Dyne!
+$C2630_MAIN_4300_0900_00_blt|バレット|おやっさん！|¡Alcalde!
+$C2630_MAIN_4300_0900_05_mma|村長||
+$C2630_MAIN_4300_1000_00_mma|村長|神羅兵が来て　村を襲っとる！|¡Las tropas de Shinra están arrasando la aldea!
+$C2630_MAIN_4300_1100_00_mma|村長|事故の責任を　わしらに押しつけて
+隠蔽するつもり――|Pretenden lavarse las manos haciéndonos responsables de la explosión...
+$C2630_MAIN_4300_1200_00_mma|村長||
+$C2630_MAIN_4300_1300_00_dyn|ダイン|おやっさん！|¡Alcalde!
+$C2630_MAIN_4300_1300_05_mma|村長||
+$C2630_MAIN_4300_1400_00_mma|村長|村を……村を頼む……|Salvad... al pueblo...

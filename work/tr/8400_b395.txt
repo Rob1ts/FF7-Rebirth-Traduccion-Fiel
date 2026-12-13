@@ -1,0 +1,20 @@
+0| Muy generoso por su parte.\nBien pues... ¡demos inicio a la subasta!
+1| La puja inicial de nuestro primer artículo\nes de 1000 guiles.
+2| ¡1500!
+3| Vete, si es que aprecias tu vida.
+4| ¡2000!
+5| ¡4000!
+6| ¡1800!
+7| ¡Ofrezco 3000!
+8| ¡Aquí 5000!
+9| ¡1300!
+10| ¡Por aquí 3000!
+11| ¡4500!
+12| Vamos, ¡a ver esas pujas!
+13| El tiempo apremia.\n¿Seguro que no hay ninguna persona más interesada?
+14| Yo que tú no me pavonearía tanto.
+15| No querrán arrepentirse, ¿verdad?
+16| ¡Yo ofrezco 5300!
+17| ¡Pues yo 7000!
+18| ¡Aquí 9000!
+19| ¡6000 guiles!

@@ -1,0 +1,25 @@
+$GOLDS_NPC_10_0600_8500_00_mma||勝ったら　みんなで飲み明かそうぜ！|Y después, ¡nos vamos de copas para celebrarlo!
+$GOLDS_NPC_10_0600_8600_00_mma||おう！|¡Sí!
+$GOLDS_NPC_10_0600_8610_00_mma|||¡Sí!
+$GOLDS_NPC_10_0600_8700_00_mma||俺さ　この試合に勝ったら
+彼女にプロポーズするんだ|Si ganamos, pienso pedirle matrimonio a mi novia.
+$GOLDS_NPC_10_0600_8800_00_mma||お……おう|S-sí...
+$GOLDS_NPC_10_0600_8810_00_mma|||S-sí...
+$GOLDS_NPC_10_0600_8900_00_mma||なんか　すごく負けそうな気がしてきた|No sé por qué tengo la sensación de que vamos a perder...
+$GOLDS_NPC_10_0600_9000_00_mfa|スタッフ|マッスルコロシアムの観戦チケットは
+こちらで販売中です|Aquí se compran las entradas para el Musculiseo.
+$GOLDS_NPC_10_0600_9100_00_mfa|スタッフ|極限のバトルに酔いしれてみませんか？|¿Quiere sudar la gota gorda con un evento histórico?
+$GOLDS_NPC_10_0600_9200_00_mfa|スタッフ|コロシアムに参戦をご希望のお客様は
+出場者用カウンターへお声がけください|Si desea participar en el Musculiseo, diríjase al mostrador de inscripciones.
+$GOLDS_NPC_10_0600_9300_00_mfa|スタッフ|スペシャルマッチのチケットが
+残りわずかとなっています！|¡Las entradas para el encuentro especial se están agotando!
+$GOLDS_NPC_10_0600_9400_00_mfa|スタッフ|観戦をご希望のお客様は
+お早めに　お買い求めください！|¡Dese prisa si quiere asistir a tan histórico encuentro!
+$GOLDS_NPC_10_0600_9500_00_mma|スタッフ|園長のＴシャツを買えるのは
+ここだけ！|La camiseta del director solo está a la venta aquí.
+$GOLDS_NPC_10_0600_9600_00_mma|スタッフ|プロテインを飲むのに最適な
+マッスルカップも　ごいっしょにどうぞ|También ofrecemos vasos de musculitos para tomarse los batidos de proteínas en condiciones.
+$GOLDS_NPC_10_0600_9700_00_mfa|スタッフ|忠犬スタンプのぬいぐるみ
+入荷しました～！|¡Acaban de llegarnos los peluches de Stamp!
+$GOLDS_NPC_10_0600_9800_00_mfa|スタッフ|デブチョコボとデブモーグリの
+『ふくふくセット』はいかがですか？|¿Quiere comprar una pareja de gordis? Incluye un chocobo y un moguri supergorditos.

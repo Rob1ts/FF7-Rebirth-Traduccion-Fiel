@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Pues como no nos caigan\r\ndel cielo...", "subs": {}},
+ "1": {"text": "Disculpe, este es el salón de los jinetes.\r\nSolo pueden pasar ellos.", "subs": {"ACTOR": "Personal"}},
+ "2": {"text": "Los espectadores no pueden entrar.", "subs": {"ACTOR": "Personal"}},
+ "3": {"text": "¡Cloud! ¿Ya estás mejor?", "subs": {"ACTOR": "Tifa"}},
+ "4": {"text": "Sí, dormir me ha sentado bien.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "Me alegro.", "subs": {"ACTOR": "Tifa"}},
+ "6": {"text": "¡Ya veo! Te ha faltado tiempo para irte por ahí...", "subs": {"ACTOR": "Tifa"}},
+ "7": {"text": "Bueno...", "subs": {"ACTOR": "Cloud"}},
+ "8": {"text": "¿Descansando un poco, Tifa?", "subs": {"ACTOR": "Aeris"}},
+ "9": {"text": "¿Descansando las piernas, Tifa?", "subs": {"ACTOR": "Yuffie"}},
+ "10": {"text": "Es que me sentía un poco mareada.", "subs": {"ACTOR": "Tifa"}},
+ "11": {"text": "¿Estás bien?", "subs": {"ACTOR": "Cloud"}},
+ "12": {"text": "Sí, aunque creo que mis ojos\r\nno se acostumbrarán nunca a tanto brillo.", "subs": {"ACTOR": "Tifa"}}
+}

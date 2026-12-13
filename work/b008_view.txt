@@ -1,0 +1,13 @@
+$C2610_MAIN_0300_1100_00_cld|クラウド|どういう？|Oye, un segun...
+$C2610_MAIN_0300_1100_05_dio|ディオ||
+$C2610_MAIN_0300_1200_00_dio|ディオ|若者よ　勝負の瞬間とは突然訪れるものだよ|Zagal, ¡los retos surgen cuando menos te lo esperas!
+$C2610_MAIN_0300_1210_00_red|レッドXIII|クラウド　負けるな！|¡Cloud! ¡A ganar!
+$C2610_MAIN_0300_1300_00_cat|キャスト|いいですか　おふたりさん|¿Todo a punto, señores?
+$C2610_MAIN_0300_1390_05_tif|ティファ||
+$C2610_MAIN_0300_1390_07_yfi|ユフィ||
+$C2610_MAIN_0300_1390_09_art|エアリス||
+$C2610_MAIN_0300_1400_00_cat|キャスト|それでは　レディ・ファイッ！|Preparados, listos... ¡Ya!
+$C2610_MAIN_0300_1500_07_dio|？？？？||
+$C2610_MAIN_0350_0010_00_dio|ディオ|フハハ　まずは軽く練習といこうか|¿Necesitas calentar para la pelea?
+$C2610_MAIN_0350_0020_00_dio|ディオ|ウォーミングアップはバッチリだな|Listo para entrar en faena, ¿no?
+$C2610_MAIN_0350_0030_00_dio|ディオ|よーし　ではもういちど！|¡Va, otra ronda!

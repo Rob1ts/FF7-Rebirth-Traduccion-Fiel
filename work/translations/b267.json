@@ -1,0 +1,23 @@
+{
+ "$CORLV_NPC_10_0400_1300_00_sma": {"text": "Si miras, será porque compras, ¿no?", "subs": {"ACTOR": "Armero"}},
+ "$CORLV_NPC_10_0400_1400_00_sma": {"text": "Bienvenido.", "subs": {"ACTOR": "Armero"}},
+ "$CORLV_NPC_10_0400_1600_00_sma": {"text": "Gracias.", "subs": {"ACTOR": "Armero"}},
+ "$CORLV_NPC_10_0400_1700_00_sma": {"text": "Gracias a ti.", "subs": {"ACTOR": "Armero"}},
+ "$CORLV_NPC_10_0400_1800_00_mma": {"text": "Qué chulo. Lástima no poder comprarlo."},
+ "$CORLV_NPC_10_0400_1900_00_mma": {"text": "Con lo peligroso que está todo, me vendría bien uno."},
+ "$CORLV_NPC_10_0400_2100_00_mfa": {"text": "Cada vez que miro me deprimo."},
+ "$CORLV_NPC_10_0400_2200_00_mfa": {"text": "Hmm...\r\nQué caro. Carísimo."},
+ "$CORLV_NPC_10_0500_0100_00_mma": {"text": "Ese pájaro no es\r\nel que criábamos en la mina\r\npara comprobar el aire? ¿No es Piojina?"},
+ "$CORLV_NPC_10_0500_0200_00_mma": {"text": "Y ya tiene crías. Cómo ha crecido."},
+ "$CORLV_NPC_10_0500_0300_00_mma": {"text": "Cuando bajaba conmigo a la mina\r\nera diminuta."},
+ "$CORLV_NPC_10_0500_0400_00_mma": {"text": "Piojina, tan pequeñita,\r\nera la mejor de todas."},
+ "$CORLV_NPC_10_0500_0410_00_mma": {"text": "Nos sacó de más de un apuro."},
+ "$CORLV_NPC_10_0500_0500_00_mma": {"text": "Era muy cobardica:\r\nen cuanto el aire se ponía raro,\r\narmaba un escándalo."},
+ "$CORLV_NPC_10_0500_0600_00_mma": {"text": "Gracias a ella seguimos vivos.\r\n¡Larga vida a Piojina!"},
+ "$CORLV_NPC_10_0500_0700_00_mma": {"text": "Dicen que una cría de Piojina se ha perdido."},
+ "$CORLV_NPC_10_0500_0800_00_mma": {"text": "Seguro que Piojina\r\nla busca por todo el desierto."},
+ "$CORLV_NPC_10_0500_0900_00_mma": {"text": "Esa es nuestra protectora.\r\nOjalá esté bien."},
+ "$CORLV_NPC_10_0500_1000_00_mma": {"text": "Dicen que Piojina y su cría están bien."},
+ "$CORLV_NPC_10_0500_1100_00_mma": {"text": "Ah, qué alivio."},
+ "$CORLV_NPC_10_0500_1110_00_mma": {"text": "Seguro que, con lo miedosa que es,\r\nse escondió de los monstruos."}
+}

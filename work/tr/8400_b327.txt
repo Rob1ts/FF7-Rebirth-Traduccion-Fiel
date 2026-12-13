@@ -1,0 +1,13 @@
+0| ¡Cloud queda fuera de combate!\n¡Qué giro más inesperado!
+1| ¡Cloud cae a la lona!\n¡La tropa de Dio acaba de perder a su cabecilla!
+2| ¡Barret queda fuera de combate!\n¿Será que ha ido demasiado a lo loco?
+3| ¡Barret ha caído!\n¡Adiós a la metralleta humana de la tropa de Dio!
+4| ¡Tifa queda fuera de combate!\n¿No podían haberle echado una manita sus colegas?
+5| Tifa ya no puede más con su cuerpo.\n¡Le espera un descanso bien merecido!
+6| ¡Esta Tifa es como una tigresa en plena caza!
+7| ¡Aeris queda fuera de combate!\n¿No se podría haber evitado este desenlace?
+8| ¡Aeris no podía más!\nSin duda, un serio revés para la tropa de Dio.
+9| Red cae a la lona, aún rugiendo de rabia...\n¡Hasta su instinto guerrero tiene un límite!
+10| ¡Red queda fuera de combate!\nSu obstinación ha jugado en su contra.
+11| Anda, ¡Yuffie se ha desplomado!\n¿Se habrá hartado de pelear?
+12| ¡Yuffie queda fuera de combate!\nEsto le pasa por jugar tan agresivo.

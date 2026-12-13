@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Cloud"}},
+ "1": {"subs": {"ACTOR": "Dio"}},
+ "2": {"text": "Como agradecimiento, toma esto.", "subs": {"ACTOR": "Dio"}},
+ "3": {"subs": {"ACTOR": "Yuffie"}},
+ "4": {"subs": {"ACTOR": "Aeris"}},
+ "5": {"text": "¡Disfruta\r\ndel Gold Saucer sin límites!", "subs": {"ACTOR": "Dio"}},
+ "6": {"subs": {"ACTOR": "Aeris"}},
+ "7": {"subs": {"ACTOR": "Tifa"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"subs": {"ACTOR": "Yuffie"}},
+ "10": {"subs": {"ACTOR": "Aeris"}},
+ "11": {"subs": {"ACTOR": "Tifa"}},
+ "12": {"text": "¡Yujuu!", "subs": {"ACTOR": "Yuffie"}}
+}

@@ -1,0 +1,73 @@
+{
+ "0": {
+  "text": "Se han liado a tiros...\r\nen el vestíbulo.",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "1": {
+  "text": "Según los testigos,\r\n¡ha sido un menda con un arma en vez de brazo!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "4": {
+  "text": "Yo se lo digo a tus compis.\r\n¡Venga, dales caña a esas almohadillas!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "5": {
+  "text": "No puede ser, ¿no?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "7": {
+  "text": "¡Vamos a comprobarlo!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "9": {
+  "text": "¡Qué ganas!",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "2": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "6": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "10": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

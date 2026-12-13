@@ -1,0 +1,7 @@
+7	<color=yellow>
+7	</color>
+6	<i>
+6	</i>
+1	<button=mission>
+1	<button=ex-story>
+1	<button=main-story-point>

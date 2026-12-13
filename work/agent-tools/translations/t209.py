@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_2000_0700_00_mma": "Gracias por jugar conmigo.\r\nAlgún día, juntos...",
+    "$CHADL_QST_02_2000_0800_00_cld": "Sí. Lo recordaré.",
+    "$CHADL_QST_02_2100_0100_00_chd": "Buen trabajo recuperando la materia de los ancestros.",
+    "$CHADL_QST_02_2100_0200_00_blt": "Gracias.",
+    "$CHADL_QST_02_2100_0300_00_chd": "El mundo de Fuerte Cóndor se ha desvanecido\r\njunto con los datos del capitán.",
+    "$CHADL_QST_02_2100_0400_00_chd": "Por desgracia, no he podido descubrir\r\nquién era el capitán hasta el final.",
+    "$CHADL_QST_02_2100_0500_00_cld": "Ya veo.",
+    "$CHADL_QST_02_2100_0600_00_tif": "¿Ya no podremos volver a verlos?",
+    "$CHADL_QST_02_2100_0700_00_chd": "Sobre eso,\r\nhe hecho todo lo que ha estado en mi mano.",
+    "$CHADL_QST_02_2100_0800_00_chd": "Aunque no sé si podré\r\nsustituir a su capitán...",
+    "$CHADL_QST_02_2100_0900_00_chd": "¡Se llama «Fuerte Cóndor Ver. CH-2»!",
+    "$CHADL_QST_02_2100_1000_00_chd": "Aplicando el sistema del simulador de combate\r\ny aprovechando sus capacidades de cálculo internas...",
+    "$CHADL_QST_02_2100_1100_00_chd": "lo he diseñado para que las unidades puedan actuar libremente\r\ny ampliar su pensamiento.",
+}

@@ -1,0 +1,14 @@
+$C3230_MAIN_5800_0500_05_cln|コルネオ||
+$C3230_MAIN_5800_0600_00_art|エアリス|ねじり切っちゃう？|¿Se los arrancamos?
+$C3230_MAIN_5800_0700_00_tif|ティファ|う～ん　すりつぶしちゃう？|Mejor se los aplastamos, ¿no?
+$C3230_MAIN_5800_0800_00_cln|コルネオ||
+$C3230_MAIN_5800_0800_05_cln|コルネオ||
+$C3230_MAIN_5800_0900_00_blt|バレット|ハチの巣がいいか？|¿Se los vuelo de un disparo?
+$C3230_MAIN_5800_1000_00_red|レッドXIII|それとも　噛みちぎってやろうか|Yo se los puedo arrancar de un mordisco.
+$C3230_MAIN_5800_1100_00_cln|コルネオ|ほひ～～～！|
+$C3230_MAIN_5800_1100_05_cln|コルネオ||
+$C3230_MAIN_5800_1100_09_cln|コルネオ||
+$C3230_MAIN_5800_1100_17_cln|コルネオ||
+$C3230_MAIN_5800_1200_00_cln|コルネオ|いいも～ん　いいも～ん！
+みんなでいじめるっていうなら|¡Ya vale, ya vale! Cuánta crueldad...
+$C3230_MAIN_5800_1200_07_cln|コルネオ||

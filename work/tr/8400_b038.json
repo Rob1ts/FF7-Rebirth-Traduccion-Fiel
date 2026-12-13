@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Ah... De acuerdo.\r\nSubiendo al cuarto piso.", "subs": {"ACTOR": "Personal"}},
+ "1": {"subs": {"ACTOR": "Palmer"}},
+ "2": {"subs": {"ACTOR": "Palmer"}},
+ "3": {"subs": {"ACTOR": "Palmer"}},
+ "4": {"subs": {"ACTOR": "Recepcionista"}},
+ "5": {"subs": {"ACTOR": "Elena"}},
+ "6": {"text": "Tenemos una reserva a nombre de Palmer.", "subs": {"ACTOR": "Rude"}},
+ "7": {"text": "El director del departamento de exploración espacial.", "subs": {"ACTOR": "Elena"}},
+ "8": {"text": "De acuerdo. Un momento, por favor.", "subs": {"ACTOR": "Recepcionista"}},
+ "9": {"subs": {"ACTOR": "Recepcionista"}},
+ "10": {"text": "Pueees... la reserva me consta como cancelada.", "subs": {"ACTOR": "Recepcionista"}},
+ "11": {"subs": {"ACTOR": "Recepcionista"}},
+ "12": {"text": "¿Cómo va a ser eso?", "subs": {"ACTOR": "Elena"}}
+}

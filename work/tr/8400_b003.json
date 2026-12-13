@@ -1,0 +1,13 @@
+{
+ "0": {"subs": {"ACTOR": "Aeris"}},
+ "1": {"subs": {"ACTOR": "Tifa"}},
+ "2": {"text": "¡Vamos, todos juntos y revueltos!", "subs": {"ACTOR": "¿?"}},
+ "3": {"text": "¡A mover la colita, miau, miau!", "subs": {"ACTOR": "¿?"}},
+ "4": {"subs": {"ACTOR": "Yuffie"}},
+ "5": {"subs": {"ACTOR": "Yuffie"}},
+ "6": {"subs": {"ACTOR": "Aeris"}},
+ "7": {"subs": {"ACTOR": "Barret"}},
+ "9": {"subs": {"ACTOR": "Yuffie"}},
+ "11": {"subs": {"ACTOR": "Tifa"}},
+ "13": {"subs": {"ACTOR": "Aeris"}}
+}

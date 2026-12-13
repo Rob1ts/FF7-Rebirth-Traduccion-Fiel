@@ -1,0 +1,15 @@
+{
+ "0": {"text": "¡Gracias!", "subs": {"ACTOR": "Yuffie"}},
+ "1": {"subs": {"ACTOR": "Dio"}},
+ "2": {"text": "¡Ha sido una pasada!", "subs": {"ACTOR": "Tifa"}},
+ "3": {"text": "Cloud, qué nervios, ¿no?", "subs": {"ACTOR": "Yuffie"}},
+ "4": {"text": "Tampoco es para tanto.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "Claro, ya estás más que habituado a este tipo de cosas.\r\nDeberías haberlo visto en el Honeybee...", "subs": {"ACTOR": "Aeris"}},
+ "6": {"text": "¡Aeris!", "subs": {"ACTOR": "Cloud"}},
+ "7": {"text": "Uy, ¿de qué habláis?", "subs": {"ACTOR": "Yuffie"}},
+ "8": {"text": "Les doy la bienvenida\r\nal paraíso dorado: ¡el Gold Saucer!", "subs": {"ACTOR": "Portero"}},
+ "9": {"text": "Hola, Cloud.", "subs": {"ACTOR": "Andreas"}},
+ "10": {"text": "Qué de tiempo.", "subs": {"ACTOR": "Andreas"}},
+ "11": {"text": "Volvemos a encontrarnos.", "subs": {"ACTOR": "Andreas"}},
+ "12": {"text": "Menudo mano a mano has tenido con Dio, ¿no?", "subs": {"ACTOR": "Andreas"}}
+}

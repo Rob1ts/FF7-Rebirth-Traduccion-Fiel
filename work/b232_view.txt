@@ -1,0 +1,18 @@
+$C3230_MAIN_3900_0600_08_blt|バレット||
+$C3230_MAIN_3900_0700_00_blt|バレット|クエーってか！|¡Kué me cuentas!
+$C3230_MAIN_3900_0700_05_blt|バレット||
+$C3230_MAIN_3900_0700_08_blt|バレット||
+$C3230_MAIN_3900_0700_11_blt|バレット||
+$C3230_MAIN_3900_0700_14_blt|バレット||
+$C3230_MAIN_3900_0800_00_blt|バレット|おまえぐらいのとき
+炭坑で働くことがイヤになっちまってよ|Cuando tenía tu edad, decidí que estaba harto de trabajar en la mina.
+$C3230_MAIN_3900_0900_00_blt|バレット|かといって　やりたいことがあるわけでもなくて
+プラプラと遊び回ってたんだよ|Pero como tampoco tenía nada mejor que hacer, acabé de un lado para otro, siempre de juerga...
+$C3230_MAIN_3900_1000_00_blt|バレット|そんなときさ　ミーナと知り合ったのは
+ひとめぼれってやつだ|Así fue como conocí a Myrna. Fue amor a primera vista.
+$C3230_MAIN_3900_1100_00_blt|バレット|最初はまったく　相手にされなくてよお|Al principio no quería verme ni en pintura.
+$C3230_MAIN_3900_1110_00_blt|バレット|一人前になってから出直しておいで坊や
+ってなもんよ|Me dijo: "Chaval, vuelve a pedirme salir cuando seas un hombre".
+$C3230_MAIN_3900_1200_00_blt|バレット|それからは　心を入れ替えて働いたぜ
+ミーナに認めてもらえるように|Volví al trabajo, esta vez en serio, para que Myrna viera que era un hombre de provecho.
+$C3230_MAIN_3900_1300_00_blt|バレット|最初のデートは　遊園地だったな|Nuestra primera cita fue en un parque de atracciones.

@@ -1,0 +1,13 @@
+$C3230_MAIN_4200_0400_00_cld|クラウド|ああ|Hecho.
+$C3230_MAIN_4300_0100_00_tif|ティファ|そろそろ　もどろっか|Deberíamos volver pronto.
+$C3230_MAIN_4300_0200_00_cld|クラウド|ああ……|Sí... Vale.
+$C3230_MAIN_4400_0000_03_yfi|ユフィ||
+$C3230_MAIN_4400_0000_05_yfi|ユフィ||
+$C3230_MAIN_4400_0100_00_yfi|ユフィ|さっきのこと　だれにもいうなよ！|Como cuentes lo que ha pasado ahí dentro, ¡te rajo!
+$C3230_MAIN_4400_0100_02_yfi|ユフィ||
+$C3230_MAIN_4400_0100_05_cld|クラウド||
+$C3230_MAIN_4500_0100_00_blt|バレット|話聞いてくれて　ありがとうな|Gracias por escucharme.
+$C3230_MAIN_4500_0100_05_cld|クラウド||
+$C3230_MAIN_4500_0200_00_blt|バレット|明日は　思いっきり暴れてやろうぜ！|¡Mañana toca darlo todo!
+$C3230_MAIN_4500_0300_00_cld|クラウド|ああ|Por supuesto.
+$C3230_MAIN_4600_0100_00_red|レッドXIII|話せてよかったよ　クラウド|Me ha venido bien hablar contigo, Cloud.

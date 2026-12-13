@@ -1,0 +1,26 @@
+$UNDRS_NPC_10_0200_13600_00_mma||７５００！|¡7500!
+$UNDRS_NPC_10_0200_13700_00_mfa||もう　８０００ギルよ！|¡8000 y se acabó!
+$UNDRS_NPC_10_0200_13800_00_mma||くそ　５５００！|¡Mierda! ¡5500!
+$UNDRS_NPC_10_0200_13900_00_mma||俺は７７００だ|Yo doy 7700.
+$UNDRS_NPC_10_0200_14000_00_mfa||じゃあ　８８００よ|Y yo 8800.
+$UNDRS_NPC_10_0200_1400_00_mfa||プリズンなんて言われてるけど
+いいとこだろ？|Dicen que este sitio es como una cárcel, pero no es para tanto, ¿no?
+$UNDRS_NPC_10_0200_14100_00_mma||ちくしょう　１００００だ！|Ni de coña... ¡10<nbsp>000 por aquí!
+$UNDRS_NPC_10_0200_14200_00_mma||１２０００！
+これ以上はねえだろ|¡12<nbsp>000! No pienso subir más.
+$UNDRS_NPC_10_0200_14300_00_mma||２５０００！
+絶対　渡さねえぞ|¡25<nbsp>000! Tiene que ser mío...
+$UNDRS_NPC_10_0200_14400_00_mfa||１００００　お願い！|¡Apunta 10<nbsp>000!
+$UNDRS_NPC_10_0200_14500_00_mfa||１３０００　これが限界よ！|¡13<nbsp>000! ¡Hasta ahí llego!
+$UNDRS_NPC_10_0200_14600_00_mfa||２００００
+もう　どうにでもなれ！|¡20<nbsp>000! ¡A tirar la casa por la ventana!
+$UNDRS_NPC_10_0200_14700_00_mfa|司会|ほかにいませんね|Veo que ya no hay más pujas.
+$UNDRS_NPC_10_0200_14710_00_mfa|司会|では　落札です！|¡Adjudicado, pues!
+$UNDRS_NPC_10_0200_14800_00_mfa|司会|これは　もういらっしゃらないでしょう
+おめでとうございます　落札です！|A la de una, a la de dos... ¡Vendido! ¡Mi más sincera enhorabuena!
+$UNDRS_NPC_10_0200_14900_00_mfa|司会|すばらしい　見事落札です！|¡Ha sido una puja grandiosa!
+$UNDRS_NPC_10_0200_15000_00_mfa|司会|それでは　次へいきましょう|Continuemos con la subasta.
+$UNDRS_NPC_10_0200_15010_00_mfa|司会|こちらの商品も
+１０００ギルからスタートです|La puja inicial también es de 1000 guiles.
+$UNDRS_NPC_10_0200_15100_00_mfa|司会|続きまして　新しい商品です
+こちらも１０００ギルからいきましょう|Nuestro siguiente artículo es muy especial. Empezamos la puja en 1000 guiles.

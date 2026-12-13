@@ -1,0 +1,13 @@
+$SHOOT_QST_01_0400_0900_00_mma|宇宙騎士|総員退避　私の背後につけ！|¡Retirada! ¡Colocaos detrás de mí!
+$SHOOT_QST_01_0400_1000_00_mma|宇宙騎士|私がしのぐ　うしろにまわれ！|Yo os haré de parapeto, ¡así que quedaos detrás!
+$SHOOT_QST_01_0400_1100_00_mma|宇宙騎士|やられはしない！|¡No nos vencerán!
+$SHOOT_QST_01_0400_1200_00_mma|宇宙騎士|衝撃に備えろ！|¡Preparaos para el impacto!
+$SHOOT_QST_01_0400_1300_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1310_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1320_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1330_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1400_00_mma|宇宙騎士||¡Toma esa!
+$SHOOT_QST_01_0400_1410_00_mma|宇宙騎士||¡Toma esa!
+$SHOOT_QST_01_0400_1420_00_mma|宇宙騎士||¡Toma esa!
+$SHOOT_QST_01_0400_1430_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1500_00_mma|宇宙騎士||

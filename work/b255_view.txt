@@ -1,0 +1,15 @@
+$C3230_MAIN_5800_2000_00_art|エアリス|やったね　クラウド|Qué alegría, Cloud.
+$C3230_MAIN_5800_2100_00_cld|クラウド|当然だ|Totalmente.
+$C3230_MAIN_5800_2200_00_tif|ティファ|私も！|¡Hacedme sitio!
+$C3230_MAIN_5800_2300_00_tif|ティファ|勝ったね|¡No me lo creo!
+$C3230_MAIN_5800_2400_00_cld|クラウド|ああ|Ya ves.
+$C3230_MAIN_5900_0100_00_dio|ディオ|諸君のおかげで　私のゴールドソーサーは守られた|El Gold Saucer conservará su nombre gracias a vosotros.
+$C3230_MAIN_5900_0110_00_dio|ディオ|感謝のしるしとして
+力いっぱい　ハグをさせてくれ！|¡Venid que os dé un buen abrazo para agradecéroslo!
+$C3230_MAIN_5900_0200_00_cld|クラウド|あんたのために戦ったわけじゃない|No hemos luchado por ti.
+$C3230_MAIN_5900_0300_00_art|エアリス|キーストーン　いただきます|Danos la piedra angular y estamos en paz.
+$C3230_MAIN_5900_0400_00_dio|ディオ|もちろんだとも|Claro, por supuesto.
+$C3230_MAIN_5900_0500_00_dio|ディオ|いまこそ　正統な持ち主へと返そう
+さあ　受け取りたまえ|Al fin y al cabo, le toca estar con su legítima dueña. Aquí tienes.
+$C3230_MAIN_5900_0500_05_art|エアリス||
+$C3230_MAIN_5900_0600_00_blt|バレット|なんだ？|¿Qué pasa?

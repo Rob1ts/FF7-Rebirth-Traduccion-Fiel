@@ -1,0 +1,10 @@
+0| Estás con la lengua fuera.
+1| Perdón.
+5| ¿Qué pasa?
+6| Oye... Te voy a contar una cosa, pero no se lo digas a nadie.
+7| Cuando estábamos en Midgar,\nAeris y yo sabíamos lo que deparaba el futuro.
+8| Me olía algo así.\n¿Ahora ya no lo sabéis?
+9| No, nada de nada.
+10| Creemos que los Ecos nos robaron\nla clarividencia cuando nos fuimos.
+11| Vaya.
+12| Porque son...\nlos guardianes del destino, ¿no?

@@ -1,0 +1,13 @@
+0| Te propongo un trato: tú me haces un encarguillo\ny yo te doy la verdura. ¿Qué me dices?
+1| Me han hablado de ti, mercenario.\nY resulta que tengo un encarguillo para ti.
+2| Resulta que en mi casino, que está en la plaza,\nhay una panda de tahúres singulares.
+3| Me gustaría que fueras a buscarlos y les ganaras una partida.\n¿Qué me dices?
+4| De acuerdo.
+5| Estupendo.
+6| Son más raros que un perro verde, pero como juegan de maravilla\nya nadie se atreve a retarlos.
+7| Si consigues ganarles al menos una vez,\nseguro que otros se animan a probar suerte.
+8| Los tahúres en cuestión son tres y están en el casino de la plaza.
+9| ¡Cuento contigo!
+10| Echa un vistazo a mi colección.\nNo te vendría mal mejorar tu baraja.
+11| Mercenario, me ha dicho un pajarito...
+12| que has ganado a los tahúres del casino. ¿Es eso cierto?

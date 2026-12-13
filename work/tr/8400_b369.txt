@@ -1,0 +1,11 @@
+0| ¡Ojalá vuelvas a luchar con la tropa de Dio!
+1| ¡Una victoria tras otra! ¡Alucinante!
+2| ¡No veas cómo manejas ese espadón!
+3| ¡Viva la tropa de Dio!
+4| Menuda lección le habéis dado a Don Corneo... Ya le tocaba.
+5| ¡Me ha encantado!\nHabéis estado fenomenales.
+6| Menos mal que al final esto no se ha llamado Corneolandia.
+7| Con el presidente Rufus y todo...\n¡Sí que ha sido un encuentro especial, sí!
+20| El encuentro especial por el nombramiento del Gold Saucer\nse celebrará mañana, aquí en la plaza de Combate.
+21| ¡Compre su entrada ya para este evento histórico!
+22| Mañana, nuestro carismático director participará en el encuentro especial\npara disputarse el nombre del Gold Saucer.

@@ -1,0 +1,15 @@
+[
+ {"t": "No tengo tiempo.", "s": ["Cloud"]},
+ {"t": "Venga, por favor, ¡solo un ratito!", "s": ["Aeris"]},
+ {"t": "Vale.", "s": ["Cloud"]},
+ {"t": "¡Bien!", "s": ["Aeris"]},
+ {"t": "Pues nada,\r\nme encargo de conseguir las entradas.", "s": ["Aeris"]},
+ {"t": "Nos vemos delante de la torre.", "s": ["Aeris"]},
+ {"t": "Entonces, hasta luego.", "s": ["Aeris"]},
+ {"t": "Delante de la torre, ¿eh?", "s": ["Aeris"]},
+ {"t": "Bienvenido a la Librería\r\nde Grimorios.", "s": ["Empleada de la librería"]},
+ {"t": "Oiga, ¿es la primera vez\r\nque personaliza un manual de destrezas?", "s": ["Empleada de la librería"]},
+ {"t": "Para mejorar un manual de destrezas, el dueño necesita\r\ntener los conocimientos y la experiencia suficientes.", "s": ["Empleada de la librería"]},
+ {"t": "Usted parece estar bien preparado.\r\n¿Probamos ya?", "s": ["Empleada de la librería"]},
+ {"t": "Bueno, para ser la primera vez, no está mal.", "s": ["Empleada de la librería"]}
+]

@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0700_1500_00_msg": {"text": "Su inteligencia es asombrosa, y abundan las anécdotas\nde cazadores que creían tenerlos acorralados\ny, al darse la vuelta,\nse encontraban rodeados por la manada.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1600_00_msg": {"text": "Es una ocasión única para acercarnos\na la ecología de un lobo de Nibel tan cauteloso.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1700_00_msg": {"text": "¡Seguid con la investigación,\npero cuidado con los refuerzos!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2000_00_msg": {"text": "Confirmada una variante rara\nde cubirdeunus.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2100_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2200_00_msg": {"text": "Fijaos en esa mandíbula superior tan característica.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2300_00_msg": {"text": "El cubirdeunus atrapa a su presa\ndevorándola con la mandíbula superior,\nque le ha crecido como una sierra, y luego\nla trocea con destreza con las patas delanteras antes de llevársela a la boca.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2400_00_msg": {"text": "El cubirdeunus es omnívoro:\ntodo lo que encuentra en su hábitat,\ndesde plantas hasta cadáveres de monstruos,\nle sirve de alimento.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2500_00_msg": {"text": "Al parecer, según lo que come, cambian el color\nde su cuerpo y también sus capacidades físicas.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2600_00_msg": {"text": "Su fuerza individual no es muy grande,\npero cuando proliferan en masa son un verdadero problema.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2700_00_msg": {"text": "¡Os pido que os ocupéis de su exterminio e investigación\npara evitar daños a las ciudades y a los campos!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_2900_00_msg": {"text": "Confirmada una variante rara de valrón.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3000_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]}
+}

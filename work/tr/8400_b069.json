@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "¿Eh? ¿Otra vez?",
+  "subs": {
+   "ACTOR": "Espectadora"
+  }
+ },
+ "1": {
+  "text": "¿Ya ha terminado? ¡Qué pena!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "2": {
+  "text": "Jessie... estuvo en este mismo escenario.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "3": {
+  "text": "Es probable.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "4": {
+  "text": "Me gustaría haberla visto.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "5": {
+  "text": "Habrán hecho una pausa.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "6": {
+  "text": "Seguro que Jessie representó muchos papeles aquí.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "7": {
+  "text": "Es probable.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "text": "Ojalá la hubiera visto...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "9": {
+  "text": "¡Hala! ¿No hay función?",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "10": {
+  "text": "Me imagino a la mujer de la foto dándolo todo...",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "11": {
+  "text": "Es probable.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "Mmm...",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+$GOLDE_QST_03_0100_0000_05_snk|神羅課長||¡Yujuuu!
+$GOLDE_QST_03_0100_0000_06_snk|神羅課長||
+$GOLDE_QST_03_0100_0000_07_snk|神羅課長||
+$GOLDE_QST_03_0100_0000_08_snk|神羅課長||
+$GOLDE_QST_03_0100_0000_09_snk|神羅課長||
+$GOLDE_QST_03_0100_0000_10_snk|神羅課長||
+$GOLDE_QST_03_0100_0000_11_snk|神羅課長||
+$GOLDE_QST_03_0100_0100_00_mma||なんだ　なんか始まったぞ？|¿Qué pasa? ¿Y toda esta gente?
+$GOLDE_QST_03_0100_0200_00_mma||さすがは究極の遊び人
+踊りもうまいね|Pues a Don Jugón no se le da mal el bailoteo.
+$GOLDE_QST_03_0100_0300_00_mma||あのスーツの男
+噂のゲームマスターだろ？|¿El del traje es el rey del juego del que tanto hablan?
+$GOLDE_QST_03_0100_0400_00_mma||あれって　遊び人の神羅課長だろ|Pero si es Don Jugón, el gerente de Shinra, ¿no?
+$GOLDE_QST_03_0100_0500_00_mma||遊び人の弟子にしてもらえないかな|Me pregunto si Don Jugón me acogería bajo su ala.
+$GOLDE_QST_03_0100_0600_00_mfa||なになに　なんのイベント？|¿Qué pasa? ¿Se celebra algo?
+$GOLDE_QST_03_0100_0700_00_mfa||わかんない　突然踊りだしたの|Ni pajolera idea. Se han puesto a bailar de repente.
+$GOLDE_QST_03_0100_0800_00_mfa||あのスーツの人って
+ゴールドソーサーを制覇した人でしょ|Ese del traje es el que lo ha petado en el Gold Saucer.
+$GOLDE_QST_03_0100_0900_00_mfa||あの人　神羅課長だよね
+ゲームの達人の！|¡Allí está el gerente de Shinra, el maestro del juego!
+$GOLDE_QST_03_0100_1000_00_mfa||ねえ　究極の遊び人ってどのひと？|Oye, ¿dónde está el tal Don Jugón?
+$GOLDE_QST_03_0200_0100_00_snk|神羅課長|おお　君たち！
+奇遇ですね　観光ですか～？|¡Anda! Qué sorpresa coincidir con vosotros aquí. ¿Estáis de turisteo?

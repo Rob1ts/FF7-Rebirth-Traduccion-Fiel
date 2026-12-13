@@ -1,0 +1,16 @@
+0| Menuda derrota... Eres muy fuerte, Cloud.
+1| Eres débil, Cloud.
+2| Por mucho que lo intentes, no vas a ganar.
+3| Estoy dispuesto a jugar las veces que quieras.
+4| Mmm...
+5| ¡Ánimo!
+6| Con cada roce de tus dedos,\nun chispazo de celos...
+7| Ay, qué lelos... No.\nAy, qué pelos... ¿Qué brazuelos?
+8| ¿Rima o no rima?\nNo me aclaro...
+9| Esto es más difícil de lo que pensaba...
+10| Mmm...
+11| Lo siento, ahora no puedo hablar.
+12| ¿No deberías irte ya a la habitación?
+13| ¡Shhh!
+14| La inscripción para el concurso "Yo, Rosa"\nacaba de finalizar.
+15| Lo sentimos.

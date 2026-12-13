@@ -1,0 +1,18 @@
+$C2630_MAIN_4700_2000_00_dyn|ダイン|殺せば殺すほど　俺の心も死ぬ
+心の中は真っ暗だ|Cada vez que mato a alguien, yo también me muero un poquito. Tengo el alma podrida.
+$C2630_MAIN_4700_2100_00_dyn|ダイン|もう死んじまいたい
+でも　それができねえんだ|Me encantaría palmarla yo también... pero no puedo.
+$C2630_MAIN_4700_2200_00_dyn|ダイン|なんでだよお|¿Por qué?...
+$C2630_MAIN_4700_2300_00_dyn|ダイン|エレノアも　マリンもいねえ世界に
+なんの未練もないはずなのによ|La vida no tiene sentido sin Eleanor y Marlene y, aun así...
+$C2630_MAIN_4700_2400_00_blt|バレット|マリンは　生きてる|Marlene está viva.
+$C2630_MAIN_4700_2500_00_dyn|ダイン||
+$C2630_MAIN_4700_2500_05_blt|バレット||
+$C2630_MAIN_4700_2600_00_blt|バレット|４歳だ　ミッドガルにいる|Vive en Midgar y ya tiene cuatro años.
+$C2630_MAIN_4700_2600_05_dyn|ダイン||
+$C2630_MAIN_4700_2700_00_dyn|ダイン|マリン……
+目がエレノアにそっくりだ　髪の色も|Marlene... Tiene los ojos y el pelo de su madre...
+$C2630_MAIN_4700_2800_00_blt|バレット|爆発事故のあと　オレは抜け殻だった|Después de la explosión, vivía sin vivir en mí.
+$C2630_MAIN_4700_2900_00_blt|バレット|ミーナを失って　おまえも死んだと思ってた
+後悔と罪悪感に押しつぶされる寸前だった|Había perdido a Myrna, y creía que a ti también. Los remordimientos me carcomían.
+$C2630_MAIN_4700_2910_00_blt|バレット|そんなオレが動きだせたのは　マリンのおかげだ|Marlene me dio fuerzas para seguir adelante.

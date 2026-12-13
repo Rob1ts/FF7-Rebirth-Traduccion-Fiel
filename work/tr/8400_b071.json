@@ -1,0 +1,79 @@
+{
+ "1": {
+  "text": "¿Qué haces aquí?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Me escondo de un hatajo de críos.\r\nSe creen que llevo un disfraz.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "3": {
+  "text": "Voy a quedarme por aquí un rato.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "4": {
+  "text": "¡Disculpe las molestias!",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "5": {
+  "text": "Casi hemos alcanzado el aforo máximo.\r\nPor tanto, no se permitirá la entrada a más espectadores.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "6": {
+  "text": "¡Mala suerte!\r\nDemos otra vuelta, a ver qué vemos.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "7": {
+  "text": "Está petado.\r\nVamos a otro sitio y ya volvemos después.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "8": {
+  "text": "¡Ni hablar!\r\nNos divertimos en otro lado y luego venimos para acá.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "9": {
+  "text": "El acceso está restringido por ahora.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "10": {
+  "text": "Rogamos paciencia.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "11": {
+  "text": "Se comunica a los visitantes del Gold Saucer...\r\n",
+  "subs": {
+   "ACTOR": "Megafonía"
+  }
+ },
+ "12": {
+  "text": "que la plaza de la Noria\r\nvuelve a estar abierta al público.",
+  "subs": {
+   "ACTOR": "Megafonía"
+  }
+ },
+ "0": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

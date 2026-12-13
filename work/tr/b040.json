@@ -1,0 +1,15 @@
+[
+ {"t": "Shinra sigue aquí, ¿eh?", "s": ["Aeris"]},
+ {"t": "Vosotros sois de Avalancha, ¿verdad?", "s": ["Granjero"]},
+ {"t": "Tranquilos,\r\nme han llamado desde el hostal de Kalm.", "s": ["Granjero"]},
+ {"t": "Parece que Shinra os busca en serio.\r\nPuede que aquí tampoco estéis seguros.", "s": ["Granjero"]},
+ {"t": "En la zona del marjal hay un embarcadero abandonado.\r\nNo sería mala idea esconderse allí.", "s": ["Granjero"]},
+ {"t": "Lo siento, pero no puedo ocultaros aquí.\r\nSi buscáis escondite, probad el embarcadero del marjal.", "s": ["Granjero"]},
+ {"t": "Últimamente aparecen más monstruos.\r\nId con cuidado.", "s": ["Granjero"]},
+ {"t": "Vaya, vaya:\r\nestáis todos aquí, por lo que veo.", "s": ["Conductor de camión"]},
+ {"t": "¡Ah!", "s": ["Aeris"]},
+ {"t": "¡El señor del camión!", "s": ["Aeris"]},
+ {"t": "Muchas gracias por lo del otro día.", "s": ["Tifa"]},
+ {"t": "¡Qué menos! Para señoritas como vosotras,\r\nsiempre estoy disponible.", "s": ["Conductor de camión"]},
+ {"t": "Ups, pero aún no me he presentado.", "s": ["Conductor de camión"]}
+]

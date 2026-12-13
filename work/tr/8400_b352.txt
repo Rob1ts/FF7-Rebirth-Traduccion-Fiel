@@ -1,0 +1,25 @@
+0| ¡Yo solo vendo delicias!\n¡Que me lancen Mil espinas si miento!
+1| ¡Cactichurros recién hechos! ¡Bien calentitooos!
+2| ¡Nuestros cactichurros son obras de arte! ¡Miren qué floridos!\n¡Y también tenemos cactiporras en oferta!
+3| Antes de empezar, me gustaría tomarme algo.
+4| ¡Echen un vistazo!\nSi buscan recuerdos que llevarse, ¡están en el lugar indicado!
+5| ¡Vendemos peluchitos de la moguíaaa!
+6| ¡Completen su colección de chocobo-cactus!
+7| ¡También tenemos a Cait Sith!
+8| Chocobos, cactilios...\n¡Con globos hago todo tipo de criaturitas!
+9| Me muero de sed. Vayamos a por un refresco.
+10| Tomberis, moguris...\n¡Pidan por esa boca!
+11| ¡Hola! ¿Quiere que le haga algún animal con un globo?
+12| Giro así el globo, le doy forma y... ¡listo!
+13| Me encantan los uniformes de la plaza Chocobo.
+14| ¿Has visto a los animadores con los chocobos?\nMe he puesto nerviosísima de la emoción.
+15| Podríamos ir ahora a la plaza Fantasma.
+16| La verdad es que no me gustan mucho las cosas de terror,\nasí que nunca he estado.
+17| ¿En serio? Pero eso no da miedo, mujer.
+18| Si los trabajadores de la plaza Fantasma son superadorables...
+19| Vengo tan a menudo que el personal ya me conoce.
+20| ¡Por fin en el Gold Saucer!
+21| ¡Si yo te contara!\nAntes, los visitantes se pensaban que yo trabajaba aquí.
+22| Les seguía el rollo y les guiaba a la plaza Maravilla.
+23| A mí me ha pasado eso tantas veces que decidí hacer una entrevista\nla semana pasada. ¡Me han contratado!
+24| ¿Hablas en serio?

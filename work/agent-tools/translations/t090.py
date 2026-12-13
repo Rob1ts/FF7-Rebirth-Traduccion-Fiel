@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_5651_3300_00_cld": "¡Coreografía final... empezamos!",
+    "$C2210_MAIN_5651_3400_00_cld": "¡Cambio de formación!",
+    "$C2210_MAIN_5651_3500_00_cld": "¡Cambiamos de formación!",
+    "$C2210_MAIN_5652_0100_00_mfa": "En el desfile de Junon de Babor,\r\nya solo queda una compañía.",
+    "$C2210_MAIN_5652_0200_00_mfa": "¡Aparece la Séptima Compañía de Infantería, la élite de Midgar!",
+    "$C2210_MAIN_5652_0300_00_mfa": "El capitán ha declarado con firmeza...",
+    "$C2210_MAIN_5652_0400_00_mfa": "que traerá la medalla del presidente\r\npara impulsar la reconstrucción de Midgar.",
+    "$C2210_MAIN_5652_0500_00_mfa": "Veamos qué actuación\r\nnos ofrecen.",
+    "$C2210_MAIN_5652_0600_00_mfa": "¡Atentos todos a la Séptima Compañía de Infantería de Midgar!",
+    "$C2210_MAIN_5654_0100_00_mfa": "Ha terminado la primera actuación\r\nde la Séptima Compañía de Infantería de Midgar.",
+    "$C2210_MAIN_5654_0200_00_mfa": "Ahora se están contando los votos del público.",
+    "$C2210_MAIN_5654_0300_00_mfa": "A ver qué resultado da.",
+    "$C2210_MAIN_5654_0400_00_mfa": "¿Es que las órdenes del capitán no llegan bien a las tropas?",
+}

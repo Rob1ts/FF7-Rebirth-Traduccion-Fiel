@@ -1,0 +1,21 @@
+$UNDRS_QST_01_0100_0410_00_sys||<color=yellow>【デザートラッシュ　ノーマルモード】</color>
+挑戦しますか？|¿Quieres jugar a Choque en el desierto en dificultad normal?
+$UNDRS_QST_01_0100_0420_00_sys||<color=yellow>【デザートラッシュ　ハードモード】</color>
+挑戦しますか？|¿Quieres jugar a Choque en el Desierto en la dificultad más alta?
+$UNDRS_QST_01_0100_0500_00_sys||はい|Sí.
+$UNDRS_QST_01_0100_0600_00_sys||いいえ|No.
+$UNDRS_QST_01_0100_0700_00_sys||どちらのモードに挑戦しますか？|¿En qué dificultad quieres jugar?
+$UNDRS_QST_01_0100_0800_00_sys||ノーマルモード|Normal.
+$UNDRS_QST_01_0100_0900_00_sys||ハードモード|Difícil.
+$UNDRS_QST_01_0100_1000_00_sys||挑戦しない|No jugar.
+$UNDRS_QST_01_0200_0100_00_mfa|受付|ストレス発散に　デザートラッシュ！|¡Nada como una partidita para liberar estrés!
+$UNDRS_QST_01_0200_0200_00_mfa|受付|砂漠名物　デザートラッシュだよ！|¡Este juego está en boca de todos!
+$UNDRS_QST_01_0200_0300_00_mfa|受付|やらなきゃそんそん　レッツ・トライ！|¡Anímate, que es muy divertido!
+$UNDRS_QST_01_0200_0400_00_mfa|受付|またのご利用　お待ちしてま～す！|¡Vuelve pronto!
+$UNDRS_QST_01_0200_0500_00_mfa|受付|やりたくなったら　また来てね～|¡Cuando quieras jugar más, ya sabes!
+$UNDRS_QST_01_0200_0600_00_mfa|受付|ええ～　やらないんですか？|¿Seguro que no te apetece una partidita?
+$UNDRS_QST_01_0300_0100_00_mfa|受付|ナイスラッシュです！
+そんなあなたに　新鮮野菜をプレゼント|¡Peazo de choque que te has marcado! Toma tus verduras de premio.
+$UNDRS_QST_01_0300_0200_00_mfa|受付|あら～　バッドラッシュですね～
+新鮮野菜は　おあずけで～す|Parece que te has dado de bruces esta vez... Se siente, pero no hay premio.
+$UNDRS_QST_01_0400_0100_00_mfa|受付|グレートラッシュ　びっくりです！|¡No me esperaba que fueras tan bueno!

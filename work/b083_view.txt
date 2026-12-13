@@ -1,0 +1,19 @@
+$C2620_MAIN_6900_0900_00_dio|ディオ|本日　神羅の統括殿がおこしになったのだが
+いっしょにやってきた兵士たちが　襲撃されてね|Un jefe de departamento de Shinra está aquí de visita y han disparado a su escolta.
+$C2620_MAIN_6900_1000_00_dio|ディオ|スタッフや　ほかのゲストも
+巻き込まれてしまったのだ|El personal y algunos visitantes también se han visto involucrados en el altercado.
+$C2620_MAIN_6900_1100_00_tif|ティファ|そんな……|Qué horror...
+$C2620_MAIN_6900_1200_00_dio|ディオ|周到にも　監視カメラが壊されていてね|Además, las cámaras de seguridad han quedado hechas trizas.
+$C2620_MAIN_6900_1300_00_dio|ディオ|犯人の姿は確認できなかったが
+目撃者の証言によれば|No hemos podido grabar al tirador, pero sí tenemos testigos oculares.
+$C2620_MAIN_6900_1310_00_dio|ディオ|犯人は　片腕に銃を仕込んでいたそうだ|Dicen que tiene un arma por brazo.
+$C2620_MAIN_6900_1400_00_dio|ディオ|そこで　私は思った|Por esa descripción, he pensado que...
+$C2620_MAIN_6900_1500_00_dio|ディオ|そういえば　要注意人物として
+報告を受けていた男と似ているな　と|podría tratarse de un individuo peligroso del cual nos habían informado.
+$C2620_MAIN_6900_1600_00_dio|ディオ|私には劣るが　体が大きく　態度も声も大きく|Un tipo grande, aunque no tanto como yo. Vozarrón.
+$C2620_MAIN_6900_1610_00_dio|ディオ|不機嫌そうな顔を隠さず
+サングラスをかけ　そして――|Con muy mal genio, gafas de sol...
+$C2620_MAIN_6900_1700_00_dio|ディオ|片腕が銃の男|y un arma en vez de brazo.
+$C2620_MAIN_6900_1800_00_dio|ディオ|どうだろう
+君たち　心当たりがあるだろう|Apuesto a que os suena, ¿verdad?
+$C2620_MAIN_6900_1900_00_tif|ティファ|待ってください|Espera un momento.

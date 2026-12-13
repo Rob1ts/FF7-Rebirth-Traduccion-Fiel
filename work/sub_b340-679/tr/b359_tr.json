@@ -1,0 +1,15 @@
+{
+ "$WORLD_QST_01_0300_0400_00_red": {"text": "Sí, se lo oí contar a mi abuelo.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0500_00_red": {"text": "Hace muchísimo tiempo, cuando el centro del mundo era el mar,\nhubo una guerra entre piratas.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0600_00_red": {"text": "Mira, es la historia en la que se basa\nel juego de puntería «Avalancha pirata».", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0700_00_red": {"text": "Cloud, ¿quieres oírla?", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0800_00_cld": {"text": "Sí, claro", "subs": ["Cloud"]},
+ "$WORLD_QST_01_0300_0800_05_red": {"text": "", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0890_00_red": {"text": "", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_0900_00_red": {"text": "Una vieja historia, deja que te la cuente.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1000_00_red": {"text": "Es de una época en la que ni aviones ni trenes existían aún\ny los barcos dominaban el mundo.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1100_00_red": {"text": "En cierto mar había un pirata insólito\nque tenía monstruos marinos como tripulación.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1200_00_red": {"text": "Cuentan que ese pirata se impuso en una sangrienta guerra pirata\ny tiñó de rojo la superficie del mar con sangre.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1300_00_red": {"text": "Aquel pirata que dominó todos los mares\nacabó por ser conocido como el «Rey Pirata».", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1400_00_red": {"text": "En sus últimos momentos, el Rey Pirata...", "subs": ["Red XIII"]}
+}

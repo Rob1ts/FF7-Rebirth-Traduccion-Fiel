@@ -1,0 +1,15 @@
+$C2630_MAIN_4700_2910_05_blt|バレット||
+$C2630_MAIN_4700_3000_00_blt|バレット|燃え落ちる寸前の
+おまえんちで泣いていたのを助け出したんだ|La encontré llorando frente a vuestra casa en llamas, y me la llevé.
+$C2630_MAIN_4700_3100_00_blt|バレット|それから　マリンがオレの生きる目的になった|Desde entonces, ella ha sido mi razón de ser.
+$C2630_MAIN_4700_3100_05_dyn|ダイン||
+$C2630_MAIN_4700_3200_00_dyn|ダイン|だから　俺から奪ったのか|¿Por eso me la quitaste?
+$C2630_MAIN_4700_3300_00_dyn|ダイン|俺が　どれほどマリンを愛していたか
+知ってたよな　それなのに――|¡Sabías lo mucho que la quería! Lo sabías muy bien, y aun así...
+$C2630_MAIN_4700_3400_00_blt|バレット|そうじゃねえ！|No he dicho eso.
+$C2630_MAIN_4700_3500_00_dyn|ダイン|おまえは俺の愛するものを　すべて奪っていく|¡Me has arrebatado todo lo que he amado!
+$C2630_MAIN_4700_3600_00_blt|バレット|ダイン　マリンのところへ行こう　いっしょに！|Dyne, vamos a ver a Marlene. Juntos.
+$C2630_MAIN_4700_3600_05_dyn|ダイン||
+$C2630_MAIN_4700_3700_00_dyn|ダイン|恨むぞ　バレット|Te odio, Barret...
+$C2630_MAIN_4700_3710_00_dyn|ダイン|マリンがいることを　どうして教えやがった！|¡¿Por qué mierdas me dices esto ahora?!
+$C2630_MAIN_4700_3800_00_blt|バレット|ダイン……|Dyne...

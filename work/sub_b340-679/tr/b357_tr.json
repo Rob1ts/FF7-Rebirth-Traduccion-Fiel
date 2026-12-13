@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0800_1300_00_red": {"text": "¿Dónde estarán los circuitos de fabricación?", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0800_1400_00_yfi": {"text": "¡Venga, vamos a buscar circuitos de fabricación!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0800_1500_00_yfi": {"text": "Ya pensaba que me vendría bien una receta nueva.", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0800_1600_00_yfi": {"text": "Kue, kue... ¿Dónde están los circuitos de fabricación?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0800_1700_00_cat": {"text": "Venga, vamos a buscar los circuitos enterrados.", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0800_1800_00_cat": {"text": "¡Chocobo, si encuentras\ncircuitos de fabricación, avísame!", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0800_1900_00_blt": {"text": "Un chocobo seguro que encuentra circuitos de fabricación.", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0800_2000_00_tif": {"text": "¿Pedimos ayuda al chocobo para buscar circuitos?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0800_2100_00_art": {"text": "¿Le pedimos al chocobo que encuentre circuitos de fabricación?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0800_2200_00_red": {"text": "Un chocobo también\nencontraría circuitos de fabricación.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0800_2300_00_red": {"text": "Voy a pedirle al chocobo que me enseñe sus trucos para buscar circuitos.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0800_2400_00_yfi": {"text": "¡Vamos, chocobo,\nbusca circuitos para mí!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0800_2500_00_cat": {"text": "Con el olfato del chocobo,\nlos circuitos caen solos.", "subs": ["Cait Sith"]}
+}

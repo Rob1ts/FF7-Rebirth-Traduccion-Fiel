@@ -1,0 +1,29 @@
+$GOLDS_BOS_18_7000_6600_00_koc|コッチ|ボケとツッコミのハーモニー
+信頼関係あってこそ　ハマります！|Son un dúo de lo más dinámico. ¡Seguro que nos esprrran muchas sorprrrsas!
+$GOLDS_BOS_18_7000_6700_00_koc|コッチ|クラウド選手の必殺技が決まったー！
+これは強烈～|¡Cloud despacha al rival de un golpe! ¡Mucho ojito con él!
+$GOLDS_BOS_18_7000_6800_00_soc|ソッチ|全身全霊をかけた一撃がヒーット！
+クラウド選手
+格の違いを見せつけます！|¡Cloud ha puesto todo su ser en ese ataque! ¡Este rubito es de lo que no hay!
+$GOLDS_BOS_18_7000_6900_00_koc|コッチ|出た　バレット選手の超火力
+ド迫力に会場もヒートアーーップ！|¡Toma ya! ¡Peazo de disparo de Barret! ¡Va a mil por hora, y el público lo siente en sus carnes!
+$GOLDS_BOS_18_7000_7000_00_soc|ソッチ|バレット選手　限界突破のフル出力！
+危うく会場ごと消し飛ぶところでした|¡Lo de Barret trasciende lo humano! Un poco más y arrasa con todo el recinto.
+$GOLDS_BOS_18_7000_7100_00_koc|コッチ|まさに全身兵器
+鍛えあげられた肉体から放たれる
+昇天の一撃～！|¡Esta chica es una máquina de matar! Se nota que ha entrenado a fondo. ¡Es la luchadora perfecta!
+$GOLDS_BOS_18_7000_7200_00_soc|ソッチ|あまりにも刺激的
+ティファ選手渾身の一撃がヒット！|¡Zasca que te zasca! ¡Tifa se entrega al combate en cuerpo y alma!
+$GOLDS_BOS_18_7000_7300_00_koc|コッチ|すう～はあ～
+エアリス選手の優しさが
+広がっていきます！|Uah... ¡La elegancia de Aeris se palpa en el ambiente!
+$GOLDS_BOS_18_7000_7400_00_soc|ソッチ|会場を包み込む安らぎのウェ～～～ブ！
+荒んだ心も　癒やされていくようだ～|Una ola de paz sanadora recorre todo el recinto. ¡Eso levanta el ánimo a cualquiera!
+$GOLDS_BOS_18_7000_7500_00_koc|コッチ|エアリス選手
+溜まりに溜まった怒りが遂に爆発だ～！|¡Aeris guardaba mucha ira y ha acabado por encontrar una vía de escape!
+$GOLDS_BOS_18_7000_7600_00_soc|ソッチ|これは痛烈　エアリス選手
+ぷんぷんプッツンです！|Aeris no se anda con chiquitas. ¡Menuda torta se acaba de comer el rival!
+$GOLDS_BOS_18_7000_7700_00_koc|コッチ|響き渡るレッド選手の咆哮
+勇ましい一声に奮い立ちます！|¡Cuánto arrojo! ¡Red nos deleita con un rugido capaz de amedrentar a cualquiera!
+$GOLDS_BOS_18_7000_7800_00_soc|ソッチ|怒れども冷静さを見失わないレッド選手
+底知れぬ精神力を見せつけます！|Aun con esos aires coléricos, Red nunca pierde la entereza. ¡Tiene una fuerza mental que ya quisiera yo!

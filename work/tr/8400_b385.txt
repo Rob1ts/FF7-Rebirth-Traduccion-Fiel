@@ -1,0 +1,25 @@
+0| Lo mismo me baja el sueldo.\nPero... no irá a despedirme, ¿no?
+1| Llego tarde otra vez, joder...
+2| ¡Qué tensión en la plaza de Combate!
+3| Si es que debería haber apostado por Cloud...
+4| ¡Gracias, Cloud!\n¡No sabes lo feliz que me has hecho!
+5| ¿Qué pasa?
+6| ¡¿Se puede saber qué pasa?!
+7| Oye, ¿ese de ahí no es Don Jugón?
+8| Anda, ¿el gerente de Shinra ha lanzado un desafío?
+9| A ver si el aspirante ese puede con él.
+10| Don Jugón ha arrojado el guante, ¿no?
+11| ¡Es imposible vencer al gerente de Shinra!
+12| ¿Quién ha aceptado el reto del gerente?
+13| ¡Lo sabía! El gerente es demasiado fuerte.
+14| Ha estado a nada. ¡Casi lo tenía!
+15| Bueno, aún queda la revancha.
+16| El título de don jugón no lo consigue cualquiera.
+17| Estoy contigo. Seguro que a la próxima va la vencida.
+18| Ese gerente de Shinra es el no va más.
+19| Flipo. ¡Ha ganado a Don Jugón!
+20| No me creo que el gerente de Shinra haya perdido...
+21| ¡Qué pasada! Ha sido espectacular.
+22| ¿Es cierto que Don Jugón ha perdido?
+23| ¡De coña! ¿De verdad que ha ganado el aspirante?
+24| No me creo que haya ganado al gerente...

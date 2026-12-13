@@ -1,0 +1,24 @@
+$GOLDS_BOS_17_7100_0300_00_koc|コッチ|しかし　あなどってはいけません|Pero ¡ay de quien los subestime!
+$GOLDS_BOS_17_7100_0400_00_koc|コッチ|その中の２名は　我らがコルネオ杯で
+優勝をかっさらっていった
+カップルなのです！|¡Entre ellos se encuentra la pareja que se llevó el primer puesto en nuestra Copa Corneo!
+$GOLDS_BOS_17_7100_0500_00_soc|ソッチ|ああ　あれは苦い思い出です
+つまり　これはリベンジマーッチ！|Ah, eso fue como un jarro de agua fría. Pero ¡hoy es la revancha!
+$GOLDS_BOS_17_7100_0600_00_koc|コッチ|そのと～～～り！|¡Eso eees!
+$GOLDS_BOS_17_7100_0610_00_koc|コッチ|我々はチャンピオンベルトを奪還すべく
+選りすぐりのチンピ――失礼|Para defender nuestro orgullo, hemos seleccionado a los mejores delincuen... uy, ¡qué digo!
+$GOLDS_BOS_17_7100_0700_00_koc|コッチ|『戦士』を
+大量投入させていただきました！|A los mejores combatientes. ¡Nos hemos dejado la piel en ello!
+$GOLDS_BOS_17_7100_0800_00_koc|コッチ|お～っと　コルネオファミリー
+絶妙な焼き加減で調理していく！|¡El clan Corneo está preparando las brasas para invitarnos a una barbacoa muy especial!
+$GOLDS_BOS_17_7100_0900_00_koc|コッチ|本日は特別サービス
+ちょっぴり強火であぶっております！|¡Van a dejar la carne en su punto, señoras y señores!
+$GOLDS_BOS_17_7100_10000_00_koc|コッチ|ここからのドンの動きに
+注目しましょう！|¡No perdamos de vista a Don Corneo, señoras y señores!
+$GOLDS_BOS_17_7100_1000_00_soc|ソッチ|火炎放射器の炎に煽られ
+会場も　熱気に包まれてまいりました！|¡Se está caldeando el ambiente, y el público está que arde de emoción!
+$GOLDS_BOS_17_7100_10100_00_koc|コッチ|アプスちゃん　プンスカしてる～！|¡Apsito está mosqueado!
+$GOLDS_BOS_17_7100_10200_00_koc|コッチ|暴れ狂うアプスちゃん
+ドンもつかまっているのがやっとです！|¡Apsito está fuera de sí! ¿Podrá Don Corneo aguantar?
+$GOLDS_BOS_17_7100_10300_00_soc|ソッチ|はげしく怒り狂うアプスちゃん
+完全に　冷静さを失っています！|¡Apsito está teniendo un berrinche! ¡Ha perdido la compostura por completo!

@@ -1,0 +1,14 @@
+$C2620_MAIN_4600_0300_00_yfi|ユフィ|今日のところは見逃してやる|Esta vez haré la vista gorda.
+$C2620_MAIN_4650_0100_00_cld|クラウド|ここで騒ぐと　いろいろ面倒だ|Mejor andarse con cuidado por aquí.
+$C2620_MAIN_4700_0100_00_art|エアリス|神羅より　デートデート！|Ni caso a Shinra. ¡Que estamos en una cita!
+$C2620_MAIN_4700_0200_00_tif|ティファ|近づかないほうがいいよ|Mejor no acercarse demasiado.
+$C2620_MAIN_4700_0300_00_yfi|ユフィ|神羅なんか　ほっとこ|¡Olvídate de Shinra!
+$C2620_MAIN_4710_0100_00_mma|スタッフ|マッスルコロシアムに挑戦されますか？|¿Quiere ponerse a prueba en el Musculiseo?
+$C2620_MAIN_4710_0200_00_mma|スタッフ|マッスルコロシアムへようこそ！|El Musculiseo le da la bienvenida.
+$C2620_MAIN_4710_0300_00_mma|スタッフ|ストレス発散に
+マッスルコロシアムはいかがでしょう？|Aproveche para desfogarse en el Musculiseo.
+$C2620_MAIN_4710_0400_00_mma|スタッフ|またの挑戦をお待ちしています|Esperamos que vuelva a deleitarnos con su fuerza.
+$C2620_MAIN_4710_0500_00_mma|スタッフ|またいつでもご参戦ください|Vuelva cuando quiera.
+$C2620_MAIN_4710_0600_00_mma|スタッフ|引き続き　ゴールドソーサーをお楽しみください|Que disfrute del resto de su día en el Gold Saucer.
+$C2620_MAIN_4800_0100_00_art|エアリス|わあ　キレイなひと|Qué mujer tan guapa...
+$C2620_MAIN_4800_0200_00_cld|クラウド||

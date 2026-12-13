@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0500_1200_00_tif": {"text": "Hay que examinar el punto de flujo vital.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0500_1300_00_tif": {"text": "Vamos a preguntarle a la fuente por esta zona.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0500_1400_00_art": {"text": "El planeta nos llama.", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0500_1500_00_art": {"text": "¿Hablamos con el planeta?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0500_1600_00_art": {"text": "Cuando vengo aquí me siento en paz.", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0500_1700_00_red": {"text": "Tomemos prestado el saber del planeta.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_1800_00_red": {"text": "Probemos a tocar el fluir de la vida.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_1900_00_red": {"text": "¡Huele a flujo vital!", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_2000_00_red": {"text": "No estaría mal descansar un poco en la fuente.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_2100_00_yfi": {"text": "Hay que examinar la fuente, ¿no?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0500_2200_00_yfi": {"text": "¡Uoh, cómo brota, cómo brota!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0500_2300_00_yfi": {"text": "Damas y caballeros,\n¡he aquí la fuente del flujo vital!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0500_2400_00_cat": {"text": "¡Vamos, vamos, hay que examinar el punto de flujo vital!", "subs": ["Cait Sith"]}
+}

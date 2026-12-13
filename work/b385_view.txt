@@ -1,0 +1,30 @@
+$GOLDS_NPC_10_1100_0100_00_mma||減給かな
+まさか　クビはないよな？|Lo mismo me baja el sueldo. Pero... no irá a despedirme, ¿no?
+$GOLDS_NPC_10_1100_0200_00_mma||終わった　またしても遅刻|Llego tarde otra vez, joder...
+$GOLDS_NPC_10_1100_0300_00_mfa||バトルスクエアの迫力　ヤバかったね！|¡Qué tensión en la plaza de Combate!
+$GOLDS_NPC_10_1100_0400_00_mma||くっそ～
+クラウドに賭けときゃよかった|Si es que debería haber apostado por Cloud...
+$GOLDS_NPC_10_1100_0500_00_mfa||クラウド　勝ってくれて
+本当にありがとう！|¡Gracias, Cloud! ¡No sabes lo feliz que me has hecho!
+$GOLDS_NPC_10_1100_0600_00_mma||なんだ　なんだ？|¿Qué pasa?
+$GOLDS_NPC_10_1100_0700_00_mma||おいおい　どうなってんだよ|¡¿Se puede saber qué pasa?!
+$GOLDS_NPC_10_1200_0100_00_mma||あそこにいるのって
+究極の遊び人だろ？|Oye, ¿ese de ahí no es Don Jugón?
+$GOLDS_NPC_10_1200_0200_00_mma||おお　神羅課長が勝負するのか？|Anda, ¿el gerente de Shinra ha lanzado un desafío?
+$GOLDS_NPC_10_1200_0300_00_mma||挑戦者のお手並み拝見といこうか|A ver si el aspirante ese puede con él.
+$GOLDS_NPC_10_1200_0400_00_mfa||究極の遊び人からの挑戦状だって！|Don Jugón ha arrojado el guante, ¿no?
+$GOLDS_NPC_10_1200_0500_00_mfa||神羅課長に勝てるワケないのに|¡Es imposible vencer al gerente de Shinra!
+$GOLDS_NPC_10_1200_0600_00_mfa||だれが神羅課長に挑戦するの？|¿Quién ha aceptado el reto del gerente?
+$GOLDS_NPC_10_1200_0700_00_mma||やっぱ強えな　神羅課長|¡Lo sabía! El gerente es demasiado fuerte.
+$GOLDS_NPC_10_1200_0800_00_mma||いい勝負だったのに　残念だったな|Ha estado a nada. ¡Casi lo tenía!
+$GOLDS_NPC_10_1200_0900_00_mma||リベンジ　楽しみにしてるぞ|Bueno, aún queda la revancha.
+$GOLDS_NPC_10_1200_1000_00_mfa||究極への道は険しいわね|El título de don jugón no lo consigue cualquiera.
+$GOLDS_NPC_10_1200_1100_00_mfa||応援してるから　次も頑張って|Estoy contigo. Seguro que a la próxima va la vencida.
+$GOLDS_NPC_10_1200_1200_00_mfa||神羅課長が強すぎるのよ|Ese gerente de Shinra es el no va más.
+$GOLDS_NPC_10_1200_1300_00_mma||すげえな！
+究極の遊び人に勝っちまいやがった|Flipo. ¡Ha ganado a Don Jugón!
+$GOLDS_NPC_10_1200_1400_00_mma||まさか　神羅課長が負けるなんて|No me creo que el gerente de Shinra haya perdido...
+$GOLDS_NPC_10_1200_1500_00_mma||ナイスファイト　面白かったぞ！|¡Qué pasada! Ha sido espectacular.
+$GOLDS_NPC_10_1200_1600_00_mfa||究極の遊び人が負けたってホント？|¿Es cierto que Don Jugón ha perdido?
+$GOLDS_NPC_10_1200_1700_00_mfa||うそ　挑戦者が勝っちゃったの？|¡De coña! ¿De verdad que ha ganado el aspirante?
+$GOLDS_NPC_10_1200_1800_00_mfa||神羅課長に遊びで勝つなんて……|No me creo que haya ganado al gerente...

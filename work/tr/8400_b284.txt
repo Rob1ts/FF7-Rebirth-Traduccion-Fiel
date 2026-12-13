@@ -1,0 +1,13 @@
+0| No se preocupe por el chocobo, que está en plena forma.
+1| ¿Está preparado para la Copa de Oro?
+2| Le estábamos esperando, señor Strife.
+3| Aquí tiene las carreras programadas para hoy.
+4| ¿En cuál desea participar?
+5| Esperamos verle muy pronto.
+6| Siempre es un placer tenerle aquí, señor Strife.
+7| Vuelva a emocionarnos con otra de sus carreras.
+8| ¡Cloud!
+9| Pellízqueme; no me creo que estemos aquí.\n¡Compitiendo en la Copa de Oro!
+10| Ay, ¡es como un sueño\nhecho realidad!
+11| Cálmate.
+12| ¡Es que me va el corazón a mil por hora!

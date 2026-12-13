@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_04_1200_0400_00_red": {"text": "¿De verdad que los Soldados se degeneran?", "subs": {"ACTOR": "Red XIII"}},
+ "$CORLE_QST_04_1200_0500_00_crn": {"text": "Sinceramente, no lo sé.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0600_00_crn": {"text": "Casi no hay información pública\r\nsobre los Soldados.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0700_00_crn": {"text": "Y no es nada frecuente que un médico\r\najeno a Shinra pueda examinar a uno.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0710_00_crn": {"text": "Así que, más bien, soy yo el que quiere preguntarte.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0800_00_crn": {"text": "¿Notas algo raro o algún síntoma?", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0900_00_cld": {"text": "Nada.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_04_1200_1000_00_crn": {"text": "La tecnología de Soldado es relativamente reciente.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_1100_00_crn": {"text": "Ni Shinra sabrá cómo cambia un Soldado\r\ncon la edad y los años.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_1110_00_crn": {"text": "Por eso, cualquier información es valiosa.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_1110_05_crn": {"text": "", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_1200_00_crn": {"text": "¿De verdad no me dejas sacarte sangre?", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_1300_00_cld": {"text": "Me niego.", "subs": {"ACTOR": "Cloud"}}
+}

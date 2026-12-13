@@ -1,0 +1,8 @@
+0| Hecho.
+1| Deberíamos volver pronto.
+2| Sí... Vale.
+5| Como cuentes lo que ha pasado ahí dentro, ¡te rajo!
+8| Gracias por escucharme.
+10| ¡Mañana toca darlo todo!
+11| Por supuesto.
+12| Me ha venido bien hablar contigo, Cloud.

@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0700_3100_00_msg": {"text": "Ese color siniestro propio de la variante rara\nparece servir para intimidar a sus enemigos.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3200_00_msg": {"text": "También se ha vuelto más agresivo:\nen cuanto localiza a su presa,\nse lanza al ataque sin distinción.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3300_00_msg": {"text": "El valrón empezó a verse por esta zona\ncuando comenzó la construcción de los reactores de mako.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3400_00_msg": {"text": "Como sus rasgos corporales recuerdan a los humanos,\npor aquel entonces circulaba el rumor de que era\nel triste despojo de una persona castigada por el mako.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3500_00_msg": {"text": "Sea cierto el rumor o no, parece haber relación\nentre las excavaciones de la montaña de Nibel\npor el desarrollo del reactor de mako y la aparición del valrón.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3600_00_msg": {"text": "¡Seguid con la investigación\npara averiguar el origen de los monstruos!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3800_00_msg": {"text": "Confirmada una variante rara\nde colacuervo.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_3900_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_4000_00_msg": {"text": "El colacuervo, que se volvió enorme durante su evolución\ny perdió la capacidad de volar,\nehmplea el veneno que genera en su cuerpo\npara acabar con sus enemigos.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_4100_00_msg": {"text": "Tiene grandes bolsas de veneno en el cuello y la mandíbula,\nllenas de secreciones venenosas.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_4200_00_msg": {"text": "Al parecer, ese veneno lo produce\na partir de los insectos de los que se alimenta.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_4300_00_msg": {"text": "Por eso, según el tipo de insecto que ingiera,\nlas propiedades del veneno cambian ligeramente.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_4400_00_msg": {"text": "El veneno de la variante rara tiene el efecto\nde paralizar los movimientos de su presa,\nasí que hay que extremar las precauciones.", "subs": ["MAI"]}
+}

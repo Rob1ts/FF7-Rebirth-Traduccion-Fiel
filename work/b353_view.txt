@@ -1,0 +1,37 @@
+$GOLDS_NPC_10_0300_13600_00_mfa||すごい　おめでとう！|¡Muchas felicidades!
+$GOLDS_NPC_10_0300_13700_00_mma||来月からは正式なキャストです
+あらためて　よろしくお願いします|Empiezo el mes que viene. ¡Pasaos a saludarme!
+$GOLDS_NPC_10_0300_13800_00_mfa|キャスト|みっなさ～ん
+『チョコサボトン』がやってきたよ～！|¡Muy buenaaas! ¡Aquí llegan los cactobos!
+$GOLDS_NPC_10_0300_13900_00_mfa|キャスト|さあ　レッツ・ダンシング！|¡Bailemos todos juntos!
+$GOLDS_NPC_10_0300_14000_00_mma|キャスト|笑顔のお友達はチョコボといっしょに
+羽を広げて　バサバサポ～ズ！|Qué sonrisas más bonitas veo por aquí. ¡Poneos junto al chocobo y agitad los brazos como si volarais!
+$GOLDS_NPC_10_0300_1400_00_mfa||どのアトラクションも最高だから
+迷っちゃうよね|Las atracciones son todas chulísimas. No sé cuál elegir.
+$GOLDS_NPC_10_0300_14200_00_mfa|キャスト|元気なお友達はサボテンダーといっしょに
+腕を曲げて　サボテンポ～ズ！|Cuánta energía. ¡Poneos junto al cactilio e imitad su pose!
+$GOLDS_NPC_10_0300_14400_00_mma|キャスト|大きなお友達はトンベリといっしょに
+包丁を突き刺すポ～ズ！|Pero ¡mira qué buen porte! ¡Poneos junto al tomberi y haced como si llevarais un cuchillo!
+$GOLDS_NPC_10_0300_14600_00_mma||コスモソルトを使った塩バニラは
+大人から子供まで大人気！|¡El helado de vainilla con sal de Cañón Cosmo es la perdición de niños y mayores!
+$GOLDS_NPC_10_0300_14610_00_mma||ぜひ　ご賞味あれ～！|Venga, ¡disfrutarán como enanos!
+$GOLDS_NPC_10_0300_14700_00_mma||コスタ・デル・ソルとのコラボ商品
+マリンブルーミックスもオススメだよ！|También tenemos el sabor aguamarina, inspirado por Costa del Sol. ¡Para chuparse los dedos!
+$GOLDS_NPC_10_0300_14800_00_mma||グラスランド直送のミルクを使用した
+濃厚なソフトクリームはいかが～？|¿Les apetece un helado hecho con leche fresca de los pastizales?
+$GOLDS_NPC_10_0300_1500_00_mfa||わたし　方向音痴なんだよね
+チョコボスクエアってどっちだっけ？|Buf, yo me pierdo con tanta cosa. ¿Dónde estaba la plaza Chocobo?
+$GOLDS_NPC_10_0300_1600_00_mfa||ゴールドソーサーで暮らして
+一生遊び続けたいな～|Quiero mudarme al Gold Saucer para montarme en atracciones todos los días de mi vida.
+$GOLDS_NPC_10_0300_1700_00_mfa||キャストさんの制服って
+どっかで買えないのかな？|¿No hay un sitio donde comprar los uniformes del personal?
+$GOLDS_NPC_10_0300_1800_00_mfa||うわあ　広～い！
+こんなに大きな遊園地はじめて|¡Es enooorme! Nunca había estado en un parque tan grande.
+$GOLDS_NPC_10_0300_1900_00_mfa||計画的に動かないと
+時間には限りがあるんだから|Tenemos poco tiempo, así que hay que planificarse bien.
+$GOLDS_NPC_10_0300_2000_00_mfa||Ｇモーグリ
+ウチに連れて帰りたいな～|Me encantaría llevarme la moguía a casa...
+$GOLDS_NPC_10_0300_2100_00_mfa||細かな飾りつけもステキだよね
+ディオ園長のこだわりが垣間見えるわ|La decoración está curradísima... Se nota que Dio, el director, tiene buen ojo.
+$GOLDS_NPC_10_0300_2200_00_mfa||やっと取れたこの休暇
+思いっきり遊んでやる！|¡Por fin de vacaciones! No pienso malgastar ni un minuto.

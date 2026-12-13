@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_1300_0500_00_chd": "Puede que algo muy poderoso,\r\nque supera nuestros conceptos, esté interfiriendo.",
+    "$CHADL_QST_02_1300_0600_00_tif": "El capitán ha llamado a la materia de los ancestros\r\n«mi tesoro»...",
+    "$CHADL_QST_02_1300_0700_00_tif": "¿Qué querría decir?",
+    "$CHADL_QST_02_1300_0800_00_chd": "Puedo plantear varias hipótesis,\r\npero me faltan datos para confirmar ninguna.",
+    "$CHADL_QST_02_1300_0900_00_chd": "Ya tengo localizada la posición de la materia de los ancestros.\r\nVamos a la siguiente ubicación.",
+    "$CHADL_QST_02_1400_0100_00_chd": "Encontrada la entrada a Fuerte Cóndor.",
+    "$CHADL_QST_02_1400_0200_00_chd": "¡Venga, ahora sí\r\nvamos a resolver este misterio!",
+    "$CHADL_QST_02_1400_0300_00_blt": "¡Eso!",
+    "$CHADL_QST_02_1400_0310_00_blt": "Espera, espera.\r\n¿El objetivo no era recuperar la materia de los ancestros?",
+    "$CHADL_QST_02_1400_0400_00_chd": "¡Ah, es verdad!\r\nMe he dejado llevar por la emoción.",
+    "$CHADL_QST_02_1400_0500_00_blt": "Vaya tela...",
+    "$CHADL_QST_02_1400_0600_00_blt": "Antes de que se complique más,\r\nvamos y lo despachamos rápido.",
+    "$CHADL_QST_02_1500_0100_00_blt": "Bueno, ¿y la materia de los ancestros...?",
+}

@@ -1,0 +1,22 @@
+$GOLDS_BOS_18_7000_13100_00_koc|コッチ|バレット選手　身動きが取れません！|¡Barret no puede mover ni un dedo!
+$GOLDS_BOS_18_7000_13200_00_soc|ソッチ|お～っと
+バレット選手の動きが止まった～！|¡¿Qué vemos?! ¡Barret se ha quedado quieto!
+$GOLDS_BOS_18_7000_13300_00_koc|コッチ|うわ～　無防備に固まるティファ選手！|Buf... ¡Tifa está que no se puede mover!
+$GOLDS_BOS_18_7000_13400_00_soc|ソッチ|ティファ選手
+動きを封じられてしまった～！|¡Tifa ya no tiene margen de maniobra!
+$GOLDS_BOS_18_7000_13500_00_koc|コッチ|エアリス選手　手も足も出せません！|¡Aeris está atada de pies y manos!
+$GOLDS_BOS_18_7000_13600_00_soc|ソッチ|エアリス選手
+思うように体を動かせな～い！|¡Parece que el cuerpo de Aeris no le responde!
+$GOLDS_BOS_18_7000_13700_00_koc|コッチ|レッド選手
+動きを封じられてしまった～！|¡Red se ha quedado como una estatua!
+$GOLDS_BOS_18_7000_13800_00_soc|ソッチ|あ～っと　レッド選手
+自慢の脚も役立たずです！|¡Halaaa! ¡Red ya no puede dar más brincos!
+$GOLDS_BOS_18_7000_13900_00_koc|コッチ|ハハッ　ユフィ選手
+見事に固まっております！|¡Yuffie se ha quedado petrificada!
+$GOLDS_BOS_18_7000_14000_00_soc|ソッチ|う～ん　ユフィ選手
+指いっぽん動かせません！|¡Yuffie no puede mover ni el dedo gordo del pie!
+$GOLDS_BOS_18_7000_1400_00_koc|コッチ|ティファ選手　攻撃の手を緩めません！|¡Tifa es una damisela de armas tomar!
+$GOLDS_BOS_18_7000_14100_00_koc|コッチ|お～っと
+動きが止まったケット・シー選手！|¡Cait Sith está tan quieto que parece un muñeco!
+$GOLDS_BOS_18_7000_14200_00_soc|ソッチ|あら～　ケット・シー選手
+動けません！|Uuuy... ¡Cait Sith se ha quedado helado!

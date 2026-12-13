@@ -1,0 +1,23 @@
+{
+ "$COSTT_NPC_10_0200_10300_00_mma": {"text": "Tu cariño por nuestros birruedas pasará a la historia\r\nde Costa del Sol como una leyenda.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_10400_00_mma": {"text": "Este premio solo se entrega a quienes alcanzan el nivel de maestro.\r\nAcepta, por favor.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_10500_00_mma": {"text": "Sigue conduciendo con cuidado\r\ny disfrutando de los birruedas.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_10600_00_mma": {"text": "¡Costa! Vaya, el maestro de ruedas.\r\n¿Hoy también te apetece un paseíto?", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_10700_00_mma": {"text": "Oh, qué bien lo manejas."},
+ "$COSTT_NPC_10_0200_10800_00_mma": {"text": "Conduces el birrueda como un experto,\r\nno eres ningún aficionado."},
+ "$COSTT_NPC_10_0200_1100_00_mma": {"text": "Recomiéndame una ruta para una cita."},
+ "$COSTT_NPC_10_0200_11200_00_mfa": {"text": "¡Jopééé!\r\n¡Llévame a dar una vueltecita!"},
+ "$COSTT_NPC_10_0200_11300_00_mfa": {"text": "¡Uoh! Qué bien conduces el birrueda."},
+ "$COSTT_NPC_10_0200_11700_00_mma": {"text": "¡Conduces como si te conocieras\r\ntodas las carreteras de Costa del Sol!"},
+ "$COSTT_NPC_10_0200_11800_00_mma": {"text": "Cómo manejas el birrueda. Ya eres un maestro."},
+ "$COSTT_NPC_10_0200_1200_00_mma": {"text": "¡A ver si encuentro un nuevo amor!"},
+ "$COSTT_NPC_10_0200_12200_00_mfa": {"text": "Tu forma de conducir\r\nya es la comidilla de la ciudad, ¿eh?"},
+ "$COSTT_NPC_10_0200_12300_00_mfa": {"text": "¡Oye, llévame adonde sea\r\ncon ese birrueda!"},
+ "$COSTT_NPC_10_0200_12700_00_mma": {"text": "Bi... bi... ¡bi!\r\n¡Es el maestro de ruedas!"},
+ "$COSTT_NPC_10_0200_12800_00_mma": {"text": "¡Conduces ese birrueda\r\ncomo un auténtico dios!"},
+ "$COSTT_NPC_10_0200_1300_00_mma": {"text": "¿La chica del personal\r\nno busca amores?"},
+ "$COSTT_NPC_10_0200_13200_00_mfa": {"text": "¡Ay!\r\n¡Es el maestro de ruedas!"},
+ "$COSTT_NPC_10_0200_13300_00_mfa": {"text": "¡Dejad paso al mejor conductor de birrueda del mundo!"},
+ "$COSTT_NPC_10_0200_13700_00_mma": {"text": "Quienes tengáis reserva\r\nen Costa del Sol Resort,\r\nacercaos por aquí, por favor."},
+ "$COSTT_NPC_10_0200_13900_00_mma": {"text": "Pues os acompaño hasta el hotel, con gusto."}
+}

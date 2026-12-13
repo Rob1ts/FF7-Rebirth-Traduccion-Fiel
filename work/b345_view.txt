@@ -1,0 +1,26 @@
+$GOLDS_BOS_18_7200_4600_00_soc|ソッチ|にらみあう神羅のトップと元ソルジャー
+だれがこの激戦を予想したでしょうか！|¡Un cara a cara entre el líder de Shinra y un ex-Soldado! ¡¿Quién se iba a imaginar este combate?!
+$GOLDS_BOS_18_7200_4700_00_koc|コッチ|さあ　最後にリングに立ち
+勝利の栄冠をつかむのは
+そっち　こっち　どっちだ！|¡¿Quién será el último en quedar en pie?! ¿El rubiales? ¿Nuestro presi? ¡Qué nervios!
+$GOLDS_NPC_10_0100_0100_00_mfa|||<i>Les damos la bienvenida al Gold Saucer.</i>
+$GOLDS_NPC_10_0100_0200_00_mfa|||<i>¿Todo listo para pasarlo bomba en el paraíso dorado?</i>
+$GOLDS_NPC_10_0100_0300_00_mfa|||<i>¡No saben lo que les espera detrás de nuestra deslumbrante entrada! Una pista: un montón de zonas para pasarlo en grande.</i>
+$GOLDS_NPC_10_0100_0400_00_mfa|||<i>La plaza Chocobo está dedicada día y noche a las carreras de chocobos.</i>
+$GOLDS_NPC_10_0100_0500_00_mfa|||<i>Allí vivirán momentos de pura adrenalina, pero también de desahogo.</i>
+$GOLDS_NPC_10_0100_0600_00_mfa|||<i>Podrán ver a los chocobos, entusiasmados por su presencia, dar lo mejor de sí mismos.</i>
+$GOLDS_NPC_10_0100_0700_00_mfa|||<i>En la plaza Vórtice, les tocará defender la inmensidad del espacio exterior en Locura Sideral.</i>
+$GOLDS_NPC_10_0100_0900_00_mfa|||<i>Conviértanse en cadetes espaciales y regresen victoriosos de una gran guerra cósmica.</i>
+$GOLDS_NPC_10_0100_1000_00_mfa|||<i>¡Una experiencia de otro mundo!</i>
+$GOLDS_NPC_10_0100_1100_00_mfa|||<i>En la plaza de Combate encontrarán el Musculiseo, donde tienen lugar los encuentros más feroces.</i>
+$GOLDS_NPC_10_0100_1200_00_mfa|||<i>Allí podrá participar cualquiera con ansias de un buen desafío.</i>
+$GOLDS_NPC_10_0100_1300_00_mfa|||<i>¡Anímense a caldear el ambiente esta noche en el Musculiseo!</i>
+$GOLDS_NPC_10_0100_1400_00_mfa|||<i>En la plaza de la Noria, podrán admirar desde las alturas el impresionante paisaje del Gold Saucer.</i>
+$GOLDS_NPC_10_0100_1600_00_mfa|||<i>Les aseguramos que pasarán momentos inolvidables con sus seres más queridos.</i>
+$GOLDS_NPC_10_0100_1700_00_mfa|||<i>Y si quieren descansar, en la plaza Fantasma se encuentra el Hotel Embrujado.</i>
+$GOLDS_NPC_10_0100_1800_00_mfa|||<i>Tras un día lleno de emociones, podrán hospedarse en la morada de unos espectros de lo más traviesos.</i>
+$GOLDS_NPC_10_0100_2000_00_mfa|||<i>En la plaza Maravilla, disfrutarán del combate 3D y de las carreras en G-Bike, entre otros apasionantes juegos.</i>
+$GOLDS_NPC_10_0100_2200_00_mfa|||<i>Se divertirán tanto que se les pasará el día volando.</i>
+$GOLDS_NPC_10_0100_2300_00_mfa|||<i>Les aconsejo que miren el reloj de vez en cuando.</i>
+$GOLDS_NPC_10_0100_2400_00_mfa|||<i>En la plaza de Eventos, más concretamente en el Teatro Dorado, les esperan numerosos espectáculos: desde clásicos hasta producciones originales con la tecnología más avanzada.</i>
+$GOLDS_NPC_10_0100_2600_00_mfa|||<i>Sumérjanse en un mundo de fantasía desde la comodidad de nuestros relajantes sillones.</i>

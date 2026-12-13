@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3200_0400_00_fre": "¿Ah, sí?\r\n¡Pues empecemos, a jugar!",
+    "$C2310_MAIN_3200_0500_00_fre": "¿Echamos otra?",
+    "$C2310_MAIN_3200_0510_00_fre": "¡Hola! ¿Me acompañas?",
+    "$C2310_MAIN_3300_0100_00_fre": "A ver... ¿cuál era la primera?",
+    "$C2310_MAIN_3300_0200_00_fre": "Perdona, estoy pensando.",
+    "$C2310_MAIN_3300_0300_00_fre": "¿Voy con esta o con esta otra?",
+    "$C2310_MAIN_3300_0400_00_fre": "¿Estoy ganando?",
+    "$C2310_MAIN_3300_0500_00_fre": "No lo entiendo muy bien, pero ¡qué buena sensación!",
+    "$C2310_MAIN_3300_0600_00_fre": "¡Qué divertido es esto!",
+    "$C2310_MAIN_3300_0700_00_fre": "¿Estoy perdiendo?",
+    "$C2310_MAIN_3300_0800_00_fre": "¿Estoy en apuros?",
+    "$C2310_MAIN_3300_0900_00_fre": "¿No podrías tener un poco de miramiento conmigo?",
+    "$C2310_MAIN_3400_0100_00_fre": "¡Ja, ja, ja! ¡Gracias por la victoria!\r\n¡Hasta la próxima!",
+}

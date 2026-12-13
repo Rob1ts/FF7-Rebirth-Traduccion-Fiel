@@ -1,0 +1,18 @@
+$GOLDE_QST_02_0900_0100_00_mma|実況アナウンス|ゴールドカップを制したのは
+グリン牧場所属　クラウド騎手です！|<i>Señoras y señores, ¡el ganador de la Copa de Oro es el señor Strife, del rancho de Bill!</i>
+$GOLDE_QST_02_0900_0200_00_mma|実況アナウンス|７番人気から　大番狂わせです！|<i>¡Ha salido en el puesto n.º 7 y se ha puesto a la cabeza de la clasificación!</i>
+$GOLDE_QST_02_0900_0300_00_mma|実況アナウンス|グラスランドからの刺客が見事に勝ち切り
+黄金の杯に　勝利の美酒を注ぎました！|<i>¡Este dúo venido de los pastizales ha puesto patas arriba todas las predicciones! ¡Hoy brindan con la Copa de Oro!</i>
+$GOLDE_QST_02_0950_0100_00_mma|実況アナウンス|なんということでしょう！|<i>¡Estoy que no quepo en mí!</i>
+$GOLDE_QST_02_0950_0200_00_mma|実況アナウンス|黄金の杯を勝ち取ったのは
+グリン牧場所属　クラウド騎手！|<i>¡El ganador de la Copa de Oro es el señor Strife, del rancho de Bill!</i>
+$GOLDE_QST_02_0950_0210_00_mma|実況アナウンス|３戦３勝　前代未聞の完全優勝です！|<i>Ha ganado en las tres carreras: ¡una racha sin precedentes!</i>
+$GOLDE_QST_02_0950_0300_00_mma|実況アナウンス|グラスランドからやってきた刺客が
+チョコボレース界に　新たな歴史を刻みました！|<i>¡Este campeón de los pastizales acaba de hacer historia en las carreras de chocobos!</i>
+$GOLDE_QST_02_0950_0300_05_cld|クラウド||
+$GOLDE_QST_02_0950_0300_07_cld|クラウド|よくやった|Bien hecho.
+$GOLDE_QST_02_1000_0100_00_grb|グリングリン|クラウド　やったよ
+ゴールドカップ獲れたよ～！|¡Cloud, qué contento estoy! ¡Hemos ganado la Copa de Oro!
+$GOLDE_QST_02_1000_0200_00_cld|クラウド|ああ……わかったから　離してくれ|Sí... Ya lo sé. Suéltame, anda.
+$GOLDE_QST_02_1000_0200_05_grb|グリングリン||
+$GOLDE_QST_02_1000_0200_09_tif|ティファ||

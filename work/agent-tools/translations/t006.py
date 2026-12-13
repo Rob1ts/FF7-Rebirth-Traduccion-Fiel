@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_0100_2700_00_ldn": "Si la liáis y metéis al pueblo en medio,\r\nconmigo no contéis.",
+    "$C2120_MAIN_0200_0100_00_ldn": "No montéis jaleo, ¿eh?",
+    "$C2120_MAIN_0200_0200_00_ldn": "Tranquilo, que no os voy a delatar.",
+    "$C2120_MAIN_0200_0300_00_ldn": "¿Cómo? ¿Es que no te fías de mí?",
+    "$C2120_MAIN_0300_0100_00_blt": "Bueno, ¿y ahora qué?\r\nParece que los de la túnica no vienen por aquí.",
+    "$C2120_MAIN_0300_0200_00_red": "Sea cual sea su destino...",
+    "$C2120_MAIN_0300_0300_00_red": "Si quieren salir de esta zona, que yo sepa\r\nsolo pueden ir por mar... o por aire.",
+    "$C2120_MAIN_0300_0400_00_cld": "Sí, es cierto.",
+    "$C2120_MAIN_0300_0410_00_cld": "Vamos a repartirnos y buscar información.",
+    "$C2120_MAIN_0300_0500_00_cld": "A ver si aquí se puede conseguir un barco\r\no hay otra manera de moverse.",
+    "$C2120_MAIN_0300_0600_00_cld": "Y también me gustaría saber adónde han ido los de la túnica negra.",
+    "$C2120_MAIN_0300_0700_00_art": "¿Nos reunimos en el hostal cuando acabemos?",
+    "$C2120_MAIN_0300_0800_00_cld": "Vale. Vamos allá.",
+}

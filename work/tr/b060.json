@@ -1,0 +1,15 @@
+[
+ {"t": "Qué bien, me alegro.", "s": ["Chadley"]},
+ {"t": "¡Menos mal!", "s": ["Chadley"]},
+ {"t": "Muchas gracias por todos los informes de combate\r\nque me enviaste en Midgar.", "s": ["Chadley"]},
+ {"t": "Gracias a ellos pude crear\r\nmuchas materias.", "s": ["Chadley"]},
+ {"t": "Detecto que te preguntas qué hago aquí.\r\nEstás algo desconcertado.", "s": ["Chadley"]},
+ {"t": "", "s": ["Chadley"]},
+ {"t": "Como sabrás, soy un androide creado por Hojo.", "s": ["Chadley"]},
+ {"t": "Leer tus emociones\r\nes pan comido para mí.", "s": ["Chadley"]},
+ {"t": "La verdad es que yo también tomé ejemplo de vosotros\r\ny me largué de Midgar.", "s": ["Chadley"]},
+ {"t": "He decidido recorrer el mundo entero.", "s": ["Chadley"]},
+ {"t": "Y por eso... quería pedirte un favor\r\nmuy importante.", "s": ["Chadley"]},
+ {"t": "¿Recopilar datos de combate?", "s": ["Cloud"]},
+ {"t": "Qué rápido lo has entendido, Cloud.", "s": ["Chadley"]}
+]

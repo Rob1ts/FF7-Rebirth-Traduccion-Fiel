@@ -1,0 +1,15 @@
+$C2630_MAIN_3600_0050_27_cat|ケット・シー||
+$C2630_MAIN_3600_0050_28_red|レッドXIII||
+$C2630_MAIN_3600_0050_30_ges|ロンリー・ゲス||
+$C2630_MAIN_3600_0050_32_yfi|ユフィ||¡Cómo ruge!
+$C2630_MAIN_3600_0050_34_cat|ケット・シー||
+$C2630_MAIN_3600_0100_00_ges|ロンリー・ゲス|ヒャッハッハー　フォウー！
+やったな　なんでも屋|¡Caray! Aquí está nuestro campeón mercenario.
+$C2630_MAIN_3600_0110_00_ges|ロンリー・ゲス|オレ様は信じてたぜ　おまえはヤル男だってな！|¡Sabía que lo ibas a petar a lo grande!
+$C2630_MAIN_3600_0200_00_ges|ロンリー・ゲス|これで　コレルプリズンは安泰だ！|Ya podemos dormir tranquilos.
+$C2630_MAIN_3600_0300_00_cld|クラウド|どうでもいい|Eso me trae al fresco.
+$C2630_MAIN_3600_0300_05_ges|ロンリー・ゲス||
+$C2630_MAIN_3600_0400_00_ges|ロンリー・ゲス|うわわ……　クールだねえ|Mira que eres seco...
+$C2630_MAIN_3600_0410_00_ges|ロンリー・ゲス|ここは砂漠だぜ？
+もっとホットに　感情を爆発させろよ！|No te calientes, que ya bastante calor hace en el desierto.
+$C2630_MAIN_3600_0410_09_art|エアリス||

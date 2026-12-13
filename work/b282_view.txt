@@ -1,0 +1,16 @@
+$GOLDE_QST_01_0800_1700_00_tif|ティファ|もしまた景品に人がまじってたら
+手加減しない　いい？|Si vuelves a ofrecer a alguien como premio, te voy a dejar sin piños. ¿Entendido?
+$GOLDE_QST_01_0800_1800_00_ges|ロンリー・ゲス|は……は……はい～|A-a-alto y claro...
+$GOLDE_QST_01_0900_0100_00_tif|ティファ|恋人さんと再会できた？|¿Ya has podido reunirte con tu novia?
+$GOLDE_QST_01_0900_0200_00_rez|レズリー|別人だった|No era ella.
+$GOLDE_QST_01_0900_0300_00_tif|ティファ|えっ？|
+$GOLDE_QST_01_0900_0400_00_rez|レズリー|ミッドガルからの観光客だったらしい|Era una turista de Midgar.
+$GOLDE_QST_01_0900_0410_00_rez|レズリー|ゴールドソーサーで詐欺にあって
+売られたって話だ|Me ha dicho que la engañaron en el Gold Saucer y la raptaron.
+$GOLDE_QST_01_0900_0500_00_rez|レズリー|上に送り届けて　保護してもらったよ|La he acompañado arriba para que esté a salvo.
+$GOLDE_QST_01_0900_0600_00_tif|ティファ|そっか……|Lo siento.
+$GOLDE_QST_01_0900_0700_00_rez|レズリー|再会は　おあずけだ|Supongo que lo bueno se hace esperar.
+$GOLDE_QST_01_0900_0700_05_rez|レズリー||
+$GOLDE_QST_01_0900_0800_00_rez|レズリー|あきらめないからな|No pienso rendirme.
+$GOLDE_QST_01_0900_0900_00_rez|レズリー|それで　あんたらは
+これからどうするんだ|Y vosotros, ¿qué tenéis planeado ahora?

@@ -1,0 +1,20 @@
+$GOLDE_QST_01_0200_2000_00_rez|レズリー|竜巻被害で　ハイウェイが崩壊したのは
+知ってるよな？|Un tornado derrumbó la autopista. Estáis al tanto, ¿verdad?
+$GOLDE_QST_01_0200_2010_00_rez|レズリー|それに加えて　突然の社長交代だろ|Y después hubo el cambio tan repentino de presidente.
+$GOLDE_QST_01_0200_2100_00_rez|レズリー|神羅は七番街どころじゃないのさ
+特にスラムへの対応は　すべて後まわしになってる|Ahora mismo, el sector 7 no es una prioridad para Shinra. Y no hablemos ya de las barriadas.
+$GOLDE_QST_01_0200_2200_00_rez|レズリー|いまは　住民たちがガレキの撤去作業と
+行方不明者の把握を進めているみたいだ|Son los vecinos los que están limpiando la zona de escombros y buscando a los desaparecidos.
+$GOLDE_QST_01_0200_2300_00_rez|レズリー|それで……実は|La verdad es que...
+$GOLDE_QST_01_0200_2400_00_rez|レズリー|ここを仕切っているロンリー・ゲスのパーティーで
+ある女が　景品にされている|hay una muchacha que Gas el Ermitaño, el mandamás de esta zona, ofrece como premio en una fiesta.
+$GOLDE_QST_01_0200_2500_00_rez|レズリー|ミッドガルから逃げてきた　訳アリの女らしい
+それが　俺の尋ね人じゃないかと思ってな|Dicen que huyó de Midgar por un asunto turbulento, así que creo que podría ser mi chica.
+$GOLDE_QST_01_0200_2600_00_tif|ティファ|景品？　信じられない|¿Como premio? Estarás de coña.
+$GOLDE_QST_01_0200_2700_00_rez|レズリー|ロンリー・ゲスは　紳士とは言えない|Gas no es que sea precisamente un caballero.
+$GOLDE_QST_01_0200_2800_00_cld|クラウド|そのケガは？|¿Él te hizo eso?
+$GOLDE_QST_01_0200_2900_00_rez|レズリー|パーティーでやられた|Me lo hicieron en una de sus "fiestas".
+$GOLDE_QST_01_0200_3000_00_rez|レズリー|パーティーなんて呼んでるけど
+ゲス流の　ねじくれた冗談だ|Las llama así porque tiene un sentido del humor macabro.
+$GOLDE_QST_01_0200_3100_00_rez|レズリー|実際は　モンスターと遊ぶことになる
+命懸けでな|En realidad, son encerronas mortales con un hatajo de monstruos.

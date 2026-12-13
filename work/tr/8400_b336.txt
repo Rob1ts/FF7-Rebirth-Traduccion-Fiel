@@ -1,0 +1,13 @@
+0| ¡Eso ha tenido que doler!\nDebe de haber hecho mella en la tropa de Dio.
+1| Chon, chochón...\nChon, chochón...
+2| ¡Arriba el telón para esta repentina revancha!
+3| La tropa de Dio, tras un extenuante combate,\n¡se enfrenta a los Turcos,\nla unidad especial de Shinra!
+4| ¿Quién se alzará con la victoria\ny, de paso, con la piedra angular?
+5| Como comentarista, tenemos con nosotros a Dio,\ndirector del Gold Saucer. ¿Qué tal, caballero?
+6| Muy buenas.
+7| Gracias por acompañarnos.
+8| Vamos al grano:\n¿es cierto que te has dado de tortas con los Turcos?
+9| Así es. Tuve una pequeña riña\ncon el calvorotas.
+10| ¡Vaya!
+11| No solo tiene el físico de un armario ropero;\ntambién sabe desenvolverse en combate.
+12| ¡Ajá!

@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "Un jefe de departamento de Shinra está aquí de visita\r\ny han disparado a su escolta.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "1": {
+  "text": "El personal y algunos visitantes\r\ntambién se han visto involucrados en el altercado.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "2": {
+  "text": "Qué horror...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "3": {
+  "text": "Además, las cámaras de seguridad han quedado hechas trizas.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "4": {
+  "text": "No hemos podido grabar al tirador,\r\npero sí tenemos testigos oculares.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "5": {
+  "text": "Dicen que tiene un arma por brazo.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "6": {
+  "text": "Por esa descripción, he pensado que...",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "7": {
+  "text": "podría tratarse de un individuo peligroso\r\ndel cual nos habían informado.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "8": {
+  "text": "Un tipo grande, aunque no tanto como yo. Vozarrón.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "9": {
+  "text": "Con muy mal genio,\r\ngafas de sol...",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "10": {
+  "text": "y un arma en vez de brazo.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "11": {
+  "text": "Apuesto a que os suena,\r\n¿verdad?",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "12": {
+  "text": "Espera un momento.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ }
+}

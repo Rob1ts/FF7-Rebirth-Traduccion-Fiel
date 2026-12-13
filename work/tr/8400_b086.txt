@@ -1,0 +1,10 @@
+1| ¡Ánimo, zagales!\nEl tirador está abajo, en alguna parte.
+2| ¡Vuestro amigo cuenta con vosotros!
+3| ¡Yo también os echo una patita!
+4| Necesitáis un guía, ¿no?
+5| ¡El ascensor es prrr aquí!
+6| ¡Prrr aquííí!
+7| ¡Aligerad esas patitas!
+8| Es imperativo atrapar al tirador.
+9| Y haré que se arrepienta\nde haber trastornado mi paraíso.
+10| ¿No deberíais daros prisa?

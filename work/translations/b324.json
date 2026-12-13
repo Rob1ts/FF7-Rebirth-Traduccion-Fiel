@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_01_0700_0400_00_blt": {"text": "Vaya, vaya, lo has conseguido.\r\n¡Qué máquina!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0700_0500_00_mma": {"text": "¡Bravísimo!\r\nMenuda compenetración entre el tirador y el animador.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0700_0600_00_mma": {"text": "Entre los aspirantes de hoy,\r\nsois la mejor pareja.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0700_0700_00_blt": {"text": "¡Ja, ja, ja!\r\nDice que tú y yo somos los mejores.", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0700_0800_00_cld": {"text": "Hum. No sé yo.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0700_0900_00_blt": {"text": "A ver, alégrate de una vez.\r\n¿No te cansas de hacerte el duro conmigo?", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0700_0900_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0700_1000_00_blt": {"text": "Pues yo me voy a la playa. Cuando te hayas cambiado, ¡ven pitando!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0800_0100_00_mma": {"text": "Lo siento, todavía no estamos listos.\r\n¡Volved más tarde!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0800_0200_00_mma": {"text": "Lo siento, con esas papeletas\r\nno podéis jugar a este juego.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_02_0100_0100_00_mfa": {"text": "¡El Carnaval de Cartas,\r\nel templo de la Reina de Sangre, está aquí!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_02_0100_0200_00_mfa": {"text": "¿No os apetece un buen duelo\r\nantes de iros?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_02_0200_0100_00_leg": {"text": "Vaya, qué casualidad.\r\n¿Tú también buscas pareja de juego?", "subs": {"ACTOR": "Regina"}}
+}

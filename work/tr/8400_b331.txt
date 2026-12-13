@@ -1,0 +1,13 @@
+0| Con esos ataques, la tropa de Dio no va a ninguna parte.\n¿Tendrán que cambiar de estrategia?
+1| ¡La tropa de Dio pega al rival,\npero no le hace ni cosquillas!
+2| Ojo, ¿se habrá confundido de estrategia la tropa de Dio?
+3| No parece muy efectivo.
+4| A ver... Hay que fijarse más\nen las características del oponente.
+5| ¡La tropa de Dio le ha parado los pies al oponente!\nSujétense bien, ¡que vienen curvas!
+6| ¡La tropa de Dio le ha dado la vuelta a la tortilla!\n¡Llegó su oportunidad!
+7| A la tropa de Dio se le venía encima una buena,\n¡pero se han librado y ahora llevan la voz cantante!
+8| ¡Qué ven mis ojos! ¡Nadie esperaba esta remontada!\n¡La tropa de Dio no tira la toalla!
+9| ¡La tropa de Dio se compenetra que da gusto verlos!
+10| ¡La tropa de Dio no se achanta ante nada!
+11| ¡Eso es, chavales!\n¡Uno para todos y todos para uno!
+12| ¡Qué maravilla, qué forma de luchar en equipo!\n¡Ojito con la tropa de Dio!

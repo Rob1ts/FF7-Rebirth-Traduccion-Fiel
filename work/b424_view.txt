@@ -1,0 +1,20 @@
+$UNDRS_QST_03_1100_1100_00_mma|詐欺師のカリオス|みなさんに格別のお値段で
+お譲りしたいと考えています|Pero estoy dispuesto a vendéroslas por un precio superbajo.
+$UNDRS_QST_04_0100_0100_00_mma|アナウンス|血に飢えたツワモノたちよ　よく来たな|<i>¡Bienvenidos, amantes de la violencia!</i>
+$UNDRS_QST_04_0100_0110_00_mma|アナウンス|選りすぐりのモンスターをそろえて
+待っていたぞ！|<i>¡Aquí encontraréis las bestias más bestias, escogidas con saña!</i>
+$UNDRS_QST_04_0100_0200_00_mma|アナウンス|リングにあがれば　邪魔者はいない|<i>¡En la arena, todos somos libres!</i>
+$UNDRS_QST_04_0100_0300_00_mma|アナウンス|生きるも死ぬも　おまえ次第！|<i>¡Vivir o morir está en vuestra mano!</i>
+$UNDRS_QST_04_0100_0310_00_mma|アナウンス|さあ　スリルに身をゆだねる準備は
+できたか？|<i>¿Estáis preparados para una inyección de adrenalina?</i>
+$UNDRS_QST_04_0100_0400_00_mma|アナウンス|クールで熱いバトルを見せてくれ！|<i>¡Combates al rojo vivo, rivales que hielan la sangre!</i>
+$UNDRS_QST_04_0200_0100_00_mma|受付|ビーストバトルグラウンドへ　ようこそ|Bienvenido a la palestra de las bestias.
+$UNDRS_QST_04_0200_0200_00_mma|受付|上では味わえない
+刺激的な遊びを体験してみるか？|¿Te hace una dosis de emociones fuertes de las que no se encuentran en la superficie?
+$UNDRS_QST_04_0200_0300_00_mma|受付|モンスターとのバトルに勝てば
+新鮮野菜がもらえるぜ？|El premio por derrotar a nuestros monstruos es verdura de la más fresca que hay.
+$UNDRS_QST_04_0300_0100_00_mma|受付|ヒュ～　やるじゃねえか|¡Estás hecho un fiera!
+$UNDRS_QST_04_0300_0200_00_mma|受付|ほかにもデンジャラスなイベントをやってるからよ
+気が向いたら　また寄ってくれ|Tenemos más combates extremos preparados. Si tienes ganas de repartir más leña, eres más que bienvenido.
+$UNDRS_QST_05_0100_0100_00_mma|カードコレクター|話は聞いてるよ　なんでも屋くん
+きみ　野菜を探してるんだって？|Me han hablado de ti, mercenario. Buscas verdura, ¿no?

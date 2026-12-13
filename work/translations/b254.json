@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_1000_2900_00_kre": {"text": "¡Eh, espera!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2910_00_kre": {"text": "¿Estás enfadado\r\nporque me hice pasar por mercenaria?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_3000_00_kre": {"text": "¿O porque te he endosado el trabajo?\r\n¿O porque te toca poca parte del botín?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_0000_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1100_0100_00_cld": {"text": "¿Me estás tomando por tonto?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1100_0100_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_0200_00_mry": {"text": "Anda, déjala ya, mercenaria.", "subs": {"ACTOR": "????"}},
+ "$CORLE_QST_06_1100_0200_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_0300_00_kre": {"text": "¡Abuela!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_0400_00_mry": {"text": "Vengo a disfrutar del sol y del mar\r\ny me entero de que hay una mercenaria por aquí.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_0500_00_mry": {"text": "Iba a saludarla y me encuentro con esto.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_0500_05_mry": {"text": "", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_0600_00_mry": {"text": "Si no hubiera venido Cloud, chica,\r\nestarías muerta.", "subs": {"ACTOR": "Mireia"}}
+}

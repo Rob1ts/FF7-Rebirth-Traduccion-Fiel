@@ -1,0 +1,77 @@
+{
+ "1": {
+  "text": "Anda, ¿la conoces?",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "2": {
+  "text": "Era una amiga.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "text": "¡Qué me dices! ¡Cloud tiene amigos!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "4": {
+  "text": "¿Por quién me tomas?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "5": {
+  "text": "Pues qué suerte, es guapísima.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "6": {
+  "text": "Y que lo digas.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "Estás rodeado de auténticos bellezones, ¿eeeh?",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "10": {
+  "text": "El destino es muy generoso conmigo.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "text": "Bueno, vamos.",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "12": {
+  "text": "Venga.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "0": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

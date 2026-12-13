@@ -1,0 +1,13 @@
+0| ¡Espero verles en la arena de combate!
+1| Yo a Dio no lo veo por ningún lado.
+2| Oye, ¿sabías que Jessie\ntrabajaba aquí como actriz?
+3| Sí.
+4| Vaya.
+5| Menudo jaleo habría montado\nsi hubiéramos venido todos a verla.
+6| O quizá no.
+7| Quizá estaríamos planeando\ncómo poner fin a este desperdicio de mako.
+8| Un buen jaleo, en cualquier caso.
+9| Ya te digo...
+10| El planeta depende de nosotros.
+11| ¿Está al tanto del encuentro especial\nque se celebrará mañana en la plaza de Combate?
+12| Será una lucha al límite\nen pleno Musculiseo.

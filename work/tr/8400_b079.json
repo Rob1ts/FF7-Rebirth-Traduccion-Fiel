@@ -1,0 +1,73 @@
+{
+ "0": {
+  "text": "Se han liado a tiros...\r\nen el vestíbulo.",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "2": {
+  "text": "Según los testigos,\r\n¡ha sido un menda con un arma en vez de brazo!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "5": {
+  "text": "Yo se lo digo a tus compis.\r\n¡Venga, dales caña a esas almohadillas!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "6": {
+  "text": "No será nuestro \"menda con un arma en vez de brazo\", ¿no?",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "7": {
+  "text": "¡Vamos a comprobarlo!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "9": {
+  "text": "¿Me dejarán subir solo?...",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Pasajera"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Pasajero"
+  }
+ },
+ "1": {
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "3": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "4": {
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+0| ¡Madre mía!\n¡Has nacido para jugar a esto, te lo digo yo!
+1| ¡Un choque con estilo, sí, señor!
+2| ¡Siempre se puede mejorar!
+3| Esta vez has derrapado...
+4| Deberías practicar más si quieres lucirte...
+5| ¡Pringao a la vista!
+6| Ahí está otra vez el pardillo de antes...
+7| ¿Qué pasa? ¿Te has perdido?
+8| ¿Tienes algún problema?
+9| Camina delante de mí, que yo te vea.
+10| Da gusto ir de paseo, ¿eh?
+11| Mis colegas también se apuntan.
+12| Pero oye, tú haz como si no estuviéramos.

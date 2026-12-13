@@ -1,0 +1,15 @@
+[
+ {"t": "Según mis recuerdos, hace cinco años\r\nCloud no vino a Nibelheim.", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Cloud, ¿estás despierto?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "Perdona. ¿Dormías?", "s": ["Tifa"]},
+ {"t": "No. ¿Pasa algo?", "s": ["Cloud"]},
+ {"t": "No... pero es que\r\nquería preguntarte una cosa.", "s": ["Tifa"]},
+ {"t": "¿Hablamos un rato?", "s": ["Tifa"]}
+]

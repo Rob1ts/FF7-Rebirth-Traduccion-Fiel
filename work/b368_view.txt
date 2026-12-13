@@ -1,0 +1,33 @@
+$GOLDS_NPC_10_0600_3700_00_mma||俺は　ディオ園長の筋肉を信じる
+筋肉は絶対に負けない！|Tengo fe en los músculos del director. ¡Nunca fallan!
+$GOLDS_NPC_10_0600_3800_00_mma||コルネオを舐めてると痛い目にあうぜ
+そういうヤツを何人も見てきたよ|No hay que subestimar a Don Corneo. Piensa en cuántos lo han hecho y han desaparecido del mapa.
+$GOLDS_NPC_10_0600_3900_00_mfa||ゴールドソーサーを守るためにも
+ディオ園長を応援しないと！|Tenemos que animar a Dio para proteger el Gold Saucer.
+$GOLDS_NPC_10_0600_4000_00_mfa||ディオ軍団とコルネオファミリー
+どっちが勝つと思う？|¿Quién crees que ganará? ¿La tropa de Dio o el clan Corneo?
+$GOLDS_NPC_10_0600_4100_00_mfa||こういうビッグイベントがあるから
+ゴールドソーサーって飽きないのよね|Es imposible aburrirse en el Gold Saucer con eventos así.
+$GOLDS_NPC_10_0600_4200_00_mfa||ウォール・マーケットを知ってる人なら
+この試合のヤバさがわかるわよね|Quienes conocen el mercado Muro ya saben que será un encuentro feroz.
+$GOLDS_NPC_10_0600_4300_00_mfa||コルネオは神羅から逃げてるんでしょ
+こんなに目立って大丈夫なの？|Don Corneo está huyendo de Shinra, pero así llamará su atención, ¿no?
+$GOLDS_NPC_10_0600_4300_01_mma||クラウド　がんばれ！|¡Mucha mierda, Cloud!
+$GOLDS_NPC_10_0600_4300_02_mma||クラウド　期待してるぞ|No nos decepciones, Cloud.
+$GOLDS_NPC_10_0600_4300_03_mma||クラウド　応援するぜ|¡Segurísimo que ganas, Cloud!
+$GOLDS_NPC_10_0600_4300_04_mma||クラウドさんなら　絶対勝てる！|¡Vamos, Cloud! ¡Tú puedes!
+$GOLDS_NPC_10_0600_4300_05_mma||クラウドさん　がんばって～！|¡Buena suerte, Cloud!
+$GOLDS_NPC_10_0600_4300_06_mma||クラウド　いいぞ！|¡Bien jugado, Cloud!
+$GOLDS_NPC_10_0600_4300_07_mma||クラウド　勢いにのってけ！|Cloud, ¡cómo lo petas!
+$GOLDS_NPC_10_0600_4300_08_mma||アンタなら絶対勝てるよ　クラウド|Este torneo lo ganas de calle, Cloud.
+$GOLDS_NPC_10_0600_4300_09_mfa||クラウド　がんばって！|¡Tú puedes, Cloud!
+$GOLDS_NPC_10_0600_4300_10_mfa||クラウド　いけるよ！|¡Verás como lo logras, Cloud!
+$GOLDS_NPC_10_0600_4300_11_mfa||クラウドさん　勝ってください！|¡Cloud, contamos contigo!
+$GOLDS_NPC_10_0600_4300_12_mfa||クラウドさん　ファイト！|¡Dale ahí, Cloud!
+$GOLDS_NPC_10_0600_4300_13_mfa||クラウドさん　やっちゃって！|¡Dale duro, Cloud!
+$GOLDS_NPC_10_0600_4300_14_mfa||クラウドさ～ん　ハイタッチして～！|¡Cloooud! ¡Ven a chocar esos cincooo!
+$GOLDS_NPC_10_0600_4300_15_mfa||キャ～　こっち見てクラウド～！|¡Cloud, aquí! ¡Mírameee!
+$GOLDS_NPC_10_0600_4300_16_mfa||勝ったら　いっしょにお祝いしようね！|Si ganas, déjame invitarte a algo, ¿vale?
+$GOLDS_NPC_10_0600_4400_00_mma||ゴールドソーサーを守ってくれて
+ありがとな！|¡Gracias, has salvado el Gold Saucer!
+$GOLDS_NPC_10_0600_4500_00_mma||すげえイイ試合だったぞ！|¡Menuda pelea ha sido!

@@ -1,0 +1,23 @@
+{
+ "$CORLV_NPC_10_0900_1401_00_mma": {"text": "Descubrid la estrella que lleváis dentro\r\ny vibrad con ella.", "subs": {"ACTOR": "Predicador"}},
+ "$CORLV_NPC_10_0900_14100_00_mma": {"text": "En la mina también nos daban de comer.\r\nDecían que el cuerpo es lo primero, y era un banquete."},
+ "$CORLV_NPC_10_0900_14200_00_mma": {"text": "La comida era buena, pero con el carbón\r\nse nos quedaba negra."},
+ "$CORLV_NPC_10_0900_14300_00_mfa": {"text": "Todos los días esta comida."},
+ "$CORLV_NPC_10_0900_14310_00_mfa": {"text": "Ya no sé\r\nsi está buena o mala."},
+ "$CORLV_NPC_10_0900_14400_00_mfa": {"text": "Ay... no puedo quejarme.\r\nSi como pensando que está rica,\r\nno le hago un feo al doctor Sheiran."},
+ "$CORLV_NPC_10_0900_14500_00_mma": {"text": "10, 20, 30 raciones...\r\nHmm..."},
+ "$CORLV_NPC_10_0900_14600_00_mma": {"text": "No me lleno por más que como.\r\n¿Tendré agujeros en el estómago?"},
+ "$CORLV_NPC_10_0900_1500_00_mma": {"text": "Sí. Salvar el planeta\r\nes salvar nuestro propio cuerpo.", "subs": {"ACTOR": "Predicador"}},
+ "$CORLV_NPC_10_0900_2700_00_sma": {"text": "Si quieres descansar, haz lo que te plazca.", "subs": {"ACTOR": "Recepcionista"}},
+ "$CORLV_NPC_10_0900_2800_00_sma": {"text": "Pero no robes nada, ¿eh?", "subs": {"ACTOR": "Recepcionista"}},
+ "$CORLV_NPC_10_0900_2900_00_sma": {"text": "Lárgate.", "subs": {"ACTOR": "Recepcionista"}},
+ "$CORLV_NPC_10_0900_3000_00_sma": {"text": "Hum. Y las chinches van de regalo.", "subs": {"ACTOR": "Recepcionista"}},
+ "$CORLV_NPC_10_0900_4100_00_mfa": {"text": "No me puedo olvidar\r\nde la señorita Scarlet, de Shinra,\r\nque vino al pueblo cuando se construyó el reactor."},
+ "$CORLV_NPC_10_0900_4200_00_mfa": {"text": "Con su vestido rojo iba guapísima\r\ny sonreía con frialdad."},
+ "$CORLV_NPC_10_0900_4210_00_mfa": {"text": "Y olía\r\nde maravilla."},
+ "$CORLV_NPC_10_0900_4300_00_mfa": {"text": "Creo que haría\r\nlo que me pidiera."},
+ "$CORLV_NPC_10_0900_4700_00_mma": {"text": "Puaj, puah, ¡puaj!\r\nEl aguardiente con arena es lo típico de aquí."},
+ "$CORLV_NPC_10_0900_4800_00_mma": {"text": "El desierto se va extendiendo poco a poco.\r\nIgual algún día el mundo acaba cubierto de arena."},
+ "$CORLV_NPC_10_0900_5400_00_mma": {"text": "¿Hasta cuándo piensas\r\naguantar esta vida?", "subs": {"ACTOR": "Vecino"}},
+ "$CORLV_NPC_10_0900_5410_00_mma": {"text": "Es un crimen\r\ndejar enterrado tu talento.", "subs": {"ACTOR": "Vecino"}}
+}

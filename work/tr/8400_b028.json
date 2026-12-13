@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Barret"}},
+ "2": {"subs": {"ACTOR": "Barret"}},
+ "3": {"subs": {"ACTOR": "Barret"}},
+ "4": {"text": "Qué huevazos.", "subs": {"ACTOR": "Barret"}},
+ "5": {"text": "La de mako que consumirán\r\nestas chorradas...", "subs": {"ACTOR": "Barret"}},
+ "6": {"subs": {"ACTOR": "Barret"}},
+ "7": {"text": "Por aquí...", "subs": {"ACTOR": "Barret"}},
+ "8": {"text": "por allá...", "subs": {"ACTOR": "Barret"}},
+ "9": {"text": "¡Todo consume mako!", "subs": {"ACTOR": "Barret"}},
+ "10": {"text": "¡Que es la corriente vital, leñe! ¡La sangre del planeta!", "subs": {"ACTOR": "Barret"}},
+ "11": {"text": "Tranqui, Barret.", "subs": {"ACTOR": "Cloud"}},
+ "12": {"subs": {"ACTOR": "Barret"}}
+}

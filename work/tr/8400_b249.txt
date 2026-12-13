@@ -1,0 +1,11 @@
+0| ¡Lo están dando todo en un ataque coordinado interespecie!\n¡El clan Corneo lo tiene crudísimo!
+1| ¡Estos sí que son adversarios!\nSi titubeas, estás muerto.
+2| ¡Sujetaos, porque ahora llega\nla flor y nata de nuestro clan!
+4| ¿Cansada?
+5| Para nada.
+6| ¡Hala! ¡Aquí están los hijos predilectos de Don Corneo!
+7| ¿Quién será la pobre víctima\ndel rencor del clan Corneo?
+8| Vamos con la última ronda.\n¡Que gane el mejor, y con la mejor ovación!
+9| Y para el perdedor... ¡la peor humillación!
+10| ¡Sigamos con el combate por el nombre!
+11| ¡A darle caña a esa tercera ronda!

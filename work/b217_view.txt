@@ -1,0 +1,13 @@
+$C3230_MAIN_3000_0000_05_blt|バレット||
+$C3230_MAIN_3000_0000_08_cld|クラウド||
+$C3230_MAIN_3000_0100_00_cld|クラウド|本当に乗るのか？|¿Subimos o qué?
+$C3230_MAIN_3000_0200_00_blt|バレット|こんなかのほうが　いくらか静かだろ|Por lo menos en la cabina no se oirá tanto jaleo...
+$C3230_MAIN_3000_0300_00_blt|バレット|つきあえ|Adentro.
+$C3230_MAIN_3100_0100_00_red|レッドXIII|クラウド　はやくはやく！|¡Cloud, corre, corre!
+$C3230_MAIN_3100_0100_05_cld|クラウド||
+$C3230_MAIN_3200_0100_00_cid|シド|操縦は　オレにまかせろ|Chicos, piloto yo la cabina.
+$C3230_MAIN_3200_0200_00_cat|ケット・シー|操縦できませんよ？|Se pilotan solas, compadre...
+$C3230_MAIN_3200_0200_04_cld|クラウド||
+$C3230_MAIN_3200_0200_05_vin|ヴィンセント||
+$C3230_MAIN_3200_0200_07_cld|クラウド||
+$C3230_MAIN_3300_0050_05_art|エアリス||

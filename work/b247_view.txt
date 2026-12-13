@@ -1,0 +1,20 @@
+$C3230_MAIN_4900_1600_00_koc|コッチ|吠えて迎えな　今夜のバトラー|¿Dónde está vuestra ovación a estos titanes?
+$C3230_MAIN_4900_1700_00_soc|ソッチ|パンプアップ！
+すんだか　そこのお・ま・え・ら！|¡Venga, que os quiero dándolo todo!
+$C3230_MAIN_4900_1800_00_soc|ソッチ|ノンストップ！
+いくぜ　このバトル|¡A tope! ¡Empecemos!
+$C3230_MAIN_4900_1900_00_soc|ソッチ|さあ　叫んでけよ　声かれるまで
+よお　楽しもうか　決着つくまで|¡Divertíos hasta desfallecer, gritad hasta enronquecer!
+$C3230_MAIN_4900_1990_00_koc|コッチ|ビートにのせたゴタクもここまで|Ya está bien de rimas y pantomimas.
+$C3230_MAIN_4900_2000_00_soc|ソッチ|そんじゃあ　まずは小手調べ！|¡A calentar motores!
+$C3230_MAIN_4900_2100_00_mma|コルネオの手下||
+$C3230_MAIN_4900_2200_00_soc|ソッチ|ネーミングライツ争奪マッチ
+ラウンド・ワン　かませ～！|¡Comienza el combate por el nombre! ¡Primera ronda!
+$C3230_MAIN_5000_0100_00_yfi|ユフィ|どうなってんの！|¡¿De dónde salen tantos?!
+$C3230_MAIN_5000_0200_00_cld|クラウド|落ちついて　目の前の敵に対処しろ！|¡Tú céntrate en los que tienes delante!
+$C3230_MAIN_5200_0100_00_koc|コッチ|ビューティーガールたちの華麗な攻撃が炸裂！
+これはディオ軍団優勢か？|<i>¡Estas monadas son auténticas tigresas! La tropa de Dio no se anda con tonterías.</i>
+$C3230_MAIN_5200_0200_00_soc|ソッチ|しかーし　こんなとこで負ける
+コルネオファミリーではございません！|<i>Pero ¡el clan Corneo no está aquí para perder!</i>
+$C3230_MAIN_5200_0300_00_koc|コッチ|準備運動はこれぐらいでいいでしょう
+ここからが　本番です！|<i>Ya está bien de calentamientos. ¡Ahora empieza el fiestón de verdad!</i>

@@ -1,0 +1,75 @@
+{
+ "1": {
+  "text": "Esta franja horaria está dedicada a las parejas.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "2": {
+  "text": "Vuelva con su pareja, o bien con un amigo, y disfrute\r\ndel Gold Saucer por todo lo alto.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "3": {
+  "text": "Podrán contemplar las hermosas vistas, enmarcadas por la ventana\r\nde la cabina como si fueran un cuadro de un museo...",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "4": {
+  "text": "Será una experiencia inolvidable.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "6": {
+  "text": "¡A hacer cola!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "9": {
+  "text": "¿Qué? ¿Qué pasa?",
+  "subs": {
+   "ACTOR": "Pasajera"
+  }
+ },
+ "10": {
+  "text": "No tengo ni idea.",
+  "subs": {
+   "ACTOR": "Pasajero"
+  }
+ },
+ "11": {
+  "text": "Disculpen las molestias.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "0": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "5": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

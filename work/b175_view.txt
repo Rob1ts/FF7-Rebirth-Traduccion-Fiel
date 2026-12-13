@@ -1,0 +1,16 @@
+$C3210_MAIN_3450_0100_00_sma|フロント|明日は　バトルスクエアの
+スペシャルマッチに出場ですね|Mañana compite en el encuentro especial en la plaza de Combate, ¿no es así?
+$C3210_MAIN_3450_0110_00_sma|フロント|今夜は　もうお休みになられますか？|¿Desea irse ya a descansar?
+$C3210_MAIN_3450_0200_00_sma|フロント|ヒヒヒ……お休みになられますか？|¿Desea irse a descansar?
+$C3210_MAIN_3450_0300_00_sys||ホテルの部屋で休みますか？|¿Quieres irte a la habitación?
+$C3210_MAIN_3450_0400_00_sys||休む|Sí.
+$C3210_MAIN_3450_0500_00_sys||休まない|No.
+$C3210_MAIN_3450_0510_00_sys||<button=main-story>翌日まで休む|<button=main-story> Dormir hasta mañana.
+$C3210_MAIN_3450_0600_00_sma|フロント|ご健闘を　墓場の陰でお祈りしております|Le vitorearé a tumba abierta.
+$C3210_MAIN_3470_0000_03_art|エアリス||
+$C3210_MAIN_3470_0000_05_cld|クラウド||
+$C3210_MAIN_3470_0000_07_art|エアリス||
+$C3210_MAIN_3470_0000_09_art|エアリス||
+$C3210_MAIN_3470_0000_11_art|エアリス||
+$C3210_MAIN_3470_0000_13_cld|クラウド||
+$C3210_MAIN_3470_0000_15_art|エアリス||

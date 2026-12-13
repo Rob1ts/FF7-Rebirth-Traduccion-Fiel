@@ -1,0 +1,16 @@
+$GOLDE_QST_02_1000_1200_00_sum|サム|ただ　誰も動こうとはしなかった|<i>y nadie movía un dedo.</i>
+$GOLDE_QST_02_1000_1300_00_sum|サム|当然さ　環境保護なんざ莫大な費用がかかるくせに
+１ギルにもならないときてやがる|<i>Al fin y al cabo, cuidar del medio ambiente cuesta una fortuna y no renta ni un solo guil.</i>
+$GOLDE_QST_02_1000_1400_00_sum|サム|だから　誰もが見て見ぬフリだ
+そんななか立ちあがったのが　おまえの両親だ|<i>Así que mientras todo el mundo negaba lo evidente, tus padres tomaron cartas en el asunto.</i>
+$GOLDE_QST_02_1000_1500_00_sum|サム|ふたりには　情熱があった|Estaban comprometidos con la causa...
+$GOLDE_QST_02_1000_1510_00_sum|サム|才能も知識も行動力もあった|y tenían los conocimientos necesarios.
+$GOLDE_QST_02_1000_1600_00_sum|サム|だが　残念ながら金がなかった|Por desgracia, les faltaba el dinero.
+$GOLDE_QST_02_1000_1700_00_sum|サム|資金不足から借金に借金を重ね　そして
+ついには　最悪なヤツのところへ転がり込んだ|Fueron acumulando deudas hasta que, finalmente, cayeron en las garras del peor sujeto posible.
+$GOLDE_QST_02_1000_1800_00_sum|サム|どこだかわかるか？|¿Sabes a quién me refiero?
+$GOLDE_QST_02_1000_1800_05_tif|ティファ||
+$GOLDE_QST_02_1000_1800_08_tif|ティファ||
+$GOLDE_QST_02_1000_1900_00_tif|ティファ|ドン・コルネオ|Don Corneo.
+$GOLDE_QST_02_1000_1900_07_cln|コルネオ||
+$GOLDE_QST_02_1000_2000_00_sum|サム|あとから知ったことだが|<i>De esto me enteré más tarde.</i>

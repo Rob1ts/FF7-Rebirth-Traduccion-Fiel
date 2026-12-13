@@ -1,0 +1,10 @@
+0| Por eso se te ha pasado la ocasión.\nTienes que ser más lanzado, ¡tirarte a la piscina!
+1| Tú sí que piensas demasiado.
+2| No te lo niego...
+3| No nos complementamos nada mal tú y yo.
+4| Puede ser.
+7| Antes hablaba en serio.\nSi quieres a alguien, dile lo que sientes...
+8| para no arrepentirte cuando sea tarde.
+9| Ya.
+11| Tranquilízate.
+12| ¡No puedo!

@@ -1,0 +1,16 @@
+$C3210_MAIN_3400_0100_00_dio|ディオ|やあ　勇敢なる若者たちよ
+元気そうでなによりだ|¡Zagales! Os veo cada vez más lozanos.
+$C3210_MAIN_3400_0100_05_cld|クラウド||
+$C3210_MAIN_3400_0200_00_cld|クラウド|どうしたんだ？|¿Qué te ha pasado?
+$C3210_MAIN_3400_0200_05_dio|ディオ||
+$C3210_MAIN_3400_0300_00_dio|ディオ|いや～　タークスってのは強いんだなあ
+細いからあなどったよ|Esos Turcos no son moco de pavo. Los subestimé al verlos tan flacuchos...
+$C3210_MAIN_3400_0400_00_cat|ケット・シー|もう若ないんやから　すこしひかえんと|Ya no eres un jovencito, hay que saber cuándo parar...
+$C3210_MAIN_3400_0400_05_cat|ケット・シー||
+$C3210_MAIN_3400_0500_00_cat|ケット・シー|ところで　ディオはん
+キーストーン　知ってますよね？|Prrr cierto, Dio... Seguro que recordarás la piedra angular, ¿no?
+$C3210_MAIN_3400_0600_00_cld|クラウド|以前は　あんたが持っていたはずだ|La tenías tú.
+$C3210_MAIN_3400_0600_05_dio|ディオ||
+$C3210_MAIN_3400_0610_00_cld|クラウド|俺たちは　そのキーストーンの行方を知りたい|Nos gustaría conocer su paradero.
+$C3210_MAIN_3400_0610_05_dio|ディオ||
+$C3210_MAIN_3400_0700_00_dio|ディオ|キーストーンは　いまも私が持っているよ|Aún está a buen recaudo.

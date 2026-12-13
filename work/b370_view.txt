@@ -1,0 +1,26 @@
+$GOLDS_NPC_10_0600_6700_00_mfa|スタッフ|皆様　応援をよろしくお願いします！|¡Tenemos que animarle!
+$GOLDS_NPC_10_0600_6800_00_mma|スタッフ|まもなく
+スペシャルマッチが始まります|El encuentro especial está a punto de comenzar.
+$GOLDS_NPC_10_0600_6900_00_mma|スタッフ|ウォール・マーケットからの刺客
+コルネオファミリーが|Desde el mercado Muro, llega el feroz clan Corneo.
+$GOLDS_NPC_10_0600_7000_00_mma|スタッフ|ディオ軍団とネーミングライツを賭けて
+熱いバトルを繰り広げます！|¡Se enfrentarán a la tropa de Dio! ¡Está en juego el nombre del Gold Saucer!
+$GOLDS_NPC_10_0600_7100_00_mma|スタッフ|決して　お見逃しのないように！|¡Un evento único!
+$GOLDS_NPC_10_0600_7200_00_mfa|スタッフ|これより　園長率いるディオ軍団とコルネオ
+ファミリーがマッスルコロシアムにて激突します！|¡La tropa de Dio y el clan Corneo están a punto de enfrentarse en un encuentro histórico en el Musculiseo!
+$GOLDS_NPC_10_0600_7400_00_mfa|スタッフ|観戦チケットは　まだございます
+いっしょにディオ園長を応援しましょう|Aún hay entradas. Vamos, ¡que hay que animar a Dio!
+$GOLDS_NPC_10_0600_7500_00_mma||熱い戦いの後には　プロテインを飲んで
+上質な筋肉を手に入れましょう！|Después de un combate tan intenso, lo mejor para los músculos es tomar proteínas.
+$GOLDS_NPC_10_0600_7600_00_mma||ディオ園長も毎日飲んでいる
+特製プロテイン　ぜひみなさんもどうぞ|Estos batidos los toma el director Dio todos los días. ¡Vamos, pruébenlos y me cuentan!
+$GOLDS_NPC_10_0600_7700_00_mma||はあ～　ふんっ！|
+$GOLDS_NPC_10_0600_7800_00_mma||今日もキレてるッスよ　兄貴！|¡Hoy también estás que lo petas, macho!
+$GOLDS_NPC_10_0600_7900_00_mma||ふう～　むんっ！|
+$GOLDS_NPC_10_0600_8000_00_mma||すげえッス
+ベヒーモスの背中みたいッス！|Qué pasada. ¡Tienes el talante de un bégimo!
+$GOLDS_NPC_10_0600_8100_00_mma||むう～　せいっ！|
+$GOLDS_NPC_10_0600_8200_00_mma||これなら　次の試合も楽勝ッスね！|¡Esto va a ser pan comido, ya verás!
+$GOLDS_NPC_10_0600_8300_00_mma||そろそろ出番だ　絶対に勝つぞ！|Ya casi nos toca. ¡Vamos a ganar!
+$GOLDS_NPC_10_0600_8400_00_mma||おう！|¡Sí!
+$GOLDS_NPC_10_0600_8410_00_mma|||¡Sí!

@@ -1,0 +1,15 @@
+0| Ah, por cierto...
+1| Pronto va a empezar un evento:\nel Desafío Jugón.
+2| El objetivo es batir\ntodas mis puntuaciones en los juegos.
+3| El bailoteo es para promocionar el evento.
+5| Anímate y participa, si te apetece.
+6| ¡Estoy deseando ver si tienes lo que hay que tener!
+8| ¿Va a empezar un evento o qué?
+9| Parece que Don Jugón ha arrojado el guante.
+10| Yo creo que podría ganarle con la G-Bike.
+11| Lo del desafío\nme está poniendo los dientes largos.
+12| Tengo que armarme de valor\ny pedirle que me enseñe sus trucos.
+13| ¿Dónde está el gerente de Shinra?\n¿Se ha pirado?
+14| Si fuera el Sangre de Reina,\nsegurísimo que lo petaba.
+15| Uy, pues sí que se ha ido.\nY yo que quería su autógrafo...
+16| No hay quien supere los récords de Don Jugón.

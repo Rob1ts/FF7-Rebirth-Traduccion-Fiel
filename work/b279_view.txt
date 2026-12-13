@@ -1,0 +1,17 @@
+$GOLDE_QST_01_0600_0300_00_ges|ロンリー・ゲス|そんじゃあ　おまえら
+叫ぶ準備はいいか！|Bueno, gente. ¡¿Todo listo para dejaros los pulmones?!
+$GOLDE_QST_01_0600_0310_00_ges|ロンリー・ゲス|我らが最高傑作　ジョーカーのおでましだ！|Aquí entra mi as en la manga: ¡mi comodín!
+$GOLDE_QST_01_0600_0400_00_ges|ロンリー・ゲス|数多の挑戦者をもてあそび続けて　いまだ無敗|Ha jugado contra numerosos contrincantes... ¡y aún sigue invicto!
+$GOLDE_QST_01_0600_0410_00_ges|ロンリー・ゲス|クラウド・ナントカは
+この血塗られた道化に打ち勝ち|Veremos si Cloud Tarifa consigue derrotar a este arlequín sanguinario.
+$GOLDE_QST_01_0600_0500_00_ges|ロンリー・ゲス|景品のカワイコちゃんを
+手に入れることができるのか|¿Se alzará con nuestro premio más irresistible?
+$GOLDE_QST_01_0600_0600_00_ges|ロンリー・ゲス|さあ　声あげてけよ～
+クライマックスの始まりだーーー！|Va, ¡a desgañitarse! ¡Que empiece la ronda finaaal!
+$GOLDE_QST_01_0700_0100_00_mma|受付|ハデにやられたな|Qué paliza te han dado, ¿eh?
+$GOLDE_QST_01_0700_0200_00_mma|受付|これに懲りずに　また来てくれよ|No te desanimes; puedes volver a intentarlo.
+$GOLDE_QST_01_0700_0300_00_mma|受付|死ななかっただけ　ラッキーだぜ|Además, da gracias por no haberla palmado.
+$GOLDE_QST_01_0700_0400_00_mma|受付|やるじゃねえか|Qué espectáculo tan exquisito.
+$GOLDE_QST_01_0700_0500_00_mma|受付|さすが　噂のクラウド・ナントカだな|Vales tu peso en oro, don Tarifa.
+$GOLDE_QST_01_0700_0600_00_mma|受付|あんたこそ　本物のモンスターだぜ|Tú sí que estás hecho una bestia.
+$GOLDE_QST_01_0800_0050_05_ges|ロンリー・ゲス||

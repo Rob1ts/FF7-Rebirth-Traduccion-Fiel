@@ -1,0 +1,17 @@
+$GOLDE_QST_03_1000_0110_00_snk|神羅課長|これで　ようやく君も『普通の遊び人』です|Te has ganado el título de jugón del montón.
+$GOLDE_QST_03_1000_0200_00_snk|神羅課長|まだまだ　どこにでもいる遊び人だから
+おごらないことですよ|Pero hay muchos como tú, así que échale narices al asunto.
+$GOLDE_QST_03_1000_0300_00_snk|神羅課長|引き続き　頑張ってください|Sigue así y no decaigas.
+$GOLDE_QST_03_1000_0300_05_snk|神羅課長||
+$GOLDE_QST_03_1100_0100_00_snk|神羅課長|第３関門クリア　おめでとう！|¡Enhorabuena por superar el tercer reto!
+$GOLDE_QST_03_1100_0110_00_snk|神羅課長|いまや君は　『注目の遊び人』です|Te has ganado el título de jugón destacado.
+$GOLDE_QST_03_1100_0200_00_snk|神羅課長|まわりの目が変わってきたことに
+気がつきませんか？|¿Te has dado cuenta de que la gente empieza a mirarte con otros ojos?
+$GOLDE_QST_03_1100_0300_00_snk|神羅課長|しかし　まだまだ上があります
+向上心を忘れずに　挑み続けてください|Pero aún te queda camino que recorrer. Sigue superándote a ti mismo y lograrás lo increíble.
+$GOLDE_QST_03_1100_0300_05_snk|神羅課長||
+$GOLDE_QST_03_1200_0100_00_snk|神羅課長|第４関門クリア　おめでとう！|¡Enhorabuena por superar el cuarto reto!
+$GOLDE_QST_03_1200_0110_00_snk|神羅課長|君はもう『羨望の遊び人』です|Te has ganado el título de jugón épico.
+$GOLDE_QST_03_1200_0200_00_snk|神羅課長|君の遊びっぷりに　みんなが魅了されています|Hipnotizas a cualquiera que te vea jugar.
+$GOLDE_QST_03_1200_0300_00_snk|神羅課長|ただ　ここで満足しないことです
+更なる高みを目指していきましょう！|Pero no te conformes con extender las alas y planear; ¡tienes que volar aún más alto!

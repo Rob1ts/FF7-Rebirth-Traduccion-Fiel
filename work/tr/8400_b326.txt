@@ -1,0 +1,13 @@
+0| La tropa de Dio está en graves apuros.\n¡No querría estar en su lugar ni pagado!
+1| Parece que la tropa de Dio tiene los minutos contados.\n¿Podrá levantar cabeza?
+2| ¡Qué mal lo está pasando la tropa de Dio!\n¿Creen ustedes que aguantará?
+3| ¡La tropa de Dio está que ni respira!\n¿Podrá deshacerse de sus cadenas?
+4| ¡Mal asunto para Cloud!\nVemos que el presidente se está sonriendo...\n¡Pobre del Soldadito!
+5| Cloud no tiene cara de estar pasándolo muy bien que digamos.\n¿Palmará el combate?
+6| ¡La tropa de Dio ha conseguido reponerse!\nVeamos si consigue remontar del todo.
+7| ¡La tropa de Dio ha renacido de sus cenizas!\n¿Podrá aprovechar esta oportunidad?
+8| ¡Allá va, Tifa no se cansa, zasca que te zasca!
+9| ¡La tropa de Dio ha salido del paso,\npero no puede permitirse otro despiste!
+10| ¡La tropa de Dio ha logrado levantar cabeza por los pelos!\nA ver si toma la delantera.
+11| ¡Cloud ha aguantado por los pelos!\n¡A ver si logra darle la vuelta a la tortilla!
+12| ¡Cloud ha salido de un buen marrón,\npero aún no puede cantar victoria!

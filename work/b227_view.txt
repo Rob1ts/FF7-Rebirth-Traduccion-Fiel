@@ -1,0 +1,16 @@
+$C3230_MAIN_3800_1000_00_yfi|ユフィ|ティファとは　幼なじみなんだよね|Tú y Tifa sois amigos desde niños, ¿no?
+$C3230_MAIN_3800_1100_00_cld|クラウド|ああ|Sí.
+$C3230_MAIN_3800_1200_00_yfi|ユフィ|ティファの　初恋の相手なんだってね？|¿Y además fuiste su primer amor?
+$C3230_MAIN_3800_1300_00_cld|クラウド|さあ|Eso no lo sé.
+$C3230_MAIN_3800_1400_00_yfi|ユフィ|クラウドは変わり者で
+どっちかというと　嫌なヤツだったけど|Por lo visto, como hasta de niño eras raro, al principio le pareciste antipático.
+$C3230_MAIN_3800_1500_00_yfi|ユフィ|ある日　とつぜん
+好きだって気づいたんだって！|Hasta que un día, de repente, se dio cuenta... ¡de que le gustabas!
+$C3230_MAIN_3800_1600_00_yfi|ユフィ|クラウドは　どうなの？|¿Y tú qué?
+$C3230_MAIN_3800_1700_00_cld|クラウド|忘れた|Ya no me acuerdo.
+$C3230_MAIN_3800_1800_00_yfi|ユフィ||¿No?
+$C3230_MAIN_3800_1900_00_yfi|ユフィ|ティファも　ミッドガルに移ってからは
+忙しくて忘れてたって言ってたけど|Tifa también dijo que, cuando se mudó a Midgar, estaba tan liada que se olvidó de ti.
+$C3230_MAIN_3800_1900_05_cld|クラウド||
+$C3230_MAIN_3800_2000_00_yfi|ユフィ|アタシの初恋の相手　ソルジャーなんだよね|Mi primer amor también fue un Soldado.
+$C3230_MAIN_3800_2010_00_yfi|ユフィ|戦場で出会った　たぶんソルジャー|Al menos, eso creo. Nos conocimos peleando.

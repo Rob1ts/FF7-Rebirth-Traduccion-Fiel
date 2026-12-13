@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0300_1800_00_red": {"text": "No estaría mal juguetear con el moguri.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0300_1900_00_red": {"text": "¡Quiero jugar con el moguri!", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0300_2000_00_red": {"text": "¿Echamos una carrera al moguri?", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0300_2100_00_yfi": {"text": "¡Ah, la casa del moguri, encontrada!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0300_2200_00_yfi": {"text": "¡Tienda del moguri descubierta, kupó!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0300_2300_00_yfi": {"text": "¿Esa seta se podrá comer?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0300_2400_00_cat": {"text": "¿Vamos a ver al moguri?", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0300_2500_00_cat": {"text": "El moguri es la mar de gracioso, ¿eh?", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0400_0100_00_blt": {"text": "¡Venga, vamos a armar jaleo!", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0400_0200_00_blt": {"text": "¿Ha salido algún monstruo?", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0400_0300_00_blt": {"text": "¡Sal aquí, si eres fuerte!", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0400_0400_00_tif": {"text": "Sí que se nota la presencia de monstruos.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0400_0500_00_tif": {"text": "¿Estás listo para pelear?", "subs": ["Tifa"]}
+}

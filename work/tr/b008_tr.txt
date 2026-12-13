@@ -1,0 +1,21 @@
+L1: ¿Qué...?
+L2: Cloud
+L4: Dio
+L5: ¡Joven, el momento del combate llega de improviso!
+L6: Dio
+L7: ¡Cloud, no pierdas!
+L8: Red XIII
+L9: Con su permiso, señores.
+L10: Animador
+L12: Tifa
+L14: Yuffie
+L16: Aeris
+L17: ¡Entonces... listos, fuego!
+L18: Animador
+L20: ¿?
+L21: ¡Jajaja! Empecemos con un calentamiento ligerito, ¿te parece?
+L22: Dio
+L23: El calentamiento ha quedado perfecto.
+L24: Dio
+L25: ¡Venga, otra vez!
+L26: Dio

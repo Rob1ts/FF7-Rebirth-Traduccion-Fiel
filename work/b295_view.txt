@@ -1,0 +1,18 @@
+$GOLDE_QST_02_1000_4800_00_grb|グリングリン|でも　もしチャンスが来たら
+クラウド　手伝ってくれるよね|Pero si se me presenta la oportunidad, me ayudará, ¿no, Cloud?
+$GOLDE_QST_02_1000_4900_00_cld|クラウド|俺はいまや　ゴールドカップ優勝騎手だ|Te recuerdo que soy el jinete ganador de la Copa de Oro.
+$GOLDE_QST_02_1000_4900_05_grb|グリングリン||
+$GOLDE_QST_02_1000_4900_08_tif|ティファ||
+$GOLDE_QST_02_1000_4910_00_cld|クラウド|下品な連中には近づきたくない|No voy a ensuciarme las manos con esa gentuza.
+$GOLDE_QST_02_1000_5000_00_grb|グリングリン|本当だね！|¡Cierto!
+$GOLDE_QST_02_1100_0100_00_grb|グリングリン|サムから事業を引き取れるようになるためにも
+もっと　レースで勝たないと|Tendré que ganar más carreras para poder hacerme cargo del negocio.
+$GOLDE_QST_02_1100_0200_00_grb|グリングリン|野生のチョコボについて　あらためて勉強するよ|También me gustaría estudiar más a fondo a los chocobos salvajes.
+$GOLDE_QST_02_1100_0300_00_grb|グリングリン|見たよ　コルネオたちとのバトル！
+ありがとう　すこしだけ心が晴れたよ|¡He visto su enfrentamiento con Don Corneo! Ha sido un gustazo ver la paliza que le ha dado.
+$GOLDE_QST_02_1100_0400_00_grb|グリングリン|コルネオめ　砂漠で干からびればいいんだ|Ojalá ese canalla se quede varado sin agua en el desierto.
+$GOLDE_QST_02_1100_0500_00_grb|グリングリン|父さんと母さんが残してくれた資料を
+あらためて読んでるけど　すごい情報量だよ|Estoy releyendo todos los apuntes que mis padres me dejaron. La verdad es que es muchísima información.
+$GOLDE_QST_02_1100_0600_00_grb|グリングリン|今度　サムズデリバリーの環境部門で
+勉強できることになったんだ|Los empleados del negocio de Sam me van a enseñar acerca del impacto medioambiental.
+$GOLDE_QST_02_1100_0700_00_grb|グリングリン|チョコボレースの調子はどう？|¿Cómo le va con las carreras de chocobos?

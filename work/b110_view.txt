@@ -1,0 +1,16 @@
+$C2630_MAIN_3000_0600_08_mfa|キャスト||
+$C2630_MAIN_3000_0600_09_lud|ルード||
+$C2630_MAIN_3000_0700_00_lud|ルード|見つかったか？|¿Lo has encontrado?
+$C2630_MAIN_3000_0800_00_eln|<i>イリーナ</i>|<i>それどころじゃないです</i>|<i>¡Qué más dará ahora eso!</i>
+$C2630_MAIN_3000_0810_00_eln|イリーナ|あっつい！
+このままだと　死んじゃいますって|¡Me voy a desmayar del calorazo que hace aquí!
+$C2630_MAIN_3000_0810_05_eln|<i>イリーナ</i>||
+$C2630_MAIN_3000_0900_00_eln|イリーナ|っていうか　なんでタークスの制服って
+黒なんですか！|Explícamelo... ¿Por qué tenemos que ir de negro?
+$C2630_MAIN_3000_0900_05_eln|イリーナ||
+$C2630_MAIN_3000_1000_00_lud|<i>ルード</i>|<i>こちらが終わり次第　合流する</i>|<i>En cuanto termine, voy para allá.</i>
+$C2630_MAIN_3000_1100_00_eln|イリーナ|急いでくださいね|¡Date prisa, jolín!
+$C2630_MAIN_3000_1200_00_eln|イリーナ|あと　冷たい飲み物をお願いしますよ
+アイスクリームでもいいです！|Y hazme el favor de traerme un refresco. ¡O mejor un helado!
+$C2630_MAIN_3000_1200_05_lud|<i>ルード</i>|<i>ヴァニラ――</i>|<i>¿De vainilla?</i>
+$C2630_MAIN_3000_1210_00_eln|イリーナ|いや　ヴァニラはダメです|No, de vainilla no.

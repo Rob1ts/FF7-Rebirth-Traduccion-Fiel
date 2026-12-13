@@ -1,0 +1,12 @@
+0| Conseguir el título de don jugón no es poca cosa.\nAquí te espero para la revancha.
+1| A ver, has jugado bien, pero no lo bastante.\nHay que dejarse la piel en el juego.
+2| Venga, ¡a ver quién se merece\nel título de don jugón!
+3| ¿Quién de los dos se situará en la cima de los jugones?
+4| Estoy listo cuando tú lo estés.
+5| Tú avísame cuando estés preparado.
+6| No te habrá entrado el cague, ¿no?
+7| Qué paliza me has dado.
+8| Más claro, agua:\neres digno merecedor del título de don jugón.
+9| Y tú has sido un digno rival.\nShinra tendría que ascenderte.
+11| Gracias por el cumplido.
+12| ¡Bueno, gente! ¡Hay que celebrar como es debido\nel nacimiento del nuevo Don Jugón!

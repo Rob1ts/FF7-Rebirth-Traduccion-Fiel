@@ -1,0 +1,15 @@
+$C3230_MAIN_6100_1400_00_ruf|ルーファウス|おまえたちは　ツォンと合流しろ|Reuníos con Tseng.
+$C3230_MAIN_6100_1400_05_lud|ルード||¡Sí, señor!
+$C3230_MAIN_6100_1400_08_eln|イリーナ||
+$C3230_MAIN_6100_1500_00_cld|クラウド|俺をなめているのか？|¿Estás cachondeándote de mí?
+$C3230_MAIN_6100_1500_08_ruf|ルーファウス||
+$C3230_MAIN_6100_1600_00_ruf|ルーファウス|懲戒の時間だ|Te hace falta disciplina.
+$C3230_MAIN_6100_1700_00_soc|ソッチ|いったい　これから
+どうなってしまうのでしょうか～！|<i>¡¿Qué ocurrirá ahora?!</i>
+$C3230_MAIN_6100_1800_00_koc|コッチ|歴史的な試合となりました|<i>¡Un encuentro histórico, para el recuerdo!</i>
+$C3230_MAIN_6100_1900_00_koc|コッチ|皆様　ルーファウス社長の雄姿を
+しっかりと　目に焼きつけてください！|<i>¡Señoras y señores! Mucho ojo con las heroicidades del presidente Rufus.</i>
+$C3230_MAIN_6250_0100_00_cld|クラウド||
+$C3230_MAIN_6250_0200_00_ruf|ルーファウス||
+$C3230_MAIN_6250_0300_00_ruf|ルーファウス|いい気になるなよ|Yo que tú no bajaría la guardia.
+$C3230_MAIN_6250_0400_00_cld|クラウド||

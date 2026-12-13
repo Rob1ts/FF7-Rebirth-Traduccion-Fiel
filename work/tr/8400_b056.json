@@ -1,0 +1,78 @@
+{
+ "0": {
+  "text": "Mira quién es.\r\nNo me habrás seguido, ¿no?",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "1": {
+  "text": "¿Qué haces por aquí?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Mis negocios en Costa del Sol fueron muy lucrativos.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "3": {
+  "text": "Así que un poquito de derroche\r\nno hace daño, ¿no crees?",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "4": {
+  "text": "Ha vuelto a perder, el muy...",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "5": {
+  "text": "No puede ser. ¿Ha vuelto a ganar\r\nun chocobo de Sam?",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "6": {
+  "text": "Más le vale que no haya amañado las carreras, el muy rufián.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "8": {
+  "text": "No tienes por qué hacerme compañía, ¿sabes?\r\nCéntrate en tu cita.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "9": {
+  "text": "Estás en el Gold Saucer.\r\nNo dejes que tu novia se aburra.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "10": {
+  "text": "Déjame en paz.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "¿Estás solo?\r\n¿Nadie se arrima a ti, mercenario?",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "7": {
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ }
+}

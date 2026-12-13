@@ -1,0 +1,21 @@
+$GOLDE_QST_03_1200_0300_05_snk|神羅課長||
+$GOLDE_QST_03_1300_0100_00_snk|神羅課長|第５関門クリア　おめでとう！
+ここまで登りつめたのは　君が初めてです|¡Enhorabuena por superar el quinto reto! Eres la primera persona en llegar tan lejos.
+$GOLDE_QST_03_1300_0200_00_snk|神羅課長|まさに『華麗なる遊び人』　すばらしい！|¡Te has ganado el título de señor jugón!
+$GOLDE_QST_03_1300_0210_00_snk|神羅課長|しかし　まだ遊びを極めたとは言えません|Pero aún no dominas tus dotes lúdicas a la perfección.
+$GOLDE_QST_03_1300_0300_00_snk|神羅課長|なぜなら　『究極の遊び人』である
+あたしがいるから！|En la cima sigo estando yo: ¡Don Jugón!
+$GOLDE_QST_03_1300_0400_00_snk|神羅課長|だから最後に　あたしと
+究極の名を賭けて３Ｄバトラーで勝負です！|Así que si quieres arrebatarme el título, ¡tendrás que vencerme en el combate 3D!
+$GOLDE_QST_03_1300_0500_00_cld|クラウド|面白い　やってやろう|Interesante. Me apunto.
+$GOLDE_QST_03_1300_0600_00_snk|神羅課長|それでは　３Ｄバトラーの前で
+お待ちしています|Genial. Nos vemos delante del juego.
+$GOLDE_QST_03_1300_0600_05_snk|神羅課長||
+$GOLDE_QST_03_1400_0100_00_snk|神羅課長|ふふ　待ってましたよ
+華麗なる遊び人　クラウド|Buenas, señor jugón... Cloud.
+$GOLDE_QST_03_1400_0200_00_snk|神羅課長|それでは　どちらがゴールドソーサーで
+１番の遊び人か　決めるとしましょうか！|¡Me muero de ganas por saber quién es el mejor jugón del Gold Saucer! ¡¿Listo para darle caña?!
+$GOLDE_QST_03_1400_0300_00_sys||<color=yellow>【３Ｄバトラー】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al gerente de Shinra en el combate 3D?
+$GOLDE_QST_03_1400_0400_00_sys||はい|Sí.
+$GOLDE_QST_03_1400_0500_00_sys||いいえ|No.

@@ -1,0 +1,29 @@
+$GOLDS_BOS_17_7100_5600_00_koc|コッチ|トンベリの包丁がプスッと決まったー！|¡El cuchillo del tomberi corta por lo sano!
+$GOLDS_BOS_17_7100_5700_00_koc|コッチ|包丁キターーー！
+トンベリ　無表情で笑っています|¡Faaasss! El tomberi no cambia la expresión, pero seguro que lo ha disfrutado.
+$GOLDS_BOS_17_7100_5800_00_soc|ソッチ|イタタタタタタ　イタすぎる！
+磨きあげた包丁が突き立てられます|¡Ay, ay, ayyy! ¡Qué dolor! ¡Ese filo corta lo que se le ponga por delante!
+$GOLDS_BOS_17_7100_5900_00_soc|ソッチ|これぞトンベリの真骨頂
+気を抜けば　一瞬で全滅です！|¡Por esto dan tanto cague los tomberis! ¡En cuanto te descuidas, te hacen jirones!
+$GOLDS_BOS_17_7100_6000_00_koc|コッチ|あ～っと　ドンベリちゃん
+ディオ軍団の横ヤリに大激怒だ～！|¡Halaaa! ¡El domberi se la tiene jurada a la tropa de Dio!
+$GOLDS_BOS_17_7100_6100_00_soc|ソッチ|ドンベリちゃんを怒らせてはなりません
+ほかのトンベリから
+片付けるしかなさそうです！|¡Pobre del que haga enfadar al domberi! ¡Más les vale quitar de en medio antes a los demás tomberis!
+$GOLDS_BOS_17_7100_6200_00_koc|コッチ|お～っと　ディオ軍団
+まったく学習しておりません！|¡Halaaa! ¡La tropa de Dio tiene que aplicarse más!
+$GOLDS_BOS_17_7100_6300_00_soc|ソッチ|ディオ軍団　ドンベリちゃんを攻めるも
+見事に返り討ちにあいます！|La tropa de Dio pasa a la ofensiva contra el domberi, pero ¡es inútil!
+$GOLDS_BOS_17_7100_6400_00_soc|ソッチ|さあ　遂にトンベリ界のドン
+ドンベリちゃんとの
+直接対決となりました！|¡Por fin llega el enfrentamiento con el Don Corneo de los tomberis: el domberi!
+$GOLDS_BOS_17_7100_6500_00_koc|コッチ|仲間を奪われたうらみを包丁に乗せ
+ドンベリちゃんがにじり寄ります！|Este capo de los monstruos está dispuesto a vengar a sus secuaces... ¡a tajo limpio!
+$GOLDS_BOS_17_7100_6600_00_koc|コッチ|さて　この因縁の対決
+ドンもアプスちゃんもさぞ
+復讐心に燃えていることでしょう|¡Un encuentro preparado por el destino! ¡Don Corneo y Apsito tienen una enorme sed de venganza!
+$GOLDS_BOS_17_7100_6700_00_soc|ソッチ|ドンの純粋無垢な恋心につけ込み
+嫁オーディションを台無しにした罪
+我々は　決して忘れません！|Aún no hemos olvidado cómo ciertos individuos se aprovecharon de la hospitalidad del inocente de Don Corneo durante las pruebas de selección.
+$GOLDS_BOS_17_7100_6900_00_koc|コッチ|恋した相手にだまされるなんて
+なんて　かわいそうなドン！|¡Pobre Don Corneo! ¡Traicionado por el amor!

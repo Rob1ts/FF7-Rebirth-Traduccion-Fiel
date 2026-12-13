@@ -1,0 +1,15 @@
+$C2620_MAIN_5000_1300_00_cld|クラウド|ピザ　食べたかった|Qué ganas... de pizza.
+$C2620_MAIN_5050_0100_00_cld|クラウド||
+$C2620_MAIN_5050_0200_00_cld|クラウド|ジェシー？|Jessie...
+$C2620_MAIN_5050_0300_00_cld|クラウド|ピザ　食べたかった|Ojalá pudiera comer pizza contigo.
+$C2620_MAIN_5050_0400_00_jec|<i>ジェシー</i>|<i>イテテテ……</i>|De lleno en el blanco...
+$C2620_MAIN_5050_0500_00_jec|<i>ジェシー</i>|<i>残りの報酬
+下に戻ったら　ウチまで来て</i>|Pásate por mi casa luego y te pago el resto.
+$C2620_MAIN_5050_0600_00_jec|<i>ジェシー</i>|<i>具は　マルケ　ルーシェ
+黒ミリオンに　赤シリィ</i>|Le suelo poner marche, luche, milienta negra, pimencheli, ¡lo más rico!
+$C2620_MAIN_5050_0700_00_jec|<i>ジェシー</i>|<i>なんつって</i>|¡No te emociones!
+$C2620_MAIN_5060_0100_00_cld|クラウド|ジェシーが出ていた舞台……見てみるか|Jessie actuó en esta obra... Podría ir a verla.
+$C2620_MAIN_5100_0100_00_mma|観客|そろそろ行こうか|¿Vamos yendo?
+$C2620_MAIN_5100_0200_00_mfa|観客|うん|Sí.
+$C2620_MAIN_5100_0300_00_mfa|観客|次はどこ行く？|¿Ahora adónde vamos?
+$C2620_MAIN_5100_0400_00_mma|観客|チョコボレースはどう？|¿Te hace una carrera de chocobos?

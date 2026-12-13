@@ -1,0 +1,9013 @@
+{
+ "language": "JP",
+ "entries": [
+  {
+   "id": "$C1910_MAIN_0100_0050_00_sep",
+   "text": "Date prisa, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0070_00_mma",
+   "text": "Emitimos en directo desde la autopista de Midgar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0080_00_mma",
+   "text": "¿Pueden verlo?\r\nLos edificios se han derrumbado por completo y la calzada ha cedido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0090_00_mma",
+   "text": "Se confirma que sale humo de varios edificios\r\ny que hay focos de incendio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0100_00_mma",
+   "text": "En estos momentos, Midgar\r\nse enfrenta a una crisis sin precedentes.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0110_00_mma",
+   "text": "Atentados contra reactores de mako. Plataforma del sector 7...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0120_00_mma",
+   "text": "Y, tras el colapso de la plataforma del sector 7...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0200_00_mma",
+   "text": "Un tornado que se ha formado de repente en la autopista de Midgar...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0300_00_mma",
+   "text": "ha causado daños enormes en toda la zona\r\nque va del sector 0 al sector 2.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0310_00_mma",
+   "text": "<i>Pero ¿qué...? ¡¿Cómo es posible?!</i>"
+  },
+  {
+   "id": "$C1910_MAIN_0100_0311_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0320_00_mfa",
+   "text": "<i>¡Se está acercando!</i>"
+  },
+  {
+   "id": "$C1910_MAIN_0100_0321_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0330_00_mfa",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0331_00_mma",
+   "text": "<i>¡Venga, rápido!</i>"
+  },
+  {
+   "id": "$C1910_MAIN_0100_0332_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0340_00_skm",
+   "text": "<i>¡Atrás!</i>"
+  },
+  {
+   "id": "$C1910_MAIN_0100_0341_00_skm",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0342_00_skm",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0100_0400_00_mma",
+   "text": "El alcalde Domino y las autoridades municipales, siguiendo el consejo\r\nde la compañía Shinra...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0500_00_mma",
+   "text": "han declarado que este tornado es obra de Avalancha, la organización antisistema...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0510_00_mma",
+   "text": "y que se ha tratado de un ataque con un arma desconocida.\r\nEso es lo que han anunciado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0600_00_mma",
+   "text": "La investigación continúa y no se descarta la implicación de Wutai, con quien\r\nahora hay un alto el fuego.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0100_0600_05_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0100_00_kre",
+   "text": "Dicen que el tornado\r\nse ha tragado todo Midgar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0100_03_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0200_00_mma",
+   "text": "A mí me habían dicho que había sido una explosión.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0300_00_kre",
+   "text": "¿Y no habrá explotado algo por el tornado?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0400_00_mma",
+   "text": "Es que no paran de pasar cosas, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0400_05_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0401_00_mma",
+   "text": "<i>En estos momentos, Midgar\r\nse enfrenta a una crisis sin precedentes</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Reportero</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0402_00_mma",
+   "text": "<i>Atentados contra reactores de mako. Plataforma del sector 7</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Reportero</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0403_00_mma",
+   "text": "<i>Y, tras el colapso de la plataforma del sector 7...</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Reportero</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0404_00_mma",
+   "text": "<i>y, ahora, un tornado que ha arrasado la autopista...</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0404_01_mma",
+   "text": "<i>causando graves estragos en su recorrido del sector 0 al 2.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0405_00_mma",
+   "text": "<i>Seguimos informando en directo desde el lugar de los hechos</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Reportero</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0405_03_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0406_00_mma",
+   "text": "El ejército de Shinra sigue rastreando\r\nla autopista derrumbada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0407_00_mma",
+   "text": "<i>Eh, ahí.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0410_00_skm",
+   "text": "Un desaparecido. Ex-Soldado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0420_00_skm",
+   "text": "Porta una espada enorme, la Buster Sword.\r\nHay riesgo de fuga.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0421_00_skm",
+   "text": "<i>Repito: el fugitivo es un ex-Soldado\r\nque porta la Buster Sword...</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Guardia</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0430_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0440_00_mma",
+   "text": "¡Eh, allí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0442_00_mma",
+   "text": "¿Es alguien a quien han rescatado?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0450_00_skm",
+   "text": "<i>Déjalo ahí.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Equipo de rescate"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0451_00_skm",
+   "text": "<i>¡Preparados para despegar!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Equipo de rescate"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0460_00_skm",
+   "text": "<i>¡¿Qué haces?!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Equipo de rescate"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0461_00_skm",
+   "text": "<i>¡Perdón!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Equipo de rescate"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0462_00_skm",
+   "text": "<i>¡Venga, espabilad!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Equipo de rescate"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0470_00_mma",
+   "text": "¡Mal asunto! ¡Enfoca hacia allí, hacia allí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0470_08_mma",
+   "text": "<i>¡Eh! ¡Aquí, venga!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0480_00_skm",
+   "text": "<i>¡Ya hemos terminado!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0481_00_skm",
+   "text": "Avisad al equipo de rescate.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0482_00_skm",
+   "text": "Hemos asegurado a los objetivos de recogida.\r\nRegresamos al helicóptero.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0483_00_skm",
+   "text": "¡Rápido, que nos vamos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0500_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0600_00_skm",
+   "text": "¡Eh, ¿qué haces?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0600_03_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Camarógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0600_05_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0610_00_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Camarógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0610_07_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0620_00_mma",
+   "text": "El helicóptero despega ahora mismo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0630_00_skm",
+   "text": "<i>¡Inmovilizadlo!</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0640_00_mma",
+   "text": "Parece que se dirige hacia el sector 5.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0640_05_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0640_08_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reportero"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0650_00_skm",
+   "text": "Tú, ya está bien de...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0650_05_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Camarógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_00_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Camarógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_11_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_14_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_16_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_17_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_20_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0660_23_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0700_00_zax",
+   "text": "Perdona.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0700_05_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0710_00_zax",
+   "text": "Vuelvo enseguida. Cuida de este mientras tanto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0710_05_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0710_07_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0800_00_zax",
+   "text": "Es mi colega. Tiene envenenamiento por mako.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0800_01_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0800_05_mfa",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0200_0800_06_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0900_00_kre",
+   "text": "¡Oye!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0200_0900_05_mma",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0300_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0300_0000_11_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0300_0100_00_zax",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0300_0100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0300_0100_11_skm",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0300_0100_13_skm",
+   "text": ""
+  },
+  {
+   "id": "$C1910_MAIN_0300_0200_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0100_00_skm",
+   "text": "¡Aviso urgente!\r\nConfirmado el aterrizaje forzoso del helicóptero de transporte de Avalancha.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0200_00_skm",
+   "text": "Las unidades de la zona, dirigíos de inmediato al lugar.\r\n¡Que los culpables no escapen bajo ningún concepto!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0300_00_skm",
+   "text": "Uno de los miembros de Avalancha,\r\nun ex-Soldado armado con una Buster Sword...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0310_00_skm",
+   "text": "podría estar escondido cerca del lugar del accidente.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0320_00_skm",
+   "text": "No bajéis la guardia.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0400_00_skm",
+   "text": "Avalancha y sus colaboradores\r\npodrían contraatacar. ¡Preparaos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0310_0500_00_skm",
+   "text": "Repito...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0320_0100_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0400_0100_00_skm",
+   "text": "Cuidado, puede que aún se resistan.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0400_0200_00_skm",
+   "text": "¡Zona despejada!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0400_0300_00_skm",
+   "text": "Bien, sacadla de aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0400_0400_00_zax",
+   "text": "¡Soltadla!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0100_00_skm",
+   "text": "¡Mirad, es la Buster Sword!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0200_00_skm",
+   "text": "¡Maldita Avalancha!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0300_00_skm",
+   "text": "El objetivo es la chica de los Ancestrales.\r\nDad prioridad a asegurarla.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0400_00_skm",
+   "text": "Aquí unidad n.º 5. ¡Pedimos refuerzos!\r\nEstamos combatiendo contra Avalancha en el lugar del aterrizaje forzoso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0500_00_skm",
+   "text": "El punto de aterrizaje está junto a la puerta del suburbio del sector 5.\r\n¡Que todas las unidades acudan al lugar!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0410_0600_00_skm",
+   "text": "Repito...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0050_00_skm",
+   "text": "¡Confirmada la aniquilación de la avanzadilla!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0060_00_skm",
+   "text": "Desplegamos al segundo escuadrón.\r\nSeguimos pidiendo refuerzos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0060_05_skm",
+   "text": "¡Adelante!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0060_11_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0060_14_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0060_17_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0100_00_zax",
+   "text": "Esto pinta mal...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0100_05_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0100_08_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0200_00_skm",
+   "text": "Aviso a Avalancha:\r\ncesad la resistencia de inmediato y rendíos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Helicóptero de Shinra"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0200_07_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0200_08_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0200_10_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0300_00_zax",
+   "text": "¡Callaos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0400_00_skm",
+   "text": "¡¿Qué...?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0400_05_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0400_08_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0400_11_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0400_14_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0500_00_skm",
+   "text": "¡No os arredréis! ¡Atacad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0500_05_skm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0420_0500_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0050_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0050_09_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0050_13_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0100_00_zax",
+   "text": "Gracias.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0100_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0200_00_skm",
+   "text": "¡¿Dónde está la Ancestral?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0300_00_skm",
+   "text": "Como no la recuperemos, se va a liar una buena.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0400_00_skm",
+   "text": "¡No os quedéis ahí parados! ¡Buscadla!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Guardia"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0400_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0500_00_zax",
+   "text": "¿Qué es todo esto?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0600_00_zax",
+   "text": "¿Qué está pasando?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0600_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0700_00_zax",
+   "text": "Aeris, ¿ya estoy de vuelta, eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0700_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C1910_MAIN_0500_0700_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1600_0000_02_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1600_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1600_0100_00_zax",
+   "text": "¿Sí?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1600_0200_00_elm",
+   "text": "Abre, por favor.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1600_0200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0000_03_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0100_00_zax",
+   "text": "¿Elmyra?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0200_00_elm",
+   "text": "Tú debes de ser Zack.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0300_00_zax",
+   "text": "Sí...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0300_03_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0300_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0400_00_elm",
+   "text": "¿Y Aeris?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0500_00_zax",
+   "text": "Arriba...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1700_0500_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0100_00_elm",
+   "text": "Me la llevo a casa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0200_00_zax",
+   "text": "Shinra tiene vigilada esa casa.\r\nHe ido a verla varias veces.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0300_00_elm",
+   "text": "Ya no están.\r\nSupongo que tienen cosas más graves por las que preocuparse.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0400_00_zax",
+   "text": "Pero...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0500_00_elm",
+   "text": "Tú no vas a poder ocuparte de ella, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0600_00_zax",
+   "text": "Que no, eso no es verdad.\r\nEs que yo siempre he estado con Cloud y──",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0700_00_elm",
+   "text": "¡Pero si no puedes!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0710_00_elm",
+   "text": "Mira cómo tiene la piel Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0800_00_elm",
+   "text": "La tiene seca y agrietada. ¡Y mírala, toda sucia!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0800_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_0900_00_elm",
+   "text": "Perdona.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1000_00_elm",
+   "text": "Cuando leí la carta, ya me hice a la idea de lo peor,\r\npero no hay quien la vea así...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1000_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1100_00_zax",
+   "text": "Ya...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1100_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1200_00_elm",
+   "text": "He pedido prestada una silla de ruedas. Aeris irá allí\r\ny a Cloud lo llevas tú a cuestas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1300_00_elm",
+   "text": "Así podremos, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1400_00_zax",
+   "text": "Sí, creo que sí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1500_00_zax",
+   "text": "Eso es de Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1800_1600_00_elm",
+   "text": "Sí, ya lo sé.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0100_00_mug",
+   "text": "Vaya, ¿Aeris?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0200_00_mug",
+   "text": "¿Qué le pasa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0200_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0300_00_mug",
+   "text": "Aeris... ¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0300_05_mug",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0300_08_mug",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0300_11_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0400_00_zax",
+   "text": "Oye, Elmyra...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0500_00_elm",
+   "text": "¿Qué pasa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0600_00_zax",
+   "text": "¿Qué está pasando aquí?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0600_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0700_00_elm",
+   "text": "Que el mundo se acaba.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0700_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2510_MAIN_1900_0710_00_elm",
+   "text": "Es lo que dice todo el mundo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3000_0100_00_zax",
+   "text": "Lo siento, no he podido hacer nada por ti.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3000_0200_00_zax",
+   "text": "No sabía que te gustara tanto leer.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3000_0300_00_zax",
+   "text": "Materia, ¿eh? Qué color tan raro tiene.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0000_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0000_09_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0100_00_elm",
+   "text": "¿Tú también vas a comer?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0200_00_zax",
+   "text": "¡Que si como! ¡Claro!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0300_00_mrn",
+   "text": "Se dice \"buen provecho\".",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0400_00_zax",
+   "text": "¡Sí, sí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0500_00_mrn",
+   "text": "¡Con un \"sí\" basta!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0600_00_zax",
+   "text": "¡Buen provecho!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0600_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0700_00_zax",
+   "text": "Anoche había alguien delante de casa, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0800_00_elm",
+   "text": "Ah, sí, Biggs.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0810_00_elm",
+   "text": "Nos ha traído comida.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_0900_00_zax",
+   "text": "Es que andaba como a escondidas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3200_1000_00_elm",
+   "text": "Habrá visto los carteles de \"Se busca\" que hay por todas partes, ¿no?\r\nSu cara sale en ellos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3300_0100_00_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3300_0200_00_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0100_00_zax",
+   "text": "¿Y vosotros de qué lo conocéis?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0200_00_elm",
+   "text": "Pregúntaselo a él.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0210_00_elm",
+   "text": "Mientras Marlene esté aquí, seguro que vuelve.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0300_00_mrn",
+   "text": "No va a venir.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0300_06_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0400_00_mrn",
+   "text": "Biggs ya no va a venir.\r\n¡Es que ni papá ni Tifa vuelven nunca!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0500_00_mrn",
+   "text": "Así que Biggs tampoco va a venir.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0500_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0600_00_zax",
+   "text": "Pues voy a buscar a Biggs yo mismo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0610_00_zax",
+   "text": "¡Y lo traigo aquí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0610_05_mrn",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0700_00_mrn",
+   "text": "¿De verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0800_00_zax",
+   "text": "¡De verdad, de verdad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0810_00_zax",
+   "text": "Basta con decirlo una vez, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0900_00_mrn",
+   "text": "No, puedes decirlo más veces.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_0900_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2610_MAIN_3400_1000_00_zax",
+   "text": "¡De verdad, de verdad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0300_0000_02_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0300_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0300_0100_00_zax",
+   "text": "Así está bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0100_00_zax",
+   "text": "Oye, ¿conoces a esta persona de la foto?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0110_00_zax",
+   "text": "¿No la habrás visto por algún lado?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0120_00_zax",
+   "text": "Es este hombre. ¿No te suena?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0130_00_zax",
+   "text": "¿A este lo conoces?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0200_00_mfa",
+   "text": "Lo siento, no lo conozco.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecina del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0300_00_mma",
+   "text": "Ni idea, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0400_00_mma",
+   "text": "No, no me suena.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0500_00_mfa",
+   "text": "Lo siento, no tengo ni idea de quién es.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecina del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0600_00_mmk",
+   "text": "¿Y ese quién es?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0400_0700_00_mfk",
+   "text": "Lo siento, ni idea.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecina del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0500_0100_00_zax",
+   "text": "¡¿Qué...?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0500_0200_00_mma",
+   "text": "Oye, oye, ¿otra vez Avalancha?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0500_0300_00_mma",
+   "text": "Puede ser.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0500_0400_00_zax",
+   "text": "¡Tengo que ir!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0600_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0600_0100_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0600_0100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C2710_MAIN_0600_0200_00_zax",
+   "text": "¡Tachán!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0200_0100_00_big",
+   "text": "Entonces... notaba cómo\r\nla sangre se me escapaba por todo el cuerpo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0200_0200_00_big",
+   "text": "Pensé que cuando dejara de sentir nada, estaría muerto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0200_0300_00_big",
+   "text": "Pero no fue así.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0300_0100_00_big",
+   "text": "Creo que soplaba un viento muy fuerte.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0300_0200_00_big",
+   "text": "Y sentí como si me arrancaran\r\nla conciencia del cuerpo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0400_0000_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0400_0100_00_big",
+   "text": "Cuando me di cuenta, estaba tumbado en el orfanato.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0400_0200_00_big",
+   "text": "Nadie sabe quién me encontró\r\ny quién me trajo hasta allí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0400_0300_00_zax",
+   "text": "A mí me pasó algo parecido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0400_0400_00_zax",
+   "text": "Me las vi con un ejército entero, de verdad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0500_0100_00_zax",
+   "text": "Me dolió una barbaridad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0500_0200_00_zax",
+   "text": "Sí, ahora que lo dices... sí que soplaba viento.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0100_00_zax",
+   "text": "Cuando me di cuenta de que seguía en pie, no me lo podía creer.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0200_00_big",
+   "text": "No hay quien lo entienda, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0300_00_big",
+   "text": "Sobrevivo... y me encuentro con esto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0310_00_big",
+   "text": "Y además...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0400_00_big",
+   "text": "¿Por qué he tenido que sobrevivir yo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0500_00_zax",
+   "text": "¿Qué quieres decir?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0500_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0600_00_big",
+   "text": "No puedo evitarlo, me pongo a darle vueltas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0700_00_big",
+   "text": "De todos los del grupo,\r\n¿por qué he tenido que quedar yo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0800_00_big",
+   "text": "A qué esperarían de mí los demás\r\nsi siguieran aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0900_00_zax",
+   "text": "Ya... es normal pensar esas cosas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_0900_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_1000_00_big",
+   "text": "Acompáñame un momento.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_1100_00_zax",
+   "text": "Vale, ¿pero para qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0600_1200_00_big",
+   "text": "Te lo cuento mientras andamos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0100_00_big",
+   "text": "Oye, ¿cómo va Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0200_00_zax",
+   "text": "Parece envenenamiento por mako grave.\r\nPor ahora no da señales de recuperarse.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0300_00_zax",
+   "text": "Bueno, iré preguntando por ahí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0400_00_big",
+   "text": "Vaya.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0500_00_big",
+   "text": "Cuando se recupere,\r\nseguro que lo cuenta todo orgulloso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0600_00_big",
+   "text": "Ya sabes, \"he vuelto del envenenamiento por mako\" y todo eso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0700_00_zax",
+   "text": "¿Así es Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0800_00_big",
+   "text": "Se esfuerza al máximo por parecer alguien que vale.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_0900_00_big",
+   "text": "Y no le hace falta:\r\nnosotros ya le teníamos en muy alta estima.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_1000_00_zax",
+   "text": "Ah...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_1100_00_big",
+   "text": "Ah, oye, Zack:\r\n¿por qué no te metes también a mercenario?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_1200_00_zax",
+   "text": "¿Mercenario?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_1300_00_big",
+   "text": "Hay bastante demanda, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0700_1400_00_zax",
+   "text": "Me lo pensaré.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0100_00_big",
+   "text": "Mira esto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0200_00_zax",
+   "text": "A ver... ¿qué pone?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0300_00_zax",
+   "text": "\"La destrucción del sector 7 es un montaje de Shinra.\r\nNo podemos seguir mirando para otro lado ante sus abusos.\"",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0400_00_zax",
+   "text": "\"¡Que se enteren de la furia del pueblo!\r\nNuevo Avalancha: se buscan miembros.\"",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0500_00_zax",
+   "text": "\"Los interesados, esperad en el punto de reunión al aire libre.\"",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0600_00_zax",
+   "text": "¡Uf, qué valentía!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0700_00_big",
+   "text": "¿A que sí?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0800_00_zax",
+   "text": "Shinra lo va a saber enseguida, ¿eh?\r\nSi se junta gente, los pillan a todos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0900_00_big",
+   "text": "¿Tú crees que Shinra se va a molestar en detenerlos?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_0910_00_big",
+   "text": "Los fusilan sin más y se acabó.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1000_00_zax",
+   "text": "Pues con más razón.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1100_00_big",
+   "text": "Pero Avalancha...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1200_00_big",
+   "text": "No se amedrenta por eso.\r\nNecesita a locos de remate.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1300_00_zax",
+   "text": "¡Eh!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1310_00_zax",
+   "text": "No irás a ir, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0800_1400_00_zax",
+   "text": "¡Ay, por Dios!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0900_0100_00_big",
+   "text": "¿Tú te has parado a pensar alguna vez\r\nen el sentido o el propósito de la vida?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0900_0200_00_zax",
+   "text": "Sí... supongo.\r\nSí, le doy muchísimas vueltas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0900_0300_00_big",
+   "text": "No se te nota nada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0900_0400_00_zax",
+   "text": "Desde que entré en Shinra me han pasado muchas cosas.\r\nDe verdad, muchísimas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_0900_0500_00_big",
+   "text": "Yo también le doy vueltas desde que me desperté.\r\nY así estoy todos los días, dándome palo a mí mismo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0100_00_zax",
+   "text": "Oye, Biggs.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0110_00_zax",
+   "text": "Antes has dicho que los mercenarios\r\ntienen demanda, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0200_00_big",
+   "text": "Sí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0300_00_zax",
+   "text": "¿Alguien hace ya de mercenario?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0400_00_big",
+   "text": "Cloud, ¿quién va a ser?\r\n¿Seguro que sois amigos?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0500_00_zax",
+   "text": "¿Cuándo conociste a Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0600_00_big",
+   "text": "Fue el día antes de la misión, así que...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0700_00_big",
+   "text": "¿Cuántos días han pasado ya?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0800_00_big",
+   "text": "Creo que he perdido la noción del tiempo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_0900_00_zax",
+   "text": "A mí me pasa lo mismo. ¿A qué se debe?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1000_1000_00_big",
+   "text": "No me lo preguntes a mí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0100_00_big",
+   "text": "¿Sabes qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0200_00_zax",
+   "text": "¿Qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0300_00_big",
+   "text": "¿El segundo? Pues a mí me gusta el tercero.\r\nSe está más cómodo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0400_00_zax",
+   "text": "Ya.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0500_00_big",
+   "text": "Más que decidir si se hace o no,\r\nse me da mejor pensar cómo hacerlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0600_00_zax",
+   "text": "Pues no está mal.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0700_00_big",
+   "text": "Pero ¿por qué me han dejado a mí?\r\nY vuelvo a lo mismo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0800_00_zax",
+   "text": "Será que hace falta alguien con tu carácter.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_0900_00_big",
+   "text": "¿Y quién lo necesita?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_1000_00_zax",
+   "text": "Pues... ¿quien hizo soplar el viento?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_1100_00_big",
+   "text": "¿Quién provocaría ese viento, eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1100_1200_00_zax",
+   "text": "Ya te digo que no lo sé.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1200_0100_00_big",
+   "text": "Ya casi estamos. Ojo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1200_0200_00_zax",
+   "text": "Vale.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0100_00_zax",
+   "text": "No hay nadie.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0200_00_big",
+   "text": "Ni un alma, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0300_00_zax",
+   "text": "Bueno, por suerte tampoco hay nadie de Shinra.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0300_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0300_07_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0400_00_zax",
+   "text": "¡¿Quién va?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0400_05_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0400_08_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0500_00_zax",
+   "text": "¿Ah, sí? ¿Vienes a apuntarte?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0600_00_kre",
+   "text": "¿Qué? ¡Ni de broma!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0700_00_kre",
+   "text": "Solo quería ver la cara de tonto de la gente\r\nque viene por un cartel tan cutre.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0800_00_kre",
+   "text": "Pero qué pena.\r\nParece que me he equivocado de sitio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_0900_00_kre",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1000_00_kre",
+   "text": "Bueno, adiós. Me voy.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Kyrie"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1100_00_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1110_00_big",
+   "text": "Parece que mi misión no era esta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1200_00_big",
+   "text": "No tenía ningún sentido.\r\nA mí no me eligió nadie...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1300_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1300_1400_00_big",
+   "text": "Siento haberte hecho perder el tiempo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0100_00_zax",
+   "text": "¡Biggs!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0100_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0200_00_zax",
+   "text": "Vamos a buscar algo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0300_00_zax",
+   "text": "¿Y quién ha dicho que el mundo se va a acabar?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0400_00_zax",
+   "text": "Algo raro hay. ¿Por qué todo el mundo\r\nlo acepta así como así?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0500_00_zax",
+   "text": "¡No podemos quedarnos de brazos cruzados!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0600_00_zax",
+   "text": "Busquemos. Encontremos algo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0600_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0700_00_zax",
+   "text": "Ya, pero ¿el qué, exactamente?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0800_00_zax",
+   "text": "Ahora mismo no se me ocurre nada,\r\npero... un sueño, una esperanza...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_0900_00_zax",
+   "text": "Encuentra algo así\r\ny abrázalo con fuerza.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1000_00_big",
+   "text": "¿Con fuerza?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1100_00_zax",
+   "text": "¡Sí, o con muchísima fuerza!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1100_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1200_00_big",
+   "text": "Eres buena gente.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1200_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1300_00_big",
+   "text": "Me lo pensaré.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1300_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1400_00_big",
+   "text": "Bueno, hasta otra.\r\nYa pasaré a ver a Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1500_00_zax",
+   "text": "¡Vale!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1600_00_zax",
+   "text": "¡Y piensa en lo que te he dicho!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1600_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1700_00_zax",
+   "text": "Voy a volver a casa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1700_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1600_1800_00_zax",
+   "text": "Conque \"casa\", ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0100_00_zax",
+   "text": "¡Ya estoy en casa!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0200_00_elm",
+   "text": "Bienvenido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0300_00_mrn",
+   "text": "¡Bienvenido!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0400_00_zax",
+   "text": "¡He visto a Biggs, estaba bien!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0500_00_mrn",
+   "text": "¿De verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0500_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0500_08_mrn",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0600_00_zax",
+   "text": "Ha dicho que vendrá a verte.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0700_00_mrn",
+   "text": "¡Bien!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0700_05_mrn",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0800_00_mrn",
+   "text": "¿Y sabía algo de papá o de Tifa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_0900_00_zax",
+   "text": "Lo siento, no hemos hablado de eso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1000_00_mrn",
+   "text": "¡Jo...!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1100_00_elm",
+   "text": "Zack, sube a ver cómo está.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1200_00_zax",
+   "text": "Vale.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1300_00_elm",
+   "text": "Seguro que volvéis a veros.\r\nAl final, todos vamos al mismo sitio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1400_00_mrn",
+   "text": "¿Cuándo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1500_00_elm",
+   "text": "No creo que tarde tanto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1600_00_zax",
+   "text": "Ya estoy aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1700_00_zax",
+   "text": "Ese viento... era cosa tuya, Aeris, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3010_MAIN_1700_1800_00_zax",
+   "text": "¿Hay alguien...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0100_0000_05_elm",
+   "text": "Toma.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0100_0000_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0100_0100_00_elm",
+   "text": "A Aeris la atiendo yo luego.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0100_0200_00_zax",
+   "text": "Entendido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0100_00_zax",
+   "text": "Aeris duerme a pierna suelta, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0200_00_mrn",
+   "text": "Mejor así.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0300_00_zax",
+   "text": "¿Por qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0400_00_mrn",
+   "text": "Porque Cloud sigue malo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0400_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0500_00_mrn",
+   "text": "Zack,\r\ncúrale pronto, por favor.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0600_00_zax",
+   "text": "Ya me gustaría...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0700_00_zax",
+   "text": "Pero ¿por qué dices que Aeris debería\r\nseguir durmiendo porque Cloud está malo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0800_00_mrn",
+   "text": "Porque si se despierta...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0810_00_mrn",
+   "text": "mi hermana se muere.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0900_00_zax",
+   "text": "Perdona, Marlene, no lo entiendo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_0900_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1000_00_mrn",
+   "text": "¿No se lo vas a contar a nadie?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1000_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1100_00_mrn",
+   "text": "Un hombre muy malo va a matar a mi hermana.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1200_00_mrn",
+   "text": "Cloud va a intentar salvarla, pero no va a llegar a tiempo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1210_00_mrn",
+   "text": "¡Casi, casi... pero no llega a tiempo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1300_00_mrn",
+   "text": "A ella le alegrará un montón que venga Cloud,\r\nque tanto quiere...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1310_00_mrn",
+   "text": "Pero aun así...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1400_00_mrn",
+   "text": "se muere.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1500_00_mrn",
+   "text": "Por eso tienes que curar pronto a Cloud.\r\n¡Para que pueda protegerla!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1600_00_zax",
+   "text": "Marlene, eso... ¿lo has soñado?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1600_05_mrn",
+   "text": "No.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1700_00_mrn",
+   "text": "No es un sueño.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1800_00_zax",
+   "text": "Ya...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1900_00_mrn",
+   "text": "¡Es verdad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_1900_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2000_00_zax",
+   "text": "Que te creo, ¿eh?\r\nCon el mundo como está, me creo cualquier cosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2000_08_mrn",
+   "text": "Vale...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2100_00_zax",
+   "text": "Y oye, Marlene, una pregunta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2200_00_zax",
+   "text": "Ese hombre tan malo... ¿quién es? ¿Cómo es?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2300_00_mrn",
+   "text": "Tiene el pelo laaargo...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2300_04_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2300_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2310_00_mrn",
+   "text": "y plateado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0200_2400_00_zax",
+   "text": "Vaya, qué bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0100_00_elm",
+   "text": "Zack, mira.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0200_00_elm",
+   "text": "Han florecido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0300_00_zax",
+   "text": "¡Es verdad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0400_00_elm",
+   "text": "A Aeris le encantan estas flores.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0400_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0500_00_elm",
+   "text": "Puede que despierte pronto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0600_00_zax",
+   "text": "Sí, ojalá.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0600_04_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0600_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0700_00_zax",
+   "text": "Oye, voy a salir un rato.\r\nVoy a consultar el caso de Cloud con alguien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0700_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0800_00_elm",
+   "text": "¿Conoces a alguien que pueda ayudarle?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0810_00_elm",
+   "text": "¿Es médico?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0900_00_zax",
+   "text": "Pues...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_0900_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1000_00_zax",
+   "text": "Pues algo así.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1100_00_elm",
+   "text": "No vuelvas tarde, ¿eh?\r\nYa nos hemos acostumbrado a tenerte aquí...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1200_00_elm",
+   "text": "y cuando no estás, me quedo intranquila.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1300_00_zax",
+   "text": "Vale, voy en moto, así que no tardo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1310_00_zax",
+   "text": "Cuida de Aeris y de Cloud, por favor.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1310_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1400_00_zax",
+   "text": "Y si despiertan, que no se vayan a ninguna parte.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1400_05_elm",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1500_00_elm",
+   "text": "Ya...\r\nDifícil va a ser tenerla encerrada en casa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1500_04_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1500_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1600_00_zax",
+   "text": "Pase lo que pase, no la dejes salir.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0300_1600_05_elm",
+   "text": "Ya.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0400_0100_00_elm",
+   "text": "Vuelve para la comida, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Elmyra"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0500_0100_00_mrn",
+   "text": "No cuentes lo de antes.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0500_0200_00_mrn",
+   "text": "Ojalá venga pronto Biggs...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0000_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0090_00_zax",
+   "text": "\"He pensado en lo que me dijiste.\r\nDesde entonces no paro de darle vueltas.\"",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0200_00_big",
+   "text": "<i>Los sueños y esperanzas. El sentido de haber sobrevivido.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0300_00_big",
+   "text": "<i>Y he entendido una cosa:\r\nal fin y al cabo, soy de Avalancha.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0400_00_big",
+   "text": "<i>Ya no nos queda tiempo.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0410_00_big",
+   "text": "<i>Lo haremos esta tarde.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0500_00_big",
+   "text": "<i>Aléjate todo lo que puedas del reactor de mako del sector 6.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0510_00_big",
+   "text": "<i>Me alegro de habernos conocido.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0600_00_big",
+   "text": "<i>Biggs</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Biggs</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0700_00_zax",
+   "text": "¡No, no es eso!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0700_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3220_MAIN_0600_0800_00_zax",
+   "text": "Elmyra, es terrible.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0050_05_ren",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reno"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0100_00_lud",
+   "text": "Casi estamos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rude"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0100_04_ren",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Reno"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0100_08_tsu",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tseng"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0200_00_hjo",
+   "text": "Parece que Tseng está grave.\r\nDeja que le examine yo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Hojo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0300_00_ruf",
+   "text": "No. Se ocupará el equipo médico.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0310_00_ruf",
+   "text": "Usted es... un peligro.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0400_00_hjo",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Hojo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0500_00_ruf",
+   "text": "Profesor Hojo,\r\n¿qué es lo que hemos visto en ese templo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0600_00_hjo",
+   "text": "Como científico no puedo decir nada a la ligera,\r\npero hay algo que tengo claro:",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Hojo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0700_00_hjo",
+   "text": "me da que Shinra se ha quedado atrás.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Hojo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0100_0800_00_ruf",
+   "text": "Parece que estamos de acuerdo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0100_00_zax",
+   "text": "A la derecha: el edificio de Shinra.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0200_00_zax",
+   "text": "Puede que el profesor Hojo pueda curar a Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0300_00_zax",
+   "text": "A la izquierda: el reactor de mako del sector 6.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0400_00_zax",
+   "text": "Tengo que parar a Biggs. Impedir que vuele el reactor.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0400_03_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0300_0400_06_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0100_00_mrn",
+   "text": "Tiene el pelo laaargo...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0100_04_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0100_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0110_00_mrn",
+   "text": "y plateado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0200_00_zax",
+   "text": "Vaya, qué bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0300_00_zax",
+   "text": "Dime otra cosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0400_00_zax",
+   "text": "¿A Aeris le gusta Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0500_00_mrn",
+   "text": "Sí, seguro.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0600_00_zax",
+   "text": "Ah, ya.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0610_00_zax",
+   "text": "Vaya flechazo, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0610_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0400_0700_00_mrn",
+   "text": "¡Flechazo, flechazo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Marlene"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0500_0000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0500_0100_00_zax",
+   "text": "Espérame, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0100_00_art",
+   "text": "¡Hola, hola!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0200_00_art",
+   "text": "¡Despierta!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0300_00_art",
+   "text": "Cloud, ¿no ves que no tenemos tiempo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0400_00_art",
+   "text": "¡Chas, chas, chas, chas, chas!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_00_art",
+   "text": "¡Despierta!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "¿?"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_08_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_09_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_11_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0410_12_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0500_00_cld",
+   "text": "¿Estamos...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0500_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0600_00_cld",
+   "text": "¿...muertos?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0600_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0700_00_art",
+   "text": "¿Que solo hemos vuelto al planeta?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0800_00_art",
+   "text": "Estamos de camino... ¿a casa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0890_00_art",
+   "text": "Ah.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_0900_00_art",
+   "text": "¿Lo dejamos en un sueño?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_1000_00_art",
+   "text": "En mi mundo de ensueño.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_1100_00_cld",
+   "text": "¿Qué dices?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_1100_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0600_1200_00_art",
+   "text": "Ríndete y ven conmigo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0100_00_art",
+   "text": "¿Andamos un poco?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0190_00_art",
+   "text": "Ah.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0200_00_art",
+   "text": "Prométeme una cosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0300_00_art",
+   "text": "No mires al cielo, ¿vale?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0300_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0400_00_art",
+   "text": "Es que creo que será mejor que no lo veas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0500_00_cld",
+   "text": "Si me dices eso, más ganas me dan de mirarlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0500_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0600_00_art",
+   "text": "Ya, lo suponía.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0700_00_art",
+   "text": "Es que me adelanto a todo y así me sale mucho.\r\nSiempre metiendo la pata.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0700_0800_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0050_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0050_08_art",
+   "text": "¡Ven!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_00_art",
+   "text": "¡Mira! ¡Vamos allí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_06_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_08_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_11_art",
+   "text": "¡Tachán!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0100_13_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0200_00_art",
+   "text": "Cloud, cómprame uno, porfi...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0200_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0300_00_art",
+   "text": "¿No?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0300_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0400_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0500_00_cld",
+   "text": "¿Cuál te gusta?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0500_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0600_00_art",
+   "text": "Elige tú, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0700_00_cld",
+   "text": "Aeris, qué rara estás.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0700_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0800_00_cld",
+   "text": "Sí, estás rara. No pareces tú.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0900_00_mma",
+   "text": "Yo creo que a la señorita le quedaría bien este.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_0900_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1000_00_art",
+   "text": "Pueees...\r\nmejor que lo elija Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1100_00_mma",
+   "text": "Todo es gratis.\r\nPero uno por cabeza, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1200_00_art",
+   "text": "Y ahora, Cloud elige su primer regalo\r\npara Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1300_00_art",
+   "text": "¿Cuál escogerá el señor Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1300_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1310_00_sys",
+   "text": "Elige un regalo con <button=RS>."
+  },
+  {
+   "id": "$C3410_MAIN_0800_1320_00_sys",
+   "text": "La horquilla rosa."
+  },
+  {
+   "id": "$C3410_MAIN_0800_1330_00_sys",
+   "text": "La pulsera dorada."
+  },
+  {
+   "id": "$C3410_MAIN_0800_1340_00_sys",
+   "text": "El muñeco de Stamp el perro fiel."
+  },
+  {
+   "id": "$C3410_MAIN_0800_1400_00_cld",
+   "text": "Este.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1500_00_mma",
+   "text": "Perdona, ese no.\r\nEs uno de mis favoritos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1600_00_mma",
+   "text": "De verdad, lo siento.\r\nToma esto a cambio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1700_00_mma",
+   "text": "De verdad que lo siento.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1700_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1800_00_art",
+   "text": "Ah, este también me gusta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1900_00_art",
+   "text": "Lo voy a cuidar mucho.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_1900_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2000_00_cld",
+   "text": "Vaya, vaya...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2100_00_mma",
+   "text": "Gracias por tantos años de fidelidad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Dependiente"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2100_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2200_00_art",
+   "text": "Bueno, pues ahora...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2200_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2300_00_art",
+   "text": "¡Vamos allí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0800_2300_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0050_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0100_00_mfa",
+   "text": "¡Muchachos!\r\nLlevaos lo que queráis de picar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0200_00_mfa",
+   "text": "Pero, ¿eh?, uno por cabeza.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0300_00_art",
+   "text": "¿Qué me llevo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0310_00_sys",
+   "text": "Elige una chuche con <button=RS>."
+  },
+  {
+   "id": "$C3410_MAIN_0900_0320_00_sys",
+   "text": "Patatas Stamp"
+  },
+  {
+   "id": "$C3410_MAIN_0900_0330_00_sys",
+   "text": "Caramelo de Cosmo"
+  },
+  {
+   "id": "$C3410_MAIN_0900_0340_00_sys",
+   "text": "Barrita de chocolate"
+  },
+  {
+   "id": "$C3410_MAIN_0900_0400_00_cld",
+   "text": "Yo me llevo esta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0500_00_art",
+   "text": "Pues entonces yo esta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0600_00_mfa",
+   "text": "Marchando.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0700_00_mfa",
+   "text": "Ah, sí, eso también está rico, pero\r\ntengo una novedad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0800_00_mfa",
+   "text": "Probádla.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_0900_00_art",
+   "text": "¿Una novedad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1000_00_art",
+   "text": "Pues me la llevo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1000_05_cld",
+   "text": "Eso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1100_00_mfa",
+   "text": "Venga, probadla.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1100_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1200_00_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1300_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1300_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1400_00_cld",
+   "text": "Qué asco...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1500_00_mfa",
+   "text": "Como es lo último que voy a hacer, me he arriesgado con la receta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1600_00_mfa",
+   "text": "Al final no ha sido buena idea, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1700_00_art",
+   "text": "Quizá si fuera un poco más dulce...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1800_00_cld",
+   "text": "Más que dulzor, ¿qué es ese regusto tan raro?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_1900_00_mfa",
+   "text": "Vaya, por delante lo tenemos crudo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_0900_2000_00_mfa",
+   "text": "Pero parece que no nos queda tiempo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tendero"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1000_0100_00_zax",
+   "text": "Solo he dicho que quiero ver al profesor Hojo, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1000_0110_00_zax",
+   "text": "¿Y por qué acaba así?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1000_0200_00_zax",
+   "text": "Bueno, total, el mundo se va a acabar igual.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1000_0300_00_zax",
+   "text": "¡Así, pensándolo, se puede hacer cualquier cosa!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1000_0400_00_zax",
+   "text": "¡Bienvenidos a la fiesta!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1100_0100_00_sep",
+   "text": "<i>Así que estabais aquí, en un lugar tan remoto.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Sephiroth</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1100_0200_00_sep",
+   "text": "<i>Un mundo que ha aceptado su desaparición...</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Sephiroth</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1100_0300_00_cld",
+   "text": "Aeris, ¿qué será eso?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1100_0400_00_art",
+   "text": "¿Vamos a verlo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1100_0500_00_sep",
+   "text": "<i>Solo os queda desvaneceros.</i>",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "<i>Sephiroth</i>"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0050_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0051_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0052_00_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0100_00_mma",
+   "text": "Lo siento, ya solo puedo hacer una foto más.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0100_05_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0100_06_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0100_07_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0200_00_mma",
+   "text": "Háganos una a nosotros.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0200_05_mfa",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0300_00_mfa",
+   "text": "¡Nosotros, por favor!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecina del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0300_05_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0400_00_mma",
+   "text": "¡Es que no tenemos ninguna foto juntos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vecino del suburbio"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0400_05_mfa",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0500_00_art",
+   "text": "¡Nosotros tampoco!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0500_05_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0500_06_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0500_07_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0600_00_mma",
+   "text": "Qué lío...\r\nBueno, pues poned todos una postura.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_00_mma",
+   "text": "Haré una a la pareja que mejor pose tenga.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_11_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_13_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_15_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_17_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_19_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_21_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0700_23_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1200_0900_00_mma",
+   "text": "A ver, a ver...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_1000_00_mma",
+   "text": "Y la mejor pareja del día es...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1200_1100_00_sys",
+   "text": "Postura de modelo"
+  },
+  {
+   "id": "$C3410_MAIN_1200_1200_00_sys",
+   "text": "Postura de espectáculo"
+  },
+  {
+   "id": "$C3410_MAIN_1200_1300_00_sys",
+   "text": "Postura de baile"
+  },
+  {
+   "id": "$C3410_MAIN_1300_0100_00_zax",
+   "text": "Biggs, espérame.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0100_11_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0200_00_big",
+   "text": "Ah...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0300_00_zax",
+   "text": "¿Qué es esto? ¿Qué significa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0400_00_big",
+   "text": "El mako está casi a cero.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0410_00_big",
+   "text": "El reactor funciona,\r\npero el mako no sube.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0500_00_zax",
+   "text": "¿Y eso qué quiere decir?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0600_00_big",
+   "text": "Que la corriente vital está vacía.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0610_00_big",
+   "text": "Que, hagamos lo que hagamos, el mundo se acaba.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0610_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0700_00_big",
+   "text": "¡Ay, qué desastre!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0700_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_00_zax",
+   "text": "¡Cuidado!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_04_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_06_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_07_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_11_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_12_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_14_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0800_15_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_0900_00_zax",
+   "text": "¿Ya está? ¿Se ha acabado?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1000_00_big",
+   "text": "Me acobardé en los ensayos y la he pifiado cuando tocaba.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1100_00_big",
+   "text": "¿Por qué he tenido que quedar yo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1110_00_big",
+   "text": "¿Por qué me han elegido a mí?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1200_00_big",
+   "text": "Lo has visto, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1210_00_big",
+   "text": "Y yo solo no sé hacer nada, nada de nada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1300_00_zax",
+   "text": "No digas eso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1400_00_big",
+   "text": "Total, que a mí no me ha elegido nadie.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1400_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1410_00_big",
+   "text": "Simplemente se han olvidado de mí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1500_00_zax",
+   "text": "Que no digas eso, en serio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1510_00_zax",
+   "text": "Mírame a mí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1600_00_zax",
+   "text": "Yo te he elegido a ti\r\nY por eso estoy aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1700_00_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1700_05_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1800_00_big",
+   "text": "Gracias, tío.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1810_00_big",
+   "text": "Pero ¿por qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_1900_00_zax",
+   "text": "Pues...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2000_00_big",
+   "text": "Bueno, si explota el reactor, la liamos parda.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2100_00_big",
+   "text": "Aunque el mundo se vaya a acabar,\r\nno podías dejarlo así.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2200_00_zax",
+   "text": "También es por eso,\r\npero sobre todo me preocupabas tú.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2300_00_big",
+   "text": "Qué mentiroso. Eres demasiado buena persona.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2400_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2500_00_zax",
+   "text": "No, ya caigo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2510_00_zax",
+   "text": "Yo quería hacer algo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2520_00_zax",
+   "text": "Quería elegir.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2600_00_zax",
+   "text": "Cualquier cosa vale.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2700_00_zax",
+   "text": "Cuando eliges, se abre un camino.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2710_00_zax",
+   "text": "Cuando eliges, se abre un mundo nuevo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2710_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2800_00_zax",
+   "text": "Quiero recuperar mi vida.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2900_00_big",
+   "text": "Anda...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2900_03_big",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Biggs"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_2900_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3000_00_zax",
+   "text": "¡Eh, Biggs!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3000_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3100_00_zax",
+   "text": "¿Qué es esto? ¡¿Pero qué pasa?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3110_00_zax",
+   "text": "¡Biggs, aguanta!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3110_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3200_00_zax",
+   "text": "Con esto la palmo, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3300_00_zax",
+   "text": "¿Esto será el destino?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3300_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3400_00_zax",
+   "text": "¿El destino? ¡¿Y qué es eso?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3410_00_zax",
+   "text": "¡¿Y quién lo decide?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3410_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3500_00_zax",
+   "text": "¡Lo decido yo! ¡Elijo yo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3500_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1300_3600_00_zax",
+   "text": "¡Adiós!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_02_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_04_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_06_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_10_mma",
+   "text": ""
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_12_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_16_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0050_18_mma",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0100_00_cld",
+   "text": "¿Por qué no nos has elegido a nosotros?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0200_00_mma",
+   "text": "No sé...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0300_00_mma",
+   "text": "¿Que no hay feeling de pareja?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0310_00_mma",
+   "text": "La chica parece a punto de llorar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0400_00_art",
+   "text": "Eso no es verdad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0500_00_mma",
+   "text": "Tenéis que llevaros mejor, si no no vale.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Fotógrafo"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0600_00_art",
+   "text": "Qué pena. Bueno, pues ahora...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0700_00_cld",
+   "text": "Antes de eso, explícate bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0710_00_cld",
+   "text": "Hay algo raro aquí. En la ciudad y en ti.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0720_00_cld",
+   "text": "Sabes algo, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0810_00_art",
+   "text": "Entonces, ¿vamos a nuestro sitio?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0810_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_0900_00_cld",
+   "text": "¿A qué sitio?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_1000_00_art",
+   "text": "¿Qué, no lo adivinas?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_1000_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_1100_00_art",
+   "text": "Mi sitio favorito.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_1110_00_art",
+   "text": "¡Eso es una pista buenísima!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1400_1110_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0100_00_zax",
+   "text": "Cloud...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0110_00_zax",
+   "text": "Biggs...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0120_00_zax",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0120_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0200_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0300_00_zax",
+   "text": "¡¿Cómo quieres que elija?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0300_03_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0300_06_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0300_09_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0400_00_zax",
+   "text": "¡Sephiroth!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0500_00_zax",
+   "text": "¡Oye!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0600_00_zax",
+   "text": "¡¿Qué es esto?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0700_00_sep",
+   "text": "Tú no me sirves...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1600_0800_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0100_00_zax",
+   "text": "¿Eras tú, Sephiroth?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0100_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0200_00_zax",
+   "text": "¡No se acaba así!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0200_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0200_07_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0300_00_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0300_05_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0300_08_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0300_10_zax",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0500_00_zax",
+   "text": "Voy a ir allí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1700_0510_00_zax",
+   "text": "¡Vamos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0100_00_cld",
+   "text": "Nuestro sitio es este.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0200_00_art",
+   "text": "¡Correcto!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0300_00_cld",
+   "text": "Es demasiado fácil.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0400_00_art",
+   "text": "Es que tenemos pocos recuerdos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0500_00_cld",
+   "text": "Pues de ahora en adelante hacemos más.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0600_00_art",
+   "text": "¿Lo dices en serio?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0700_00_cld",
+   "text": "Claro, por supuesto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0700_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0800_00_cld",
+   "text": "Es lo que se hace entre amigos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_0900_00_art",
+   "text": "Ya, claro.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1000_00_art",
+   "text": "Me alegro de saber lo que sientes.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1000_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1100_00_art",
+   "text": "A mí me gustas, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1110_00_art",
+   "text": "Pero hay muchas formas de que alguien te guste, ¿eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1200_00_art",
+   "text": "¿En qué sentido te gusto yo, me pregunto?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1300_00_cld",
+   "text": "Aeris, qué rara estás.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1310_00_cld",
+   "text": "Hoy estás rara todo el rato.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_1900_00_art",
+   "text": "Con permiso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2000_00_art",
+   "text": "¡Fuera, remordimientos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2000_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2100_00_art",
+   "text": "Cloud...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2200_00_art",
+   "text": "Gracias.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2300_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2300_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2400_00_art",
+   "text": "No, nada. No he dicho nada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2400_05_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2400_08_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2400_11_art",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2500_00_art",
+   "text": "Toma, quédate esto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2600_00_cld",
+   "text": "Pero es algo muy importante para ti, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2700_00_art",
+   "text": "Seguro que esta materia salva el mundo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2700_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2700_09_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2800_00_art",
+   "text": "Adiós, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2900_00_cld",
+   "text": "Esto es...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2900_07_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_2900_10_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_3000_00_art",
+   "text": "Me lo he pasado genial.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3410_MAIN_1800_3100_00_cld",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0100_00_mma",
+   "text": "Dicen que la grieta del cielo\r\nse va a tragar el planeta entero."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0200_00_mma",
+   "text": "No miro, no miro. Mejor no mirar el cielo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0300_00_mma",
+   "text": "¿También tendrá la culpa Avalancha\r\nde lo del cielo?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0400_00_mma",
+   "text": "Si puedo dar gracias por un día más sin sustos,\r\ncon eso ya soy feliz."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0500_00_mma",
+   "text": "Ah, la grieta del cielo...\r\nOtra vez se ha hecho más grande."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0600_00_mma",
+   "text": "¡He decidido confesarme a la chica que me gusta!\r\nNo quiero quedarme con remordimientos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0700_00_mma",
+   "text": "Dejé el trabajo para pasar los días que me quedan\r\ncon mi familia."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0710_00_mma",
+   "text": "Estoy tachando cosas de la lista\r\nde lo que quería hacer, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0800_00_mma",
+   "text": "Se dice que la energía de mako\r\nse está agotando."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0810_00_mma",
+   "text": "Puede que hasta apaguen\r\nel sol de la barriada."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_0900_00_mma",
+   "text": "Esa grieta es un castigo divino.\r\nYa toca pagar por haber abusado del mako."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10000_00_mfa",
+   "text": "Ya que hemos pecado,\r\naceptemos el castigo con humildad."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1000_00_mma",
+   "text": "Total, todos morimos algún día.\r\nPues vivamos como queramos hasta entonces."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10100_00_mma",
+   "text": "Vámonos todos de acampada.\r\n¡Me he comprado un coche nuevo!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10200_00_mfk",
+   "text": "¿En serio? ¡Bieeen!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10300_00_mmk",
+   "text": "¿Papá, no tienes que ir a trabajar?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10400_00_mma",
+   "text": "Ah, no. Ya he dejado el trabajo.\r\nYa no tengo que ir."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10500_00_mfa",
+   "text": "¿Hacemos bocadillos\r\nentre todos?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10600_00_mfk",
+   "text": "¡Yo pongo el embutido!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10700_00_mmk",
+   "text": "¡Pues yo soy el que corta la verdura!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10800_00_mma",
+   "text": "¡Ja, ja! Ya veréis qué grande es el mundo,\r\nque os voy a llevar a verlo.\r\nVamos a hacer recuerdos de los buenos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_10900_00_mfa",
+   "text": "Pensándolo bien,\r\nhemos discutido un montón, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11000_00_mma",
+   "text": "¿Tienes algo guardado que nunca me hayas dicho?\r\nSi quieres soltarlo, es ahora o nunca."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1100_00_mma",
+   "text": "Da igual cuándo, siempre acabo con hambre.\r\nAh, ¿así que eso es estar vivo?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11100_00_mfa",
+   "text": "Ojalá hubiéramos salido\r\nmás de escapada juntos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11200_00_mma",
+   "text": "Perdona por haber pensado solo en el trabajo.\r\nPero aún estamos a tiempo, ¿verdad?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11300_00_mfa",
+   "text": "Sí.\r\n¡Vamos a ir a todos los sitios que queramos!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11400_00_mfa",
+   "text": "¿Qué será de la criatura\r\nque llevo dentro?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11500_00_mma",
+   "text": "No lo sé..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11600_00_mfa",
+   "text": "Me habría gustado verle la cara a este bebé."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11700_00_mma",
+   "text": "Oye, ¿y si le ponemos ya nombre?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11800_00_mma",
+   "text": "No sabemos qué pasará, pero\r\nquiero llamarle por su nombre."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_11900_00_mfa",
+   "text": "Tienes razón. Le pondremos\r\nel nombre más bonito del mundo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12000_00_mma",
+   "text": "Ay, una vez antes de morir, aunque fuera una...\r\nme habría gustado tener novia."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1200_00_mma",
+   "text": "Cuando miro esa luz, me entran ganas de llorar.\r\nMe da un miedo que no puedo con él..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12100_00_mma",
+   "text": "¿Yo no... te valgo?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12200_00_mma",
+   "text": "¿Eh? ¿En serio?\r\n¿Y me lo sueltas así, de repente?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12210_00_mma",
+   "text": "Ja, ja. Tenía que haberte dicho\r\nlo que siento mucho antes."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12300_00_mma",
+   "text": "¿Se han llevado a Aeris\r\nen silla de ruedas?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12310_00_mma",
+   "text": "¿La ha pillado el tornado?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12400_00_mma",
+   "text": "No lo sé, pero\r\nno parece que esté malherida."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12500_00_mfa",
+   "text": "Ojalá se recupere pronto\r\ny vuelva a ayudarnos en la tienda."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12600_00_mma",
+   "text": "Claro. Con Aeris\r\nla tienda tiene otra vida."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12700_00_mma",
+   "text": "Sin las especias especiales de Aeris,\r\nesta tienda no sabe igual."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12800_00_mfa",
+   "text": "Eso, eso. Últimamente\r\nel estofado de marche sabe a poco."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_12900_00_mma",
+   "text": "Gracias por todos estos años.\r\n¡Rebajas por cierre de la tienda!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13000_00_mma",
+   "text": "Se vende todo lo que haya en almacén.\r\n¡Llevaos algo, que es lo último!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1300_00_mma",
+   "text": "¿Cómo estará\r\nel otro lado de la grieta?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13100_00_mma",
+   "text": "¿Un recuerdo para llevar?\r\n¡Os lo regalo, gratis!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13200_00_mma",
+   "text": "¡La felicidad está asegurada!\r\n¡Uno por persona, eh!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13300_00_mfa",
+   "text": "¿Alguien quiere chuche?\r\nAhora no hace falta pagar."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13400_00_mfa",
+   "text": "Muchachos, muchachas,\r\nllevaos la que queráis."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13500_00_mma",
+   "text": "¡Venga, una foto de recuerdo!\r\n¡Sonreíd!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13600_00_mma",
+   "text": "¡Venga, como Stamp el perro fiel!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13800_00_mma",
+   "text": "Como va a ser la última foto de recuerdo,\r\nhe pensado encargársela a un profesional."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_13900_00_mma",
+   "text": "Ojalá salga sonriendo bien..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_14000_00_mfa",
+   "text": "¡Ahora fótanos a nosotros!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1400_00_mma",
+   "text": "Shinra lo arreglará, ¿verdad?\r\n¿Eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_14100_00_mfa",
+   "text": "Ojalá salgan bien las fotos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_14200_00_mfa",
+   "text": "Ojalá nos hubiéramos\r\nhecho más fotos juntos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1500_00_mma",
+   "text": "Sigo trabajando\r\npara no darle vueltas a cosas que no quiero pensar."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1600_00_mfa",
+   "text": "Se rumorea que va a caer un meteorito enorme\r\npor la grieta del cielo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1700_00_mfa",
+   "text": "Ya es tarde para arrepentirse,\r\npero deberíamos haber hecho caso a la astrobiología."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1800_00_mfa",
+   "text": "Antes que arrepentirme por aguantar lo que quería hacer,\r\n¡lo pruebo todo ahora que puedo!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_1900_00_mfa",
+   "text": "¿Se habrá calmado Avalancha?\r\nLa verdad es que lo\r\nantishinra ya da igual."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2000_00_mfa",
+   "text": "Dicen que el cielo de Midgar se rompió\r\npor el tornado que provocó Avalancha."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2100_00_mfa",
+   "text": "¿Llegará el día en que no quede\r\nnadie que se acuerde de mí?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2110_00_mfa",
+   "text": "Pensarlo me da una pena..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2200_00_mfa",
+   "text": "Parece que estoy soñando.\r\nEs que no me lo acabo de creer."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2300_00_mfa",
+   "text": "Una vez, solo una vez,\r\nme habría gustado ir a Costa del Sol."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2400_00_mfa",
+   "text": "Cada vez que me meto en la cama, me pregunto\r\nsi habré vivido bien mi vida."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2500_00_mfa",
+   "text": "Ahora me parecen entrañables\r\nlas preocupaciones\r\nde cuando vivía tranquila."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2600_00_mfa",
+   "text": "No sabía que pasar los días con la familia\r\nfuera algo tan feliz."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2700_00_mfa",
+   "text": "Cuando miras la grieta,\r\n¿no se te encoge el pecho?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2710_00_mfa",
+   "text": "¿Cómo puede ser tan bonita?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2800_00_mfa",
+   "text": "Cada mañana, al despertarme, respiro tranquila:\r\n\"menos mal, todavía vivo\"."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_2900_00_mfa",
+   "text": "Dicen que van a parar los reactores de mako. ¿Es verdad?\r\n¿Y es culpa de Avalancha?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3000_00_mfa",
+   "text": "Mi pareja murió en el accidente de la plataforma del sector 7.\r\nY yo ya he dicho: pues hasta aquí."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3100_00_mma",
+   "text": "¿Qué pasa? ¿Qué pasa?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3200_00_mma",
+   "text": "Ya estoy harto de tantas broncas, por favor."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3300_00_mma",
+   "text": "¿Aún quedan restos de Avalancha en activo?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3400_00_mma",
+   "text": "Oye, la plataforma está bien, ¿no?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3500_00_mma",
+   "text": "¿Ha habido un accidente?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3600_00_mma",
+   "text": "¡Déjalos!\r\n¡Que lo destrocen todo!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3700_00_mma",
+   "text": "¿La explosión ha sido por la iglesia?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3800_00_mma",
+   "text": "Habrá sido Avalancha, ¿no?\r\nQue paren ya, por favor."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_3900_00_mfa",
+   "text": "¿Qué? ¿Qué pasa ahora?\r\n¡Basta ya, por favor!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4000_00_mfa",
+   "text": "La explosión ha sido por la iglesia, ¿no?\r\n¿Qué querrían?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4100_00_mfa",
+   "text": "Habrá sido Avalancha\r\notra vez, ¿no?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4200_00_mfa",
+   "text": "Ya no quiero ver más muertes."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4300_00_mfa",
+   "text": "¿Es verdad que ha habido un motín?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4400_00_mfa",
+   "text": "Si destruyeran el planeta entero,\r\nquizá por fin habría paz."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4500_00_mfa",
+   "text": "Si yo solo quiero vivir tranquila..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4600_00_mfa",
+   "text": "Shinra no da abasto ni con\r\nlos restos de Avalancha, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4700_00_mfa",
+   "text": "Seguimos con las novedades sobre la grieta\r\nque ha aparecido de repente sobre Midgar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4800_00_mfa",
+   "text": "Según el departamento científico de Shinra,\r\ntras analizar la grieta...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_4900_00_mfa",
+   "text": "se han medido ondas muy extrañas, pero\r\nno se ha confirmado ningún efecto sobre el cuerpo humano,\r\nasí que no hay peligro.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5000_00_mfa",
+   "text": "Sobre los rumores de que el planeta se acerca a su fin,\r\nel director del departamento de seguridad pública, Heidegger,\r\nha declarado...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5200_00_mfa",
+   "text": "que ahora mismo están volcados con\r\ntoda su fuerza en averiguar la causa,\r\ny ha pedido que no nos dejemos engañar\r\npor informaciones sin fundamento.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5300_00_mfa",
+   "text": "En la rueda de prensa del\r\npresidente Rufus de pasado mañana,\r\njunto con el informe de daños del tornado...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5400_00_mfa",
+   "text": "también se anunciarán las medidas\r\nfrente a la grieta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Locutora"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5500_00_mma",
+   "text": "Hay quien dice que esa grieta en el cielo\r\nes la prueba de que el planeta está sufriendo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5600_00_mfa",
+   "text": "¿Nos habrá abandonado el planeta?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5700_00_mma",
+   "text": "Solo desperdiciamos los dones del planeta y nos peleamos sin parar.\r\nPor eso estará enfadado con nosotros."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5800_00_mma",
+   "text": "O a lo mejor está llorando."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_5900_00_mfa",
+   "text": "Ah...\r\n¿Y qué pasará a partir de ahora?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6000_00_mma",
+   "text": "Al final, el futuro lo decide el planeta, ¿no?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6100_00_mma",
+   "text": "O sea, que si nosotros sobrevivimos o no\r\ntambién depende de lo que decida él."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6200_00_mma",
+   "text": "¿Y tú qué vas a hacer ahora?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6300_00_mma",
+   "text": "Pues... seguir viviendo como siempre, supongo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6400_00_mma",
+   "text": "Qué aburrido.\r\n¿No vas a empezar nada nuevo?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6500_00_mma",
+   "text": "El otro día, por primera vez, recé en la iglesia."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6600_00_mma",
+   "text": "Lo hice imitando a los demás,\r\npero la verdad es que me quedé más tranquilo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6700_00_mma",
+   "text": "Hasta Shinra estará\r\nen un aprieto esta vez, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6800_00_mfa",
+   "text": "Estoy pensando en ir a Cañón Cosmo\r\na preguntar cómo se arregla esto."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6900_00_mma",
+   "text": "La astrobiología no servirá\r\nde nada ahora, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_6910_00_mma",
+   "text": "Rezar no sirve de nada,\r\nal final."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7000_00_mfa",
+   "text": "Entonces, ¿qué hacemos?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7100_00_mma",
+   "text": "Pues... que ya no hay nada que hacer."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7200_00_mfa",
+   "text": "Yo ya he vivido lo suficiente.\r\nSi mi vida acaba aquí, no me arrepiento."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7300_00_mfa",
+   "text": "Pero vosotros aún tenéis toda la vida por delante.\r\nDe verdad, lo siento."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7400_00_mmk",
+   "text": "¿Y por qué te disculpas, abuela?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7500_00_mfk",
+   "text": "Abuela, no llores,\r\nque a mí también me pones triste."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7600_00_fol",
+   "text": "¡Venga, niños, calmaos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Profesora Folie"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7700_00_fol",
+   "text": "¡Vamos a bailar todos juntos!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Profesora Folie"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7800_00_mmk",
+   "text": "¿Qué va a ser de nosotros?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_7900_00_mmk",
+   "text": "¡Uah, la grieta\r\nse está haciendo más grande!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8000_00_mmk",
+   "text": "¿Ya no tenemos que estudiar?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8100_00_mfk",
+   "text": "¿Habrá algo que\r\npodamos hacer?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8200_00_mfk",
+   "text": "¿Ya no vamos a hacernos mayores?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8300_00_mfa",
+   "text": "La profesora Folie es bailarina."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8400_00_mfa",
+   "text": "Baila en el Honeybee Inn, y eso lo ha mantenido\r\nen secreto mucho tiempo..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8500_00_mfa",
+   "text": "Pero ahora intenta animar\r\na los niños con el baile."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8600_00_mfa",
+   "text": "De verdad nos está ayudando un montón."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8700_00_mug",
+   "text": "¿Tú eres el que estaba con Aeris?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8800_00_mug",
+   "text": "Aeris está bien, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Mugi"
+    }
+   ]
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_8900_00_mma",
+   "text": "A partir de ahora hagamos lo que nos dé la gana.\r\nPrimero, dinero. ¿Atracamos a alguien?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9000_00_mfa",
+   "text": "No hace falta hacer el mal por la fuerza."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9100_00_mma",
+   "text": "¡Cállate!\r\nCuando tenga dinero, lo siguiente es la bebida."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9200_00_mfa",
+   "text": "Qué miedo me darías..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9300_00_mma",
+   "text": "¡Sí, me da miedo!\r\n¡¿Y qué pasa?!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9400_00_mma",
+   "text": "Pueblo del planeta, mirad el cielo.\r\n¡Mirad esa herida de desesperación!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9410_00_mma",
+   "text": "El planeta sufre, grita\r\ny se lamenta de dolor."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9500_00_mma",
+   "text": "Ahora mismo, la vida del planeta\r\nestá llegando a su fin."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9510_00_mma",
+   "text": "Pronto morirá la corriente vital.\r\nY nuestras vidas se apagarán con el planeta."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9600_00_mma",
+   "text": "¡Este destino es el castigo\r\nque el planeta impone a nuestra estupidez!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9700_00_mfa",
+   "text": "Pueblo del planeta, mirad el cielo.\r\n¡Mirad esa herida de desesperación!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9710_00_mfa",
+   "text": "El planeta sufre, grita\r\ny se lamenta de dolor."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9800_00_mfa",
+   "text": "El crujido del planeta herido ha desgarrado el cielo."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0100_9900_00_mfa",
+   "text": "Esa herida del cielo es el símbolo\r\nde nuestro pecado por no haber\r\nescuchado el llanto del planeta."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0100_00_mma",
+   "text": "Ya no tiene sentido ir a trabajar."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0200_00_mma",
+   "text": "Aunque huyamos de aquí,\r\nno hay a dónde ir, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0300_00_mma",
+   "text": "Aquí he quedado con mi pareja\r\nmuchas veces, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0400_00_mma",
+   "text": "Estoy esperando a que vuelva mi mujer."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0500_00_mma",
+   "text": "Si los trenes no funcionan,\r\n¿no podrían mandar un helicóptero?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0600_00_mma",
+   "text": "Parece que el túnel en espiral\r\nha quedado muy dañado."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0700_00_mma",
+   "text": "No irá a derrumbarse\r\ntodo Midgar, ¿eh?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0800_00_mma",
+   "text": "En momentos así querría\r\ndistraerme con el trabajo..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_0900_00_mma",
+   "text": "Dicen que hay un motín en el sector 8."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1000_00_mma",
+   "text": "¿Desde la plataforma\r\nse verá mejor la grieta?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1100_00_mfa",
+   "text": "Esta estación ha visto muchas\r\nllegadas y despedidas.\r\nTodo el mundo la quería."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1200_00_mfa",
+   "text": "Mi novio vive en la plataforma,\r\nasí que aquí tengo muchos recuerdos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1300_00_mfa",
+   "text": "Mi marido todavía no ha vuelto..."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1400_00_mfa",
+   "text": "Dicen que han volado la cúpula del edificio de Shinra.\r\n¿Es verdad?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1500_00_mfa",
+   "text": "Pasan tantas cosas que\r\nla gente pierde las ganas de vivir."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1600_00_mfa",
+   "text": "¿Te has enterado? Dicen que Shinra\r\nva a atacar la grieta."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1700_00_mfa",
+   "text": "En el fondo, todos esperamos\r\nque Shinra nos saque\r\nde esta pesadilla."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1800_00_mfa",
+   "text": "¿Será por haber\r\nusado demasiado mako?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1810_00_mfa",
+   "text": "Seguro que el planeta está furioso."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_1900_00_mfa",
+   "text": "Si no funcionan los trenes,\r\n¿no podríamos subir andando por las vías?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2000_00_mfa",
+   "text": "No te dejes engañar por los bulos.\r\nShinra ha dado un comunicado, ¿no?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2100_00_mma",
+   "text": "Todos los trenes a la plataforma están suspendidos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2110_00_mma",
+   "text": "No hay previsión para reanudar el servicio."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2200_00_mma",
+   "text": "No puedo decirles cuándo\r\nse reanudará el servicio."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2210_00_mma",
+   "text": "Esperen el anuncio del departamento\r\nde desarrollo urbanístico."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2300_00_mma",
+   "text": "Todos los trenes a la plataforma están suspendidos."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2310_00_mma",
+   "text": "No hay previsión para reanudar el servicio."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2400_00_mma",
+   "text": "No puedo decirles cuándo\r\nse reanudará el servicio."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2410_00_mma",
+   "text": "Esperen el anuncio del departamento\r\nde desarrollo urbanístico."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2500_00_mfa",
+   "text": "Estofado de marche.\r\n¡Dulce y picante a la vez!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2600_00_mfa",
+   "text": "¡Mucha azúcar y mucho aceite!\r\n¡Muchas calorías!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2700_00_mfa",
+   "text": "¿Quieren albóndigas especiales\r\nde la barriada del sector 5?"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2800_00_mfa",
+   "text": "Con nuestra salsa secreta, dulce y picante."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_2900_00_mma",
+   "text": "¡Las mejores albóndigas\r\ndulces y picantes del suburbio!"
+  },
+  {
+   "id": "$MIDGR_NPC_10_0200_3000_00_mma",
+   "text": "La salsa secreta es de nuestra casa, que fue la primera."
+  },
+  {
+   "id": "$MIDGR_NPC_10_0300_togaki_00",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": ""
+    }
+   ]
+  }
+ ]
+}

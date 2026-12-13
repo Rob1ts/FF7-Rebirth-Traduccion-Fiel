@@ -1,0 +1,14 @@
+0| Sobre el sector 7.
+1| No preguntar nada.
+2| Se llama Mara.
+3| Después de dejaros en el mercado Muro,\nme puse a preguntar a sus conocidos por si sabían algo.
+4| Pero ella había logrado\nescapar de Don Corneo...
+5| y yo trabajaba para él,\nasí que ni de coña iban a soltar prenda.
+6| Al final me enteré de que\nse había ido de Midgar.
+7| Y ahora me paso todo el día preguntando de sitio en sitio,\na ver si doy con ella.
+8| Andreas y compañía lo abrieron\na los refugiados del sector 7.
+9| Ahora hay mucha más gente\ny está todo un poco patas arriba.
+10| Don Corneo ha caído en desgracia, y nadie más tiene enchufe\ncon Shinra para conseguir favores.
+11| Sinceramente,\nno sé cuánto tiempo aguantará.
+12| He oído que Madame M intenta poner orden,\npero ¿quién sabe si podrá?
+13| El sector 7... Por ahora, la situación pinta bastante mal.

@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "¿No íbamos a ir en chocobo?", "s": ["Barret"]},
+ {"t": "Ir a pie sería peligroso.", "s": ["Red XIII"]},
+ {"t": "Tenemos que conseguir chocobos.", "s": ["Tifa"]},
+ {"t": "¿No vamos a por chocobos?", "s": ["Aeris"]},
+ {"t": "Vaya, vaya:\r\nestáis todos aquí, por lo que veo.", "s": ["Ranchero"]},
+ {"t": "¡Ah!", "s": ["Aeris"]},
+ {"t": "¡El señor del camión!", "s": ["Aeris"]},
+ {"t": "Muchas gracias por lo del otro día.", "s": ["Tifa"]},
+ {"t": "¡Qué menos! Para señoritas como vosotras,\r\nsiempre estoy disponible.", "s": ["Ranchero"]},
+ {"t": "Ups, pero aún no me he presentado.", "s": ["Ranchero"]},
+ {"t": "Me llamo Gurin. Encantado.", "s": ["Gurin"]}
+]

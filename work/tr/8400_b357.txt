@@ -1,0 +1,18 @@
+0| Desde aquí pueden acceder a las distintas zonas.
+1| Les aconsejo que visiten nuestro paraíso dorado\ndejándose guiar por su propia curiosidad.
+2| El gong del encuentro entre la tropa de Dio y el clan Corneo...
+3| sonará mañana en la plaza de Combate.
+4| ¡No se pierdan tan increíble evento!
+5| El gran evento del año se celebrará mañana en el Musculiseo.
+6| ¡Hay que animar a nuestro director Dio, que va a estar muy reñido!
+7| No sé si apostar por el chocobo de Sam...
+8| ¿Voy a lo seguro? ¿O me arriesgo?
+9| Creo que hoy triunfo. ¡Tengo una buena corazonada!
+10| Te lo pasas muy bien de espectador,\npero es mejor adivinar a ver quién gana.
+11| El truco está en elegir el chocobo que parezca más decidido.
+12| Los chocobos de Sam tienen mucha personalidad.
+13| No sé qué es mejor, si elegir al jinete o al chocobo...
+14| Me encanta Hiperión, el chocobo de Joe.
+15| No me decido, así que me quedo con el más mono.
+16| En los marcadores, los chocobos ganadores\nparecen tener un brillo propio.
+17| ¡Estos chocobos son superrápidos!

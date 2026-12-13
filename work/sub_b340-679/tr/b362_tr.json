@@ -1,0 +1,23 @@
+{
+ "$WORLD_QST_01_0600_1210_00_red": {"text": "Es que nosotros estamos en mitad de una gran travesía:\nla de proteger el planeta, ¿no?", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1300_00_red": {"text": "¡Bien! ¡Recibamos el aliento del planeta en las velas\ny sigamos la aventura cabalgando las olas del flujo vital!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1400_00_red": {"text": "¡Rumbo a babor!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1500_00_red": {"text": "", "subs": ["Red XIII"]},
+ "$WeakPoint": {"text": "Núcleo del generador"},
+ "$WorldSys_AssessedEnemies_Notify": {"text": "Los enemigos analizados\nde <object=1> han llegado a <count=0>."},
+ "$WorldSys_CampPoint_001": {"text": "¿Quieres usar «<object=0>» y descansar en el punto de acampada?"},
+ "$WorldSys_CampPoint_002": {"text": "Descansar"},
+ "$WorldSys_CampPoint_003": {"text": "No descansar"},
+ "$WorldSys_CampPoint_Notify": {"text": "No tienes ningún «cojín», así que\nno puedes usar el punto de acampada."},
+ "$WorldSys_EnemyList_Notify": {"text": "La lista de enemigos\nde <object=1> ha llegado a <count=0>."},
+ "$WorldSys_HubClear_Notify": {"text": "Información analizada enviada a Chadley."},
+ "$WorldSys_HubClear_Notify_BattleMission": {"text": "¡Has completado todas las misiones de combate!"},
+ "$WorldSys_HubClear_Notify_ResolutionUp": {"text": "El nivel de análisis de <object=0> ha subido <count>."},
+ "$WorldSys_LifeSpot_Clear": {"text": "Análisis del punto de flujo vital completado."},
+ "$WorldSys_MoogleShop_ItemIncrease_010": {"text": "La tienda del moguri ha subido de nivel."},
+ "$WorldSys_SubjugationList_Notify": {"text": "La lista de exterminio e investigación se ha actualizado."},
+ "$WorldSys_SwimmingRestrict": {"text": "No puedes seguir nadando más allá."},
+ "$WorldSys_UmiChocoboRestrict": {"text": "El chocobo marino no puede avanzar más."},
+ "$alert_message_0000_0000": {"text": "Ahora <object=0> no puede cambiar de equipamiento."},
+ "$alert_message_0000_0001": {"text": "Ahora <object=0> no puede cambiar de materia."}
+}

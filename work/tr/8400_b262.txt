@@ -1,0 +1,7 @@
+0| ¡Ni lo intentes!
+2| Muy bien.
+3| ¡Pues aún no has visto nada!
+6| ¡Hala! ¡¿Ya está el pescao vendido?!
+7| ¡Ni de coña! ¿Eh, Rude?
+9| Sí. Esto solo acaba de empezar.
+11| ¡Muy buenas, damas y caballeros!\nLes pido que dirijan su mirada al centro del coliseo.

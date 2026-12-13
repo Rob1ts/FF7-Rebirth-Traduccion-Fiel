@@ -1,0 +1,17 @@
+T = {
+    "$C2210_MAIN_4700_0700_00_mmk": "¡Uala, qué pasada!",
+    "$C2210_MAIN_4700_0800_00_mfk": "¡Mira, comida! ¡Ven, ven!",
+    "$C2210_MAIN_4800_0100_00_red": "Los niños me están apuntando.\r\nSe mueren de ganas de acariciarme.",
+    "$C2210_MAIN_4800_0200_00_red": "Quien lleva pelaje... si te toman por un peluche, estás acabado.",
+    "$C2210_MAIN_4900_0100_00_art": "Hay que reunir a las tropas.",
+    "$C2210_MAIN_4900_0200_00_tif": "Capitán, ¿se ha olvidado de su trabajo?",
+    "$C2210_MAIN_5000_0100_00_cld": "¡La Séptima Compañía de Infantería de Midgar se presenta!",
+    "$C2210_MAIN_5000_0200_00_skf": "Parece que esta vez habéis llegado a tiempo.",
+    "$C2210_MAIN_5000_0300_00_skf": "El desfile empieza dentro de poco.\r\n¿No tenéis nada pendiente?",
+    "$C2210_MAIN_5000_0310_00_sys": "¿Empezamos el desfile?",
+    "$C2210_MAIN_5000_0320_00_sys": "<button=main-story>Sí",
+    "$C2210_MAIN_5000_0330_00_sys": "No",
+    "$C2210_MAIN_5000_0340_00_sys": "Practicar otra vez",
+    "$C2210_MAIN_5000_0350_00_sys": "Revisar la formación",
+    "$C2210_MAIN_5100_0100_00_skf": "¿Estáis listos?",
+}

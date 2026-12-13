@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Yuffie"}},
+ "2": {"subs": {"ACTOR": "Red XIII"}},
+ "3": {"subs": {"ACTOR": "Yuffie"}},
+ "4": {"subs": {"ACTOR": "Red XIII"}},
+ "5": {"text": "¿Cloud?", "subs": {"ACTOR": "Tifa"}},
+ "6": {"text": "Pues...", "subs": {"ACTOR": "Cloud"}},
+ "7": {"subs": {"ACTOR": "Cloud"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Aprovecha.", "subs": {"ACTOR": "Sephiroth"}},
+ "10": {"text": "Diviértete, Cloud.", "subs": {"ACTOR": "Sephiroth"}},
+ "11": {"subs": {"ACTOR": "Cloud"}},
+ "12": {"text": "Cloud.", "subs": {"ACTOR": "Aeris"}}
+}

@@ -1,0 +1,25 @@
+$GOLDS_NPC_10_0400_1200_00_mmk||あのチョコボ　ウキウキしてる！|¡Ese chocobo está en racha!
+$GOLDS_NPC_10_0400_1300_00_mmk||うおお　クチバシすげー！|¡Halaaa! ¡Mira ese pico!
+$GOLDS_NPC_10_0400_1400_00_mfk||チョコボって　すごく賢いんだよ！|¡Los chocobos son muy inteligentes!
+$GOLDS_NPC_10_0400_1500_00_mfk||ねえ　いろんな色のチョコボがいるよ！|¡Mira, hay chocobos de todos los colores!
+$GOLDS_NPC_10_0400_1600_00_mfk||わたしもチョコボに乗ってみたいな～|Yo también quiero montar en un chocobo...
+$GOLDS_NPC_10_0400_1700_00_mma||よし　そこで仕掛けろ！|Vamos, ¡tú puedes!
+$GOLDS_NPC_10_0400_1800_00_mma||頼む　勝ってくれよ～！|¡Venga, vas a ganar!
+$GOLDS_NPC_10_0400_1900_00_mma||きたきたきたきたきたー！|¡Va, va, va, va, va, va!
+$GOLDS_NPC_10_0400_2000_00_mma||サムのチョコボを押さえ込め！|¡Ojito con el chocobo de Sam!
+$GOLDS_NPC_10_0400_2100_00_mfa||そのまま逃げ切って　お願い！|¡Sigue así! ¡Lo vas a conseguir!
+$GOLDS_NPC_10_0400_2200_00_mfa||うそ　追いあげてきた！|¡Nooo! ¡Lo han adelantado!
+$GOLDS_NPC_10_0400_2300_00_mfa||ちょっと　体力を残しておかないと！|¡Jopé! ¡Guárdate algo para luego!
+$GOLDS_NPC_10_0400_2400_00_mfa||賭けてなくても燃えちゃう！|¡A mí lo que me gusta es animarlos!
+$GOLDS_NPC_10_0400_2500_00_mma||よ～し　やったー！|¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2501_00_mma|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2502_00_mma|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2503_00_mma|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2508_00_mfa|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2509_00_mfa|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2510_00_mfa|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2511_00_mfa|||¡Eso es! ¡Bieeen!
+$GOLDS_NPC_10_0400_2600_00_mma||あ～あ……|
+$GOLDS_NPC_10_0400_2601_00_mma|||
+$GOLDS_NPC_10_0400_2602_00_mma|||
+$GOLDS_NPC_10_0400_2603_00_mma|||

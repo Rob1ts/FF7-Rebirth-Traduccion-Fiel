@@ -1,0 +1,24 @@
+$GOLDS_NPC_10_0600_1900_00_mfk||いちばんマッスルなのは
+ディオ園長だよ！|¡El más musculitos es el director Dio!
+$GOLDS_NPC_10_0600_2000_00_mfk||どのバトラーもカッコいいね！|¡Todos los luchadores son buenísimos!
+$GOLDS_NPC_10_0600_2100_00_mma||神羅の警備兵がいるな
+なにかあったのか？|Hay centinelas de Shinra. ¿Qué habrá pasado?
+$GOLDS_NPC_10_0600_2200_00_mma||やけに警備が厳重だな|Han reforzado la seguridad.
+$GOLDS_NPC_10_0600_2300_00_mma||お偉いさんでも見に来てんのかね|Quizá ha venido algún pez gordo.
+$GOLDS_NPC_10_0600_2400_00_mfa||なんで神羅の兵士がいるんだろう|¿Qué hacen los centinelas aquí?
+$GOLDS_NPC_10_0600_2500_00_mfa||神羅の偉い人が遊びにきたんだって|Debe de haber algún alto cargo de Shinra.
+$GOLDS_NPC_10_0600_2600_00_mfa||兵隊さんがコロシアムに出るの？|¿Los centinelas también participan en el Musculiseo?
+$GOLDS_NPC_10_0600_2700_00_mma|警備員|目撃情報を集めたら
+園長に報告しろ|Primero, pregunta a los testigos y luego, informa al director.
+$GOLDS_NPC_10_0600_2800_00_mma|警備員|遺体の収容場所は確保できたか？|¿Has encontrado algún sitio para dejar los cuerpos?
+$GOLDS_NPC_10_0600_2900_00_mma|警備員|ほかのスクエアの状況を確認してくれ|Echa un ojo también a las otras zonas.
+$GOLDS_NPC_10_0600_3000_00_mfa|警備員|現在　調査中です
+なにもお答えできません|Sí, estamos en ello. Aún no sabemos nada.
+$GOLDS_NPC_10_0600_3100_00_mfa|警備員|ゲストの避難が最優先よ|Lo primero es evacuar a los visitantes.
+$GOLDS_NPC_10_0600_3200_00_mma|警備員|こちらは現在　封鎖中です|La zona está cerrada al público.
+$GOLDS_NPC_10_0600_3300_00_mma|警備員|申し訳ありません　お通しできません|Lo siento, el acceso está restringido.
+$GOLDS_NPC_10_0600_3400_00_mma||マッスルコロシアム始まって以来の
+ビッグイベントだな|Diría que es el mayor evento desde que se abrió el Musculiseo.
+$GOLDS_NPC_10_0600_3500_00_mma||第２のウォール・マーケットが
+誕生しちまうかもな|Me recuerda al mercado Muro.
+$GOLDS_NPC_10_0600_3600_00_mma||ディオ軍団のメンバーが気になるな|¿Quién estará en la tropa de Dio?

@@ -1,0 +1,18 @@
+{
+ "$COSTT_NPC_10_0600_14000_00_mma": {"text": "Lo típico en vacaciones\r\nes leer y dormir la siesta."},
+ "$COSTT_NPC_10_0600_1400_00_mfa": {"text": "El birrueda da miedo.\r\nYa no quiero montarme."},
+ "$COSTT_NPC_10_0600_14100_00_mma": {"text": "Las olas se han llevado\r\nel libro que estaba leyendo."},
+ "$COSTT_NPC_10_0600_14300_00_mfa": {"text": "En las librerías\r\nme quedaría para siempre."},
+ "$COSTT_NPC_10_0600_14400_00_mfa": {"text": "Ah, yo\r\nsolo he entrado a refrescarme."},
+ "$COSTT_NPC_10_0600_14600_00_mma": {"text": "¡La mejor tienda de objetos de Costa\r\nes la mía!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_14700_00_mma": {"text": "¡Llévese algo para acompañar el viaje!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_14900_00_mma": {"text": "Muy buenas. Si busca productos de primera,\r\n¡esta es su tienda!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_1500_00_mfa": {"text": "Qué resort tan bonito.\r\nQuiero volver enseguida."},
+ "$COSTT_NPC_10_0600_15100_00_mma": {"text": "Olvida la tienda del callejón, no vale nada.\r\nLa mejor tienda de Costa es la mía.", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_15200_00_mma": {"text": "¡La mejor tienda de objetos de Costa\r\nes la mía!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_15300_00_mma": {"text": "¡Deja los objetos en manos de mi tienda!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_15400_00_mma": {"text": "Adelante, adelante. ¡Vaya buen ojo tiene usted!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_15700_00_mma": {"text": "La tienda de la avenida no sabe distinguir la calidad.\r\nSi compra objetos, ¡vuelva a la mía!", "subs": {"ACTOR": "Dependiente"}},
+ "$COSTT_NPC_10_0600_15800_00_mfa": {"text": "¡Pasen a ver nuestros accesorios\r\nexclusivos de Costa!", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_15900_00_mfa": {"text": "Tenemos de todo,\r\ndesde novedades hasta piezas vintage.", "subs": {"ACTOR": "Dependienta"}}
+}

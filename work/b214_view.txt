@@ -1,0 +1,22 @@
+$C3230_MAIN_2300_0080_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_2300_0090_00_red|レッドXIII|それじゃあ　次は……|Pues... entonces, ahora...
+$C3230_MAIN_2300_0100_00_red|レッドXIII|クラウド～！
+オイラ　ゴンドラにも乗ってみたい|¡Cloud! ¡Quiero subir a la noria!
+$C3230_MAIN_2400_0070_00_cid|シド||
+$C3230_MAIN_2400_0080_00_cid|シド|まあよかったな
+で　なんでエアリスが歌ってたんだ？|Pues ha estado bien. Por cierto, ¿alguien me explica por qué ha salido a cantar Aeris?
+$C3230_MAIN_2400_0090_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_2400_0100_00_cat|ケット・シー|あの　みなさん
+次はゴンドラ　乗ってみます？|A ver, prrrstadme atención. ¿Os apetece una vueltecita en la noria?
+$C3230_MAIN_2400_0200_00_cid|シド|いいじゃねえか　ゴンドラでかっ飛ばそうぜ|¡Planazo en las alturas! ¡Cuenta conmigo!
+$C3230_MAIN_2500_0100_00_mma|スタッフ|この時間は
+カップルタイムとなっております|Esta franja horaria está dedicada a las parejas.
+$C3230_MAIN_2500_0200_00_mma|スタッフ|恋人やお友達を乗せ　ゴンドラは
+ゴールドソーサーを巡る旅に出ます|Vuelva con su pareja, o bien con un amigo, y disfrute del Gold Saucer por todo lo alto.
+$C3230_MAIN_2500_0300_00_mma|スタッフ|窓枠で切り取られた　きらびやかな景色
+それはまるで　ふたりきりの美術館|Podrán contemplar las hermosas vistas, enmarcadas por la ventana de la cabina como si fueran un cuadro de un museo...
+$C3230_MAIN_2500_0400_00_mma|スタッフ|至福のひとときを
+存分にお楽しみください|Será una experiencia inolvidable.
+$C3230_MAIN_2600_0080_00_sfa|スタッフ|申し訳ございません|Lo siento, caballero.

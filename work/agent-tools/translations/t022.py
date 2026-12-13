@@ -1,0 +1,16 @@
+T = {
+    "$C2120_MAIN_2400_0900_00_art": "Gracias por la ronda.",
+    "$C2120_MAIN_2400_1000_00_art": "Estarás agotado. Descansa un rato.",
+    "$C2120_MAIN_2500_0100_00_art": "Adelante.",
+    "$C2120_MAIN_2500_0200_00_art": "Apenas hace que salimos de Midgar,\r\npero siento que estamos muy lejos.",
+    "$C2120_MAIN_2500_0300_00_art": "¿Qué tal estarán mi madre y Marlene?",
+    "$C2120_MAIN_2500_0400_00_cld": "¿Quieres volver?",
+    "$C2120_MAIN_2500_0500_00_art": "Hay que perseguir a Sephiroth.",
+    "$C2120_MAIN_2500_0600_00_cld": "Sí.",
+    "$C2120_MAIN_2500_0700_00_art": "Oye, ¿te acuerdas\r\nde cuando nos conocimos?",
+    "$C2120_MAIN_2500_0710_00_sys": "¿Te acuerdas de cuando nos conocimos?",
+    "$C2120_MAIN_2500_0720_00_sys": "Me endosaste una flor",
+    "$C2120_MAIN_2500_0730_00_sys": "Fue en la iglesia",
+    "$C2120_MAIN_2500_0740_00_sys": "No me acuerdo",
+    "$C2120_MAIN_2500_0800_00_cld": "Me endosaste una flor",
+}

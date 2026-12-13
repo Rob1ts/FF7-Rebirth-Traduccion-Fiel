@@ -1,0 +1,16 @@
+$C2630_MAIN_0600_0700_00_cld|クラウド|どうして　ここに？|¿Qué haces aquí?
+$C2630_MAIN_0600_0700_05_grb|グリングリン||
+$C2630_MAIN_0600_0800_00_grb|グリングリン|ピコを　チョコボレースに出すために
+ゴールドソーサーに来たんだけど|Vine al Gold Saucer para entrar en la competición con Piko...
+$C2630_MAIN_0600_0900_00_grb|グリングリン|こいつらに　捕まっちゃって|¡y estos tipos me secuestraron!
+$C2630_MAIN_0600_1000_00_gas|ブラザー・ガス|おいおい　ひと聞きの悪いこと言うなよ|Oye, tú, esas son palabras mayores.
+$C2630_MAIN_0600_1100_00_gas|ブラザー・ガス|砂漠で迷子になってるところを
+俺たちが　助けてやったんだろ？|Te perdiste en el desierto y te rescatamos, ¿o no?
+$C2630_MAIN_0600_1100_02_gas|ブラザー・ガス||Como nos vaciles, ¡nos cargamos a tu chocobo y nos lo zampamos!
+$C2630_MAIN_0600_1100_05_grb|グリングリン||
+$C2630_MAIN_0600_1200_00_cld|クラウド|まさか　ピコに乗るのか|¿Voy a competir a lomos de Piko?
+$C2630_MAIN_0600_1300_00_est|エスト|ご明察～！|¡Muy avispado!
+$C2630_MAIN_0600_1400_00_cld|クラウド|勝てるのか？|¿Podrá ganar?
+$C2630_MAIN_0600_1500_00_grb|グリングリン|はじめての砂漠で　かなりまいってるみたい|El desierto lo ha dejado exhausto.
+$C2630_MAIN_0600_1600_00_grb|グリングリン|しっかり食べさせてスタミナを戻さないと
+レースで勝つのは　厳しいね|Lo veo crudo, como no coma y recupere sus fuerzas.

@@ -1,0 +1,16 @@
+{
+ "$CORLE_QST_06_1000_0400_00_kre": {"text": "Entonces tendré que ir a que el alcalde me pague por el éxito.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_0500_00_cld": {"text": "Espera.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_0500_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_0600_00_cld": {"text": "El encargo del alcalde aún no ha terminado.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_0700_00_kre": {"text": "Ah, ¿no? ¿Y qué pasa?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_0800_00_cld": {"text": "Me han encargado acabar contigo.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_0900_00_kre": {"text": "¿Perdona? ¿Eso... es broma?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1000_00_cld": {"text": "Si se queda en broma o no depende de tu respuesta.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_1000_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1100_00_kre": {"text": "Pero... ¿por qué?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1200_00_kre": {"text": "Hemos hecho lo que nos pedía.\r\n¿Qué le molesta?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1300_00_sys": {"text": "¿Qué le molesta?"},
+ "$CORLE_QST_06_1000_1400_00_sys": {"text": "Que te hagas pasar por mercenaria."},
+ "$CORLE_QST_06_1000_1500_00_sys": {"text": "Que abandones los encargos."}
+}

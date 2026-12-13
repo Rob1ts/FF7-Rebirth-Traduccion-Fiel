@@ -1,0 +1,11 @@
+0| Pero si se me presenta la oportunidad,\nme ayudará, ¿no, Cloud?
+1| Te recuerdo que soy el jinete ganador de la Copa de Oro.
+4| No voy a ensuciarme las manos con esa gentuza.
+5| ¡Cierto!
+6| Tendré que ganar más carreras\npara poder hacerme cargo del negocio.
+7| También me gustaría estudiar más a fondo a los chocobos salvajes.
+8| ¡He visto su enfrentamiento con Don Corneo!\nHa sido un gustazo ver la paliza que le ha dado.
+9| Ojalá ese canalla se quede varado sin agua en el desierto.
+10| Estoy releyendo todos los apuntes que mis padres me dejaron.\nLa verdad es que es muchísima información.
+11| Los empleados del negocio de Sam\nme van a enseñar acerca del impacto medioambiental.
+12| ¿Cómo le va con las carreras de chocobos?

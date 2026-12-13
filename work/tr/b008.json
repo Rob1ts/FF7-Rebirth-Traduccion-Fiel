@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Tifa"]},
+ {"t": "¿Entonces es que desconfías de mí?\r\n¿Que no soy la misma que entonces?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Nunca habría imaginado que me dudaras así.", "s": ["Tifa"]},
+ {"t": "Oye, mira.", "s": ["Tifa"]},
+ {"t": "Ahí está, la cicatriz de aquel día.", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Quien me sacó del reactor de mako\r\nfue el maestro Zangan.", "s": ["Tifa"]},
+ {"t": "Me llevó en brazos y bajó el río jugándose la vida.", "s": ["Tifa"]},
+ {"t": "El médico que me atendió me operó toda la noche\r\ny las enfermeras no se apartaron de mi lado ni un momento.", "s": ["Tifa"]},
+ {"t": "Gracias a esa gente sigo viva.", "s": ["Tifa"]}
+]

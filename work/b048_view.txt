@@ -1,0 +1,21 @@
+$C2620_MAIN_0930_0100_00_mfa|Ｇモーグリ|ゴールドソーサーへ　ようこそクポ|¡Bienvenidos al Gold Saucer, kupó!
+$C2620_MAIN_0930_0200_00_mfa|Ｇモーグリ|入場ゲートは　この先クポ
+楽しんでいってクポ～！|El acceso al parque es por aquí. ¡Pasadlo de lujo, kupó!
+$C2620_MAIN_0940_0100_00_mfa|Ｇモーグリ|ワンダースクエアへ　ようこそクポ
+お客様のアクセスを確認したクポ！|¡Esta es la plaza Maravilla, kupó! ¡Adelante y a disfrutar, kupó!
+$C2620_MAIN_0940_0200_00_mfa|Ｇモーグリ|チョコボスクエアへ　ようこそクポ
+いつでもチョコボに会いに来てクポ！|¡Esta es la plaza Chocobo, kupó! ¡Aquí se disputan las carreras más plumíferas!
+$C2620_MAIN_0940_0300_00_mfa|Ｇモーグリ|スピードスクエアへ　ようこそクポ
+案内できるスクエアが広がったクポ！|¡Esta es la plaza Vórtice, kupó! ¡Un nuevo horizonte del Gold Saucer!
+$C2620_MAIN_0940_0400_00_mfa|Ｇモーグリ|バトルスクエアへ　ようこそクポ
+お客様のパスを更新したクポ！|¡Esta es la plaza de Combate, kupó! ¡Aquí se viene a dar guerra!
+$C2620_MAIN_0940_0500_00_mfa|Ｇモーグリ|イベントスクエアへ　ようこそクポ
+ガイドできるスクエアに追加したクポ！|¡Esta es la plaza de Eventos, kupó! ¡Ven a vivir momentos inolvidables!
+$C2620_MAIN_0940_0600_00_mfa|Ｇモーグリ|スカイホイールスクエアへ　ようこそクポ
+ガイドできるスクエアが増えたクポ！|¡Esta es la plaza de la Noria, kupó! ¡Un destino que da mil vueltas al resto!
+$C2620_MAIN_1000_0050_05_mma|||
+$C2620_MAIN_1000_0050_08_mfa|観光客|どうしよっかな～　これかな！|A ver, a ver... ¡Ajá!
+$C2620_MAIN_1000_0050_11_mfa|||
+$C2620_MAIN_1000_0050_16_dio|ディオ||
+$C2620_MAIN_1000_0050_19_skm|||
+$C2620_MAIN_1000_0050_22_dio|ディオ||

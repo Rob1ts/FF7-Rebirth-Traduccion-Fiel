@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_2400_00_ttv": "¡Tifa no afloja!",
+    "$C2310_MAIN_1100_2500_00_ttv": "Tifa\r\n¡a ver si remata de una vez!",
+    "$C2310_MAIN_1100_2600_00_ttv": "¡Barret ataca con denuedo!",
+    "$C2310_MAIN_1100_2700_00_ttv": "¡Barret no se detiene!",
+    "$C2310_MAIN_1100_2800_00_ttv": "Barret lleva buen ritmo.",
+    "$C2310_MAIN_1100_2900_00_ttv": "Wize\r\n¡anda, qué margen tiene!",
+    "$C2310_MAIN_1100_3000_00_ttv": "Wize, ¿pero cómo es eso?\r\nEstá plantando cara mejor de lo previsto.",
+    "$C2310_MAIN_1100_3100_00_ttv": "Wize\r\naguanta más de lo que parecía.",
+    "$C2310_MAIN_1100_3200_00_ttv": "Félix\r\n¡se permite hasta provocar!",
+    "$C2310_MAIN_1100_3300_00_ttv": "¡Félix no puede\r\nocultar su sonrisa!",
+    "$C2310_MAIN_1100_3400_00_ttv": "Félix se lo está\r\ntomando a guasa.",
+    "$C2310_MAIN_1100_3500_00_ttv": "¡Hasta parece que se oye\r\nreír a Madame M!",
+    "$C2310_MAIN_1100_3600_00_ttv": "Madame M se abanica\r\ncon toda la calma.",
+}

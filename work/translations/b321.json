@@ -1,0 +1,16 @@
+{
+ "$COSTT_QST_01_0200_0900_00_mma": {"text": "Tú te dedicas a esto, ¿no?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0200_1000_00_mma": {"text": "A los profesionales tipo \"mi vida es el tiro\"\r\nno os dejamos participar.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0200_1100_00_blt": {"text": "¿Pero qué dices?", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_1200_00_blt": {"text": "¡Pues ponedlo bien grande en un cartel!\r\n¡Decidlo desde el principio!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_1210_00_blt": {"text": "¿No será una norma inventada sobre la marcha?", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_1210_05_mma": {"text": "", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0200_1300_00_cld": {"text": "Lo hago yo.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0200_1300_05_blt": {"text": "", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_1400_00_blt": {"text": "No me avergüences, ¿eh?", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_1500_00_sys": {"text": "<color=yellow>[Pirata al Abordaje: fase del barco pirata]</color>\r\n¿Quieres intentarlo?"},
+ "$COSTT_QST_01_0200_1600_00_sys": {"text": "Sí"},
+ "$COSTT_QST_01_0200_1700_00_sys": {"text": "No"},
+ "$COSTT_QST_01_0200_1800_00_mma": {"text": "Bueno, avísame cuando estés listo.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0300_0100_00_blt": {"text": "El truco del tiro al blanco es meter tripa\r\ny disparar con fuerza.", "subs": {"ACTOR": "Barret"}}
+}

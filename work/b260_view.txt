@@ -1,0 +1,14 @@
+$C3230_MAIN_5950_0100_00_dio|ディオ|ブラボー　それでは始めようか！|¡Bravo! ¿Empezamos?
+$C3230_MAIN_5950_0100_18_koc|コッチ||
+$C3230_MAIN_5950_0100_19_soc|ソッチ||
+$C3230_MAIN_5950_0200_00_soc|コッチ＆ソッチ|盛り上げるなら　オレたち
+ソッチとコッチにま・か・せ・な！|¡Aquí están los elegidos! ¡Dejadlo en manos de Scotch y Kotch!
+$C3230_MAIN_5950_0201_00_koc|コッチ||¡Aquí están los elegidos! ¡Dejadlo en manos de Scotch y Kotch!
+$C3230_MAIN_5950_0300_00_koc|コッチ|どいつもこいつも　見とけ　このバトル！|Ni parpadeéis. ¡¿Listos para darle caña, colegas?!
+$C3230_MAIN_5950_0310_00_koc|コッチ＆ソッチ|準備はいいか　お・ま・え・ら！|¡¿Queréis bronca, colegas?!
+$C3230_MAIN_5950_0311_00_soc|ソッチ||
+$C3230_MAIN_5950_0400_00_soc|ソッチ|ボーナスラウンド|¡Vamos con la ronda especial!
+$C3230_MAIN_5950_0400_03_lud|ルード||
+$C3230_MAIN_5950_0411_00_koc|コッチ||¡Al lío!
+$C3230_MAIN_5950_0500_00_soc|コッチ＆ソッチ|かませ～！|¡Al lío!
+$C3230_MAIN_6050_0000_03_lud|ルード||

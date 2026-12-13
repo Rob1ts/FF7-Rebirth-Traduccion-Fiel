@@ -1,0 +1,26 @@
+$GOLDS_NPC_10_0400_4800_00_mfa||『クラウド～！』って叫びすぎて
+声がかれちゃった|Me he quedado sin voz de tanto gritar tu nombre.
+$GOLDS_NPC_10_0400_4900_00_mfa|||<i>¡Les doy la bienvenida a la plaza Chocobo!</i>
+$GOLDS_NPC_10_0400_5000_00_mfa|||<i>¡Están en el reino de las carreras de chocobos, donde su plumaje amarillo corta el viento!</i>
+$GOLDS_NPC_10_0400_5010_00_mfa|||<i>Gracias a las pantallas gigantes, ¡no perderán de vista a nuestros valientes chocobos!</i>
+$GOLDS_NPC_10_0400_5100_00_mfa|||<i>A lomos de estos pajaritos van las aspiraciones de su rancho y su público.</i>
+$GOLDS_NPC_10_0400_5200_00_mfa|||<i>¡Así que desgañítense animándoles para que lo den todo!</i>
+$GOLDS_NPC_10_0400_5300_00_mfa|||<i>Eso sí: su salud es muy importante y nos gustaría pedirles que no se alteren mucho durante los momentos cruciales.</i>
+$GOLDS_NPC_10_0400_5500_00_mfa|||<i>Les recordamos que en la plaza Chocobo se celebra la competición de chocobos más esperada: ¡la Copa de Oro!</i>
+$GOLDS_NPC_10_0400_5600_00_mfa|||<i>Todas las carreras han sido con esta competición en mente.</i>
+$GOLDS_NPC_10_0400_5700_00_mfa|||<i>¡No se pierdan este evento único en el mundillo de los chocobos!</i>
+$GOLDS_NPC_10_0400_5800_00_mfa|レポーター|おめでとうございます
+今回のレースはいかがでしたか？|Nuestra más sincera enhorabuena. Díganos, ¿qué le ha parecido la carrera?
+$GOLDS_NPC_10_0400_5900_00_mfa|騎手|暴れん坊のチョコボだったので
+コントロールするのに苦労しました|Ha sido todo un reto: mi chocobo estaba muy inquieto y he tenido que mantenerlo a raya.
+$GOLDS_NPC_10_0400_6000_00_mma|騎手|ぬるいレースだった
+ほかの騎手は鍛錬が足りん|No ha sido para tanto; el nivel de los otros jinetes me ha parecido bastante mediocre.
+$GOLDS_NPC_10_0400_6100_00_mma|騎手|いつもどおり　チョコボとお話しながら
+楽しく駆け抜けたクエ！|¡Me lo he pasado genial! ¡Todo el rato charlando con mi chocobo, kué!
+$GOLDS_NPC_10_0400_6200_00_mfa|レポーター|ありがとうございます|Muchas gracias.
+$GOLDS_NPC_10_0400_6210_00_mfa|レポーター|今回のレース
+勝因はズバリなんでしょう？|Díganos, ¿cuál cree que ha sido la clave para triunfar?
+$GOLDS_NPC_10_0400_6300_00_mfa|騎手|チョコボの性格やクセを知り尽くした
+チョコボアドバイザーのおかげですね|El hecho de conocer a tu chocobo en profundidad. ¡Le debo la vida a mi asesor!
+$GOLDS_NPC_10_0400_6400_00_mma|騎手|当然　俺の腕だ
+それ以外になにがある？|Pues tener maña. ¿Acaso hay algo más?

@@ -1,0 +1,15 @@
+[
+ {"t": "Ya te digo.", "s": ["Cloud"]},
+ {"t": "Vamos.", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "El viaje de verdad empieza ahora, ¿no?", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "", "s": ["Red XIII"]},
+ {"t": "Cuenta conmigo.", "s": ["Red XIII"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "¡Eso es!", "s": ["Barret"]},
+ {"t": "¡Vamos, vamos, vamos, vamos!", "s": ["Barret"]}
+]

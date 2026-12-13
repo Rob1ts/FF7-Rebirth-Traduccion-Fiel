@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Hmm, la verdad es que sí se parece.", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "¿Qué pasa? ¿Qué le ocurre?", "s": ["Barret"]},
+ {"t": "Puede que siga con hambre.", "s": ["Aeris"]},
+ {"t": "Lo siento, ya no nos queda.", "s": ["Tifa"]},
+ {"t": "Kué...", "s": ["Piko"]},
+ {"t": "En el rancho hay un montón.", "s": ["Aeris"]}
+]

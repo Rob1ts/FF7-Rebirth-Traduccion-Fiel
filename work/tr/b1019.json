@@ -1,0 +1,18 @@
+{
+ "$wheelie_hud_Minigame_CountUp_Yellow": "Has recogido un birrueda amarillo.",
+ "$wheelie_hud_Minigame_Head": "Birruedas entregados",
+ "$wheelie_hud_Minigame_Head_Cmn": "Birruedas entregados",
+ "$wheelie_hud_Minigame_RedInfo": "Birruedas rojos",
+ "$wheelie_hud_Minigame_RedInfo_Cmn": "Birruedas rojos",
+ "$wheelie_hud_Minigame_Story": "Recoge los birruedas",
+ "$wheelie_hud_Minigame_YellowInfo": "Birruedas amarillos",
+ "$wheelie_hud_Minigame_YellowInfo_Cmn": "Birruedas amarillos",
+ "$wheelie_log_Minigame_1st": "¡Has recibido el premio por los 200 m en birrueda!",
+ "$wheelie_log_Minigame_2nd": "¡Has recibido el premio por los 1000 m en birrueda!",
+ "$wheelie_log_Minigame_3rd": "¡Has recibido el premio por los 2000 m en birrueda!",
+ "$wheelie_log_Minigame_4th": "¡Has recibido el premio por los 4000 m en birrueda!",
+ "$wheelie_rewardui_advanced": "Avanzado",
+ "$wheelie_rewardui_beginer": "Iniciación",
+ "$wheelie_rewardui_elementary": "Básico",
+ "$wheelie_rewardui_intermediate": "Intermedio"
+}

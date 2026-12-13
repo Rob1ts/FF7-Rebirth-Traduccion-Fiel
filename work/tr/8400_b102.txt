@@ -1,0 +1,14 @@
+0| ¡Kuééé!
+1| ¡Perfecto!\n¡Ya está listo para correr veloz como un rayo!
+2| Habla con Gus para que te lleve\nal chocobódromo.
+4| Ah, y si te sobran verduras, te las puedo\ncanjear por accesorios para la carrera.
+5| Si hay verdura de por medio,\nsiempre se puede hacer negocio.
+6| ¿Qué accesorio te interesa?
+7| Bueeeno, bueno. Veo que traes algo.
+8| Oye, estas verduras parecen de buena calidad.
+9| ¿Qué accesorios quieres?
+10| Para la cabeza.
+11| Para el tronco.
+12| Para las patas.
+13| No canjear la verdura.
+14| Tráeme todas las que encuentres.

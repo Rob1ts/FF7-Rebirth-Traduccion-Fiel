@@ -1,0 +1,25 @@
+0| Ni se te ocurra chivarte, o nos echarán a patadas.
+1| A ver, ¿a quién desplumo ahora?
+2| ¿Necesitas dinero? Yo te lo presto sin apenas intereses.
+3| Hay que saber cuándo retirarse.
+4| Déjalo en manos de profesionales.\nNo querrás que te pillen, ¿no?
+5| ¡Increíble! ¡Qué pedazo de equipo!
+6| ¡Has podido con su comodín!
+7| ¡Qué palizón, tronco!
+8| ¡Flipo! ¡¿Cómo sigues con vida?!
+9| ¡Pobre comodín!
+10| ¡Qué nervios he pasado!
+11| ¡El equipo de Gas es el mejor!
+12| Oye, ¿es cierto que luchaste\nen la palestra de las bestias?
+13| Me he mordido las uñas hasta los dedos.
+14| ¡No hay mejor equipo!
+15| ¡Lo he dado todo animándote! ¿Me has oído?
+16| Eres un tipo duro. ¿Quieres pelear conmigo?
+17| ¡El equipo de Gas es lo más!
+18| ¡Fo, fo, fooou!
+19| Ajá. Me rompí algunas costillas,\npero conseguí salir de una pieza.
+20| Me pongo malo solo de pensarlo. ¡Eres un fenómeno!
+21| Bueno, siento decirte que se hacía el muerto\nmientras lo pisoteaban.
+22| He oído que vas a enfrentarte al desafío de Gas.\n¿Es cierto?
+23| Pues sí. Le tenía ganas de hacía tiempo.
+24| Qué bravo...

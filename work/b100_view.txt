@@ -1,0 +1,21 @@
+$C2630_MAIN_0600_1700_00_ch1|ピコ|クエ～……|Kuééé...
+$C2630_MAIN_0600_1800_00_est|エスト|だーかーら　クラウドにはまず
+ピコちゃんのエサを　探してきてもらうわ|Muuuy bien. Cloud, lo primero que harás será buscarle algo que echarle al buche.
+$C2630_MAIN_0600_1900_00_cld|クラウド|わかった|De acuerdo.
+$C2630_MAIN_0600_2000_00_grb|グリングリン|ぼくも手伝うよ|Venga, yo le ayudo.
+$C2630_MAIN_0600_2100_00_est|エスト|それじゃあ　エサを手に入れたら
+私のところに持ってきてね|Traedme lo que encontréis.
+$C2630_MAIN_0700_0100_00_est|エスト|あら　野菜が見つからないの？
+そうねえ～|Vaya, ¿no has encontrado verduritas? A ver que piense...
+$C2630_MAIN_0700_0110_00_est|エスト|たしか　酒場のマスターが畑を持ってたはずだから聞いてみるといいかも|Yo preguntaría al del bar. Creo que tiene un huerto.
+$C2630_MAIN_0700_0200_00_est|エスト|うさんくさいセミナーをやってる講師が
+野菜を買ってるのを見たけど|Hm... He visto comprar verduras a ese timador que da "conferencias"...
+$C2630_MAIN_0700_0300_00_est|エスト|つきまとってくる怪しいヤツらを締めあげたら
+案外　手に入るかもよ？|Quizá... deshacerse de esos pesados sea de utilidad, ¿no?
+$C2630_MAIN_0700_0400_00_est|エスト|カードゲームを仕切ってるコレクターが
+野菜を蓄えてたはず　聞いてみたら？|El coleccionista que lleva el torneo de cartas debe de tener un suministro de verduras... Pregúntale.
+$C2630_MAIN_0700_0600_00_est|エスト|『デザートラッシュ』ってゲームの景品に
+あったと思うけど|Creo que en el juego ese de Choque en el Desierto daban verduras.
+$C2630_MAIN_0700_0700_00_est|エスト|地下でやってる『バトルクラブ』に
+挑戦してみてもいいかもね～|¿Por qué no participas en los desafíos del club del combate? Está en el sótano.
+$C2630_MAIN_0700_0800_00_est|エスト|まあ　がんばって探してみて|Ya verás como al final encuentras algo.

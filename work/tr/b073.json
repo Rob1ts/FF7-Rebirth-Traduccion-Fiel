@@ -1,0 +1,15 @@
+[
+ {"t": "¡De masajes!", "s": ["Aeris"]},
+ {"t": "¿Masajes?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Vámonos.", "s": ["Cloud"]},
+ {"t": "Cada uno con cuidado.", "s": ["Cloud"]},
+ {"t": "Aquí antes se extraía mitrilo.\r\n¿Sabéis lo que es el mitrilo?", "s": ["Barret"]},
+ {"t": "Mmm... algo he oído.", "s": ["Tifa"]},
+ {"t": "Es muy duro.", "s": ["Cloud"]},
+ {"t": "Y hermoso.", "s": ["Red XIII"]},
+ {"t": "Los dos habéis acertado.\r\nY además era valiosísimo.", "s": ["Barret"]},
+ {"t": "No he oído que se haya sacado en ningún otro sitio.", "s": ["Barret"]},
+ {"t": "Yo antiguamente trabajaba en una mina,\r\nasí que de este tema algo sé.", "s": ["Barret"]},
+ {"t": "Entonces... ¿buscamos mitrilo?", "s": ["Aeris"]}
+]

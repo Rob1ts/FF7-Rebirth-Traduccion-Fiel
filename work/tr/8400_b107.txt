@@ -1,0 +1,13 @@
+0| ¿No va a entrenar antes de la carrera?
+1| Tiene que ganar sí o sí.\nY, sobre todo, no deje que el chocobo de Sam le alcance.
+2| Si gana con nuestro chocobo,\nel rancho del abuelo podría hacerse famoso.
+3| Qué mal competir contra Joe en la primera carrera.
+4| Espero que al menos no quede último.
+5| Calla, que estoy intentando concentrarme.
+6| Voy a ser mejor y más famoso que Joe...\nVoy a ser mejor y más famoso que Joe...
+7| Yo me relajaría, novato.
+8| Espera, ¿no podríamos hacer piña\npara ganar a Joe?
+9| ¡Kué! ¡Kué, kué!
+10| Estoy aprendiendo la lengua de los chocobos.
+11| La carrera comenzará en breve.
+12| Rogamos a los jinetes\nque acudan a sus puestos.

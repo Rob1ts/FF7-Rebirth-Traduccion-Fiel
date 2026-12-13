@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3600_0200_00_chd": "¡Juguemos una partida!",
+    "$C2310_MAIN_3600_0300_00_chd": "¡Detecto las pulsaciones de mi rival, y jugamos!",
+    "$C2310_MAIN_3600_0400_00_chd": "¡Parece que me acerco a la victoria!",
+    "$C2310_MAIN_3600_0500_00_chd": "¡Situación favorable, tal como predije!",
+    "$C2310_MAIN_3600_0600_00_chd": "¡Si todo sigue así, gano yo!",
+    "$C2310_MAIN_3600_0700_00_chd": "Datos corruptos... Hay valores anómalos.",
+    "$C2310_MAIN_3600_0800_00_chd": "No lo entiendo... Voy a recalcular.",
+    "$C2310_MAIN_3600_0900_00_chd": "No puede ser... Supera todas mis predicciones.",
+    "$C2310_MAIN_3700_0100_00_chd": "Señor Cloud,\r\n¡gracias por jugar conmigo!",
+    "$C2310_MAIN_3700_0200_00_chd": "Esta partida dará un informe muy especial.",
+    "$C2310_MAIN_3700_0300_00_chd": "¡Como esperaba de usted, señor Cloud!\r\nUna victoria espléndida, como siempre.",
+    "$C2310_MAIN_3700_0400_00_chd": "¡Le deseo suerte para ganar el torneo!",
+    "$C2310_MAIN_3750_0100_00_ttv": "¡Cloud ha dejado atrás a sus rivales,\r\ny ha llegado hasta lo más alto!",
+}

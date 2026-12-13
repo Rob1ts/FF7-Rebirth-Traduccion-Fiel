@@ -1,0 +1,13 @@
+0| Si quiere participar, es porque sabe que puede ganar.\nSi no, no estaría aquí.
+1| Lo único que sabemos con certeza\nes que este enfrentamiento\nformará parte de los anales de la historia.
+2| ¡Claro que sí, claro que sí!
+3| ¡Rufus arremete con fuerza!
+4| ¡Qué poderío!\nEn Shinra, ¡el presidente es el primero en atajar los problemas!
+5| ¡Rufus está listo\npara tomar medidas disciplinarias!
+6| ¡Rufus tiene a Cloud contra las cuerdas!
+7| ¡Qué mano dura tiene Rufus!\n¡Quiere mandar a Cloud de vuelta a casa con el rabo entre las piernas!
+8| ¡Estamos viendo en vivo y en directo cómo Shinra impone su autoridad!\n¡El presidente reparte disciplina en persona!
+9| Ha debido de entrenar mucho desde pequeño.\n¡Se nota que su padre lo quería y quiso prepararlo bien!
+10| Menudo ataque...\n¿No creen que es un desperdicio que solo ejerza como presidente?
+11| ¡Rufus se ha llevado una buena!
+12| Cloud tiene delante al mismísimo presidente,\npero ¡parece importarle un rábano!

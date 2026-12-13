@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_2900_0100_00_wis": "Bienvenido. Encantado.\r\nYo soy su contrincante.",
+    "$C2310_MAIN_2900_0200_00_cld": "¿Eres un robot?",
+    "$C2310_MAIN_2900_0300_00_wis": "Sí.\r\nSoy Wize Tipo III.",
+    "$C2310_MAIN_2900_0400_00_wis": "Señor Cloud,\r\nparece que tiene una gran fuerza de juego.",
+    "$C2310_MAIN_2900_0500_00_cld": "¿Fuerza de juego?",
+    "$C2310_MAIN_2900_0600_00_wis": "Pero yo soy el campeón de cartas del futuro\r\ny por ahora he perdido todas las partidas de mi vida.",
+    "$C2310_MAIN_2900_0700_00_wis": "Ahora voy a despertar.\r\nLe voy a mostrar la diferencia de fuerza de juego.",
+    "$C2310_MAIN_2900_0800_00_cld": "¿Perdona?",
+    "$C2310_MAIN_2900_0900_00_wis": "¡Juguemos una partida!",
+    "$C2310_MAIN_2900_1000_00_wis": "Señor Cloud, su fuerza de juego no supera la mía.\r\n¡Juguemos una partida!",
+    "$C2310_MAIN_2900_1010_00_wis": "¡Juguemos una partida!",
+    "$C2310_MAIN_3000_0100_00_wis": "Cartas preparadas.",
+    "$C2310_MAIN_3000_0200_00_wis": "¡Grrr, allá voy!",
+}

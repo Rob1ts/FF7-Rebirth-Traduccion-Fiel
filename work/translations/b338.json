@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_04_0700_1000_00_tif": {"text": "Es que Johnny...\r\nsiempre anda metiéndose en líos, ¿no?", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_1100_00_tif": {"text": "Así que pensé que si alguien le cuida\r\nme quedaría más tranquila.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_1200_00_jen": {"text": "Ah, así que pretendes encasquetarme a Johnny.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1200_05_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_1300_00_tif": {"text": "No es eso.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_1400_00_jen": {"text": "Ay, perdona, no me hagas caso.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1410_00_jen": {"text": "Venga, voy a probar suerte con el amor.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1500_00_jen": {"text": "Después de hablar contigo, creo\r\nque entiendo mejor a Johnny.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1600_00_jen": {"text": "Además, mis sentimientos no han cambiado.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1600_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1700_00_jen": {"text": "¡Hasta luego!", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_1700_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0800_0100_00_jen": {"text": "¡Costa! Este es el Seaside Johnny.\r\nViaje rápido.", "subs": {"ACTOR": "Jenny"}}
+}

@@ -1,0 +1,14 @@
+$C2620_MAIN_3700_0300_00_art|エアリス|さすがのクラウドも　宇宙は苦手か～|Pues al final el espacio no es lo tuyo...
+$C2620_MAIN_3800_0100_00_tif|ティファ|新人とは思えない働きだったね|¡No me creo que sea tu primera vez!
+$C2620_MAIN_3800_0200_00_tif|ティファ|新人にしては　まずまずの活躍だったんじゃない？|La verdad es que no está mal para un novato.
+$C2620_MAIN_3800_0300_00_tif|ティファ|新人だもの　しかたないよね|Bueno, no se nace sabiendo...
+$C2620_MAIN_3900_0100_00_yfi|ユフィ|さすがクラウド！
+いつか　ホンモノの宇宙につれてってよ|¡Qué pasada, Cloud! A ver si algún día me llevas al espacio de verdad.
+$C2620_MAIN_3900_0200_00_yfi|ユフィ|しばらく　宇宙騎士団で修行したほうがいいかもね|Lo mismo deberías practicar un pelín más con los reclutas.
+$C2620_MAIN_3900_0300_00_yfi|ユフィ|あ～あ　落ちこぼれの新兵だね|Ay... Te puedes dedicar al cine.
+$C2620_MAIN_4000_0100_00_art|エアリス|あっ　クラウド！|¡Cloud!
+$C2620_MAIN_4000_0200_00_art|エアリス|うん？　ううん　う～～～ん？|
+$C2620_MAIN_4000_0300_00_cld|クラウド|なんだ？|¿Qué?
+$C2620_MAIN_4000_0400_00_art|エアリス|よかった|Me alegro.
+$C2620_MAIN_4000_0500_00_cld|クラウド|どういう意味だ|¿De qué?
+$C2620_MAIN_4000_0600_00_art|エアリス|ケンカしてない|De que no estéis discutiendo.

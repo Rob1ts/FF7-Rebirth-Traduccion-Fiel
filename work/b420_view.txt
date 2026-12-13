@@ -1,0 +1,22 @@
+$UNDRS_QST_03_0550_0300_00_sfa|魔導書店員|キャッチコピーは
+ゲスで上等　笑って生きろ！|Su lema es: "La felicidad a todo Gas".
+$UNDRS_QST_03_0550_0400_00_sfa|魔導書店員|読み終わると　前向きになる素晴らしい１冊ですよ
+ぜひ　波乱万丈な人生を追体験してみてください|Leerlo le llena a uno de optimismo. Gas sufre todo tipo de reveses pero siempre sale airoso. ¡Te lo recomiendo!
+$UNDRS_QST_03_0550_0500_00_sfa|魔導書店員|ゲス様が書かれた『孤独のアウトロー』は
+グリードの歴史書としても　オススメですよ！|<i>El forajido solitario</i> cuenta también la historia de la panda de Gas, los Manos Largas. ¡Muy emocionante!
+$UNDRS_QST_03_0550_0600_00_sfa|魔導書店員|あなたも『孤独のアウトロー』を読んで
+破天荒な男になってみませんか～？|Apuesto a que <i>El forajido solitario</i> te hará sentir más machote que nunca.
+$UNDRS_QST_03_0600_0100_00_mfa|近視眼のラホ|ゲス様の屋敷ってラクガキだらけで可愛いでしょ？
+特に『ハッピーテンダー』がキュートなんだよね～|La casa de Gas está llena de pintadas. La que más me gusta es la del cactilio feliz. ¿A que es una monada?
+$UNDRS_QST_03_0600_0200_00_mfa|近視眼のラホ|ゲス様の屋敷のグラフィティは見た？
+『ハッピーテンダー』が隠れてるから探してみて|¿Has visto los grafitis de casa de Gas? Hay un cactilio feliz pintado en alguna pared. ¿Por qué no lo buscas?
+$UNDRS_QST_03_0600_0300_00_mfa|近視眼のラホ|ゲス様の屋敷の壁には
+『忠犬スタンプ』が描いてあるの|Gas tiene al perrito Stamp pintado en la pared de su casa.
+$UNDRS_QST_03_0600_0310_00_mfa|近視眼のラホ|躍動感があって　すごく可愛らしいんだよね|No va nada con su personalidad, así que resulta muy entrañable.
+$UNDRS_QST_03_0600_0400_00_mfa|近視眼のラホ|ゲス様の屋敷に描いてある
+『忠犬スタンプ』　見た？|¿Has visto el grafiti del perrito Stamp que hay en casa de Gas?
+$UNDRS_QST_03_0600_0410_00_mfa|近視眼のラホ|可愛くて　いまにも飛び出してきそうだったでしょ|¡Está tan bien pintado que parece que va a salir de la pared de un brinco!
+$UNDRS_QST_03_0600_0500_00_mfa|近視眼のラホ|えへへ|
+$UNDRS_QST_03_0600_0600_00_mfa|近視眼のラホ|うふふふ|
+$UNDRS_QST_03_0700_0100_00_mma|大言壮語のキョギ|ビーストバトルグラウンドに挑戦してみな
+『バグ０』って　レアなモンスターに会えるぜ|Se puede luchar contra un monstruo muy peculiar, el bichejo cero, en la palestra de las bestias.

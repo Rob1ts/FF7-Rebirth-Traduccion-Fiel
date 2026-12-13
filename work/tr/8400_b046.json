@@ -1,0 +1,14 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Barret"}},
+ "3": {"text": "Planta baja: recepción.", "subs": {"ACTOR": "Personal"}},
+ "4": {"text": "Subiendo...", "subs": {"ACTOR": "Personal"}},
+ "5": {"text": "Bajando...", "subs": {"ACTOR": "Personal"}},
+ "6": {"text": "Que tenga buen día.", "subs": {"ACTOR": "Personal"}},
+ "7": {"text": "Hasta pronto.", "subs": {"ACTOR": "Personal"}},
+ "8": {"text": "¡Muy buenas!", "subs": {"ACTOR": "Moguía"}},
+ "9": {"text": "¡Aquí estoy yo, la moguía,\r\npara llevarte a donde sea, kupó!", "subs": {"ACTOR": "Moguía"}},
+ "10": {"text": "¿Adónde vamos, kupó?", "subs": {"ACTOR": "Moguía"}},
+ "11": {"text": "¡Hasta otra, kupó! Ha sido un placer.", "subs": {"ACTOR": "Moguía"}},
+ "12": {"text": "¡En marcha, kupó!", "subs": {"ACTOR": "Moguía"}}
+}

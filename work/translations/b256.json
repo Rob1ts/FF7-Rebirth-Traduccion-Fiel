@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_1100_1700_00_yfi": {"text": "Los mayores siempre dicen que lo hacen por los niños,\r\npero en el fondo solo quieren salirse con la suya.", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_1800_00_yfi": {"text": "Y eso me da muchísima rabia.", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_1800_03_mry": {"text": "", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_1800_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1900_00_kre": {"text": "Yo siempre he admirado\r\nal Ángel del Barrio.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1910_00_kre": {"text": "Pero yo\r\nno soy tú, abuela.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2000_00_kre": {"text": "No puedo convertirme en el Ángel del Barrio\r\nque tú quieres, y no pienso hacerlo.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2100_00_kre": {"text": "Soy yo misma.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2200_00_mry": {"text": "De verdad, eres idéntica a mí de joven.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2300_00_kre": {"text": "¿Eh?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2400_00_mry": {"text": "Vaya... vale.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2410_00_mry": {"text": "No te obligaré más.\r\nIntentaré no darte la lata.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2500_00_mry": {"text": "Claro. ¿Qué te parece si de ahora en adelante\r\nsomos socias de igual a igual?", "subs": {"ACTOR": "Mireia"}}
+}

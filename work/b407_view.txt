@@ -1,0 +1,37 @@
+$UNDRS_NPC_10_0500_0200_00_mma||どけどけ！|¡Que voy, que voy!
+$UNDRS_NPC_10_0500_0400_00_mfa||イヤッホー！|
+$UNDRS_NPC_10_0500_0500_00_mfa||気持ちイイ～！|¡A toda lecheee!
+$UNDRS_NPC_10_0500_1500_00_mma||どうよ　このモンスターマシン
+３年かけて改造した自慢の逸品よ|¿Qué os parece esta bicharraca? Me ha llevado tres años perfeccionarla.
+$UNDRS_NPC_10_0500_1600_00_mma||かっけ～！|¡Es chulísimaaa!
+$UNDRS_NPC_10_0500_1700_00_mfa||そんなのに乗ってる
+アンタの気がしれないよ|Tienes que estar piradísimo para montarte en algo así.
+$UNDRS_NPC_10_0500_1800_00_mma||なんだ　うらやましいのか？|¿Estás celosa o qué?
+$UNDRS_NPC_10_0500_2200_00_mfa||大切なのは見た目じゃなくて
+稼げるかどうかだよ|La estética es lo de menos. Lo que importa es que sea una máquina de dinero.
+$UNDRS_NPC_10_0500_2210_00_mfa||それは　男もバイクもいっしょ|Con los hombres pasa igual.
+$UNDRS_NPC_10_0500_2300_00_mma||見てくれよ
+神羅の純正パーツを手に入れてよ！|¡Mira! ¡Son piezas originales de Shinra!
+$UNDRS_NPC_10_0500_2400_00_mma||おいバカ　隠せ！
+盗まれちまうぞ|¡Escóndelas, imbécil! ¡Que te las van a robar!
+$UNDRS_NPC_10_0500_2500_00_mma||そうビビんなって|No te sulfures.
+$UNDRS_NPC_10_0500_2510_00_mma||いや～　ゲス様に
+高い金払った甲斐があったぜ！|Le he pagado un dineral al señor Gas, pero ¡ha valido la pena!
+$UNDRS_NPC_10_0500_2600_00_mma||んで　そのパーツを使うバイクは
+どこだよ？|¿Dónde vas a poner esas piezas? ¿Y la moto?
+$UNDRS_NPC_10_0500_2700_00_mma||バイクは盗まれちまった
+ううう……|Me la robaron. Ayyy...
+$UNDRS_NPC_10_0500_4100_00_mma||やんのか！|¡¿Quieres cobrar?!
+$UNDRS_NPC_10_0500_4200_00_mma||やんのか？|¡¿Quieres cobrar?!
+$UNDRS_NPC_10_0500_4300_00_mma||やん……のか……|¿Quieres... cobrar?
+$UNDRS_NPC_10_0500_4400_00_mma||やん……のか……？|¿Quieres... cobrar?...
+$UNDRS_NPC_10_0600_0100_00_mma||ゲス様バンザーイ！
+ここは　プリズンの王
+ゲス様の屋敷よ|Estáis en la morada del rey de la prisión. ¡Inclinaos ante el gran Gas!
+$UNDRS_NPC_10_0600_0300_00_mma||屋敷の中では　礼儀正しくな
+釘バットのサビになりたかねえだろ|Más os vale comportaros u os partimos la jeta.
+$UNDRS_NPC_10_0600_0500_00_mma||なにコソコソしてんだ　コラ？|¿Qué te crees que estás haciendo, piltrafa?
+$UNDRS_NPC_10_0600_0600_00_mma||勝手に歩きまわんなよ|Este no es sitio para darse paseos.
+$UNDRS_NPC_10_0600_0700_00_mma||あやしいマネしやがったら
+わかってんだろうな？|Más te vale no hacer nada extraño.
+$UNDRS_NPC_10_0600_1000_00_mfa||目ざわりだよ　消えな|Quita de mi vista ese careto.

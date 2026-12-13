@@ -1,0 +1,76 @@
+{
+ "0": {
+  "text": "Cloud.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "1": {
+  "text": "¿Te sentías solo en la habitación?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "2": {
+  "text": "No.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "text": "¡Qué envidia!\r\nEste lugar es ideal para parejas...",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "4": {
+  "text": "A ver si encuentro a alguien\r\npara pasar el rato...",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "5": {
+  "text": "Para el carro.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "Puede ser peligroso.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "Hay gente que parece maja,\r\ny luego es todo lo contrario. O le falta un tornillo.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "text": "O es un cebo de Shinra.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "6": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

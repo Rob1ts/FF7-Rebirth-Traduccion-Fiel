@@ -1,0 +1,19 @@
+$C3230_MAIN_3800_2100_00_yfi|ユフィ|その頃の　アタシの最高のワザを出したんだ|Intenté ganarle con mis técnicas ninja más letales de aquel entonces...
+$C3230_MAIN_3800_2110_00_yfi|ユフィ|シュシュシュシュって|Así: ¡pim, pam, pum!
+$C3230_MAIN_3800_2200_00_yfi|ユフィ|こぶしから　波動が出てるつもりだった|Quería derribarle con una onda de chi.
+$C3230_MAIN_3800_2300_00_yfi|ユフィ|だからアタシは　あいつが『やられた～』って
+倒れたときも　本気にしちゃってさ|Por eso, cuando se tiró al suelo diciendo: "¡Me has ganado!", pensé que era de verdad.
+$C3230_MAIN_3800_2400_00_yfi|ユフィ|でもぜ～んぶ　文字どおりの子供ダマシ|Pero estaba jugando, como si yo fuera una cría.
+$C3230_MAIN_3800_2500_00_yfi|ユフィ|それに気がついてから
+もう　あいつのことばかり考えちゃって|Cuando me di cuenta, ya no podía parar de pensar en él.
+$C3230_MAIN_3800_2600_00_yfi|ユフィ|いつか　本物の波動をブチこんでやるって
+ありえないくらい　修行がんばったんだよね|Me juré que un día le derribaría de verdad con una onda de chi... Me puse a entrenar más que nunca.
+$C3230_MAIN_3800_2700_00_yfi|ユフィ|でもさ　よく考えたら優しいよね
+ふつーにイイヤツだよね|Pero al final, pensándolo bien... lo que hizo fue algo muy amable por su parte. Era buena persona.
+$C3230_MAIN_3800_2800_00_yfi|ユフィ|そんなこと考えてるうちに
+ああ　好きかも～ってさ|De tanto pensar en él, me di cuenta de que me gustaba.
+$C3230_MAIN_3800_2900_00_yfi|ユフィ|そのせいかな
+まだ　波動は出ないよ|Quizá por su culpa, a día de hoy, siguen sin salirme las ondas de chi.
+$C3230_MAIN_3800_3000_00_cld|クラウド|手伝ってやる|Si quieres te ayudo.
+$C3230_MAIN_3800_3100_00_yfi|ユフィ|しゅぎょー？　こい？|¿Con las ondas? ¿O con aquel chico?
+$C3230_MAIN_3800_3200_00_cld|クラウド|恋なんて　俺にはわからない|Yo no entiendo de amores.

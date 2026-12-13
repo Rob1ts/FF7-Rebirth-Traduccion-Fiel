@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1800_0900_00_art": "Parece que pierdo... ¡pero aún no está todo dicho!",
+    "$C2310_MAIN_1900_0100_00_art": "¡Y la victoria es para Aeris!",
+    "$C2310_MAIN_1900_0200_00_art": "He perdido... Cloud, eres un crack.\r\nNo te contienes ni un poco, ¿eh?",
+    "$C2310_MAIN_2000_0100_00_blt": "Ha sido tu perdición\r\ncaer contra mí, Cloud.",
+    "$C2310_MAIN_2000_0200_00_cld": "Más bien al revés.",
+    "$C2310_MAIN_2000_0300_00_blt": "Bah. Me servirás para calentar.\r\n¡A jugar!",
+    "$C2310_MAIN_2000_0400_00_blt": "¿Echamos otra manga?",
+    "$C2310_MAIN_2000_0410_00_blt": "El destino ha querido que te enfrentaras a mí,\r\nCloud.",
+    "$C2310_MAIN_2100_0100_00_blt": "¡Voy a meter presión,\r\npero presión de la buena!",
+    "$C2310_MAIN_2100_0200_00_blt": "¡Te voy a dar bien!",
+    "$C2310_MAIN_2100_0300_00_blt": "¡Vamos, que empiece la partida!",
+    "$C2310_MAIN_2100_0400_00_blt": "¡Marlene, papá va a ganar, ya verás!",
+    "$C2310_MAIN_2100_0500_00_blt": "¡Voy por delante!\r\nAunque no me voy a confiar, ¿eh?",
+}

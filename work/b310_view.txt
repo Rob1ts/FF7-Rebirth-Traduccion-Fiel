@@ -1,0 +1,25 @@
+$GOLDS_BOS_17_7100_1500_00_soc|ソッチ|さあ　ドンちゃんドリンクを飲み干し
+コルネオファミリーが
+一発逆転を狙います！|¡Que aproveche el brebaje de Don Corneo! ¡A ver si ayuda con el contraataque!
+$GOLDS_BOS_17_7100_1600_00_koc|コッチ|さあ　試合はそろそろ
+折り返し地点です！|¡El combate sigue a tope! ¡Esto podría dar un vuelco en cualquier momento!
+$GOLDS_BOS_17_7100_1700_00_soc|ソッチ|互いににらみあう両陣営
+そろそろ戦況が大きく動くか？|Los equipos se echan miradas asesinas. ¿Quién será el que tome la delantera?
+$GOLDS_BOS_17_7100_1800_00_soc|ソッチ|さあ　後半も
+気合いを入れてまいりましょう！|En esta segunda mitad, ¡vamos con más ganas que nunca!
+$GOLDS_BOS_17_7100_1900_00_koc|コッチ|ここまではディオ軍団がわずかに有利
+ですがこの試合
+まだどうなるかわかりません！|Por ahora, la tropa de Dio lleva una ligera ventaja, pero ¡aún queda mucho combate por delante!
+$GOLDS_BOS_17_7100_2000_00_soc|ソッチ|両者一歩も譲らぬ攻防が続いております|Los combatientes siguen dale que te pego, ¡y nadie da su brazo a torcer!
+$GOLDS_BOS_17_7100_2100_00_koc|コッチ|さすがは神羅の追跡を振りきってきた
+逃亡者軍団！
+その実力はあなどれません|¡Para ser fugitivo de Shinra, hay que tenerlos bien puestos, y ahí lo estamos viendo! ¡Ojito con la tropa de Dio!
+$GOLDS_BOS_17_7100_2200_00_soc|ソッチ|さあ　このラウンドもいよいよ終盤
+リングから目が離せません！|¡Esta ronda está llegando a su fin, y no hay quien quite ojo a los combatientes!
+$GOLDS_BOS_17_7100_2300_00_koc|コッチ|勢いに乗るディオ軍団　もはや
+止める手立てはないのでしょうか！|¡La tropa de Dio está dominando la pelea! ¡Ahora mismo, son imparables!
+$GOLDS_BOS_17_7100_2400_00_koc|コッチ|さあ　この試合も遂に決着となるか！|¡¿Estamos a punto de declarar al ganador?!
+$GOLDS_BOS_17_7100_2500_00_soc|ソッチ|ディオ軍団
+ここぞとばかりに攻め立てます！|¡La tropa de Dio no da ni un respiro a sus contrincantes!
+$GOLDS_BOS_17_7100_2600_00_koc|コッチ|ディオ軍団の猛攻が続きます！|¡La tropa de Dio no se cansa de zurrar al rival!
+$GOLDS_BOS_17_7100_2700_00_soc|ソッチ|最後の瞬間まで勝負はわかりません！|¡Van a darlo todo hasta el final del combate!

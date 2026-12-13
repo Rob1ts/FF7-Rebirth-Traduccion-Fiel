@@ -1,0 +1,16 @@
+[
+ {"t": "¿No me recuerdas?", "s": []},
+ {"t": "No me acuerdo de ti.", "s": []},
+ {"t": "Claro que sí me acuerdo de ti.", "s": []},
+ {"t": "Lo siento...", "s": ["Cloud"]},
+ {"t": "Ah... ¿en serio?", "s": ["Chadley"]},
+ {"t": "Vaya, para ti\r\nyo era un don nadie, ¿eh?", "s": ["Chadley"]},
+ {"t": "Qué pena.", "s": ["Chadley"]},
+ {"t": "Pues nada, permíteme que me presente otra vez.", "s": ["Chadley"]},
+ {"t": "Me llamo Chadley.", "s": ["Chadley"]},
+ {"t": "Me dedicaba a investigar las materias en Midgar.", "s": ["Chadley"]},
+ {"t": "Nos conocimos en la barriada y te pedí\r\nque me entregaras informes de combate para la investigación.", "s": ["Chadley"]},
+ {"t": "En Midgar hablamos mil veces\r\ny siempre te portaste muy bien conmigo.", "s": ["Chadley"]},
+ {"t": "¿Y bien? ¿Te suena algo de esto?", "s": ["Chadley"]},
+ {"t": "Ah, sí.", "s": ["Cloud"]}
+]

@@ -1,0 +1,19 @@
+$C2630_MAIN_0400_1700_00_ges|ロンリー・ゲス|上で起こったことは
+すべて把握している|Yo estoy al tanto de todo lo que se cuece ahí arriba.
+$C2630_MAIN_0400_1700_05_gas|ブラザー・ガス||¡Todo de todo!
+$C2630_MAIN_0400_1710_00_ges|ロンリー・ゲス|そこで　腕利きのなんでも屋に仕事を頼みたい|Al grano. Necesito a un mercenario como tú, que sepa hacer de todo.
+$C2630_MAIN_0400_1800_00_cld|クラウド|どういうことだ？|¿Para qué?
+$C2630_MAIN_0400_1800_05_gas|ブラザー・ガス||¿Que para qué? ¿Te has caído de un guindo?
+$C2630_MAIN_0400_1900_00_ges|ロンリー・ゲス|おまえが探している『片腕が銃の男』は
+オレ様がすでに確保している|El fulano que buscas, el del arma, ya está bajo mi custodia.
+$C2630_MAIN_0400_1910_00_ges|ロンリー・ゲス|砂漠の牢獄にな|Encarcelado en el desierto.
+$C2630_MAIN_0400_2000_00_ges|ロンリー・ゲス|その場所を　おまえに教えてやってもいい
+トクベツだぞ？|Podría decirte la ubicación exacta, solo por ser tú. Qué chollo, ¿no?
+$C2630_MAIN_0400_2000_05_gas|ブラザー・ガス||¡Chollazo!
+$C2630_MAIN_0400_2010_00_ges|ロンリー・ゲス|しかし　世の中はギブ・アンド・テイクだ
+そうだろ？|Pero hoy en día, todo es un toma y daca. ¿Me equivoco?
+$C2630_MAIN_0400_2100_00_ges|ロンリー・ゲス|だから　おまえは
+オレ様にカネを持ってこい|En otras palabras, no te va a salir gratis.
+$C2630_MAIN_0400_2200_00_ges|ロンリー・ゲス|オレ様は　いま
+とんでもなく　カネが必要だ！|Necesito pasta, ¡y no sabes cuánta!
+$C2630_MAIN_0400_2200_05_gas|ブラザー・ガス||

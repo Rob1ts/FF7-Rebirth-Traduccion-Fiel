@@ -1,0 +1,16 @@
+[
+ {"t": "¿No te meterás en problemas por dejarnos ir? ¿Tú estás a salvo?", "s": ["Cloud"]},
+ {"t": "", "s": ["Broden"]},
+ {"t": "Yo y esta ciudad\r\ntenemos nuestras cuentas con Shinra.", "s": ["Broden"]},
+ {"t": "La verdad, no sé si esto es lo correcto.", "s": ["Broden"]},
+ {"t": "Así que marchaos antes de que cambie de idea.", "s": ["Broden"]},
+ {"t": "¿Quieres ver el tutorial de \"fabricación de objetos\"?", "s": []},
+ {"t": "Sí.", "s": []},
+ {"t": "No.", "s": []},
+ {"t": "Uf...", "s": ["Broden"]},
+ {"t": "Cof, cof...", "s": ["Broden"]},
+ {"t": "Será mejor que no os acerquéis a esta ciudad en una temporada.", "s": ["Broden"]},
+ {"t": "Avisaré al de la granja.\r\nPasaos por allí.", "s": ["Broden"]},
+ {"t": "Buena suerte.", "s": ["Broden"]},
+ {"t": "", "s": ["Tifa"]}
+]

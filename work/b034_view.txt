@@ -1,0 +1,16 @@
+$C2610_MAIN_1800_2510_00_sma|フロント|たったいま　キャンセルが出ました！|¡Acaban de cancelarme una reserva!
+$C2610_MAIN_1800_2600_00_sma|フロント|トンベリルームとエリゴルルームでしたら
+ご用意できますが　いかがいたしましょう？|Si les parece bien, puedo ofrecerles la <i>suite</i> Tomberi y la Eligor.
+$C2610_MAIN_1800_2600_03_cld|クラウド||
+$C2610_MAIN_1800_2600_06_blt|バレット||
+$C2610_MAIN_1800_2600_09_blt|バレット||
+$C2610_MAIN_1800_2700_00_cat|ケット・シー||
+$C2610_MAIN_1800_2700_05_cld|クラウド||
+$C2610_MAIN_1800_2710_00_cat|ケット・シー|親切は気持ちええわあ
+ほな　ごゆっくり～|¡Miauncantado de ayudaros! Venga, a disfrutar.
+$C2610_MAIN_1800_2710_05_cat|ケット・シー|さいなら～！|¡Ciauuu!
+$C2610_MAIN_1800_2710_08_sma|フロント||
+$C2610_MAIN_1800_2800_00_sma|フロント|お部屋は　４階になります|Sus habitaciones están en el cuarto piso.
+$C2610_MAIN_1800_2810_00_sma|フロント|階段をあがった先の
+エレベーターをご利用ください|Suban las escaleras y cojan el ascensor del rellano.
+$C2610_MAIN_1800_2810_05_cld|クラウド||

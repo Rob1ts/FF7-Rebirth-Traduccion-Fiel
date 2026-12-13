@@ -1,0 +1,12 @@
+0| Las aguas de Costa del Sol quedan pasado el monte Corel.
+1| Y a partir de ahí...
+2| ¡vamos a patita!
+3| ¡Pues ánimo!\nQue el mar nos espera.
+4| ¡Capitán! ¡A Costa del Sol, por favor!
+5| Oído cocina. ¡A toda vela!
+6| Esperemos que Johnny esté mejor.
+7| Ojalá le vaya bien con el Vistamar.
+8| No sé yo...
+9| Seguro que lo de la estafa\nlo tiene llorando por los rincones.
+11| ¡Les agradecemos que hayan depositado su confianza\nen Cruceros Potrillo!
+12| Uy, ¿has cambiado el nombre?

@@ -1,0 +1,13 @@
+0| ¡A Cloud le da igual que su rival sea el presi!\n¡Tira hostias como panes!
+1| ¡Rufus se acaba de llevar un guantazo!\n¡Parece que ha calculado mal!
+2| Ese golpe que se ha llevado Rufus ha debido de doler.\nY bastante.
+3| Espero que el presidente aguante.
+4| ¡Rufus las está pasando canutas!\n¡El personal de Shinra entre el público no respira!
+5| ¡Cloud cada vez se ensaña más!\n¿Podrá Rufus remontar?
+6| Lo disimula muy bien,\npero Rufus debe de sentirse muy frustrado.
+7| ¡El público da palmas con las orejas!\n¡Y es porque Tiniebla nos va a acompañar en el ring!
+8| Parece que la presencia de su fiel amigo\nle ha puesto las pilas a Rufus.
+9| ¡Ya no hay igualdad de condiciones! ¡Dos contra uno!\n¡Cloud lo tiene muy crudo!
+10| No sé yo... Cloud es ex-Soldado.\nYo diría que ahora sí está más equilibrado.
+11| ¡No se me ocurre mejor dúo\nque el del hombre y su mejor amigo!
+12| ¡Rufus y Tiniebla conducirán a Shinra\na un futuro flipante!

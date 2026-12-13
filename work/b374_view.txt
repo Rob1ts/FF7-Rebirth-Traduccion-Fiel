@@ -1,0 +1,23 @@
+$GOLDS_NPC_10_0800_0100_00_mma||ヒヒヒヒヒ……
+俺も吊られてみたいわ～|A mí también me gustaría que me colgaran del techo...
+$GOLDS_NPC_10_0800_0200_00_mma||ここの部屋は　死体みたいに
+よく眠れるんだよな|Aquí seguro que se duerme tan profundamente como en la tumba.
+$GOLDS_NPC_10_0800_0300_00_mma||なんか背筋がゾクゾクしてきた
+実はオレ　霊感があるんだよね|Tengo los pelos de punta. Supongo que se debe a mi conexión con lo paranormal.
+$GOLDS_NPC_10_0800_0400_00_mfa||ここのベッドで寝ると
+不思議な夢を見るらしいわ|Dicen que los huéspedes de este hotel tienen sueños muy inquietantes.
+$GOLDS_NPC_10_0800_0500_00_mfa||本当に　幽霊が出る部屋があるんだって|He oído que hay una habitación con fantasmas de verdad.
+$GOLDS_NPC_10_0800_0600_00_mfa||ルームサービスもオススメよ
+トンベリロボが料理を運んでくれるの|Pues el servicio de habitaciones es una pasada. Te mandan a un tomberrobot.
+$GOLDS_NPC_10_0800_0700_00_sma|フロント|ヒヒヒ……お憑かれのようですね
+休憩されますか？|Si la fatiga se ha apoderado de su cuerpo, ¿desea descansar un poco?
+$GOLDS_NPC_10_0800_0800_00_sma|フロント|永遠に目覚めないかもしれませんが
+よろしいですか？　ヒヒヒ……|Eso sí, puede que nunca más vuelva a despertarse. ¿Se atreve?
+$GOLDS_NPC_10_0800_0900_00_sma|フロント|またいつでもお越しください　ヒヒヒ……|Siempre estaremos aquí esperándole...
+$GOLDS_NPC_10_0800_1000_00_sma|フロント|いってらっしゃいませ　ヒヒヒ……|Disfrute de su estancia...
+$GOLDS_NPC_10_0800_1100_00_mfa|？？？？|なにか　ご用かしら？|¿Puedo ayudarle?
+$GOLDS_NPC_10_0800_1200_00_mfa|？？？？|うふふふふ……|
+$GOLDS_NPC_10_0800_1300_00_mma|？？？？|イヒヒヒヒ……|
+$GOLDS_NPC_10_0800_1400_00_mma|？？？？|ウヒヒヒヒヒ！|
+$GOLDS_NPC_10_0800_1500_00_mfa|？？？？|キャアアア！|
+$GOLDS_NPC_10_0800_1600_00_mfa|？？？？|うふふふ……|

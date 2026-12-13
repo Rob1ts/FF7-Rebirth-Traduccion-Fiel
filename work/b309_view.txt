@@ -1,0 +1,24 @@
+$GOLDS_BOS_17_7100_10400_00_soc|ソッチ|アプスちゃん
+ドンを振り落とす勢いで暴れまわる～！|¡Apsito está muy furioso! Como no se calme, ¡Don Corneo va a acabar por los aires!
+$GOLDS_BOS_17_7100_10500_00_koc|コッチ|ドンの意識が飛んでいってしまったー！|¡Don Corneo está ahora mismito en otra órbita!
+$GOLDS_BOS_17_7100_10600_00_koc|コッチ|ドン　ド～～～ン！
+聞こえてますか？|¡Don Corneo! ¡Tierra a Don Corneooo!
+$GOLDS_BOS_17_7100_10700_00_soc|ソッチ|ドン　意識が落ちようとも
+アプスちゃんからは決して落ちません！|Don Corneo ya ni siente ni padece, pero ¡no se suelta de su querido Apsito!
+$GOLDS_BOS_17_7100_10800_00_soc|ソッチ|アプスちゃん　ドンが気を失おうと
+お構いなしの大暴れです！|Ahora que Don Corneo ha quedado fuera de combate, ¡Apsito campa a sus anchas!
+$GOLDS_BOS_17_7100_10900_00_koc|コッチ|さあ　ここで一旦リセット
+ドン＆アプスちゃんが態勢を整えます|Ha sido un pequeño paréntesis. ¡Don Corneo y Apsito están listos para seguir dando guerra!
+$GOLDS_BOS_17_7100_11000_00_soc|ソッチ|アプスちゃん
+落ち着きを取り戻したようです|¡Apsito parece haber recuperado la compostura!
+$GOLDS_BOS_17_7100_1100_00_soc|ソッチ|さあ　ベリーベリーウェルダンに
+仕上げていただきましょう！|¡Vamos a un encuentro del que más de uno va a salir chamuscado, ya lo verán!
+$GOLDS_BOS_17_7100_11100_00_soc|ソッチ|会場を揺るがすほどの
+大・激・震～～～！|¡Yo creo que han temblado hasta los cimientos!
+$GOLDS_BOS_17_7100_11200_00_koc|コッチ|アプスちゃん　熱い想いをぶつけます！|¡Apsito tenía demasiada ira reprimida!
+$GOLDS_BOS_17_7100_1200_00_koc|コッチ|ここで　ドンちゃん印の
+スペシャルドリンクの登場だー！|¡Ahí está el brebaje especial de Don Corneo! ¡Al centro y pa dentro! ¡Salud!
+$GOLDS_BOS_17_7100_1300_00_koc|コッチ|出た～　ドンちゃんドリーーーンク
+ほひ～ほひ～！|¡Ahí está el brebaje de Don Corneo!
+$GOLDS_BOS_17_7100_1400_00_soc|ソッチ|さあ　コルネオファミリー
+ドリンク剤のパワーで乗り切れるか！|¡Ánimo, clan Corneo! ¡Que el brebaje os dé fuerzas para repartir más leña!

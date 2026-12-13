@@ -1,0 +1,14 @@
+$C3230_MAIN_5800_1300_00_cln|コルネオ|まとめてカモ～ン　相手してやるも～ん！|¡Acercaos, guapas! ¡Que puedo con todas!
+$C3230_MAIN_5800_1400_00_cln|コルネオ|んが！|¡Pero...!
+$C3230_MAIN_5800_1400_07_cln|コルネオ||
+$C3230_MAIN_5800_1500_00_cln|コルネオ|今日のところは|Por hoy...
+$C3230_MAIN_5800_1510_00_cln|コルネオ|グッバーイ！|¡me las piro!
+$C3230_MAIN_5800_1600_00_cln|コルネオ|アプスちゃん　ゴー！|¡Vamos, Apsito!
+$C3230_MAIN_5800_1700_00_soc|ソッチ|なんとなんとなんとー！
+ネーミングライツ争奪マッチ|<i>¡Hala! ¡Este combate por el nombre me ha hecho sudar!</i>
+$C3230_MAIN_5800_1800_00_soc|ソッチ|勝ったのは　ディオ軍団だーーー！|<i>¡La tropa de Dio se alza con la victoria!</i>
+$C3230_MAIN_5800_1900_00_blt|バレット|どんなもんよお！|¡Chupaos esa!
+$C3230_MAIN_5800_1900_05_cat|ケット・シー||
+$C3230_MAIN_5800_1900_08_tif|ティファ||
+$C3230_MAIN_5800_1900_11_yfi|ユフィ||¡Vivaaa!
+$C3230_MAIN_5800_1900_14_tif|ティファ||

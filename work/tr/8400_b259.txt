@@ -1,0 +1,12 @@
+0| ¡La venganza se sirve fría!
+2| ¡Muy bien!\nVeo que aún queda otro enfrentamiento en el tintero.
+4| Tras una breve pausa,\nreanudaremos cuando ambas partes estén listas.
+5| Cuando estéis preparados, decídmelo.
+6| ¿Puedes darte prisa?
+7| Nosotros ya estamos listos.
+8| ¿Te ha entrado miedo?
+9| Pues recomponte.
+10| ¿Todo listo?
+11| ¿Quieres luchar contra los Turcos?
+12| Sí.
+13| No.

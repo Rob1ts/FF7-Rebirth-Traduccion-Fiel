@@ -1,0 +1,12 @@
+0| Si vuelves a ofrecer a alguien como premio,\nte voy a dejar sin piños. ¿Entendido?
+1| A-a-alto y claro...
+2| ¿Ya has podido reunirte con tu novia?
+3| No era ella.
+4| ¿Cómo?
+5| Era una turista de Midgar.
+6| Me ha dicho que la engañaron\nen el Gold Saucer y la raptaron.
+7| La he acompañado arriba para que esté a salvo.
+8| Lo siento.
+9| Supongo que lo bueno se hace esperar.
+11| No pienso rendirme.
+12| Y vosotros, ¿qué tenéis planeado\nahora?

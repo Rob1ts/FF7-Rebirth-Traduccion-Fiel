@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Me alegré tanto de volver a verte que igual me pasé de la raya.", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "¿Habéis discutido?", "s": ["Barret"]},
+ {"t": "No.", "s": ["Cloud"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "No quiero más problemas encima.", "s": ["Barret"]},
+ {"t": "¿Entendido?", "s": ["Barret"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Me voy a dormir.", "s": ["Cloud"]},
+ {"t": "La noche siempre acaba amaneciendo.", "s": ["Red XIII"]}
+]

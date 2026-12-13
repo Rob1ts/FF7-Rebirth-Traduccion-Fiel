@@ -1,0 +1,13 @@
+0| ¡Yuffie ataca a toda velocidad, visto y no visto!
+1| ¡No hay quien pare a Yuffie, y pobre del que lo intente!
+2| ¡De miau en miau, y lucha porque le toca!\n¡Allá va Cait Sith!
+3| Cuando Cait Sith enseña las garras,\n¡ya no hay tutía!
+4| Mal asunto: ¡a Cait Sith se le están\nempezando a erizar los bigotes!
+5| Cait Sith puede leer el futuro...\n¡y el de su rival lo ve muy negro!
+6| ¡Halaaa! ¡Eso ha tenido que picar!
+7| ¡La tropa de Dio sabe de qué pie cojean sus rivales,\ny no tiene piedad!
+8| ¡La tropa de Dio se sabe los puntos débiles\nde sus rivales al dedillo!
+9| ¡La tropa de Dio sabe dar donde más duele!
+10| Un ataque excelente. Sin duda, muy bien calculado.
+11| Atacar los puntos débiles del oponente\nes la mejor estrategia.
+12| Buf... Lo han intentado, pero ¡menudo batacazo!

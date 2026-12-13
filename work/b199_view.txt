@@ -1,0 +1,23 @@
+$C3230_MAIN_1735_0310_00_cat|道化師|なんとも　聡明な立ち回りでございました|¡Se ha desenvuelto sin miedo!
+$C3230_MAIN_1735_0400_00_cat|道化師|友への憧れが　彼を突き動かしているのでしょうか|Por defender a los suyos,
+a cualquier mal haría frente.
+$C3230_MAIN_1735_0410_00_cat|道化師|ただ　英雄としては
+まだまだ魅力に欠けるかと|Mas para ser un héroe, Alfredo,
+no basta con ser valiente.
+$C3230_MAIN_1735_0500_00_cat|道化師|ああ　哀れな捕虜アルフリード|¡Ay, ay del joven Alfredo!
+$C3230_MAIN_1735_0510_00_cat|道化師|なんとも　見るも無残な戦いぶりでございました|¡Qué desatino en la esgrima!
+¡Por poco se corta un dedo!
+$C3230_MAIN_1735_0600_00_cat|道化師|復讐に濁りし魂が
+彼をにぶらせているのでしょうか|Y es que la sed de venganza
+nada ayuda en este enredo.
+$C3230_MAIN_1735_0610_00_cat|道化師|この調子ですと　英雄になるのは難しそうです|Si os ciega, poca esperanza
+tenéis ya de ser un héroe, Alfredo...
+$C3230_MAIN_1735_0700_00_cat|道化師|さてと|Prosigamos...
+$C3230_MAIN_1735_0700_05_cat|道化師||
+$C3230_MAIN_1735_0800_00_cat|道化師|ごきげんよう　勇者アルフリード|Don Alfredo, ¡mucho gusto!
+$C3230_MAIN_1735_0810_00_cat|道化師|私はしがない道化
+余興に占いでもいかがですかな？|Os concedo un gran favor:
+¡además de trovador, soy adivino!
+$C3230_MAIN_1735_0810_05_cld|アルフリード||
+$C3230_MAIN_1735_0900_00_cat|道化師|今宵は特別な宴　なんでもお答えしましょう|Revelaré, en vuestro honor,
+un secreto del destino.

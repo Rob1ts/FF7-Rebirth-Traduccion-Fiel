@@ -1,0 +1,15 @@
+$C2630_MAIN_4700_0800_00_dyn|ダイン|なんだよ　それ……|¿De qué vas?
+$C2630_MAIN_4700_0800_05_blt|バレット||
+$C2630_MAIN_4700_0800_08_blt|バレット||
+$C2630_MAIN_4700_0810_00_dyn|ダイン|俺を助けるんじゃなかったのかよ！|¡Se supone que has venido a ayudarme a mí!
+$C2630_MAIN_4700_0900_00_blt|バレット|オレは……|Yo...
+$C2630_MAIN_4700_0900_05_blt|バレット||
+$C2630_MAIN_4700_1000_00_dyn|ダイン|昔っから変わらねえ|No has cambiado nada.
+$C2630_MAIN_4700_1000_05_blt|バレット||
+$C2630_MAIN_4700_1100_00_dyn|ダイン|おまえは　うまくいかねえと
+すぐあきらめるんだ|Tiras la toalla... a la primera de cambio...
+$C2630_MAIN_4700_1200_00_blt|バレット|許してくれ　ダイン　オレがバカだった|Perdóname, Dyne. Fui un idiota.
+$C2630_MAIN_4700_1300_00_blt|バレット|もっとほかに道はあったはずだ
+それなのに……|Seguro que había otra opción, pero nos ofrecieron tanto dinero...
+$C2630_MAIN_4700_1310_00_blt|バレット|金に目がくらんだ|que me cegué...
+$C2630_MAIN_4700_1400_00_dyn|ダイン|代償は　デカかったよなあ|Pagamos con sangre cada guil que nos dieron.

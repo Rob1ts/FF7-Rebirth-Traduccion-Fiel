@@ -1,0 +1,14 @@
+0| Me precipité hacia la línea enemiga\ny me convertí en polvo de estrellas...
+1| Las órdenes se responden con un "¡Recibido!".
+2| ¡Deberíamos reunir al consejo\npara hablar de la estrategia a seguir!
+3| ¡Me encanta el saludo de los cadetes espaciales!
+4| ¡Defenderé la paz en el universo!\n¡Vivan los cadetes espaciales!
+5| Le dije a mamá que quería el uniforme de los cadetes\ny prometió hacerme uno.
+6| ¡Tenemos que darlo todo para que ganen los cadetes espaciales!
+7| ¿Te enseño cómo conseguir más puntos?
+8| ¿Por qué los cadetes espaciales están enfrentados\ncon el batallón Gilgamesh?
+16| La paz del universo queda en vuestras manos.
+17| ¡Luchemos juntos como cadetes espaciales!
+18| ¡Es hora de demostrar de lo que somos capaces!\n¡Gloria a los cadetes espaciales!
+19| El enemigo cuenta con el apoyo de seres alienígenas muy peligrosos.
+20| No bajéis la guardia y armaos de valor.

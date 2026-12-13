@@ -1,0 +1,23 @@
+0| ¡Atención, prrr favor!
+1| ¡Vais a ver algo miau interesante!
+2| Definitivamente, ¡el Gold Saucer es un paraíso dorado!
+3| ¿Por dónde empezamos?
+4| Siempre me pierdo en el Gold Saucer.
+5| El tiempo vuela cuando te lo estás pasando bien.
+6| Tanto brillito me está dando jaqueca...
+7| ¿Y si le preguntamos a la moguía?
+8| No he pegado ojo en toda la noche de los nervios.
+9| ¡Halaaa! ¡Hay gente de todas partes!
+10| ¡No quiero perderme nada!
+11| ¡Nunca han probado una esponjosidad tal! ¡Pura fantasía!
+12| Es imposible aburrirse con tantas zonas.
+13| ¿Les apetece un algodón de azúcar? Verán qué textura.
+14| ¡Electro les hará chisporrotear!
+15| ¡Hielo les refrescará!
+16| ¡Piro les hará entrar en calor!
+17| ¡Les recomiendo que prueben todos los sabores!
+18| Divertirse también cansa, así que prueben el sabor Cura.\n¡Les sosegará con su dulzor!
+19| ¡Miren qué crujientes nuestras palomitas de alubias de chocobo!
+20| ¡Están calentitas!\n¿Les apetecen unas palomitas recién hechas?
+21| ¡Tienen diferentes sabores para elegir!
+22| ¡También tenemos una versión mixta\npara que los degusten todos!

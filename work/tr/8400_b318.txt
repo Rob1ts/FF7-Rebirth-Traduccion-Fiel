@@ -1,0 +1,13 @@
+0| ¿Interrumpo algo?
+1| ¡Esperaba más de vosotros!
+2| ¡No cantéis victoria aún!
+3| Esto se está poniendo divertido.
+4| ¡Tch!...
+5| ¡Vaya tela!
+6| ¡Esta os la guardo!
+7| ¡Que os den!
+8| ¡Elena! ¡Ahora!
+9| Elena, ¿preparada?
+10| Vamos, Elena.
+11| ¡Muy bien!
+12| ¡Vale!

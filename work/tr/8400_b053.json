@@ -1,0 +1,20 @@
+{
+ "0": {"text": "Una lástima, pero es lo que hay...", "subs": {"ACTOR": "Tifa"}},
+ "1": {"text": "Entonces, ¿no podemos participar?", "subs": {"ACTOR": "Yuffie"}},
+ "2": {"text": "Podría seguir la transmisión\r\ndesde las pantallas.", "subs": {"ACTOR": "Recepcionista"}},
+ "3": {"text": "Están por ahí. Espero que se divierta.", "subs": {"ACTOR": "Recepcionista"}},
+ "4": {"text": "Lo siento, pero solo pueden entrar los socios.", "subs": {"ACTOR": "Recepcionista"}},
+ "5": {"text": "Pueden seguir la carrera desde las pantallas.", "subs": {"ACTOR": "Recepcionista"}},
+ "6": {"text": "No me la perderé.\r\nLe deseo la mejor de las suertes.", "subs": {"ACTOR": "Recepcionista"}},
+ "7": {"text": "Lo sabía. Es un chocobo de Sam.", "subs": {}},
+ "8": {"text": "Qué lerdo eres.", "subs": {}},
+ "9": {"text": "Cuando corre un chocobo de Sam,\r\nhay que apostar por él.", "subs": {}},
+ "10": {"text": "Joer... Si llega a ser de cualquier otro criador,\r\nme habría forrado.", "subs": {}},
+ "11": {"text": "Infórmate antes de apostar.\r\n¿No sabes cuántas carreras han ganado sus chocobos?", "subs": {}},
+ "12": {"text": "No todas, eso seguro.\r\nSi no, estaría todo el pescado vendido.", "subs": {}},
+ "13": {"text": "¡Bah! No puedo contigo, de verdad.", "subs": {}},
+ "14": {"text": "¡Mierda! ¡¿Por qué nuestros chocobos\r\nnunca ganan?!", "subs": {}},
+ "15": {"text": "Pronto nos cambiará la suerte.\r\nSolo tenemos que robar el chocobo adecuado.", "subs": {}},
+ "16": {"text": "El jefe debe de tener un cabreo...", "subs": {}},
+ "17": {"text": "No bastará con un buen chocobo...\r\nHabrá que conseguir un jinete decente.", "subs": {}}
+}

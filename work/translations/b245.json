@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_0200_0900_00_kpn": {"text": "Aunque, si se escucha con atención,\r\ndicen que fue un experimento de lo más noble.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1000_00_kpn": {"text": "Así que, aunque hubo algunos daños...", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1100_00_kpn": {"text": "como alcalde, me enorgullece haber contribuido\r\nal progreso de Shinra.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1200_00_kpn": {"text": "Hubo unos cuantos heridos,\r\npero nada más allá de eso.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1300_00_kpn": {"text": "Es más, diría que hay que agradecer al profesor\r\nque haya limpiado esas odiosas túnicas negras.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1400_00_kpn": {"text": "Y además, después de eso, una generosa donación de Shinra...\r\nVaya, se me ha escapado.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1500_00_kpn": {"text": "¿Johnny?\r\nAh, el ingrato ese.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1600_00_kpn": {"text": "Ahora parece que lo tratan de héroe\r\npor haber salvado la ciudad...", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1700_00_kpn": {"text": "Es imposible que un hotel tan mal situado prospere.\r\nYa lo verá: acaba en la ruina.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1800_00_kpn": {"text": "En fin, dejemos que el mar se lleve los rencores\r\ny empecemos una nueva relación, ¿no?", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_1900_00_yfi": {"text": "Qué tío más sospechoso...", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_0200_2000_00_kpn": {"text": "¿Qué me decís? ¿Me echaríais una mano\r\ncon la tarea de mercenaria?", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2100_00_cld": {"text": "¿Ha llegado una mercenaria?", "subs": {"ACTOR": "Cloud"}}
+}

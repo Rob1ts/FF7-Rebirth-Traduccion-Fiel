@@ -1,0 +1,17 @@
+0| ¡Kué! ¿Tienes puntos?
+1| ¡Kué, kué! ¿Deseas canjear tus puntos?
+2| ¡Muchísimas gracias, kué!
+3| ¡Vuelve a asomar el pico pronto! ¡Kué, kué!
+4| ¡Hola! ¿Kué tal están tus chocobos?
+5| ¡Kue vivan los chocobos!
+6| ¡Vuelve pronto!
+7| Los chocobos son los mejores amigos del hombre.
+8| ¡Juas! ¡Voy a derribarlas todas!
+9| Quiero el uniforme de los cadetes espaciales.\nYa sé que es una réplica, pero ¡es muy chulo!
+10| ¡Increíble! El sistema de propulsión\ndel transbordador espacial es bastante preciso.
+11| Me encanta venir aquí.\nSiento como si estuviera en el espacio de verdad.
+12| ¡Hay que adelantarse al enemigo\ny aniquilarlo sin miramientos! Ahí está el secreto.
+13| Adoro al capitán de los cadetes espaciales...
+14| Tienes que leer los cómics y la novela\npara enterarte bien del mundo de los cadetes.
+15| Siempre entro en pánico cuando empiezan a dispararme.
+16| Creo que Shinra también tenía planes para el espacio.\n¿Qué pasaría con aquel cohete?

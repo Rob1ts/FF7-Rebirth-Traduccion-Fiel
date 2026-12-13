@@ -1,0 +1,18 @@
+{
+ "$COSTT_BOS_06_1100_2700_00_hjo": {"text": "Siéntete honrado.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_2800_00_hjo": {"text": "Aspíralo hasta el fondo de los pulmones.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_2900_00_hjo": {"text": "Jo, jo. ¿Cómo te sientes?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3000_00_hjo": {"text": "Jo, jo, jo. ¿Crees que tienes escapatoria?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3100_00_hjo": {"text": "Vamos, enséñame esa cara retorcida por el miedo.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3200_00_hjo": {"text": "Va siendo hora de que vuelvas al polvo.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3300_00_hjo": {"text": "Te haré pedazos hasta convertirte en células.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3400_00_hjo": {"text": "¡Jo, jo, jo! ¡Huye como un cobarde, si puedes!", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_3500_00_hjo": {"text": "Voy a divertirme contigo todo lo que quiera.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_NPC_10_0100_0100_00_mma": {"text": "¡La playa me llama!"},
+ "$COSTT_NPC_10_0100_0200_00_mma": {"text": "Qué calor hace...\r\nVoy a darme un baño de mar."},
+ "$COSTT_NPC_10_0100_0300_00_mma": {"text": "¡El sol deslumbra! ¡Estoy que me salgo!"},
+ "$COSTT_NPC_10_0100_0400_00_mma": {"text": "Vacaciones, vacaciOOones..."},
+ "$COSTT_NPC_10_0100_0500_00_mma": {"text": "Ja, ja, ja. ¡No te olvides de la crema solar!"},
+ "$COSTT_NPC_10_0100_0600_00_mma": {"text": "Hmm, presiento que el amor está cerca."},
+ "$COSTT_NPC_10_0100_12000_00_mma": {"text": "¿Cuándo zarpa el próximo barco?"}
+}

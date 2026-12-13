@@ -1,0 +1,13 @@
+0| ¡De lujo!
+2| Ea. ¡Voy a ponerlo todo en marcha, colegas!
+3| Nos las apañaremos como sea.\nEncontraremos el templo.
+4| Y en cuanto a la materia negra...
+5| será nuestra.
+6| Buenas, Cloud.
+7| Tú trabajabas para Don Corneo...
+8| Sí, soy Leslie.
+9| ¿Qué te trae por aquí?\n¿Y esas heridas?
+10| Estaba buscando a mi chica,\ny he acabado aquí.
+11| ¿Sobre qué quieres preguntar?
+12| Sobre la chica.
+13| Sobre el mercado Muro.

@@ -1,0 +1,19 @@
+$C3230_MAIN_1750_0410_00_blt|ヴァルヴァドス|ふざけるな　愛などすべて幻だ！|¡Qué burrada, qué esperpento!
+¡El amor no es más que un cuento!
+$C3230_MAIN_1750_0420_00_blt|ヴァルヴァドス|ふざけるな　愛などすべて幻だ！|¡Qué burrada, qué esperpento!
+¡El amor no es más que un cuento!
+$C3230_MAIN_1750_0500_00_cld|アルフリード|我が剣に　女神の祝福を|Venga a mi mano la espada,
+el don de mi diosa amada.
+$C3230_MAIN_1750_0590_00_cld|アルフリード||Mi amor...
+$C3230_MAIN_1750_0600_00_red|ガルム|アルフリード？|¿Alfredo?
+$C3230_MAIN_1750_0700_00_blt|ヴァルヴァドス|ふざけるな　愛などすべて幻だ！|¡Qué burrada, qué esperpento!
+¡El amor no es más que un cuento!
+$C3230_MAIN_1750_0800_00_red|ガルム|オイラの気持ちを　もてあそんだな！|¿Estáis jugando conmigo?
+¡Eso tendrá su castigo!
+$C3230_MAIN_1750_0990_00_cld|アルフリード||Mi amor...
+$C3230_MAIN_1750_1000_00_blt|ヴァルヴァドス|おいおい　冗談だろ|¡A ver, a ver! ¡¿Qué pretendéis hacer?!
+$C3230_MAIN_1750_1100_00_blt|ヴァルヴァドス|ふざけるな　愛などすべて幻だ！|¡Qué burrada, qué esperpento!
+¡El amor no es más que un cuento!
+$C3230_MAIN_1750_1100_05_red|ガルム||
+$C3230_MAIN_1750_1100_06_red|ガルム||
+$C3230_MAIN_1750_1100_07_red|ガルム||

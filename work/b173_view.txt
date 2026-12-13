@@ -1,0 +1,17 @@
+$C3210_MAIN_3400_2000_00_cld|クラウド|報酬はキーストーン　いいな？|Queremos la piedra a cambio. ¿Entendido?
+$C3210_MAIN_3400_2100_00_dio|ディオ|もちろん　約束だ|Os doy mi palabra.
+$C3210_MAIN_3400_2200_00_cld|クラウド|引き受けよう|Pues decidido.
+$C3210_MAIN_3400_2300_00_dio|ディオ|契約成立だ！|Ya no hay vuelta atrás.
+$C3210_MAIN_3400_2400_00_dio|ディオ||
+$C3210_MAIN_3400_2410_00_dio|ディオ|それでは　今宵は我がホテルでゆっくりと休んで
+英気を養ってくれたまえ|Os alojaréis en mi hotel esta noche. ¡Mañana os quiero frescos como una lechuga!
+$C3210_MAIN_3400_2500_00_cat|ケット・シー|ほな　ボク
+みなさんにお伝えしときます！|¡Felinástico! Se lo haré saber a los demás.
+$C3210_MAIN_3400_2500_07_art|エアリス||
+$C3210_MAIN_3410_0100_00_dio|ディオ|ゴールドソーサーは　君たちの肩にかかっている
+よろしく頼むよ|El futuro del Gold Saucer está en vuestras manos. ¡No me falléis!
+$C3210_MAIN_3410_0200_00_dio|ディオ|部屋は用意してある
+明日に備えて　旅の疲れを癒したまえ|Vuestras habitaciones ya están listas. Descansad bien para mañana.
+$C3210_MAIN_3415_0100_00_red|レッドXIII|さあ　カードバウトだ！|Vamos, ¡a jugar!
+$C3210_MAIN_3415_0200_00_red|レッドXIII|私の腕前を見せてやろう|Te voy a dejar boquiabierto con mi pericia.
+$C3210_MAIN_3415_0300_00_red|レッドXIII|私の腕前を見せてやろう|Te voy a dejar boquiabierto con mi pericia.

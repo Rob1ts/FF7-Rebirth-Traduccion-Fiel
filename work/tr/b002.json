@@ -1,0 +1,15 @@
+[
+ {"t": "Lo de Jenova tampoco hay quien lo entienda.", "s": ["Barret"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Perdón.", "s": ["Aeris"]},
+ {"t": "¿El desierto? No estoy acostumbrada y me he agotado.\r\nTengo la espalda hecha un gurruño.", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "A ver, déjame.", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Madre mía...", "s": ["Tifa"]},
+ {"t": "Pero creo que te lo puedo arreglar.\r\n¿Nos vamos a mi habitación?", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Pues nada, por hoy ya vale, ¿eh?", "s": ["Barret"]}
+]

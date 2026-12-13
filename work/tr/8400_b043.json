@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Aeris"}},
+ "1": {"text": "¿Te apetece dar una vuelta\r\npor el Gold Saucer?", "subs": {"ACTOR": "Aeris"}},
+ "2": {"text": "Resulta que la noria\r\nahora tiene tarifa para parejas.", "subs": {"ACTOR": "Aeris"}},
+ "3": {"text": "¿Parejas... en plan tándem?", "subs": {"ACTOR": "Cloud"}},
+ "4": {"text": "Pues quién sabe...", "subs": {"ACTOR": "Aeris"}},
+ "5": {"text": "Quería saber cómo estabas.\r\n¿Necesitas algo?", "subs": {"ACTOR": "Tifa"}},
+ "6": {"text": "Estoy bien, parece que era falta de sueño.", "subs": {"ACTOR": "Cloud"}},
+ "7": {"subs": {"ACTOR": "Tifa"}},
+ "8": {"text": "¿Y los demás?", "subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Red se ha ido por ahí.\r\nAeris y Yuffie están en la noria.", "subs": {"ACTOR": "Tifa"}},
+ "10": {"text": "Hay una oferta para parejas.", "subs": {"ACTOR": "Tifa"}},
+ "11": {"text": "Y yo sobraba, claro.", "subs": {"ACTOR": "Tifa"}},
+ "12": {"text": "Qué bien que se hayan hecho amigas\r\ntan rápido.", "subs": {"ACTOR": "Tifa"}}
+}

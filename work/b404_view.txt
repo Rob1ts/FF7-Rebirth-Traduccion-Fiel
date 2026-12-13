@@ -1,0 +1,35 @@
+$UNDRS_NPC_10_0300_8300_00_sma|アイテム屋|なんか用か|¿Te puedo ayudar en algo?
+$UNDRS_NPC_10_0300_8500_00_sma|アイテム屋|じゃあな|Hasta otra.
+$UNDRS_NPC_10_0300_8700_00_sma|アイテム屋|まいどあり|Gracias.
+$UNDRS_NPC_10_0300_8800_00_mma||毎回思うが　見事なもんだな|Tus trabajos son para flipar.
+$UNDRS_NPC_10_0300_8900_00_mfa||そりゃどうも|Mil gracias.
+$UNDRS_NPC_10_0300_9000_00_mma||アンタほどの職人が
+なんで　こんなとこにいるんだ|No sé qué haces en un lugar como este, la verdad.
+$UNDRS_NPC_10_0300_9100_00_mfa||べつに　ここだったら
+自由に彫れるってだけさ|Bueno, aquí trabajo un poco a mi aire.
+$UNDRS_NPC_10_0300_9200_00_mma||なんか　やべえモンでも彫ったのか|¿Cuál es el tatuaje más loco que has hecho?
+$UNDRS_NPC_10_0300_9300_00_mfa||まあ　いろいろと
+素っ裸のプレジデントとかね|Si yo te contara... Por ejemplo, al presidente como su madre lo trajo al mundo.
+$UNDRS_NPC_10_0300_9400_00_mma||ハハハ　マジかよ
+とんでもねえな！|¿Cóóómo? ¡Qué locurón!
+$UNDRS_NPC_10_0300_9500_00_mfa||ほら　笑うとズレるよ|No te muevas tanto, que me va a salir una boñiga.
+$UNDRS_NPC_10_0300_9600_00_mma||ひとつ　教えておいてやるぜ
+ここの砂漠は超危険だぜ？|Te voy a dar un consejo: no te adentres en el desierto, que es una trampa mortal.
+$UNDRS_NPC_10_0300_9700_00_mma||まずは　砂嵐！
+巻き込まれたら右も左もわからねえ|Como te topes con una tormenta de arena, no lo cuentas.
+$UNDRS_NPC_10_0300_9710_00_mma||あとは迷子になって干からびるだけよ|Te pierdes y acabas muriendo de sed.
+$UNDRS_NPC_10_0300_9800_00_mma||そして　流砂！
+いっぽ足を踏み入れたら最後
+あとはなにもできずゆっくり沈むだけよ|Y no hablemos de las arenas movedizas. Date por muerto como pongas el pie en unas. ¡Te vas hundiendo poco a poco!
+$UNDRS_NPC_10_0300_9900_00_mma||せいぜい　気をつけるこった|Hay que andarse con ojo.
+$UNDRS_NPC_10_0300_9910_00_mma||まあ　どんだけ気をつけようが
+死ぬときは死ぬけどな|Aunque el desierto siempre encuentra la forma de matarte.
+$UNDRS_NPC_10_0400_0100_00_mma||兄ちゃん
+身ぐるみ剥がされんなよ|No dejes que te vacíen los bolsillos.
+$UNDRS_NPC_10_0400_0200_00_mma||クソ　あんなの
+イカサマに決まってる！|¡Venga ya! ¡Se ha visto el engaño a tres leguas!
+$UNDRS_NPC_10_0400_0300_00_mma||ひっひっひ
+今夜はうまい酒が飲めそうだ|Esta noche brindo con una botella de vino del bueno.
+$UNDRS_NPC_10_0400_0400_00_mma||俺の全財産が……|Ay, no, mis ahorros...
+$UNDRS_NPC_10_0400_0500_00_mma||なあ　金を貸してくれ
+ぜったい取り返すからよ|Préstame algo de dinero, por favor. Te lo devolveré.

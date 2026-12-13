@@ -1,0 +1,17 @@
+{
+ "$CORLE_QST_05_1900_0200_00_mmk": {"text": "¿Cuánto crecerá este bicho?", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1900_0300_00_mmk": {"text": "El abuelo dice que se hará bastante grande.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1900_0400_00_mfk": {"text": "Cloudipico, no vuelvas a irte lejos, ¿eh?", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_1900_0500_00_mfk": {"text": "¡Qué ganas de llevarme a Cloudipico a casa!", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_1900_0600_00_mmk": {"text": "¡Crece rápido\r\ny así podrás vencer a los monstruos!", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1900_0700_00_mmk": {"text": "¿Por qué tendrá Cloudipico\r\nla cresta tan puntiaguda?", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_1900_0800_00_mmk": {"text": "Dice que el abuelo era un cazador de primera.\r\n¿Será verdad?", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_06_0200_0100_00_kpn": {"text": "Vaya, vaya, gente. Qué alegría veros.\r\nEl otro día nos ayudasteis mucho.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_0200_00_kpn": {"text": "¿Qué os trae por aquí hoy?", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_0300_00_sys": {"text": "¿Qué os trae por aquí hoy?"},
+ "$CORLE_QST_06_0200_0400_00_sys": {"text": "Sobre Hojo."},
+ "$CORLE_QST_06_0200_0500_00_sys": {"text": "Sobre los daños en Costa."},
+ "$CORLE_QST_06_0200_0600_00_sys": {"text": "Sobre Johnny."},
+ "$CORLE_QST_06_0200_0700_00_sys": {"text": "Nada en especial."},
+ "$CORLE_QST_06_0200_0800_00_kpn": {"text": "Quién iba a decir que el profesor Hojo\r\nhiciera algo así, ¿eh?", "subs": {"ACTOR": "Alcalde Kapono"}}
+}

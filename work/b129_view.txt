@@ -1,0 +1,14 @@
+$C2630_MAIN_4600_2000_00_dyn|ダイン|どうした　撃てよ|¿Qué te pasa? Dispara.
+$C2630_MAIN_4600_2000_05_blt|バレット||
+$C2630_MAIN_4600_2100_00_blt|バレット|オレは　おまえを助けにきたんだ|He venido a ayudarte.
+$C2630_MAIN_4600_2200_00_dyn|ダイン||
+$C2630_MAIN_4600_2210_00_dyn|ダイン|俺を助けるだって　おまえが？|¡¿Para ayudarme?! ¿Tú?
+$C2630_MAIN_4600_2300_00_dyn|ダイン|こりゃ傑作だ
+面白えこと言うじゃねえか　バレット！|¡No me hagas reír! Te has levantado graciosillo hoy, Barret.
+$C2630_MAIN_4600_2400_00_dyn|ダイン|寝言は　死んでから言え|Esas gilipolleces te las llevas a la tumba.
+$C2630_MAIN_4600_2400_05_blt|バレット||
+$C2630_MAIN_4600_2400_08_blt|バレット||
+$C2630_MAIN_4600_2500_00_blt|バレット|手出しすんな！|¡No te entrometas!
+$C2630_MAIN_4600_2500_05_cld|クラウド||
+$C2630_MAIN_4600_2510_00_blt|バレット|これはオレの　オレたちの問題だ|Esto es cosa nuestra... Entre él y yo.
+$C2630_MAIN_4600_2510_05_blt|バレット||

@@ -1,0 +1,11 @@
+0| ¿Estoy alucinando? ¿Barret? Venga ya.
+1| Joder...
+2| Estoy flipando.\n¿Vienes por el cumpleaños de Eleanor?
+4| Eleanor, Marlene...\n¡Mirad! Barret ha venido a vernos.
+5| Te veo bien, ¿eh?\nLástima que Myrna no esté aquí.
+6| Me pregunto por qué...
+7| Barret...\n¿le ha pasado algo a Myrna?
+8| Dyne, ¿qué...?
+9| Oye, macho...\nHabrás traído regalo, ¿no?
+10| ¡Que hoy es el cumple de Eleanor!
+11| ¿Qué cojones?...

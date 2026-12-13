@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "¡Yo también me quiero unir a los cadetes espacialeees!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "1": {
+  "text": "Pues bienvenida.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Bienvenidos a las filas de los cadetes espaciales, reclutas.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "3": {
+  "text": "A continuación, voy a explicar nuestra operación estratégica.\r\nPresten atención.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "4": {
+  "text": "Nos han informado de que la flota principal\r\ndel batallón Gilgamesh ha sido desplegada\r\nen la cara oculta del Satélite VII.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "5": {
+  "text": "Su misión, reclutas espaciales, será\r\nliderar la ofensiva para dispersar el frente enemigo.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "6": {
+  "text": "Se trata de un único conflicto decisivo\r\ny sin cuartel para ambos bandos.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "7": {
+  "text": "Nuestro destino queda en sus manos.\r\nPor ello les pido que cumplan esta misión sin escatimar esfuerzos.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "8": {
+  "text": "¿Todo preparado para el despliegue?",
+  "subs": {
+   "ACTOR": "Recepcionista"
+  }
+ },
+ "9": {
+  "text": "¿Quieres subirte a Locura Sideral?",
+  "subs": {}
+ },
+ "10": {
+  "text": "Sí.",
+  "subs": {}
+ },
+ "11": {
+  "text": "No.",
+  "subs": {}
+ },
+ "12": {
+  "text": "Eres el no va más incluso en el espacio.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "13": {
+  "text": "¿Qué tal una partidita junto a las estrellas?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

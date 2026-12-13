@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Si te apetece bailar, dímelo.\r\nSiempre tendré un papel para ti.", "subs": {"ACTOR": "Andreas"}},
+ "1": {"text": "Tu talento elevaría\r\ncualquier coreografía a la perfección.", "subs": {"ACTOR": "Andreas"}},
+ "2": {"text": "Veo que estás disfrutando de tu estancia.\r\nEste es el paraíso dorado: ¡sácale todo el jugo!", "subs": {"ACTOR": "Andreas"}},
+ "3": {"text": "Venga, vamos a desmelenarnos un poco.", "subs": {"ACTOR": "Aeris"}},
+ "4": {"text": "¡Jijijiji!", "subs": {"ACTOR": "Yuffie"}},
+ "5": {"text": "Contad conmigo.", "subs": {"ACTOR": "Tifa"}},
+ "6": {"text": "¿No os habéis desmelenado bastante en Costa del Sol?", "subs": {"ACTOR": "Barret"}},
+ "7": {"text": "¡Pues la mayoría decide!", "subs": {"ACTOR": "Aeris"}},
+ "8": {"text": "Bueeeno, ¿quién se apunta a jugar un ratito?", "subs": {"ACTOR": "Yuffie"}},
+ "9": {"subs": {"ACTOR": "Yuffie"}},
+ "10": {"subs": {"ACTOR": "Aeris"}},
+ "11": {"subs": {"ACTOR": "Tifa"}},
+ "12": {"subs": {"ACTOR": "Aeris"}}
+}

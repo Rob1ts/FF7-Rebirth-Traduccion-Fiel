@@ -1,0 +1,29 @@
+$C3230_MAIN_1720_1800_00_sys||<button=RS> 戦う相手を選ぼう|<button=RS> Elige contra quién combatir.
+$C3230_MAIN_1720_1900_00_sys||悪竜王ヴァルヴァドス|Contra el déspota Varvados.
+$C3230_MAIN_1720_2000_00_sys||地獄の番犬ガルム|Contra su perro fiel, Garm.
+$C3230_MAIN_1720_2100_00_blt|ヴァルヴァドス|ガハハハハ！|
+$C3230_MAIN_1720_2200_00_blt|ヴァルヴァドス|我こそは　機械都市ガルディアの支配者
+悪竜王ヴァルヴァドス|Heme aquí el dueño y señor de Guardia:
+¡el Rey Dragón, Varvados!
+$C3230_MAIN_1720_2210_00_blt|ヴァルヴァドス|機械仕掛けの腕に宿りし
+ドラゴンの力を見せてやろう|La fiereza de mi férreo brazo
+os robará la esperanza.
+Luchemos, si osáis, a ultranza.
+$C3230_MAIN_1720_2300_00_red|ガルム|オイラは　ヴァルヴァドス様の相棒
+地獄の番犬ガルム|¡Yo soy Garm, el sabueso carmesí,
+diabólico amigo del rey Varvados!
+$C3230_MAIN_1720_2400_00_red|ガルム|その貧弱な盾で
+オイラの鋭い牙と爪を防げるかな|Con mis garras haré trizas tu escudo,
+¡y tú, por testarudo,
+acabarás devorado!
+$C3230_MAIN_1730_0100_00_blt|ヴァルヴァドス|ドラゴンの咆哮に　おののくがよい！|¡Temblad ante la furia del dragón!
+$C3230_MAIN_1735_0100_00_cat|道化師|ブラボー　勇者アルフリード|¡Viva el héroe Alfredo!
+$C3230_MAIN_1735_0110_00_cat|道化師|なんとも　あでやかで美しい
+剣さばきでございました|Que esta lid tan pavorosa
+ha librado con denuedo.
+$C3230_MAIN_1735_0200_00_cat|道化師|女神への渇望が　彼に力を与えているのでしょうか|¿Será su fe en su diosa
+lo que impulsa su destreza?
+$C3230_MAIN_1735_0210_00_cat|道化師|これなら　英雄と呼ばれる日も
+遠くはないでしょう|¡No se hablará de otra cosa
+que de su afán y nobleza!
+$C3230_MAIN_1735_0300_00_cat|道化師|さすがは　剣士アルフリード|¡Una victoria eminente!

@@ -1,0 +1,18 @@
+$C2630_MAIN_3000_1300_00_eln|<i>イリーナ</i>|<i>大切な後輩が干からびちゃいますよ！
+聞いてます？</i>|<i>A este paso, ¡me voy a quedar más seca que una momia! ¿Me oyes?</i>
+$C2630_MAIN_3000_1310_00_eln|<i>イリーナ</i>|<i>先輩？　せんぱーい</i>|<i>¿Rude? ¡Rude!</i>
+$C2630_MAIN_3000_1400_00_lud|ルード|レノがいればな……|Ojalá estuviera aquí Reno...
+$C2630_MAIN_3100_0100_00_gas|ブラザー・ガス|負けちまったじゃねえか！|¡Qué palizón te han dado!
+$C2630_MAIN_3100_0110_00_gas|ブラザー・ガス|ったく　しょうがねえな
+レースはまだある　次は勝ってくれよ|Tch, no importa. Ya remontarás en la siguiente carrera.
+$C2630_MAIN_3100_0200_00_gas|ブラザー・ガス|んじゃ　準備ができたら声をかけてくれ|Dame un toque cuando estés listo.
+$C2630_MAIN_3100_0300_00_grb|グリングリン|もっと　レース仕様に
+カスタマイズしたほうがいいかも|Debería poner a punto su equipo para las carreras.
+$C2630_MAIN_3100_0400_00_est|エスト|野菜を持ってきてくれたら
+レース用パーツと　交換するわよ|Si te han sobrado verduras, podría canjeártelas por accesorios para la carrera.
+$C2630_MAIN_3100_0500_00_gas|ブラザー・ガス|んじゃ　準備ができたら声をかけてくれ|Dame un toque cuando estés listo.
+$C2630_MAIN_3200_0100_00_gas|ブラザー・ガス|おいおい　大丈夫かよ
+心配になってきたぜ|Oye, tú, ¿todo bien? Me empiezas a preocupar.
+$C2630_MAIN_3200_0110_00_gas|ブラザー・ガス|頼むぜ　次こそは勝ってくれよ|Hazme el favor de quedar primero en la próxima.
+$C2630_MAIN_3200_0200_00_gas|ブラザー・ガス|んじゃ　準備ができたら声をかけてくれ|Dame un toque cuando estés listo.
+$C2630_MAIN_3200_0300_00_grb|グリングリン|もっと　レースパーツが必要だね|Diría que necesitas más accesorios.

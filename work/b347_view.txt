@@ -1,0 +1,21 @@
+$GOLDS_NPC_10_0100_4200_00_sfa|ヘリポートスタッフ|申し訳ありません　ただいま
+ご予約でいっぱいのため　ご利用できません|Lo siento, pero no quedan plazas. Está todo reservado.
+$GOLDS_NPC_10_0100_4300_00_sfa|ヘリポートスタッフ|こちらのヘリコプターは
+コスタ・デル・ソル行きです|Este helicóptero se dirige a Costa del Sol.
+$GOLDS_NPC_10_0100_4310_00_sfa|ヘリポートスタッフ|ご利用になりますか？|¿Desea montarse?
+$GOLDS_NPC_10_0100_4400_00_sys||ヘリコプターに乗りますか？|¿Quiere coger el helicóptero?
+$GOLDS_NPC_10_0100_4500_00_sys||はい|Sí.
+$GOLDS_NPC_10_0100_4600_00_sys||いいえ|No.
+$GOLDS_NPC_10_0100_4700_00_sfa|ヘリポートスタッフ|それでは　よい旅を！|¡Gracias y buen viaje en las alturas!
+$GOLDS_NPC_10_0100_4800_00_sfa|ヘリポートスタッフ|引き続き　ゴールドソーサーをお楽しみください|Sin problemas. Diviértase en el Gold Saucer.
+$GOLDS_NPC_10_0100_4900_00_sfa|ヘリポートスタッフ|ようこそ　ゴールドソーサーへ
+空の旅はいかがでしたでしょうか？|Le doy la bienvenida al Gold Saucer. ¿El vuelo ha sido de su agrado?
+$GOLDS_NPC_10_0100_5000_00_sma|バギースタッフ|こちらはバギー専用の駐車スペースです
+バギーをお持ちでない方は　ご利用になれません|Este aparcamiento esta reservado. Solo pueden utilizarlo quienes tienen vehículos todoterreno.
+$GOLDS_NPC_10_0100_5100_00_sma|バギースタッフ|こちらは　アンダーソーサー行きです
+バギーをご利用ですか？|Por aquí se va al Infrasaucer. ¿Quiere usar el todoterreno?
+$GOLDS_NPC_10_0100_5200_00_sys||バギーに乗りますか？|¿Quieres montarte en un todoterreno?
+$GOLDS_NPC_10_0100_5300_00_sys||はい|Sí.
+$GOLDS_NPC_10_0100_5400_00_sys||いいえ|No.
+$GOLDS_NPC_10_0100_5500_00_sma|バギースタッフ|いってらっしゃいませ！|¡Que vaya bien!
+$GOLDS_NPC_10_0100_5600_00_sma|バギースタッフ|バギーをご利用の際は　いつでもお声がけください|Aquí estaré si necesita un vehículo todoterreno.

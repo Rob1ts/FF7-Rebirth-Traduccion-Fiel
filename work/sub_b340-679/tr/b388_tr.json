@@ -1,0 +1,77 @@
+{
+ "$bt_Eligor_MonoeyeLaser01": {
+  "text": "Láser de monoojo"
+ },
+ "$bt_Eligor_MonoeyeLaser02": {
+  "text": "Láser herético"
+ },
+ "$bt_Eligor_MonoeyeLaser03": {
+  "text": "Láser de monoojo"
+ },
+ "$bt_Eligor_MonoeyeLaser04": {
+  "text": "Láser herético"
+ },
+ "$bt_Eligor_Reflect01": {
+  "text": "Espejo"
+ },
+ "$bt_Eligor_Reflect02": {
+  "text": "Espejo"
+ },
+ "$bt_Eligor_Reflect03": {
+  "text": "Espejo"
+ },
+ "$bt_Eligor_Reflect04": {
+  "text": "Espejo"
+ },
+ "$bt_Eligor_RushAttackD01": {
+  "text": "Picado"
+ },
+ "$bt_Eligor_RushAttackD02": {
+  "text": "Picado"
+ },
+ "$bt_Eligor_RushAttackF01": {
+  "text": "Embestida letal"
+ },
+ "$bt_Eligor_RushAttackL01": {
+  "text": "Embestida"
+ },
+ "$bt_Eligor_RushAttackL02": {
+  "text": "Tajo amplio"
+ },
+ "$bt_Eligor_RushAttackR01": {
+  "text": "Embestida"
+ },
+ "$bt_Eligor_RushAttackR02": {
+  "text": "Tajo amplio"
+ },
+ "$bt_Eligor_Rwheel": {
+  "text": "Rueda derecha"
+ },
+ "$bt_Eligor_Silence01": {
+  "text": "Silence"
+ },
+ "$bt_Eligor_Sleep01": {
+  "text": "Sleep"
+ },
+ "$bt_Eligor_SwordAttack01": {
+  "text": "Cuerno de espada"
+ },
+ "$bt_Eligor_SwordAttack02": {
+  "text": "Cuerno de espada"
+ },
+ "$bt_Eligor_ThunderSaber01": {
+  "text": "Tormenta de jabalinas"
+ },
+ "$bt_Eligor_ThunderSaber04": {
+  "text": "Tormenta de jabalinas"
+ },
+ "$bt_Eligor_Whirl01": {
+  "text": "Tajo amplio"
+ },
+ "$bt_Eligor_Wind01": {
+  "text": "Ciclón de Gehena"
+ },
+ "$bt_Eligor_Wind02": {
+  "text": "Ciclón de Gehena"
+ }
+}

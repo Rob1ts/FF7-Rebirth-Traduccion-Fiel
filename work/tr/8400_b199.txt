@@ -1,0 +1,11 @@
+0| ¡Se ha desenvuelto sin miedo!
+1| Por defender a los suyos, a cualquier mal haría frente.
+2| Mas para ser un héroe,\nAlfredo, no basta con ser valiente.
+3| ¡Ay, ay del joven Alfredo!
+4| ¡Qué desatino en la esgrima! ¡Por poco se corta un dedo!
+5| Y es que la sed de venganza\nnada ayuda en este enredo.
+6| Si os ciega, poca esperanza tenéis ya de ser un héroe, Alfredo...
+7| Prosigamos...
+9| Don Alfredo, ¡mucho gusto!
+10| Os concedo un gran favor:\n¡además de trovador, soy adivino!
+12| Revelaré, en vuestro honor, un secreto del destino.

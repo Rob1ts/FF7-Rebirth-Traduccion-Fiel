@@ -1,0 +1,16 @@
+$C2630_MAIN_1400_0500_00_est|エスト|新しいチョコボのために蓄えとかないとね|Debemos tener de sobra para los chocobos que nos lleguen.
+$C2630_MAIN_1400_0600_00_est|エスト|これが　最後のパーツ|Pues este es el último accesorio.
+$C2630_MAIN_1400_0610_00_est|エスト|あとはレースで勝つだけ　がんばってね！|Ahora solo te queda ganar la carrera. ¡Buena suerte!
+$C2630_MAIN_1500_0100_00_est|エスト|ピコちゃんの準備は万端
+あとは　クラウドの腕次第ね|Piko está más que listo. El resto ya depende de ti, Cloud.
+$C2630_MAIN_1500_0200_00_est|エスト|なんでも屋のレース運び　楽しみにしてるから|¡Qué ganas de ver cómo corre un mercenario!
+$C2630_MAIN_1600_0100_00_gas|ブラザー・ガス|ゲスさんを　ガッカリさせるんじゃねえぞ|¡Ni se te ocurra decepcionar a Gas!
+$C2630_MAIN_1600_0200_00_gas|ブラザー・ガス|ボサっとしてないで　エサを探してこい|No te quedes ahí plantado. ¡A por las verduritas!
+$C2630_MAIN_1700_0100_00_gas|ブラザー・ガス|もう準備はいいのか？|¿Ya estás preparado?
+$C2630_MAIN_1700_0200_00_gas|ブラザー・ガス|急げよ|No tengo todo el día, ¿eh?
+$C2630_MAIN_1800_0100_00_gas|ブラザー・ガス|よし　じゃあ上のレース会場まで案内する|Vamos arriba, te llevaré al chocobódromo.
+$C2630_MAIN_1800_0200_00_est|エスト|ねえ　やっぱり私がエスコートするわ
+いいわよね|Oye, mejor voy yo con él. No te importa, ¿no?
+$C2630_MAIN_1800_0300_00_gas|ブラザー・ガス|あん……？
+ったく　ちょっとイイ男だとこれだ！|¿Ein? ¡Joer! Siempre estás igual cuando hay algún guaperas.
+$C2630_MAIN_1800_0300_05_est|エスト||

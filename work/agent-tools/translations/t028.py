@@ -1,0 +1,16 @@
+T = {
+    "$C2120_MAIN_2900_0100_00_red": "Adelante.",
+    "$C2120_MAIN_2900_0200_00_red": "En esta ciudad el olor a mar es demasiado intenso.",
+    "$C2120_MAIN_2900_0300_00_red": "Con tanto olor mezclado, aunque Shinra viniera\r\npuede que no me diera ni cuenta.",
+    "$C2120_MAIN_2900_0310_00_sys": "Puede que no notara el olor de Shinra",
+    "$C2120_MAIN_2900_0320_00_sys": "Eso es un problema",
+    "$C2120_MAIN_2900_0330_00_sys": "No le des importancia",
+    "$C2120_MAIN_2900_0340_00_sys": "Nunca he contado con tu olfato",
+    "$C2120_MAIN_2900_0400_00_cld": "Eso es un problema.",
+    "$C2120_MAIN_2900_0500_00_red": "Aunque no sirva la nariz, el oído lo tengo vivo.\r\nSi oigo algo sospechoso, te aviso.",
+    "$C2120_MAIN_2900_0600_00_cld": "No le des importancia.",
+    "$C2120_MAIN_2900_0710_00_red": "Me pica el hocico y se me hace muy desagradable.",
+    "$C2120_MAIN_2900_0800_00_cld": "Tu olfato nunca ha servido de mucho.",
+    "$C2120_MAIN_2900_0900_00_red": "Hum. Pues entonces voy a echar una cabezada.",
+    "$C2120_MAIN_3000_0100_00_red": "Me pica el hocico.",
+}

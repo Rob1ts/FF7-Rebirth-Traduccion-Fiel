@@ -1,0 +1,18 @@
+$GOLDE_QST_01_0900_1000_00_cld|クラウド|旅の途中だ　手に入れたい物がある|Nos vamos; también estamos buscando algo.
+$GOLDE_QST_01_0900_1000_05_rez|レズリー||
+$GOLDE_QST_01_0900_1100_00_rez|レズリー|俺たち　いつもなにか探してるな|Siempre que nos cruzamos estamos igual, ¿eh?
+$GOLDE_QST_01_0900_1200_00_rez|レズリー|幸運を祈るよ|Buena suerte.
+$GOLDE_QST_01_0900_1200_05_tif|ティファ||
+$GOLDE_QST_01_0900_1300_00_tif|ティファ|レズリーも|Igualmente.
+$GOLDE_QST_01_0900_1300_05_rez|レズリー||
+$GOLDE_QST_02_0100_0100_00_grb|グリングリン|クラウド　待ってたよ！|¡Cloud! ¡Le estaba esperando!
+$GOLDE_QST_02_0100_0110_00_grb|グリングリン|実は　これまでの成績が認められて
+ゴールドカップに出場できるようになったんだ|¿Sabe qué? ¡Nos hemos clasificado para participar en la Copa de Oro!
+$GOLDE_QST_02_0100_0200_00_grb|グリングリン|すでにエントリーはしてあるからね
+もちろん　騎手はクラウドで！|Ya nos he inscrito. Por supuesto, ¡usted será el jinete!
+$GOLDE_QST_02_0100_0300_00_grb|グリングリン|ゴールドカップは　３レース連続で行われて
+順位ポイントの合計で争うんだ|En la Copa de Oro, se corren tres carreras y gana quien más puntos consiga.
+$GOLDE_QST_02_0100_0400_00_grb|グリングリン|これまでのレースとは　ひと味もふた味も違うから
+しっかり準備しておいたほうがいいよ|Le aviso que esta competición no es moco de chocobo, así que no se duerma en los laureles.
+$GOLDE_QST_02_0100_0500_00_grb|グリングリン|それじゃあ　チョコボレースの最高峰に
+挑戦する用意ができたら　受付から参加してね|Cuando se sienta preparado para competir con los mejores, diríjase a la recepción.

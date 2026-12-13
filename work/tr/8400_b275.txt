@@ -1,0 +1,13 @@
+0| Un tornado derrumbó la autopista.\nEstáis al tanto, ¿verdad?
+1| Y después hubo el cambio tan repentino de presidente.
+2| Ahora mismo, el sector 7 no es una prioridad para Shinra.\nY no hablemos ya de las barriadas.
+3| Son los vecinos los que están limpiando\nla zona de escombros y buscando a los desaparecidos.
+4| La verdad es que...
+5| hay una muchacha que Gas el Ermitaño, el mandamás de esta zona,\nofrece como premio en una fiesta.
+6| Dicen que huyó de Midgar por un asunto turbulento,\nasí que creo que podría ser mi chica.
+7| ¿Como premio? Estarás de coña.
+8| Gas no es que sea precisamente un caballero.
+9| ¿Él te hizo eso?
+10| Me lo hicieron en una de sus "fiestas".
+11| Las llama así porque tiene\nun sentido del humor macabro.
+12| En realidad, son encerronas mortales\ncon un hatajo de monstruos.

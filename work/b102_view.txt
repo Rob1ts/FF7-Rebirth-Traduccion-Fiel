@@ -1,0 +1,19 @@
+$C2630_MAIN_1300_0100_00_ch1|ピコ|クエ～ッ！|¡Kuééé!
+$C2630_MAIN_1300_0200_00_grb|グリングリン|うん　完璧！
+これなら　いつでもレースに出られるよ|¡Perfecto! ¡Ya está listo para correr veloz como un rayo!
+$C2630_MAIN_1300_0300_00_est|エスト|レース会場には　ガスが案内してくれるわ
+声をかけてみて|Habla con Gus para que te lleve al chocobódromo.
+$C2630_MAIN_1300_0300_05_gas|ブラザー・ガス||
+$C2630_MAIN_1300_0400_00_est|エスト|それと　もし野菜が余ってたら
+レース用パーツと　交換してあげるわよ|Ah, y si te sobran verduras, te las puedo canjear por accesorios para la carrera.
+$C2630_MAIN_1300_0500_00_est|エスト|ここでは　野菜は貴重だからね
+買い取らせてもらうわ|Si hay verdura de por medio, siempre se puede hacer negocio.
+$C2630_MAIN_1400_0100_00_est|エスト|どのパーツと交換する？|¿Qué accesorio te interesa?
+$C2630_MAIN_1400_0200_00_est|エスト|よしよし　持ってきたわね|Bueeeno, bueno. Veo que traes algo.
+$C2630_MAIN_1400_0300_00_est|エスト|いい野菜を手に入れたみたいね|Oye, estas verduras parecen de buena calidad.
+$C2630_MAIN_1400_0310_00_sys||どのパーツと交換しますか？|¿Qué accesorios quieres?
+$C2630_MAIN_1400_0320_00_sys||頭パーツ|Para la cabeza.
+$C2630_MAIN_1400_0330_00_sys||胴パーツ|Para el tronco.
+$C2630_MAIN_1400_0340_00_sys||脚パーツ|Para las patas.
+$C2630_MAIN_1400_0350_00_sys||交換しない|No canjear la verdura.
+$C2630_MAIN_1400_0400_00_est|エスト|また野菜を見つけたら　持ってきてちょうだい|Tráeme todas las que encuentres.

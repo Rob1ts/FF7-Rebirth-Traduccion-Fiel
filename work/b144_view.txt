@@ -1,0 +1,14 @@
+$C2630_MAIN_5000_2800_00_lud|ルード||
+$C2630_MAIN_5000_2800_05_lud|ルード||
+$C2630_MAIN_5000_2800_08_dio|ディオ||
+$C2630_MAIN_5000_2900_00_tif|ティファ|行くよ！|¡A darle caña!
+$C2630_MAIN_5000_2900_05_yfi|ユフィ||
+$C2630_MAIN_5000_2900_08_yfi|ユフィ||
+$C2630_MAIN_5000_3000_00_eln|イリーナ|全兵士に通達！|<i>¡A todas las unidades!</i>
+$C2630_MAIN_5000_3100_00_eln|イリーナ|アバランチは　バギーにて逃走中
+追跡を開始せよ！|<i>Avalancha se desplaza en un vehículo todoterreno. ¡Seguidles!</i>
+$C2630_MAIN_5000_3200_00_eln|イリーナ|繰り返す　アバランチはバギーで逃走中――|<i>Repito: Avalancha se desplaza en un vehículo todoterreno...</i>
+$C2630_MAIN_5000_3200_11_cld|クラウド||
+$C2630_MAIN_5000_3200_15_cld|クラウド||
+$C2630_MAIN_5000_3300_00_blt|バレット|オレがやる　やらせてくれ|Deja que yo me encargue.
+$C2630_MAIN_5000_3400_00_cld|クラウド|わかった|Todo tuyo.

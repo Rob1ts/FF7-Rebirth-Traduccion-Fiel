@@ -1,0 +1,10 @@
+0| Aquí estás.\nCait se ha escondido bien escondido, ¿eh?
+1| Yo vigilo por si aparece por aquí.
+2| Hola, Cloud.\nLo siento, ya no huelo a Cait por ningún lado.
+3| No parece que ande cerca.
+4| Ey, ¿buscando al gatete?\nPues por aquí no ha pasado.
+5| Por cierto, ¡lo de antes fue un pasadón!
+6| Cait Sith no está por aquí.
+7| No tendrá escapatoria si lo encuentro.
+9| Señor Tseng...
+12| Ten cuidado.

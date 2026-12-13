@@ -1,0 +1,16 @@
+$C3230_MAIN_4000_0900_00_cld|クラウド|シタ　出てるぞ|Estás con la lengua fuera.
+$C3230_MAIN_4000_1000_00_red|レッドXIII|ごめん|Perdón.
+$C3230_MAIN_4000_1000_05_red|レッドXIII||
+$C3230_MAIN_4000_1000_08_red|レッドXIII||
+$C3230_MAIN_4000_1000_11_red|レッドXIII||
+$C3230_MAIN_4000_1100_00_cld|クラウド|なんだ？|¿Qué pasa?
+$C3230_MAIN_4000_1200_00_red|レッドXIII|あのね　聞かなかったことにしてほしいんだけど|Oye... Te voy a contar una cosa, pero no se lo digas a nadie.
+$C3230_MAIN_4000_1300_00_red|レッドXIII|ミッドガルにいたとき
+エアリスとオイラは　未来を知ってたんだ|Cuando estábamos en Midgar, Aeris y yo sabíamos lo que deparaba el futuro.
+$C3230_MAIN_4000_1400_00_cld|クラウド|ああ　そんな気がしていた
+いまはもう　違うのか？|Me olía algo así. ¿Ahora ya no lo sabéis?
+$C3230_MAIN_4000_1500_00_red|レッドXIII|うん　もう知らない|No, nada de nada.
+$C3230_MAIN_4000_1600_00_red|レッドXIII|ミッドガルを出るとき
+フィーラーに　奪われたんだと思う|Creemos que los Ecos nos robaron la clarividencia cuando nos fuimos.
+$C3230_MAIN_4000_1700_00_cld|クラウド|そうか|Vaya.
+$C3230_MAIN_4000_1800_00_red|レッドXIII|運命の……番人だったよね|Porque son... los guardianes del destino, ¿no?

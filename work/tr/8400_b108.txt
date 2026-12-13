@@ -1,0 +1,6 @@
+0| ¿Todo listo?
+1| <color=yellow>¡Carrera especial: la Copa Chocobo!</color>\n¿Aceptas el reto?
+10| ¿Sabéis que\nhan intentado dispararme?
+12| ¿Cómo? ¿Eso es lo que ha pasado en el coliseo?
+13| Sí, sí.\nMenos mal que había escogido ese momento para ir al baño.
+14| ¡Qué me cuenta! ¡Menuda suerte!

@@ -1,0 +1,14 @@
+$C2630_MAIN_5000_1000_00_yfi|ユフィ|そうと決まれば　だっしゅつ～！|¡En marcha!
+$C2630_MAIN_5000_1000_05_yfi|ユフィ||
+$C2630_MAIN_5000_1100_00_cat|ケット・シー|園長　こんなことしてええんですか？|Director, ¿de verdad que no hay problema?
+$C2630_MAIN_5000_1200_00_dio|ディオ|ゲストの安全を守るのは　園長のつとめだ|Es mi deber garantizar la seguridad de los visitantes.
+$C2630_MAIN_5000_1300_00_dio|ディオ|君たちが　ミッドガルでなにをしたにしろ
+ゴールドソーサーでは関係ない|Lo que hayáis hecho en Midgar se queda en Midgar.
+$C2630_MAIN_5000_1300_05_dio|ディオ||
+$C2630_MAIN_5000_1400_00_dio|ディオ|また　いつでも遊びにきたまえ|Volved cuando queráis.
+$C2630_MAIN_5000_1400_05_cld|クラウド||
+$C2630_MAIN_5000_1400_07_dio|ディオ||
+$C2630_MAIN_5000_1400_09_cld|クラウド||
+$C2630_MAIN_5000_1400_13_cld|クラウド||
+$C2630_MAIN_5000_1400_15_dio|ディオ||
+$C2630_MAIN_5000_1400_17_cld|クラウド||

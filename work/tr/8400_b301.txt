@@ -1,0 +1,11 @@
+0| Ya te has ganado el título de jugón del montón.
+1| Pero hay muchos como tú,\nasí que échale narices al asunto.
+2| Sigue así y no decaigas.
+4| ¡Enhorabuena por superar el tercer reto!
+5| Te has ganado el título de jugón destacado.
+6| ¿Te has dado cuenta de que la gente\nempieza a mirarte con otros ojos?
+7| Pero aún te queda camino que recorrer.\nSigue superándote a ti mismo y lograrás lo increíble.
+9| ¡Enhorabuena por superar el cuarto reto!
+10| Te has ganado el título de jugón épico.
+11| Hipnotizas a cualquiera que te vea jugar.
+12| Pero no te conformes con extender las alas y planear;\n¡tienes que volar aún más alto!

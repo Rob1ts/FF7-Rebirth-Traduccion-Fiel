@@ -1,0 +1,9 @@
+0| ¿Has dicho que Dyne está aquí?
+1| Supuestamente.
+3| Creo que es mejor que vaya yo solo.
+4| Pero...
+5| Adelante.
+7| Dyne... ¿eres tú?
+9| Reconozco esa voz...
+10| ¡Dyne!
+11| Aguanta, voy a sacarte de ahí.

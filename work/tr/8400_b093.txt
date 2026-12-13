@@ -1,0 +1,9 @@
+0| Yo estoy al tanto\nde todo lo que se cuece ahí arriba.
+2| Al grano. Necesito a un mercenario como tú, que sepa hacer de todo.
+3| ¿Para qué?
+5| El fulano que buscas, el del arma,\nya está bajo mi custodia.
+6| Encarcelado en el desierto.
+7| Podría decirte la ubicación exacta,\nsolo por ser tú. Qué chollo, ¿no?
+9| Pero hoy en día, todo es un toma y daca.\n¿Me equivoco?
+10| En otras palabras,\nno te va a salir gratis.
+11| Necesito pasta,\n¡y no sabes cuánta!

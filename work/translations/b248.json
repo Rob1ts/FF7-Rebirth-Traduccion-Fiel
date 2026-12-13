@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_0500_0100_00_kre": {"text": "¡Ah, Cloud!\r\n¡Bienvenido a la sucursal de Costa del Sol de la tarea de mercenaria!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0110_00_kre": {"text": "Je, je. He probado a abrir también en este resort.\r\n¿Qué te parece?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0110_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0500_0200_00_kre": {"text": "Tras el fiasco de Junon,\r\nesta vez ¡la publicidad es impecable!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0300_00_kre": {"text": "Tranquilo, empleadito.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0400_00_kre": {"text": "¡Ah, empleadito!\r\n¿Qué, al final te llama la fiesta?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0500_00_cld": {"text": "¿Y la eliminación de los monstruos?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0500_0600_00_kre": {"text": "¿Qué? ¿Vienes a echarme la bronca?\r\nNo me trates como una abuela.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0700_00_kre": {"text": "¡Yo también he trabajado, que sepas!\r\n¡Ya sé dónde aparecen los monstruos!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0800_00_kre": {"text": "Solo falta que el jefe de obra acabe con ellos.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_0900_00_cld": {"text": "O sea, que soy yo.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0500_1000_00_kre": {"text": "¡Exacto! El trabajo no ha avanzado\r\nporque tú no has aparecido, ¿sabes?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1100_00_kre": {"text": "Hazte cargo de tus responsabilidades.", "subs": {"ACTOR": "Kyrie"}}
+}

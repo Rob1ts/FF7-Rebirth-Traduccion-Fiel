@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3750_0200_00_ttv": "¡Ahora le toca contra Regina en la final!",
+    "$C2310_MAIN_3750_0300_00_ttv": "Se decide el campeón del Sangre de la Reina.\r\n¡Empieza la batalla decisiva del destino!",
+    "$C2310_MAIN_3750_0400_00_ttv": "¡Damos comienzo a la ronda final!",
+    "$C2310_MAIN_3750_0500_00_mfa": "¡Enhorabuena, señor Strife!\r\nYo le acompañaré al lugar de la final.",
+    "$C2310_MAIN_3750_0600_00_mfa": "Por aquí, por favor.",
+    "$C2310_MAIN_3750_0700_00_mfa": "Le deseo mucha suerte en la final.",
+    "$C2310_MAIN_3750_0800_00_mfa": "Señor Strife, la final se celebra por aquí.",
+    "$C2310_MAIN_3800_0100_00_cld": "¿Eres la mejor jugadora?",
+    "$C2310_MAIN_3800_0200_00_leg": "Soy Regina Königin.\r\nTodos me llaman «Regina, la genio».",
+    "$C2310_MAIN_3800_0300_00_cld": "¿Podrás conmigo?",
+    "$C2310_MAIN_3800_0400_00_leg": "Claro. Te aviso:\r\nnunca he perdido.",
+    "$C2310_MAIN_3800_0500_00_cld": "No llores luego si pierdes.",
+    "$C2310_MAIN_3800_0600_00_leg": "Tú tampoco, ¿eh? ¡A jugar!",
+}

@@ -1,0 +1,9 @@
+0| Genial.
+2| Me pregunto si Dyne lo habrá oído.
+3| Seguro que sí.
+4| Lo lograste.
+6| Se acabó.
+7| Sí. Bien hecho.
+8| Has sufrido lo tuyo.
+9| Calla.
+10| ¡Ya no aguanto más!

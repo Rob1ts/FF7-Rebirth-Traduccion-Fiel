@@ -1,0 +1,17 @@
+{
+ "$CORLE_QST_05_0200_0400_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_0500_00_blt": {"text": "Aunque no lo parezca, es fuerte.\r\nLo resuelve todo, ¿verdad?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_0600_00_sys": {"text": "Este señor lo resuelve todo."},
+ "$CORLE_QST_05_0200_0700_00_sys": {"text": "No soy un señor."},
+ "$CORLE_QST_05_0200_0800_00_sys": {"text": "Con los niños te ablandas."},
+ "$CORLE_QST_05_0200_0900_00_sys": {"text": "Y no sale gratis."},
+ "$CORLE_QST_05_0200_1000_00_blt": {"text": "Qué quisquilloso.\r\nSi yo soy un señor, tú también.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_1100_00_cld": {"text": "No simplifiques tanto.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_1200_00_blt": {"text": "Ser cariñoso con los niños es cosa de adultos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_1300_00_cld": {"text": "Lo tendré en cuenta.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_1400_00_blt": {"text": "¿Vas a cobrarles a unos niños?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_1500_00_cld": {"text": "Las pagas tú por ellos.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_1600_00_cld": {"text": "Bueno, ¿qué ha pasado?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_1700_00_mfk": {"text": "Verás... Piojito ha desaparecido.", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_1800_00_mmk": {"text": "Piojito es un pajarito muy amigo nuestro.", "subs": {"ACTOR": "Niño"}}
+}

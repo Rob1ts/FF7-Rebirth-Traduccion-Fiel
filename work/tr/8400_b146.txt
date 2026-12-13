@@ -1,0 +1,10 @@
+0| ¡Entregaos de inmediato!
+1| No penséis que vais a huir.
+2| Es inútil resistirse.
+3| Procedo a atacar al objetivo.
+4| ¡Avalancha! Parad el vehículo\ny salid con las manos en alto.
+5| ¡Avalancha! Entregaos\ny nadie saldrá herido.
+6| ¡Objetivo avistado!\nPasamos al ataque.
+7| ¡Señor, hay demasiadas turbulencias! ¡Nos vamos a estrellar!
+10| ¡Retirada! ¡Retirada!
+12| ¿Y bien?

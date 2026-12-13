@@ -1,0 +1,16 @@
+$C3230_MAIN_0400_0400_00_cld|クラウド|いや|No.
+$C3230_MAIN_0400_0500_00_yfi|ユフィ|面白そうなステージがあるんだよね～|Están dando un musical que parece diver...
+$C3230_MAIN_0400_0510_00_yfi|ユフィ|チケットもらったし　つきあってくんない？|y he sacado entradas. ¿Te apuntas a verlo?
+$C3230_MAIN_0400_0600_00_cld|クラウド|明日はユフィも重要な戦力だ　休んだほうがいい|Mañana nos espera un día movidito, deberías descansar.
+$C3230_MAIN_0400_0700_00_yfi|ユフィ|わかってるけど～|Ya, pero es que...
+$C3230_MAIN_0400_0800_00_yfi|ユフィ|ほら　このまえゴンドラに乗れなかったじゃん？
+やり残したままだと　気持ち悪いんだよね|la última vez que estuvimos aquí no pudimos subir a la noria, ¿no? Y me daría rabia irnos otra vez sin subir.
+$C3230_MAIN_0400_0900_00_cld|クラウド|乗る気か？|¿Tanto te apetece?
+$C3230_MAIN_0400_1000_00_yfi|ユフィ|このままだと　興奮して眠れないから
+いっぱい遊んで疲れないと！|estoy tan nerviosa que no voy a poder dormir. ¡Tengo que salir y quemar energía para descansar mejor!
+$C3230_MAIN_0400_1100_00_yfi|ユフィ|ステージ観て～　ゴンドラ乗って～|¡Quiero ver el musical y subir a la noria!
+$C3230_MAIN_0400_1200_00_cld|クラウド|乗る気か？|¿Tanto te apetece?
+$C3230_MAIN_0400_1300_00_yfi|ユフィ|シッシッシ！|
+$C3230_MAIN_0400_1400_00_yfi|ユフィ|クラウドここんとこ　すぐ暗い顔するからさ～
+ユフィちゃんが　なんとかしてやろうと思って|Cloud, últimamente estás muy mustio. Pero ¡aquí está la gran Yuffie para arrancarte unas risas!
+$C3230_MAIN_0400_1500_00_yfi|ユフィ|いこいこ！|¡Venga, vamos!

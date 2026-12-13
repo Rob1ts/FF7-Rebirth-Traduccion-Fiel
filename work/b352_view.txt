@@ -1,0 +1,46 @@
+$GOLDS_NPC_10_0300_10500_00_mfa||嘘ついたら針千本
+本当の美味しさを皆様に！|¡Yo solo vendo delicias! ¡Que me lancen Mil espinas si miento!
+$GOLDS_NPC_10_0300_10600_00_mfa||『サボチュロス』
+ただいま揚げたてで～す！|¡Cactichurros recién hechos! ¡Bien calentitooos!
+$GOLDS_NPC_10_0300_10700_00_mfa||お花つきでキュートなサポチュロスや
+特大サイズのジャボチュロスも販売中！|¡Nuestros cactichurros son obras de arte! ¡Miren qué floridos! ¡Y también tenemos cactiporras en oferta!
+$GOLDS_NPC_10_0300_1100_00_mma||遊びに行くまえに
+腹ごしらえしておくか|Antes de empezar, me gustaría tomarme algo.
+$GOLDS_NPC_10_0300_11700_00_mma||よってらっしゃい　みてらっしゃい
+おみやげ探しはぜひ当店で～！|¡Echen un vistazo! Si buscan recuerdos que llevarse, ¡están en el lugar indicado!
+$GOLDS_NPC_10_0300_11800_00_mma||Ｇモーグリ　絶賛発売中で～す！|¡Vendemos peluchitos de la moguíaaa!
+$GOLDS_NPC_10_0300_11810_00_mma||『チョコサボトン』
+そろえてみませんか～！|¡Completen su colección de cactobos!
+$GOLDS_NPC_10_0300_11900_00_mma||ケット・シーもありますよ～！|¡También tenemos a Cait Sith!
+$GOLDS_NPC_10_0300_12000_00_mma||チョコボやサボテンダー
+風船で　なんでも作っちゃうよ～！|Chocobos, cactilios... ¡Con globos hago todo tipo de criaturitas!
+$GOLDS_NPC_10_0300_1200_00_mma||喉が渇いたな　ちょっと休もうよ|Me muero de sed. Vayamos a por un refresco.
+$GOLDS_NPC_10_0300_12100_00_mma||トンベリもモーグリも
+どんどんリクエストしてね～！|Tomberis, moguris... ¡Pidan por esa boca!
+$GOLDS_NPC_10_0300_12200_00_mfa||お姉さん
+風船でなんでも作っちゃうよ！|¡Hola! ¿Quiere que le haga algún animal con un globo?
+$GOLDS_NPC_10_0300_12300_00_mfa||風船をキュキュッとひねって……
+はい　完成～！|Giro así el globo, le doy forma y... ¡listo!
+$GOLDS_NPC_10_0300_12400_00_mma||チョコボスクエアの制服
+可愛かったな～|Me encantan los uniformes de la plaza Chocobo.
+$GOLDS_NPC_10_0300_12500_00_mfa||キャストさんとチョコボの絡み　見た？
+興奮しすぎて鼻血出そうになったわ|¿Has visto a los animadores con los chocobos? Me he puesto nerviosísima de la emoción.
+$GOLDS_NPC_10_0300_12600_00_mma||次はゴーストスクエアに行ってみようよ|Podríamos ir ahora a la plaza Fantasma.
+$GOLDS_NPC_10_0300_12700_00_mfa||わたし　ホラーが苦手だから
+実はいちども行ったことないんだよね|La verdad es que no me gustan mucho las cosas de terror, así que nunca he estado.
+$GOLDS_NPC_10_0300_12800_00_mma||マジで？
+ぜんぜん怖くないから大丈夫|¿En serio? Pero eso no da miedo, mujer.
+$GOLDS_NPC_10_0300_12900_00_mma||ゴーストスクエアのキャストさん
+めちゃくちゃ可愛いよ？|Si los trabajadores de la plaza Fantasma son superadorables...
+$GOLDS_NPC_10_0300_13000_00_mma||毎日通っていたら
+キャストさんに顔を覚えられちゃったよ|Vengo tan a menudo que el personal ya me conoce.
+$GOLDS_NPC_10_0300_1300_00_mfa||とうとう来たわよ
+ゴールドソーサー！|¡Por fin en el Gold Saucer!
+$GOLDS_NPC_10_0300_13100_00_mfa||そんなの序の口よ　私なんか
+他の客にキャストと間違われるんだから|¡Si yo te contara! Antes, los visitantes se pensaban que yo trabajaba aquí.
+$GOLDS_NPC_10_0300_13200_00_mfa||仕方がないからキャストのフリをして
+ワンダースクエアまで案内したわよ|Les seguía el rollo y les guiaba a la plaza Maravilla.
+$GOLDS_NPC_10_0300_13300_00_mma||私はあまりにキャストと間違われるので
+いっそのこと就職しようかと思い
+先週面接を受けて……受かりました|A mí me ha pasado eso tantas veces que decidí hacer una entrevista la semana pasada. ¡Me han contratado!
+$GOLDS_NPC_10_0300_13500_00_mma||えっ　マジですか？|¿Hablas en serio?

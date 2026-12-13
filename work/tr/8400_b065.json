@@ -1,0 +1,79 @@
+{
+ "0": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "1": {
+  "text": "¿La conoces?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "2": {
+  "text": "Es Jessie.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "text": "Una compañera de Avalancha. Murió en el sector 7.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "4": {
+  "text": "Parece que se dedicaba a la actuación.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "5": {
+  "text": "Ajá.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "6": {
+  "text": "Quería hacerse amiga mía a toda costa. Por aquel entonces, yo me cerraba en banda.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "¿Solo amiga? ¿Seguro?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "8": {
+  "text": "Eres un poco cortito para esas cosas, ¿sabes?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "9": {
+  "text": "Siempre andaba de broma.\r\nHasta donde yo sé.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "No me creo que seas tan inocente...",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "11": {
+  "text": "¿Por qué lo dices?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "Porque tienes que espabilar bastante, chavalín.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

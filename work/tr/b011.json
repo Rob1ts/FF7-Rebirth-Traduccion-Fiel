@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Esto es...", "s": ["Cloud"]},
+ {"t": "<i>Un pequeño obsequio de parte de este hostal.</i>", "s": ["<i>Encargado del hotel</i>"]},
+ {"t": "<i>Si es tan amable, úselo para comunicarse\r\ncon los demás.</i>", "s": ["<i>Encargado del hotel</i>"]},
+ {"t": "¿Queen's Blood?", "s": ["Cloud"]},
+ {"t": "Buenos días.", "s": ["Encargado del hotel"]},
+ {"t": "Discúlpeme por no haberlo hecho antes:\r\nme llamo Broden y soy el dueño de este hostal.", "s": ["Broden"]},
+ {"t": "Sus amigos ya han salido.", "s": ["Broden"]},
+ {"t": "Ah, por cierto:\r\nel señor Barret me dejó un recado para usted.", "s": ["Broden"]}
+]

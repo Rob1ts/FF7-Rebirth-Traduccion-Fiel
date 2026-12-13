@@ -1,0 +1,11 @@
+0| El negocio no les fue bien, pero se sacrificaron\ntirando su propio futuro por la borda.
+1| Gracias a ellos, tenéis el rancho, la casa\ny algo de dinero para vivir.
+2| Esto es nuevo para mí.\nNo sabía nada...
+3| Si hoy en día sigue habiendo chocobos salvajes,\nes gracias a tus padres. No lo dudes ni por un momento.
+5| Si estás interesado en continuar su labor de preservación,\nte cedo el negocio.
+6| Pero quiero que sepas que es deficitario.
+7| Hay que tener un buen plan financiero\no, de lo contrario, lo perderéis todo.
+8| Háblalo largo y tendido con tu abuelo.
+9| ¿Cara o cruz?
+10| Si aciertas,\nte ayudaré con una pequeña inversión.
+12| No, gracias.\nNos las arreglaremos entre Cloe, el abuelo y yo.

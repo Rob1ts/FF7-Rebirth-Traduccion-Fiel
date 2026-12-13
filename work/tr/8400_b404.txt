@@ -1,0 +1,22 @@
+0| ¿Te puedo ayudar en algo?
+1| Hasta otra.
+2| Gracias.
+3| Tus trabajos son para flipar.
+4| Mil gracias.
+5| No sé qué haces en un lugar como este, la verdad.
+6| Bueno, aquí trabajo un poco a mi aire.
+7| ¿Cuál es el tatuaje más loco que has hecho?
+8| Si yo te contara... Por ejemplo, al presidente\ncomo su madre lo trajo al mundo.
+9| ¿Cóóómo? ¡Qué locurón!
+10| No te muevas tanto, que me va a salir una boñiga.
+11| Te voy a dar un consejo: no te adentres en el desierto,\nque es una trampa mortal.
+12| Como te topes con una tormenta de arena,\nno lo cuentas.
+13| Te pierdes y acabas muriendo de sed.
+14| Y no hablemos de las arenas movedizas. Date por muerto\ncomo pongas el pie en unas. ¡Te vas hundiendo poco a poco!
+15| Hay que andarse con ojo.
+16| Aunque el desierto siempre encuentra la forma de matarte.
+17| No dejes que te vacíen los bolsillos.
+18| ¡Venga ya! ¡Se ha visto el engaño a tres leguas!
+19| Esta noche brindo con una botella de vino del bueno.
+20| Ay, no, mis ahorros...
+21| Préstame algo de dinero, por favor. Te lo devolveré.

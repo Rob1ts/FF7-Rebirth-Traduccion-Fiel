@@ -1,0 +1,18 @@
+$C3230_MAIN_1720_0600_10_cld|アルフリード|ルーザ　どうしてここに？|¡Rosa! ¡¿Qué hacéis aquí?!
+$C3230_MAIN_1720_0600_20_cld|アルフリード|ルーザ　どうしてここに？|¡Rosa! ¡¿Qué hacéis aquí?!
+$C3230_MAIN_1720_0700_00_art|ルーザ|勇者さんが　牢屋で泣いてるって聞いて|Salvaros; pues alcancé a oír
+vuestra pena de estar apresado.
+$C3230_MAIN_1720_0800_00_tif|ルーザ|悪い予感がして　女神様の思し召しかな|Salvaros; pues de pronto presentí
+que la diosa anhelaba ayudaros.
+$C3230_MAIN_1720_0900_00_yfi|ルーザ|お姫様のカンってやつかな　感謝してよね|Salvaros; y dad gracias, pues sin mí,
+que vuestro brete intuí, estaríais acabado.
+$C3230_MAIN_1720_1000_00_blt|？？？？|どこへ行くつもりだ　姫君よ|¿Adónde creéis que vais, alteza?
+$C3230_MAIN_1720_1100_00_art|ルーザ|ヴァルヴァドス|¡Varvados!
+$C3230_MAIN_1720_1200_00_tif|ルーザ|ヴァルヴァドス|¡Varvados!
+$C3230_MAIN_1720_1300_00_yfi|ルーザ|ヴァルヴァドス|¡Varvados!
+$C3230_MAIN_1720_1400_00_blt|ヴァルヴァドス|ほほう　捕虜の分際で立ち向かうか|¿Adónde va el preso con tal presteza?
+$C3230_MAIN_1720_1500_00_red|ガルム||
+$C3230_MAIN_1720_1600_00_cld|アルフリード|これは　女神の慈悲だ|¡Adonde quiera mi diosa habré de ir!
+$C3230_MAIN_1720_1700_00_cld|アルフリード|どちらから片付けるべきか
+それは　女神の導き次第|Y, por su voluntad, antes de partir
+os daré muerte a ambos, desgraciados.

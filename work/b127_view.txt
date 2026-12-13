@@ -1,0 +1,18 @@
+$C2630_MAIN_4600_0400_00_dyn|ダイン|こりゃ夢か？　バレットじゃねえか|¿Estoy alucinando? ¿Barret? Venga ya.
+$C2630_MAIN_4600_0500_00_blt|バレット|クソ……！|Joder...
+$C2630_MAIN_4600_0600_00_dyn|ダイン|なんだよ　おまえも
+エレノアの誕生日を祝いにきてくれたのか|Estoy flipando. ¿Vienes por el cumpleaños de Eleanor?
+$C2630_MAIN_4600_0700_00_blt|バレット||¿Eh?
+$C2630_MAIN_4600_0800_00_dyn|ダイン|おい　エレノア　マリン
+バレットが会いにきてくれたぞ|Eleanor, Marlene... ¡Mirad! Barret ha venido a vernos.
+$C2630_MAIN_4600_0900_00_dyn|ダイン|ああそうだ　元気そうだ
+いや　ミーナはいっしょじゃねえ|Te veo bien, ¿eh? Lástima que Myrna no esté aquí.
+$C2630_MAIN_4600_1000_00_dyn|ダイン|さあ　なんでだろうな|Me pregunto por qué...
+$C2630_MAIN_4600_1010_00_dyn|ダイン|おい　バレット
+ミーナはどうしたんだよ|Barret... ¿le ha pasado algo a Myrna?
+$C2630_MAIN_4600_1100_00_blt|バレット|ダイン　おまえ……|Dyne, ¿qué...?
+$C2630_MAIN_4600_1200_00_dyn|ダイン|おまえ　ちゃんと
+プレゼントを持ってきたんだろうな？|Oye, macho... Habrás traído regalo, ¿no?
+$C2630_MAIN_4600_1210_00_dyn|ダイン|今日は　エレノアの誕生日なんだぜ？|¡Que hoy es el cumple de Eleanor!
+$C2630_MAIN_4600_1300_00_blt|バレット|ちきしょう……|¿Qué cojones?...
+$C2630_MAIN_4600_1300_05_blt|バレット||

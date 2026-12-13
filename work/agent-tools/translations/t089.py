@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_5651_0300_00_cld": "¡Izquierda...! ¡Ya!",
+    "$C2210_MAIN_5651_0600_00_cld": "¡Primera coreografía... empezamos!",
+    "$C2210_MAIN_5651_0700_00_cld": "¡Segunda coreografía... empezamos!",
+    "$C2210_MAIN_5651_1600_00_cld": "¡Compañía... alto!",
+    "$C2210_MAIN_5651_1700_00_cld": "¡Primera coreografía... empezamos!",
+    "$C2210_MAIN_5651_1800_00_cld": "¡Cambio de formación!",
+    "$C2210_MAIN_5651_1900_00_cld": "¡Coreografía final... empezamos!",
+    "$C2210_MAIN_5651_2000_00_cld": "¡Izquierda...! ¡Ya!",
+    "$C2210_MAIN_5651_2100_00_cld": "¡Cambio de formación!",
+    "$C2210_MAIN_5651_2300_00_cld": "¡Coreografía final... empezamos!",
+    "$C2210_MAIN_5651_3000_00_cld": "¡Compañía... alto!",
+    "$C2210_MAIN_5651_3100_00_cld": "¡Izquierda...! ¡Ya!",
+    "$C2210_MAIN_5651_3200_00_cld": "¡Adelante... empezamos!",
+}

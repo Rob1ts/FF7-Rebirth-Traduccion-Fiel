@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_4500_1300_00_red": "Cloud, qué flojo eres.",
+    "$C2310_MAIN_4500_1400_00_red": "Da igual cuántas veces lo intentes.",
+    "$C2310_MAIN_4500_1500_00_red": "Juguemos hasta que te canses.",
+    "$C2310_MAIN_4600_0100_00_red": "He ganado. Ha estado reñido...\r\nLos pasatiempos humanos son muy interesantes, la verdad.",
+    "$C2310_MAIN_4600_0200_00_cld": "¿Cuándo te has vuelto tan experto?",
+    "$C2310_MAIN_4600_0300_00_red": "La base de la caza es la observación.\r\nMirando las partidas se aprenden las reglas y las tácticas.",
+    "$C2310_MAIN_4600_0400_00_red": "Y luego basta con aplicarlas.",
+    "$C2310_MAIN_4600_0500_00_cld": "Ya veo... No esperaba menos de ti.",
+    "$C2310_MAIN_4600_0600_00_ttv": "¡Y el ganador es nada menos que un jugador anónimo!\r\n¡Qué despliegue de talento!",
+    "$C2310_MAIN_4600_0700_00_ttv": "¡Pero esto ha sido una partida de exhibición!",
+    "$C2310_MAIN_4600_0800_00_ttv": "El trofeo de campeón sigue siendo para Cloud...",
+    "$C2310_MAIN_4600_0900_00_cld": "No, dáselo a él.",
+    "$C2310_MAIN_4600_0910_00_cld": "He perdido.",
+}

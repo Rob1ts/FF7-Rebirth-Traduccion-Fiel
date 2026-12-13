@@ -1,0 +1,13 @@
+$C3230_MAIN_4000_0210_00_red|レッドXIII||
+$C3230_MAIN_4000_0210_02_cld|クラウド||
+$C3230_MAIN_4000_0210_05_red|レッドXIII||
+$C3230_MAIN_4000_0210_07_cld|クラウド||
+$C3230_MAIN_4000_0210_09_red|レッドXIII||
+$C3230_MAIN_4000_0300_00_red|レッドXIII||
+$C3230_MAIN_4000_0400_00_red|レッドXIII|まかせて！|¡Yo me encargo!
+$C3230_MAIN_4000_0400_05_red|レッドXIII||
+$C3230_MAIN_4000_0500_00_red|レッドXIII|見た？　いまの！|¿Has visto eso?
+$C3230_MAIN_4000_0600_00_cld|クラウド|うまいもんだ|Se te da bien.
+$C3230_MAIN_4000_0700_00_red|レッドXIII||
+$C3230_MAIN_4000_0700_05_red|レッドXIII||
+$C3230_MAIN_4000_0800_00_red|レッドXIII||

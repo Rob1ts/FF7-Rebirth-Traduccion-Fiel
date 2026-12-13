@@ -1,0 +1,13 @@
+$C2630_MAIN_4600_2600_00_dyn|ダイン||
+$C2630_MAIN_4600_2700_00_dyn|ダイン|それじゃあよ|De acuerdo...
+$C2630_MAIN_4600_2710_00_dyn|ダイン|落とし前　つけようか|Vamos a acabar con esto.
+$C2630_MAIN_4650_0100_00_dyn|ダイン||
+$C2630_MAIN_4650_0200_00_dyn|ダイン||
+$C2630_MAIN_4650_0210_00_dyn|ダイン||
+$C2630_MAIN_4650_0300_00_dyn|ダイン|おたがい　すっかり変わっちまったなあ|¡Ya no somos los que éramos!
+$C2630_MAIN_4650_0400_00_dyn|ダイン|なあ　バレット！|¡¿No es así, Barret?!
+$C2630_MAIN_4680_0100_00_dyn|ダイン|エレノア……マリン……|Eleanor... Marlene...
+$C2630_MAIN_4680_0200_00_dyn|ダイン|ああ　真っ暗じゃねえか……|Aaah... Veo todo oscuro...
+$C2630_MAIN_4680_0300_00_blt|バレット||
+$C2630_MAIN_4680_0400_00_dyn|ダイン||
+$C2630_MAIN_4680_0500_00_dyn|ダイン||

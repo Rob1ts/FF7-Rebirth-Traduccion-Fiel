@@ -1,0 +1,12 @@
+0| ¡Rosa! ¡¿Qué hacéis aquí?!
+1| ¡Rosa! ¡¿Qué hacéis aquí?!
+2| Salvaros; pues alcancé a oír vuestra pena de estar apresado.
+3| Salvaros; pues de pronto presentí que la diosa anhelaba ayudaros.
+4| Salvaros; y dad gracias, pues sin mí, que vuestro brete intuí, estaríais acabado.
+5| ¿Adónde creéis que vais, alteza?
+6| ¡Varvados!
+7| ¡Varvados!
+8| ¡Varvados!
+9| ¿Adónde va el preso con tal presteza?
+11| ¡Adonde quiera mi diosa habré de ir!
+12| Y, por su voluntad, antes de partir\nos daré muerte a ambos, desgraciados.

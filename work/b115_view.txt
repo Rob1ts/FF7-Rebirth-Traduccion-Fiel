@@ -1,0 +1,17 @@
+$C2630_MAIN_3600_0500_00_cld|クラウド|今度は　あんたが約束を守る番だ|Cumple tu parte del trato.
+$C2630_MAIN_3600_0500_05_tif|ティファ||
+$C2630_MAIN_3600_0600_00_ges|ロンリー・ゲス|わかってる　オレ様は約束を守る男だ|Que sí, ya voy. Soy un hombre honrado, ¿sabes?
+$C2630_MAIN_3600_0610_00_ges|ロンリー・ゲス|せかす男は嫌われるぞ？|¡Y odio que me metan prisa!
+$C2630_MAIN_3600_0700_00_ges|ロンリー・ゲス|この地下道で　砂漠を抜けられる
+危険な流砂も全部スルーってワケよ|Este paso subterráneo atraviesa el desierto. No tendrás ni que preocuparte por las arenas movedizas.
+$C2630_MAIN_3600_0800_00_ges|ロンリー・ゲス|地下道から出たあとは
+かわいいハゲタカちゃんが案内してくれるからよ|Una vez fuera, encontrarás un buitre muy simpaticón que conoce el camino.
+$C2630_MAIN_3600_0805_00_ges|ロンリー・ゲス|おとなしくついていきな|Síguelo.
+$C2630_MAIN_3600_0810_00_ges|ロンリー・ゲス|片腕が銃の男は
+スクラップ置き場の牢獄に縛りつけてある|El fulano del arma está preso en el desguace.
+$C2630_MAIN_3600_0810_05_tif|ティファ||
+$C2630_MAIN_3600_0810_07_art|エアリス||
+$C2630_MAIN_3600_0900_00_ges|ロンリー・ゲス|あとは　神羅に突き出すなり
+始末するなり　好きにするんだな|Puedes entregárselo a Shinra, cortarle el pescuezo o lo que te venga en gana.
+$C2630_MAIN_3700_0100_00_grb|グリングリン|クラウド　行くの？|¿Se va, Cloud?
+$C2630_MAIN_3700_0200_00_cld|クラウド|おまえは　これからどうする？|¿Y tú qué plan tienes?

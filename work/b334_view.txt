@@ -1,0 +1,28 @@
+$GOLDS_BOS_18_7000_7900_00_koc|コッチ|爆発する野性の本能
+レッド選手の牙が遂に本性を現した！|¡Red sigue la llamada de su instinto depredador! ¡Ha enseñado los colmillos!
+$GOLDS_BOS_18_7000_8000_00_soc|ソッチ|研ぎ澄まされた爪から繰り出される
+強烈な一撃　レッド選手
+獲物を仕留めに掛かります！|Se va a cargar al rival de un zarpazo. ¡Esta bestia parda no quita ojo a su presa!
+$GOLDS_BOS_18_7000_8100_00_koc|コッチ|ユフィ選手が仲間をサポート
+マテリアをねだる気マンマンの顔だ～！|Yuffie siempre dispuesta a ayudar a los colegas. ¡Eso sí, lo mismo les pide a cambio unas materias!
+$GOLDS_BOS_18_7000_8200_00_soc|ソッチ|見事なフォローをみせるユフィ選手！
+仲間と言えども
+これは高く付きそうです|¡Yuffie es un excelente fichaje! Y lo bueno se paga.
+$GOLDS_BOS_18_7000_8300_00_koc|コッチ|暴れまわるウータイの跳ねっかえり娘
+これはもう手がつけられません！|¡Esta temeraria muchacha de Wutai está fuera de control! ¡No hay quien le tosa!
+$GOLDS_BOS_18_7000_8400_00_soc|ソッチ|炸裂するシノビの奥義
+忍びないほどのえげつなさだ～！|¡Las técnicas secretas de los ninjas le hielan la sangre a uno!
+$GOLDS_BOS_18_7000_8500_00_koc|コッチ|一か八かの賭けに出るケット・シー選手
+今日の運勢はすこぶる良好だ～！|Cait Sith va a prrr todas. ¡Y parece que hoy la suerte le sonríe!
+$GOLDS_BOS_18_7000_8600_00_soc|ソッチ|当たるも当たらぬもケット・シー
+招福万来　幸運を呼び込みます！|Aunque no sepamos su prrrvenir, ¡a Cait Sith le sigue la buena fortuna allá donde va!
+$GOLDS_BOS_18_7000_8700_00_koc|コッチ|ケット・シー選手
+運を天にまかせた一撃がヒーット！|¡Cait Sith ha tenido un golpe de suerte!
+$GOLDS_BOS_18_7000_8800_00_soc|ソッチ|幸運をたぐり寄せたケット・シー選手
+このまま勝機もつかめるか！|Cait Sith atrae a la suerte como un imán. ¡¿Saldrá hoy de aquí ronroneando?!
+$GOLDS_BOS_18_7000_8900_00_koc|コッチ|リングを揺るがし現れたのは
+伝説の召喚獣だ～！|Ahora pasamos a palabras mayores: ¡nos acompaña una invocación, señoras y señores!
+$GOLDS_BOS_18_7000_8910_00_koc|コッチ|はたして
+どんな猛攻を見せてくれるのか！|¿Con qué brutal ataque nos sorprenderá?
+$GOLDS_BOS_18_7000_9000_00_koc|コッチ|ド派手な登場を決めたのは
+伝説の召喚獣だ～！|¡La invocación legendaria nos deja a todos patitiesos con su entrada!

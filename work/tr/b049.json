@@ -1,0 +1,15 @@
+[
+ {"t": "¿Cuánto cuesta?", "s": ["Barret"]},
+ {"t": "Más de 100 000.", "s": ["Guringurin"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Lo siento.", "s": ["Aeris"]},
+ {"t": "Vamos de viaje y no podemos pagar tanto.", "s": ["Aeris"]},
+ {"t": "", "s": ["Guringurin"]},
+ {"t": "En ese caso, tengo una información que os puede interesar.", "s": ["Guringurin"]},
+ {"t": "", "s": ["Guringurin"]},
+ {"t": "Son 1000 guiles de información.", "s": ["Guringurin"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Eso es lo que diría normalmente, pero...", "s": ["Guringurin"]}
+]

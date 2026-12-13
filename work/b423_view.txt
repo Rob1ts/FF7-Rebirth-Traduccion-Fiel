@@ -1,0 +1,23 @@
+$UNDRS_QST_03_1100_0200_00_mma|詐欺師のカリオス|嘘を　うまくつくコツは
+真実に混ぜることです|El truco de mentir bien es esconder el bulo entre cosas que son ciertas.
+$UNDRS_QST_03_1100_0300_00_mma|詐欺師のカリオス|その　ブレンドテクニックこそが
+詐欺師の極意と言っていいでしょう|Como si hicierais un batío pa que no se note lo que lleva. ¡Esa es la técnica secreta de los timadores!
+$UNDRS_QST_03_1100_0400_00_mma|詐欺師のカリオス|その極意がすべて書かれている指南書を
+なんと　本日は格安で販売いたします！|Aquí tengo un libro que revela to lo que hay que saber del tema. ¡Y, solo hoy, lo vendo tirao de precio!
+$UNDRS_QST_03_1100_0500_00_mma|詐欺師のカリオス|みなさん
+いい顔つきになってきましたね|Aprendices de mi corazón, da gusto veros así de concentraos.
+$UNDRS_QST_03_1100_0510_00_mma|詐欺師のカリオス|隙のない眼差し
+すっかり詐欺師の顔です|No perdéis detalle... Ya vais por buen camino pa convertiros en timadores de primera.
+$UNDRS_QST_03_1100_0600_00_mma|詐欺師のカリオス|そろそろ
+上級者コースに進むときですね|Así que vamos a dar una clase más avanzá.
+$UNDRS_QST_03_1100_0700_00_mma|詐欺師のカリオス|受講料はすこしだけ高くなりますが
+ご安心ください|El precio por apuntarse sube un pelín, pero ojo, que sigue siendo una ganga.
+$UNDRS_QST_03_1100_0710_00_mma|詐欺師のカリオス|詐欺師になれば　すぐに取り戻せますよ|Con lo que vais a aprender, seguro que recuperáis la inversión en na.
+$UNDRS_QST_03_1100_0800_00_mma|詐欺師のカリオス|みなさん
+ウータイの映像はご覧になりましたか|¿Habéis visto los vídeos de Wutai?
+$UNDRS_QST_03_1100_0810_00_mma|詐欺師のカリオス|私はあれを見て　心底感嘆いたしました|¡A mí me han llenao de admiración por quien los haya hecho!
+$UNDRS_QST_03_1100_0900_00_mma|詐欺師のカリオス|嘘と真実の混ぜ方
+話術とボディランゲージ|Son un ejemplo estupendo de cómo esconder las mentiras y servirse...
+$UNDRS_QST_03_1100_0910_00_mma|詐欺師のカリオス|どれをとっても一級品です！|de la retórica y el lenguaje corporal.
+$UNDRS_QST_03_1100_1000_00_mma|詐欺師のカリオス|実は特別に
+録画映像を入手しましたので|¡Y me las he apañao pa conseguir copias, aunque lo mío me ha costao!

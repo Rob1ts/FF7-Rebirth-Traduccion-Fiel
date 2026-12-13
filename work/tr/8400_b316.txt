@@ -1,0 +1,13 @@
+0| ¡Don Corneo está que echa chispas!\n¡Menudo giro de los acontecimientos, señoras y señores!
+1| ¡El ambiente cada vez se caldea más!\n¡Las pruebas de selección han entrado en su segunda fase!
+2| Don Corneo aún no ha elegido\na la agraciada ganadora...
+3| ¿Quién ocupará el lugar\nde chica de compañía esta noche?
+4| ¡Elena! ¿Estás lista?
+5| Que comience el espectáculo.
+6| Vamos a darle al público lo que quiere ver.
+7| ¡Ya los tenemos, Rude!
+8| ¡Rude, te toca!
+9| ¡Vamos allá, Rude!
+10| Ah... ¿Eh?
+11| ¡Elena! En formación.
+12| ¡Sígueme el ritmo, Rude!

@@ -1,0 +1,76 @@
+{
+ "0": {
+  "text": "Acabamos de confirmar una avería\r\nen la red eléctrica del recinto.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "1": {
+  "text": "Estamos investigando las posibles causas, pero hasta solucionar el problema...",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "2": {
+  "text": "Por aquí, por favor.\r\nRogamos que sigan las instrucciones de evacuación.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "3": {
+  "text": "Por aquí, por favor.\r\nMis compañeros les indicarán adónde dirigirse.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "4": {
+  "text": "¡Por aquí, por favor!\r\nQue no cunda el pánico.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "6": {
+  "text": "¡Cloud! ¡Prrr mis bigotes!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "9": {
+  "text": "¡Qué cucada!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "10": {
+  "text": "¿Qué quieres?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "text": "¡Tienes que venir al coliseo de inmiaudiato!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "5": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

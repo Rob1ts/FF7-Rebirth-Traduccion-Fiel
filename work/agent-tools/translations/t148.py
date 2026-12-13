@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_5000_00_ttv": "¡Aeris lo tiene crudo!",
+    "$C2310_MAIN_1100_5100_00_ttv": "Aeris\r\n¿cómo piensa responder a partir de ahora?",
+    "$C2310_MAIN_1100_5200_00_ttv": "Tifa, esto pinta mal.",
+    "$C2310_MAIN_1100_5300_00_ttv": "¡Tifa va a intentar la remontada!",
+    "$C2310_MAIN_1100_5400_00_ttv": "¡Tifa no puede\r\nrendirse todavía!",
+    "$C2310_MAIN_1100_5500_00_ttv": "Barret\r\nmal, parece que va a explotar de un momento a otro.",
+    "$C2310_MAIN_1100_5600_00_ttv": "¡Barret tiene cara de estar tragándose la rabia!",
+    "$C2310_MAIN_1100_5700_00_ttv": "Barret, ahora toca tener paciencia.",
+    "$C2310_MAIN_1100_5800_00_ttv": "Wize\r\n¡le ha entrado el pánico!",
+    "$C2310_MAIN_1100_5900_00_ttv": "¡Wize se está descontrolando!",
+    "$C2310_MAIN_1100_6000_00_ttv": "Wize se está autodestruyendo.",
+    "$C2310_MAIN_1100_6100_00_ttv": "Félix\r\nestá claro que no domina la teoría.",
+    "$C2310_MAIN_1100_6200_00_ttv": "Félix\r\nparece que no logra concentrarse.",
+}

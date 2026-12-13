@@ -1,0 +1,18 @@
+$C2620_MAIN_5450_0100_00_red|レッドXIII|体調はもういいのか？|¿Ya te encuentras mejor?
+$C2620_MAIN_5450_0100_05_cld|クラウド||
+$C2620_MAIN_5450_0200_00_cld|クラウド|こんなところで　なにをしてる？|¿Qué haces aquí?
+$C2620_MAIN_5450_0300_00_red|レッドXIII|子供たちに追いかけ回されて　逃げてきたんだ
+着ぐるみだと　誤解されている|Me escondo de un hatajo de críos. Se creen que llevo un disfraz.
+$C2620_MAIN_5450_0500_00_cld|クラウド|さっき　部屋に来たか？|¿Pasaste antes por mi habitación?
+$C2620_MAIN_5450_0600_00_red|レッドXIII|様子を見に行ったが
+眠っていたので　そっとしておいた|Quería ver cómo estabas, pero preferí dejarte dormir.
+$C2620_MAIN_5450_0610_00_red|レッドXIII|いや　私ではない
+バレットじゃないか？|No, lo mismo fue Barret.
+$C2620_MAIN_5450_0700_00_cld|クラウド|そうか|Puede.
+$C2620_MAIN_5450_0800_00_red|レッドXIII|心配はなさそうだな|No le des muchas vueltas.
+$C2620_MAIN_5450_0900_00_red|レッドXIII|もしコロシアムに挑戦しに来たのなら
+協力しよう|Si vas a apuntarte al coliseo, cuenta conmigo.
+$C2620_MAIN_5460_0100_00_red|レッドXIII|もしコロシアムに挑戦しに来たのなら
+協力しよう|Si vas a apuntarte al coliseo, cuenta conmigo.
+$C2620_MAIN_5460_0200_00_red|レッドXIII|しばらく　ここに隠れていよう|Voy a quedarme por aquí un rato.
+$C2620_MAIN_5500_0100_00_red|レッドXIII|体調はもういいのか？|¿Ya te encuentras mejor?

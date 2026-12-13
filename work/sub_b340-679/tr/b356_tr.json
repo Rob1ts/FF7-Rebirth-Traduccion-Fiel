@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0500_2500_00_cat": {"text": "¡Mirad, hasta aquí también había un punto de flujo vital!", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0800_0100_00_blt": {"text": "¿Es que hay circuitos de fabricación enterrados?", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0800_0200_00_blt": {"text": "Venga, vamos a buscar circuitos de fabricación.", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0800_0300_00_blt": {"text": "Bueno... ¿dónde estarán los circuitos de fabricación?", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0800_0400_00_tif": {"text": "Parece que hay circuitos de fabricación por aquí.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0800_0500_00_tif": {"text": "¿Conseguiremos alguna receta nueva?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0800_0600_00_tif": {"text": "Es el turno del olfato del chocobo, ¿no?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0800_0700_00_art": {"text": "¿Buscamos circuitos de fabricación, kupó?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0800_0800_00_art": {"text": "Venga, vamos a por los circuitos de fabricación.", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0800_0900_00_art": {"text": "¿Dónde estarán los circuitos de fabricación?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0800_1000_00_red": {"text": "¿Probamos a buscar circuitos de fabricación?", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0800_1100_00_red": {"text": "Parece que hay circuitos de fabricación enterrados.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0800_1200_00_red": {"text": "¡A por los circuitos de fabricación!", "subs": ["Red XIII"]}
+}

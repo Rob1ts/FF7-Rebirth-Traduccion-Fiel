@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Creo que\r\nme daría cuenta.", "subs": {"ACTOR": "Aeris"}},
+ "1": {"text": "Bueno, en ese caso...", "subs": {"ACTOR": "Cloud"}},
+ "2": {"text": "Pero gracias por preocuparte.", "subs": {"ACTOR": "Aeris"}},
+ "3": {"text": "Quizá podría pasar el rato con Red.", "subs": {"ACTOR": "Aeris"}},
+ "4": {"text": "Espera.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "¿Nos estarán buscando?", "subs": {"ACTOR": "Aeris"}},
+ "6": {"text": "No creo.", "subs": {"ACTOR": "Cloud"}},
+ "7": {"text": "Mejor no tentar a la suerte.", "subs": {"ACTOR": "Aeris"}},
+ "8": {"text": "¿Crees que nos persiguen?", "subs": {"ACTOR": "Tifa"}},
+ "9": {"text": "No creo.", "subs": {"ACTOR": "Cloud"}},
+ "10": {"text": "Será mejor que mantengamos las distancias.", "subs": {"ACTOR": "Tifa"}},
+ "11": {"text": "¡¿Qué hacen aquí?!\r\n¿Nos habrán seguido?...", "subs": {"ACTOR": "Yuffie"}},
+ "12": {"text": "No creo.", "subs": {"ACTOR": "Cloud"}}
+}

@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0600_3000_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3100_00_msg": {"text": "El grifo combina rasgos de ave y de bestia:\nplanea por el cielo con sus enormes alas\ny remata a sus presas con sus garras feroces.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3200_00_msg": {"text": "El grifo habita en este planeta desde tiempos remotos\ny aparece en numerosas leyendas, pero quizá\npor el efecto alucinógeno de las plumas de su cola\napenas hay informes fiables de su estudio.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3300_00_msg": {"text": "De la variante rara hay aún menos avistamientos,\n¡así que es una ocasión inmejorable!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3400_00_msg": {"text": "¡Atentos al movimiento de la cola\ny sigamos con la investigación con calma!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3500_00_msg": {"text": "Confirmada una variante rara de cappawire.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3600_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3700_00_msg": {"text": "El cappawire no tiene ni vista ni oído:\ndetecta a sus enemigos por las vibraciones\ny, valiéndose de sus lianas flexibles,\nlanza ataques concentrados.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3800_00_msg": {"text": "Las lianas del cappawire, a la vez flexibles y resistentes,\nse usan desde antiguo en artesanía\ny otras labores.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_3900_00_msg": {"text": "Las de la variante rara resisten el fuego especialmente:\ndicen que, aunque un incendio arrasara una casa,\nlas lianas del cappawire quedarían intactas.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4000_00_msg": {"text": "¡Os pido que os ocupéis de su exterminio e investigación\npara descubrir el potencial de estas lianas tan especiales!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4300_00_msg": {"text": "Confirmada una variante rara de basilisco.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4400_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]}
+}

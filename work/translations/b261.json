@@ -1,0 +1,15 @@
+{
+ "$CORLM_BOS_08_1100_0700_00_blt": {"text": "¡Oh, esto marcha!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_0800_00_tif": {"text": "¡Bien, pinta bien!", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_0900_00_yfi": {"text": "¡Uy, uy! ¡Qué bien, qué bien!", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLM_BOS_08_1100_1000_00_blt": {"text": "¡Esto se pone feo, se pone feo!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_1100_00_tif": {"text": "¡No me lo creo!", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_1200_00_yfi": {"text": "¡Eso no hay quien lo esquive!", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLM_BOS_08_1100_1300_00_blt": {"text": "¡Otra vez!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_1400_00_blt": {"text": "¡Qué pesado el tío!", "subs": {"ACTOR": "Barret"}},
+ "$CORLM_BOS_08_1100_1500_00_tif": {"text": "¿Otra vez?", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_1600_00_tif": {"text": "No tiene fin.", "subs": {"ACTOR": "Tifa"}},
+ "$CORLM_BOS_08_1100_1700_00_yfi": {"text": "¡Es imposible...!", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLM_BOS_08_1100_1800_00_yfi": {"text": "¡Qué cansinos!", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLM_BOS_08_1100_1900_00_blt": {"text": "¡Uoh, chúpate esa!", "subs": {"ACTOR": "Barret"}}
+}

@@ -1,0 +1,19 @@
+0| ¿Qué le ha parecido mi tienda? Una delicia, ¿verdad?
+1| ¿Dónde está el último número de Cactilius Rex?
+2| Estoy buscando la autobiografía del señor Gas.
+3| ¡Aquí está! ¡El forajido solitario!
+4| No vale la pena robar libros. Siempre te pillan...
+5| ¡Muy buenas!
+6| Tenemos El forajido solitario, el libro del señor Gas.
+7| Es la autobiografía de Gas, nuestro jefazo.
+8| Si te lees esta obra maestra, te entrarán ganas\nde comerte el mundo. ¡Palabrita!
+9| ¡El forajido solitario, la autobiografía del señor Gas!\n¡Ya a la venta!
+10| Es muy fácil de leer.\nTiene pocas palabras y un montón de ilustraciones.
+11| El forajido solitario, la autobiografía del señor Gas.\n¡De lectura obligada!
+12| ¡¿Por qué me ponen a promocionar esta mierda?!
+13| Yo venía a cobrar en nombre del jefe,\nno a publicitar por ahí su libro.
+14| El propio señor Gas también hace uso de nuestra chocobotienda.
+15| Un buen chocobo tiene que destacar.
+16| Ponle algo bonito a tu chocobo, anda.
+17| ¡Que tenga tanto estilo como el señor Gas!
+18| Muy buenas.

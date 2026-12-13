@@ -1,0 +1,15 @@
+0| De nombre Alfredo, vino de otra tierra\nbuscando el don de una diosa amada.
+1| Quiso ser un héroe, mas fracasó,\ny preso se halla tras la contienda.
+2| <button=RS> Elige qué quieres hacer.
+3| Ver el tutorial de combate.
+4| Salir y emprender la historia.
+5| Repetir el tutorial.
+6| ¡Hora de empuñar la espada! Mi acero ansía danzar.
+7| Avanzar o no avanzar...
+8| ¡El tiempo apremia!
+9| Es la hora de romper las cadenas y alzar el vuelo.
+10| ¡Soltadme! Mi espada clama venganza.
+11| Alfredo, ¿os han lastimado?...
+12| Alfredo, ¡si os han apresado!...
+13| Alfredo, vengo a vuestro lado.
+14| ¡Rosa! ¡¿Qué hacéis aquí?!

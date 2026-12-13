@@ -1,0 +1,13 @@
+$C2620_MAIN_0910_0500_00_mfa|Ｇモーグリ|到着クポ～！|¡Hemos llegado, kupó!
+$C2620_MAIN_0910_0600_00_mfa|Ｇモーグリ|またのご利用を　お待ちしてるクポ|¡Hasta otra, kupó! Ha sido un placer.
+$C2620_MAIN_0920_0100_00_mfa|Ｇモーグリ|Ｇモーグリがご案内するクポ！|¡Aquí estoy yo, la moguía, para llevarte a donde sea, kupó!
+$C2620_MAIN_0920_0200_00_mfa|Ｇモーグリ|行き先を教えてほしいクポ|Tan solo necesito saber el destino, kupó.
+$C2620_MAIN_0920_0300_00_mfa|Ｇモーグリ|どこまで行くクポか？|¿Adónde vamos, kupó?
+$C2620_MAIN_0920_0400_00_mfa|Ｇモーグリ|ご案内するクポ～！|¡La moguía al rescate, kupó!
+$C2620_MAIN_0920_0500_00_mfa|Ｇモーグリ|いってらっしゃいクポ～|¡Que vaya bien, kupó!
+$C2620_MAIN_0920_0600_00_mfa|Ｇモーグリ|それでは　出発クポ～！|¡En marcha, kupó!
+$C2620_MAIN_0920_0700_00_mfa|Ｇモーグリ|目的地についたクポ！|Hemos llegado a nuestro destino, kupó.
+$C2620_MAIN_0920_0800_00_mfa|Ｇモーグリ|ご利用ありがとうクポ～！|¡Gracias por confiar en mí, kupó!
+$C2620_MAIN_0920_0900_00_mfa|Ｇモーグリ|到着クポ～！|¡Hemos llegado, kupó!
+$C2620_MAIN_0920_1200_00_mfa|Ｇモーグリ|バトルスクエアへ　誘導するクポ！|¡Vamos que nos vamos a la plaza de Combate, kupó!
+$C2620_MAIN_0920_1300_00_mfa|Ｇモーグリ|コロシアムに向かってほしいクポ！|¡Es hora de ir al Musculiseo, kupó!

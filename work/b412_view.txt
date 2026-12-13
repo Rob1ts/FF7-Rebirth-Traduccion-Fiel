@@ -1,0 +1,14 @@
+$UNDRS_QST_01_0400_0200_00_mfa|受付|すごい　お客さん
+めちゃくちゃ才能ありますよ！|¡Madre mía! ¡Has nacido para jugar a esto, te lo digo yo!
+$UNDRS_QST_01_0400_0300_00_mfa|受付|ナイスラッシュ　いい感じですね！|¡Un choque con estilo, sí, señor!
+$UNDRS_QST_01_0400_0400_00_mfa|受付|次はもっと　上を目指してみましょう！|¡Siempre se puede mejorar!
+$UNDRS_QST_01_0400_0500_00_mfa|受付|ざんね～ん　バッドラッシュです|Esta vez has derrapado...
+$UNDRS_QST_01_0400_0600_00_mfa|受付|あら～　もっと練習したほうがいいですね～|Deberías practicar más si quieres lucirte...
+$UNDRS_QST_02_0100_0100_00_mma|不審な男|おっ　いいカモ発見～！|¡Pringao a la vista!
+$UNDRS_QST_02_0100_0200_00_mma|不審な男|ククク　カモがまた来やがったぜ|Ahí está otra vez el pardillo de antes...
+$UNDRS_QST_02_0200_0100_00_mma|不審な男|なんだ　迷子か？|¿Qué pasa? ¿Te has perdido?
+$UNDRS_QST_02_0200_0200_00_mma|不審な男|文句でもあんのか？|¿Tienes algún problema?
+$UNDRS_QST_02_0200_0300_00_mma|不審な男|おら　新人は前を歩け|Camina delante de mí, que yo te vea.
+$UNDRS_QST_02_0200_0400_00_mma|不審な男|俺たちは　散歩してるだけだよな？|Da gusto ir de paseo, ¿eh?
+$UNDRS_QST_02_0200_0500_00_mma|不審な男|へっへっへ　こいつらはお友達さ|Mis colegas también se apuntan.
+$UNDRS_QST_02_0200_0600_00_mma|不審な男|俺たちのことは　気にすんなって|Pero oye, tú haz como si no estuviéramos.

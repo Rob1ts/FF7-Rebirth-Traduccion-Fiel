@@ -1,0 +1,13 @@
+$C2630_MAIN_4300_1500_00_blt|バレット|そんな……|No puede ser...
+$C2630_MAIN_4300_1600_00_skm|警備兵|いたぞ！|¡Ahí están!
+$C2630_MAIN_4300_1700_00_dyn|ダイン||¡Joder!
+$C2630_MAIN_4300_1800_00_dyn|ダイン|はやく村へ戻らねえと　マリンとエレノアが……|¡Tenemos que darnos prisa! Marlene y Eleanor...
+$C2630_MAIN_4300_1900_00_dyn|ダイン|突っ切るぞ！|¡Sin piedad!
+$C2630_MAIN_4300_2000_00_blt|バレット|無理だ|No puedo.
+$C2630_MAIN_4300_2100_00_dyn|ダイン|おまえは　いつもそうやってあきらめる|¡Siempre tiras la toalla a la primera de cambio!
+$C2630_MAIN_4300_2200_00_dyn|ダイン|走るぞ！|¡Deprisa!
+$C2630_MAIN_4300_2200_03_dyn|ダイン||
+$C2630_MAIN_4300_2300_00_blt|バレット|ああ　クソッ！|¡Nooo!
+$C2630_MAIN_4300_2300_05_blt|バレット||
+$C2630_MAIN_4300_2400_00_blt|バレット||
+$C2630_MAIN_4300_2400_05_dyn|ダイン||

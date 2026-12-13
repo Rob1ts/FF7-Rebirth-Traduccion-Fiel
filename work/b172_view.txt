@@ -1,0 +1,15 @@
+$C3210_MAIN_3400_1400_15_soc|ソッチ|おら　受け取れ！|<i>¡A ver si hay huevos de recogerlo!</i>
+$C3210_MAIN_3400_1400_17_koc|コッチ|かかってこいや！|<i>¡Venga, échale un par!</i>
+$C3210_MAIN_3400_1400_21_dio|ディオ||
+$C3210_MAIN_3400_1400_24_dio|ディオ||
+$C3210_MAIN_3400_1410_00_dio|ディオ|マッスール！|<i>¡Musculófilos!</i>
+$C3210_MAIN_3400_1420_00_dio|ディオ|諸君　今日も元気に鍛えているかな？|<i>¡¿Habéis entrenado a fondo para el día de hoy?!</i>
+$C3210_MAIN_3400_1500_00_dio|ディオ|しかし　このとおり　私はこの有様|Mirad la que me ha caído encima.
+$C3210_MAIN_3400_1600_00_dio|ディオ|もはやこれまでかと途方に暮れていたら
+君たちが現れた！|Yo ya había aceptado mi sino. Y entonces llegasteis vosotros...
+$C3210_MAIN_3400_1700_00_dio|ディオ|THE 運命　すなわち　ディスティニー！|¡Como agua de mayo! ¡Esto es cosa del destino!
+$C3210_MAIN_3400_1800_00_dio|ディオ|どうかね　ディオ軍団として
+コルネオファミリーと戦ってくれないか？|¿Qué me decís? ¿Os unís a mi tropa para derrotar al clan Corneo?
+$C3210_MAIN_3400_1900_00_art|エアリス|わたし　やる！|¡Cuenta conmigo!
+$C3210_MAIN_3400_1900_06_cld|クラウド||
+$C3210_MAIN_3400_1900_07_art|エアリス||

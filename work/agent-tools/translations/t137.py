@@ -1,0 +1,16 @@
+T = {
+    "$C2310_MAIN_0800_0600_00_red": "¿De verdad te parezco un simple animal?",
+    "$C2310_MAIN_0800_0700_00_red": "Lo siento, pero llama a tu responsable.",
+    "$C2310_MAIN_0800_0800_00_red": "Grrrrrr...",
+    "$C2310_MAIN_0800_0900_00_red": "No sé por qué no avisan desde el principio de que es\r\nexclusivo para humanos. ¿No le parece?",
+    "$C2310_MAIN_0800_1000_00_red": "Uf...",
+    "$C2310_MAIN_0900_0100_00_mma": "¿Quiere inscribirse en el Torneo de Sangre de la Reina?",
+    "$C2310_MAIN_0900_0200_00_sys": "¿Quieres inscribirte en el torneo?",
+    "$C2310_MAIN_0900_0300_00_sys": "Sí",
+    "$C2310_MAIN_0900_0400_00_sys": "No",
+    "$C2310_MAIN_0900_0500_00_mma": "Si cambia de idea y quiere inscribirse, avísenos.",
+    "$C2310_MAIN_0900_0600_00_mma": "Todavía queda tiempo antes de que cierre la inscripción.\r\nAnímese, si quiere.",
+    "$C2310_MAIN_0900_0700_00_mma": "Bien, ¿me dice su nombre?",
+    "$C2310_MAIN_0900_0800_00_cld": "Cloud Strife.",
+    "$C2310_MAIN_0900_0810_00_mma": "¡Ah, el señor Strife!",
+}

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_0300_00_ttv": "¡Fin de la segunda ronda!",
+    "$C2310_MAIN_1100_0400_00_ttv": "¡Fin de la tercera ronda!",
+    "$C2310_MAIN_1100_0500_00_ttv": "¡Y ahora, comienza la segunda ronda!",
+    "$C2310_MAIN_1100_0600_00_ttv": "¡Ya estamos en la recta final del torneo!",
+    "$C2310_MAIN_1100_0700_00_ttv": "¡Comienza la tercera ronda!",
+    "$C2310_MAIN_1100_0800_00_ttv": "¡El final está cada vez más cerca!",
+    "$C2310_MAIN_1100_0900_00_ttv": "¡Comienza la cuarta ronda:\r\nlas semifinales!",
+    "$C2310_MAIN_1100_0910_00_ttv": "Atentos a quién elige como rival\r\nnuestro jugador Cloud.",
+    "$C2310_MAIN_1100_0920_00_ttv": "¿Quién será el próximo rival de Cloud?\r\nSigamos de cerca\r\nel resultado de la partida.",
+    "$C2310_MAIN_1100_0930_00_ttv": "Cloud no ha parado de ganar\r\nhasta llegar aquí.",
+    "$C2310_MAIN_1100_0940_00_ttv": "Le espera su contrincante,\r\nel jugador Chadley.",
+    "$C2310_MAIN_1100_0950_00_ttv": "Sigamos de cerca la partida.",
+    "$C2310_MAIN_1100_0960_00_ttv": "Ahora, un repaso\r\na la situación de cada jugador.",
+}

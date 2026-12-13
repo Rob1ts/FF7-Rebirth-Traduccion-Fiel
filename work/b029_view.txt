@@ -1,0 +1,14 @@
+$C2610_MAIN_1500_0500_05_blt|バレット||
+$C2610_MAIN_1500_0500_08_blt|バレット||
+$C2610_MAIN_1500_0600_00_blt|バレット||
+$C2610_MAIN_1500_0700_00_cat|？？？？|ヘイ・ユー！|¡Holitas!
+$C2610_MAIN_1500_0710_00_cat|？？？？|けったいな顔してますな～|¿Y esas caras tan largas?
+$C2610_MAIN_1500_0710_05_blt|バレット||
+$C2610_MAIN_1500_0800_00_cat|？？？？|おふたりさん　よかったら占いましょか？|¡Os puedo leer la patita si queréis!
+$C2610_MAIN_1500_0900_00_cat|？？？？|明るいミライ　ゆかいなミライ
+悲惨な未来が出たら　かんにんしてや|Un prrrvenir felinástico... Y si no es así, ¡no se admiten reclamaciones!
+$C2610_MAIN_1500_1000_00_blt|バレット|なんだ　こいつ|¿Y ahora esto qué es?
+$C2610_MAIN_1500_1100_00_cat|？？？？|お兄さんお兄さん　こっちこっち|¡Aquí! ¡Un poquitito más arriba!
+$C2610_MAIN_1500_1100_05_blt|バレット||
+$C2610_MAIN_1500_1200_00_cat|ケット・シー|ボクは　占いマシーンのケット・シー|Me llamo Cait Sith, ¡y puedo prrrdecir el futuro!
+$C2610_MAIN_1500_1210_00_cat|ケット・シー|よろしゅう！|¡Miauncantado!

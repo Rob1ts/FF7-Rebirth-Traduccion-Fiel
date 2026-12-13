@@ -1,0 +1,10 @@
+0| Eso dijiste tú entonces.
+1| No me acordaba...\n¿Crees que acabaré olvidándome de que existen?
+2| Da igual.\nEl destino no importa.
+3| Es mejor no darle vueltas.
+4| Tienes razón.
+5| Pero hay una cosa que no quiero olvidar, pase lo que pase.
+6| Tenemos que proteger a Aeris.
+8| Tenemos que proteger a Aeris.
+9| Solo recuerdo que eso es algo\nque no debo olvidar.
+12| Así que...

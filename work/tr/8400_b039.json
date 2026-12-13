@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Recepcionista"}},
+ "1": {"text": "En efecto, las habitaciones Tombery y Eligor\r\neran las reservadas", "subs": {"ACTOR": "Recepcionista"}},
+ "2": {"text": "pero el señor Palmer\r\ncanceló hace un rato.", "subs": {"ACTOR": "Recepcionista"}},
+ "3": {"text": "Tiene que haber un error.", "subs": {"ACTOR": "Elena"}},
+ "4": {"subs": {"ACTOR": "Palmer"}},
+ "5": {"text": "¿Pasa algo?", "subs": {"ACTOR": "Palmer"}},
+ "6": {"text": "No tenemos habitaciones.", "subs": {"ACTOR": "Rude"}},
+ "7": {"subs": {"ACTOR": "Palmer"}},
+ "8": {"text": "¿Mencionaste mi nombre?", "subs": {"ACTOR": "Palmer"}},
+ "9": {"text": "Claro.", "subs": {"ACTOR": "Rude"}},
+ "10": {"subs": {"ACTOR": "Palmer"}},
+ "11": {"text": "¡Voy a darme un garbeo!", "subs": {"ACTOR": "Palmer"}},
+ "12": {"text": "¿Dónde está la zona de adultos? ¡Oiga!", "subs": {"ACTOR": "Palmer"}}
+}

@@ -1,0 +1,20 @@
+$SHOOT_QST_01_0300_0500_00_mma|宇宙騎士|ダメージが蓄積している
+このままだとやられるぞ！|Se acumulan los daños. ¡Estás a nada de no contarlo!
+$SHOOT_QST_01_0300_0600_00_mma|宇宙騎士|エネルギー切れだな
+チャージ完了まで持ちこたえろ！|Te has quedado sin energía. ¡Aguanta hasta que se complete la carga!
+$SHOOT_QST_01_0300_0700_00_mma|宇宙騎士|エネルギー消費が激しい攻撃は
+使いどころを見極めろ|Utiliza con cabeza los ataques que consuman mucha energía.
+$SHOOT_QST_01_0400_0100_00_mma|宇宙騎士|あれは　敵のエンキドゥ級戦艦！|¡Una nave acorazada de clase Enkidu!
+$SHOOT_QST_01_0400_0110_00_mma|宇宙騎士|最新鋭の魔晄ビーム砲搭載機だ　ぬかるなよ|Está dotada de un cañón de haz mako muy puntero. No titubeéis.
+$SHOOT_QST_01_0400_0200_00_mma|宇宙騎士|後方から　敵母艦接近！|¡La nave nodriza se acerca por la retaguardia!
+$SHOOT_QST_01_0400_0210_00_mma|宇宙騎士|ギルガメッシュ軍の本隊だ
+必ず仕留めるぞ！|Es la flota principal del batallón Gilgamesh. ¡Hay que acabar con ellos!
+$SHOOT_QST_01_0400_0300_00_mma|宇宙騎士|勇気ある者は　私に続け！|¡Que me sigan los más valientes!
+$SHOOT_QST_01_0400_0400_00_mma|宇宙騎士|まずは敵の戦力を削ぐ　砲台を狙え！|Primero hay que debilitarlos. ¡Apuntad a la artillería!
+$SHOOT_QST_01_0400_0500_00_mma|宇宙騎士|砲台の各個撃破に集中しろ！|¡Que no quede ninguna unidad de artillería en pie!
+$SHOOT_QST_01_0400_0600_00_mma|宇宙騎士|逃がすな
+背後から狙うぞ　私に続け！|Que no escape. Atacaremos por la retaguardia. ¡Seguidme!
+$SHOOT_QST_01_0400_0700_00_mma|宇宙騎士|動力部を叩く
+誘爆させて　一気に沈めるぞ！|Apuntad al núcleo motriz. ¡Si estalla, están muertos!
+$SHOOT_QST_01_0400_0800_00_mma|宇宙騎士|巨大な戦艦も　動力を失えば自滅する
+攻撃の手を緩めるな！|Hasta las naves más potentes se autodestruyen si se quedan sin energía. ¡A por ellos!

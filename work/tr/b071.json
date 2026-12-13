@@ -1,0 +1,15 @@
+[
+ {"t": "Aeris...", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Bienvenido de vuelta, Cloud.", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "¿Y Sephiroth?", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Ya decía yo... Sephiroth es muy fuerte.", "s": ["Cloud"]},
+ {"t": "Puede que esa gente\r\ntambién esté persiguiendo a Sephiroth.", "s": ["Cloud"]},
+ {"t": "Sí, da esa sensación.", "s": ["Aeris"]},
+ {"t": "Vamos nosotros también.", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "¿Está Sephiroth ahí dentro?", "s": ["Red XIII"]}
+]

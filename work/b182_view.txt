@@ -1,0 +1,17 @@
+$C3230_MAIN_0600_0300_00_cld|クラウド|なにか　あったのか？|¿Alguna novedad?
+$C3230_MAIN_0600_0400_00_red|レッドXIII|みんな　いないからさ
+ここにいるのかと思って|No encontraba a los demás y pensé que estarían aquí contigo.
+$C3230_MAIN_0600_0500_00_cld|クラウド|俺だけだ|Solo estoy yo.
+$C3230_MAIN_0600_0600_00_red|レッドXIII|そっか……|Vaya...
+$C3230_MAIN_0600_0700_00_red|レッドXIII|お芝居を　観てみたいんだけど
+ついてきてもらっていい？|Quiero ir a ver un musical. ¿Te importa acompañarme?
+$C3230_MAIN_0600_0800_00_red|レッドXIII|チケットもらったんだけど
+ほら　オイラだけだと入れないかもしれないから|He conseguido entradas, pero a lo mejor no me dejan entrar al teatro solo...
+$C3230_MAIN_0600_0900_00_cld|クラウド|わかった|Me apunto.
+$C3230_MAIN_0600_1000_00_red|レッドXIII|やった！|¡Genial!
+$C3230_MAIN_0700_0100_00_cat|ケット・シー|あっ　寝てました？|Prrr, te has quedado traspuesto.
+$C3230_MAIN_0700_0100_05_cld|クラウド||
+$C3230_MAIN_0700_0200_00_cld|クラウド|なにか　あったのか？|¿Alguna novedad?
+$C3230_MAIN_0700_0300_00_cat|ケット・シー|いやね　大人気舞台
+『LOVELESS』のチケットが手に入ったんで|Qué va. Aunque tengo entradas para ese musical tan chachi, <i>Loveless</i>.
+$C3230_MAIN_0700_0400_00_cat|ケット・シー|クラウドさんもどうかな～と思いまして|Pensé que te miaularía.

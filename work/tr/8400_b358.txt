@@ -1,0 +1,15 @@
+0| ¡Ese chocobo está en racha!
+1| ¡Halaaa! ¡Mira ese pico!
+2| ¡Los chocobos son muy inteligentes!
+3| ¡Mira, hay chocobos de todos los colores!
+4| Yo también quiero montar en un chocobo...
+5| Vamos, ¡tú puedes!
+6| ¡Venga, vas a ganar!
+7| ¡Va, va, va, va, va, va!
+8| ¡Ojito con el chocobo de Sam!
+9| ¡Sigue así! ¡Lo vas a conseguir!
+10| ¡Nooo! ¡Lo han adelantado!
+11| ¡Jopé! ¡Guárdate algo para luego!
+12| ¡A mí lo que me gusta es animarlos!
+13| ¡Eso es! ¡Bieeen!
+21| Ay...

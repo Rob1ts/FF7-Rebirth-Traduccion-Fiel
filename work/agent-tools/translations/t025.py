@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_2700_0700_00_tif": "No, tranquilo... Yo tampoco te escuché de ti.",
+    "$C2120_MAIN_2700_0800_00_tif": "Oye, ¿te acuerdas de Emilio?\r\nEl de Nibelheim.",
+    "$C2120_MAIN_2700_0810_00_sys": "¿Te acuerdas de Emilio, el de Nibelheim?",
+    "$C2120_MAIN_2700_0820_00_sys": "No me acuerdo de nadie que no seas tú",
+    "$C2120_MAIN_2700_0830_00_sys": "¿El hijo del de la tienda?",
+    "$C2120_MAIN_2700_0840_00_sys": "No me acuerdo",
+    "$C2120_MAIN_2700_0900_00_cld": "No me acuerdo de nadie que no seas tú.",
+    "$C2120_MAIN_2700_1000_00_tif": "¿Eh? Ah... Ya.",
+    "$C2120_MAIN_2700_1100_00_tif": "Mira, el de la casa de la tienda.",
+    "$C2120_MAIN_2700_1200_00_cld": "Ah.",
+    "$C2120_MAIN_2700_1300_00_cld": "El hijo del de la tienda.",
+    "$C2120_MAIN_2700_1400_00_cld": "No me acuerdo.",
+    "$C2120_MAIN_2700_1500_00_tif": "Ya veo...\r\nEl hijo del de la tienda, ¿sabes?",
+}

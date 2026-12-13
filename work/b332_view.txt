@@ -1,0 +1,24 @@
+$GOLDS_BOS_18_7000_5300_00_dio|ディオ|この団結力こそが　彼らの魅力だね|La camaradería es lo que atrae a nuestro querido público.
+$GOLDS_BOS_18_7000_5400_00_dio|ディオ|この世で最も美しいもの……
+それは友情だ！|Para mí, ¡no hay en este mundo cosa más bella que la amistad!
+$GOLDS_BOS_18_7000_5500_00_koc|コッチ|猛然と敵に立ち向かう
+クラウド＆バレーーーット！|¡Aquí están Cloud y Barret para dar caña a su oponente!
+$GOLDS_BOS_18_7000_5600_00_soc|ソッチ|ピカイチのパートナーっぷりを
+見せつけます！|¡Verán el buen rollo que se traen!
+$GOLDS_BOS_18_7000_5700_00_soc|ソッチ|クラウド＆ティファ
+会場のファンが嫉妬するほどの一体感！|¡Cloud y Tifa son como uña y carne! ¡Ya querrían sus fans tener lo que ellos tienen!
+$GOLDS_BOS_18_7000_5800_00_koc|コッチ|幼なじみの仲の良さを
+これでもかと見せつける！|¡Este dúo tiene mucha química! Es lo que tiene conocerse desde niños.
+$GOLDS_BOS_18_7000_5900_00_koc|コッチ|阿吽の呼吸を見せる
+クラウド＆エアリーーース！|¡Cloud y Aeris forman un equipo perfecto!
+$GOLDS_BOS_18_7000_6000_00_soc|ソッチ|このコンビネーションこそが
+ふたりの絆の証です！|¡Esta armonía es prueba de su vínculo inquebrantable!
+$GOLDS_BOS_18_7000_6100_00_soc|ソッチ|種族の枠を超え
+共闘するクラウド＆レッドペア！|Dicen que el perro es el mejor amigo del hombre... ¡Y lo mismo va por Cloud y Red!
+$GOLDS_BOS_18_7000_6200_00_koc|コッチ|ケモノとヒトの絶妙な連携を見せます！|¡Perro y hombre, luchando juntos por la victoria!
+$GOLDS_BOS_18_7000_6300_00_koc|コッチ|まさに以心伝心
+クラウド＆ユフィの連携が
+見事に決まったー！|¡Cloud y Yuffie luchan como si se leyeran la mente! ¡Uno mata y el otro remata!
+$GOLDS_BOS_18_7000_6400_00_soc|ソッチ|マテリアの元に　心はひとつです！|¡El amor por las materias les une en este combate!
+$GOLDS_BOS_18_7000_6500_00_soc|ソッチ|クラウド＆ケット・シーが
+見事な掛けあいを見せる！|¡Cloud y Cait Sith se ayudan mucho, como la trucha al trucho!

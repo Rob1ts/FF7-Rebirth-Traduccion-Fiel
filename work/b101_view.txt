@@ -1,0 +1,14 @@
+$C2630_MAIN_0800_0100_00_mma|見張り番|おっと　逃げる気か？|¡Tú! ¿No pretenderás escaparte?
+$C2630_MAIN_0800_0200_00_mma|見張り番|この先は砂漠だ　干からびたいのか？|Por ahí se va al desierto. Te vas a quedar más seco que la mojama.
+$C2630_MAIN_0800_0300_00_mma|見張り番|仲間がどうなってもいいのか|¿Y quién se ocupará de tus colegas?
+$C2630_MAIN_0900_0100_00_mma|見張り番|おっと　おまえは入れない|¡Tú! Aquí no puedes entrar.
+$C2630_MAIN_0900_0200_00_mma|見張り番|チョコボレースに集中するんだな|Céntrate en el asunto de las carreras.
+$C2630_MAIN_0900_0300_00_mma|見張り番|仲間のことは心配するな|No te preocupes por tus colegas.
+$C2630_MAIN_1000_0100_00_est|エスト|よしよし　持ってきたわね|Bueeeno, bueno. Veo que traes algo.
+$C2630_MAIN_1000_0200_00_est|エスト|いい野菜を手に入れたみたいね|Oye, estas verduras parecen de buena calidad.
+$C2630_MAIN_1000_0300_00_est|エスト|ピコちゃん　ペコペコみたいよ|A este paso, Piko se me va a comer a mí por los pies.
+$C2630_MAIN_1100_0100_00_ch1|ピコ|クエ～|Kuééé...
+$C2630_MAIN_1100_0200_00_grb|グリングリン|う～ん　まだまだ足りないね|Hm... Parece que sigue con hambre.
+$C2630_MAIN_1200_0100_00_ch1|ピコ|クエッ！|¡Kué!
+$C2630_MAIN_1200_0200_00_grb|グリングリン|うん　まずまずだね
+欲を言えば　もうすこし食べさせたいかな|¡Bien! Esto ya es otra cosa. Aunque seguro que le entra un poquito más.

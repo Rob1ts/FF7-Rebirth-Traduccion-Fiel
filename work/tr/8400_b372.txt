@@ -1,0 +1,19 @@
+0| Puede comprarse unos cactobos\ny decorar su casa como el Gold Saucer.
+1| ¿Qué habrá sido la avería de la red eléctrica?
+2| Me pregunto si habrá afectado a otras zonas.
+3| ¿Y ahora qué hacemos?
+4| Ajo y agua. Venimos en otro momento y ya está.
+5| Después de hacer cola y todo...
+6| ¿Volvemos al hotel o qué?
+7| ¿A qué hora piensan reanudar el servicio?
+8| Me parece un tanto excesivo.\nQue solo es un problemilla eléctrico...
+9| Por favor, procedan con cautela.
+10| Sigan las indicaciones del personal.
+11| Ahora mismo, las salidas y entradas se encuentran congestionadas.
+12| Por favor, que usen la moguía\naquellas personas con alguna urgencia.
+13| Lo siento, pero use la moguía para los desplazamientos.
+14| ¿No tienes vértigo? Está altísimo.
+15| ¿Cuántas veces nos hemos subido ya a la noria?
+16| Esto va a ser la mar de relajante.
+17| Podemos decidir qué hacer luego\nmientras estamos ahí arriba.
+18| ¿Cuánto tiempo tarda en dar la vuelta completa?

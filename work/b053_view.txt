@@ -1,0 +1,27 @@
+$C2620_MAIN_2300_0500_00_tif|ティファ|残念だけど　しかたないね|Una lástima, pero es lo que hay...
+$C2620_MAIN_2300_0600_00_yfi|ユフィ|え～　遊べないの～？|Entonces, ¿no podemos participar?
+$C2620_MAIN_2300_0700_00_sfa|受付|一般のお客様も大型モニターで
+観戦していただけますので|Podría seguir la transmisión desde las pantallas.
+$C2620_MAIN_2300_0800_00_sfa|受付|そちらで　お楽しみください|Están por ahí. Espero que se divierta.
+$C2620_MAIN_2400_0100_00_sfa|受付|会員でない方は　ご利用いただけません|Lo siento, pero solo pueden entrar los socios.
+$C2620_MAIN_2400_0200_00_sfa|受付|チョコボの激闘をモニターでお楽しみください|Pueden seguir la carrera desde las pantallas.
+$C2620_MAIN_2500_0200_00_sfa|受付|クラウド騎手のレース　楽しみにしてます
+がんばってください|No me la perderé. Le deseo la mejor de las suertes.
+$C2620_MAIN_2600_0100_00_mma||やっぱり　サムんとこのチョコボか|Lo sabía. Es un chocobo de Sam.
+$C2620_MAIN_2600_0200_00_mfa||バカね|Qué lerdo eres.
+$C2620_MAIN_2600_0210_00_mfa||サムのチョコボが出場するレースは
+サムをからめて賭けないと|Cuando corre un chocobo de Sam, hay que apostar por él.
+$C2620_MAIN_2600_0300_00_mma||ううう　サム以外が来たら
+一生遊んで暮らせたのに|Joer... Si llega a ser de cualquier otro criador, me habría forrado.
+$C2620_MAIN_2600_0400_00_mfa||夢じゃなくてデータを見なさいよ
+サムの勝率　知ってるでしょ？|Infórmate antes de apostar. ¿No sabes cuántas carreras han ganado sus chocobos?
+$C2620_MAIN_2600_0500_00_mma||１００パーセントじゃないだろ
+だったら　賭ける価値はある！|No todas, eso seguro. Si no, estaría todo el pescado vendido.
+$C2620_MAIN_2600_0600_00_mfa||はあ　つきあってらんない|¡Bah! No puedo contigo, de verdad.
+$C2620_MAIN_2700_0100_00_mma||クソ　なんでうちのチョコボは
+勝てねえんだよ！|¡Mierda! ¡¿Por qué nuestros chocobos nunca ganan?!
+$C2620_MAIN_2700_0200_00_mma||そろそろ　潮時だな
+また新しいチョコボをさらってこねえと|Pronto nos cambiará la suerte. Solo tenemos que robar el chocobo adecuado.
+$C2620_MAIN_2700_0300_00_mma||ボス　怒ってんだろうな|El jefe debe de tener un cabreo...
+$C2620_MAIN_2700_0400_00_mma||やっぱりよ　チョコボだけじゃなくて
+騎手も重要なんじゃねえか|No bastará con un buen chocobo... Habrá que conseguir un jinete decente.

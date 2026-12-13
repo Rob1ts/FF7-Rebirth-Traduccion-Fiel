@@ -1,0 +1,15 @@
+[
+ {"t": "Aunque ya hace mucho\r\nque dejé Shinra...", "s": ["Encargado del hotel"]},
+ {"t": "¿No cree que sería mejor\r\nque subiera a la habitación a descansar?", "s": ["Encargado del hotel"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Midgar... ¿estará por allí?", "s": ["Tifa"]},
+ {"t": "Oye...", "s": ["Tifa"]},
+ {"t": "Yo también tengo algo que preguntarte.", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Tú primero.", "s": ["Tifa"]},
+ {"t": "Hace cinco años, aquel día,\r\nte vi dentro del reactor de mako.", "s": ["Cloud"]},
+ {"t": "Sangrabas muchísimo por aquella herida tan profunda...", "s": ["Cloud"]},
+ {"t": "Pensaba que ya no había nada que hacer.", "s": ["Cloud"]},
+ {"t": "Sí...", "s": ["Tifa"]}
+]

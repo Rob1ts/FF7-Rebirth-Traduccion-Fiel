@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_13110_00_ttv": "El bastión del genio del card baut no se viene abajo.",
+    "$C2310_MAIN_1100_13200_00_ttv": "¡Regina es fuerte, fortísima!\r\n¿Tendrá Cloud alguna jugada para responder?",
+    "$C2310_MAIN_1100_13300_00_ttv": "¡Regina ya no tiene rivales!\r\nCloud, ¿te vas a rendir?",
+    "$C2310_MAIN_1100_1400_00_ttv": "Chapeau por la concentración de Cloud.",
+    "$C2310_MAIN_1100_1500_00_ttv": "¡A ver si Cloud remonta!",
+    "$C2310_MAIN_1100_1600_00_ttv": "Esto se le está poniendo difícil a Cloud.",
+    "$C2310_MAIN_1100_1700_00_ttv": "Cloud\r\naún no se ha rendido.",
+    "$C2310_MAIN_1100_1800_00_ttv": "Cloud, este es el momento decisivo.",
+    "$C2310_MAIN_1100_1900_00_ttv": "A Cloud no le salen las cosas\r\ncomo las tiene pensadas.",
+    "$C2310_MAIN_1100_2000_00_ttv": "¡Aeris ataca con dureza!",
+    "$C2310_MAIN_1100_2100_00_ttv": "Aeris juega con prudencia.",
+    "$C2310_MAIN_1100_2200_00_ttv": "Aeris\r\nsonríe con tranquilidad.",
+    "$C2310_MAIN_1100_2300_00_ttv": "Tifa\r\nvaya, es fuerte de verdad.",
+}

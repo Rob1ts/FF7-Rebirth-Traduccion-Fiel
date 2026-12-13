@@ -1,0 +1,13 @@
+0| Diría que, junto con el teatro,\nes el mayor espectáculo que ofrecemos.
+1| Ah, Cloud.\nNo hay ni rastro de Dio.
+2| Vaya.
+3| ¿Te gustan las carreras?
+4| Sí. ¡Me encantaría participar!...
+5| ¿Como jinete? ¿O haciendo de chocobo?
+6| Me da un poco igual.
+7| Estoy desentrenado porque me he acostumbrado\na ir a vuestro ritmo...
+8| ¡Atención, entusiastas de las carreras de chocobos!
+9| Mañana se librará uno de los encuentros más emocionantes\nen la plaza de Combate.
+10| ¡No se lo pierdan,\npues está en juego cierto honor!
+11| ¿No ves que estoy ocupada? Luego hablamos.
+12| Claro, perdona.

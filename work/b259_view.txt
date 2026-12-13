@@ -1,0 +1,16 @@
+$C3230_MAIN_5900_2100_00_eln|イリーナ|リベンジマッチだぞ　と|¡La venganza se sirve fría!
+$C3230_MAIN_5900_2100_05_lud|ルード||
+$C3230_MAIN_5900_2200_00_dio|ディオ|よろしい！
+このバトル　我々が仕切らせてもらう|¡Muy bien! Veo que aún queda otro enfrentamiento en el tintero.
+$C3230_MAIN_5900_2200_07_lud|ルード||
+$C3230_MAIN_5900_2210_00_dio|ディオ|しばしのブレイクタイムをはさみ
+双方の準備が整い次第　再開とする|Tras una breve pausa, reanudaremos cuando ambas partes estén listas.
+$C3230_MAIN_5900_2220_00_dio|ディオ|用意ができたら　私に声をかけたまえ|Cuando estéis preparados, decídmelo.
+$C3230_MAIN_5910_0100_00_eln|イリーナ|はやくしてくれない？|¿Puedes darte prisa?
+$C3230_MAIN_5910_0200_00_eln|イリーナ|こっちは準備万端なんだけど|Nosotros ya estamos listos.
+$C3230_MAIN_5910_0300_00_lud|ルード|怖気づいたか？|¿Te ha entrado miedo?
+$C3230_MAIN_5910_0400_00_lud|ルード|片を付けよう|Pues recomponte.
+$C3230_MAIN_5920_0100_00_dio|ディオ|準備は整ったかな？|¿Todo listo?
+$C3230_MAIN_5920_0200_00_sys||タークスと戦いますか？|¿Quieres luchar contra los Turcos?
+$C3230_MAIN_5920_0300_00_sys||はい|Sí.
+$C3230_MAIN_5920_0400_00_sys||いいえ|No.

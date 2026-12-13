@@ -1,0 +1,15 @@
+$C3230_MAIN_4100_1600_00_cat|ケット・シー|ボク　よくレースの占いを頼まれるんですけど|¿Sabéis que me suelen pedir que prediga el resultado de las carreras?
+$C3230_MAIN_4100_1700_00_cat|ケット・シー|いやいや　結果が予言できるんやったら
+自分で賭けるっちゅーねん　ねえ？|¡Qué chorrada! ¡Si pudiera hacerlo, ya sería miaullonario! ¿No?
+$C3230_MAIN_4100_1800_00_cld|クラウド||
+$C3230_MAIN_4100_1900_00_cid|シド||
+$C3230_MAIN_4100_2000_00_vin|ヴィンセント||
+$C3230_MAIN_4100_2000_05_cat|ケット・シー||
+$C3230_MAIN_4100_2000_07_cat|ケット・シー||
+$C3230_MAIN_4100_2000_09_cat|ケット・シー||
+$C3230_MAIN_4100_2100_00_cat|ケット・シー|うわあ　キレイやな～
+これはみなさん　見な損ですよ！|¡Qué pasada! ¡Miaurad, no os lo perdáis!
+$C3230_MAIN_4100_2200_00_cld|クラウド||
+$C3230_MAIN_4100_2300_00_cid|シド||
+$C3230_MAIN_4100_2400_00_vin|ヴィンセント||
+$C3230_MAIN_4100_2400_05_cat|ケット・シー||

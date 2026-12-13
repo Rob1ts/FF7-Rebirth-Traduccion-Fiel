@@ -1,0 +1,17 @@
+$GOLDE_QST_03_1700_0800_00_snk|神羅課長|どうやら　休暇は終わりのようです|Pues parece que adiós a mis vacaciones.
+$GOLDE_QST_03_1700_0900_00_snk|神羅課長|会社に戻らないと
+部下が泣きながら悲鳴をあげてました|Debo volver al trabajo de inmediato. Mi equipo está con el agua al cuello.
+$GOLDE_QST_03_1700_1000_00_cld|クラウド|遊び人は　いいのか？|¿Vas a dejar los juegos?
+$GOLDE_QST_03_1700_1100_00_snk|神羅課長|もう　いいんです|Fue bonito mientras duró.
+$GOLDE_QST_03_1700_1110_00_snk|神羅課長|部下たちのまえに立って
+上とやりあえるのは　あたしだけですから|Mi gente me necesita. Soy el único que sabe manejar a los peces gordos.
+$GOLDE_QST_03_1700_1200_00_cld|クラウド|神羅魂か？|Shinra no descansa, ¿eh?
+$GOLDE_QST_03_1700_1300_00_snk|神羅課長|いいえ　課長魂です|Y los funcionarios, menos.
+$GOLDE_QST_03_1700_1300_05_cld|クラウド||
+$GOLDE_QST_03_1700_1400_00_snk|神羅課長|それでは　またどこかで|Ya nos veremos por ahí.
+$GOLDE_QST_03_1700_1400_05_snk|神羅課長||
+$GOLDE_QST_03_1700_1410_00_snk|神羅課長|じゃあ！|¡Hasta otra!
+$GOLDS_BOS_17_7100_0100_00_koc|コッチ|さあ　さっそく敵味方入り乱れる
+大混戦となっております|¡Señoras y señores! ¡Pronto dará comienzo un combate histórico entre colegas y rufianes!
+$GOLDS_BOS_17_7100_0200_00_soc|ソッチ|それにしてもディオ軍団は
+なんとも奇妙なメンバーですね|Por un lado, tenemos a la tropa de Dio, una panda de lo más variopinta.

@@ -1,0 +1,14 @@
+1| Tenéis la victoria asegurada;\nno en vano ganasteis la Copa Corneo.
+2| Esta es la primera pista que tengo\ndesde que empecé a buscar a mi novia.
+3| Las bestias criadas aquí se venden al mejor postor.\nDon Corneo era cliente habitual.
+4| La peña de aquí está mucho más loca\nque en el mercado Muro.
+5| Si ni tú puedes, entonces lo llevo claro.
+6| Sigue intentándolo. Seguro que lo consigues.
+7| ¿Quieres participar en la fiesta?
+8| Es todo un honor tenerte en la palestra de las bestias.
+9| ¿Tienes ganas de divertirte con nuestras criaturas?
+10| ¿Quieres combatir en la palestra de las bestias?
+11| Probar el desafío en solitario.
+12| <button=quest> Probar el desafío de Gas.
+13| No.
+14| Aquí te esperamos para saciar tu sed de sangre.

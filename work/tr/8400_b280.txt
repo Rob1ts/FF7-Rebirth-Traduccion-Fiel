@@ -1,0 +1,12 @@
+0| ¡Caray! Cómo lo petas, Cloud.\nHa sido digno de ver.
+1| Aunque, sinceramente, no pensé\nque fueras a acabar con mi gran estrella.
+2| ¡Vete a la mierda!
+4| ¿Sabes cuánto me ha costado?\n¡Mejor ni te lo digo, para que te vayas ya a la mierda!
+5| Bah, paso.\nMañana será otro día.
+6| Miremos hacia el futuro. El tuyo y el mío.
+7| ¿No te gustaría trabajar para mí, Cloud?\n¿Qué me dices?
+8| Ganarías un buen dinero\nentre carreras y combates, ¿no?
+9| No, gracias.
+10| ¡Qué tipo! Vivirías como un rey, te lo prometo.\n¿De verdad no te interesa?
+11| Dime dónde está la chica.
+12| Ah, sabes bien a lo que vas, ¿eh?\nY parecías tonto...

@@ -1,0 +1,13 @@
+$C2630_MAIN_5150_0300_00_cld|クラウド|上出来だ|Genial.
+$C2630_MAIN_5150_0300_05_blt|バレット||
+$C2630_MAIN_5150_0400_00_blt|バレット|ダインのやつに届いたかな|Me pregunto si Dyne lo habrá visto.
+$C2630_MAIN_5150_0500_00_cld|クラウド|ああ　聞こえたさ|Seguro que sí.
+$C2630_MAIN_5150_0600_00_cld|クラウド|及第点だ|Lo lograste.
+$C2630_MAIN_5150_0600_05_blt|バレット||
+$C2630_MAIN_5150_0700_00_blt|バレット|もうスッカラカンだぜ|Se acabó.
+$C2630_MAIN_5150_0800_00_cld|クラウド|ああ　よくやった|Sí. Bien hecho.
+$C2630_MAIN_5150_0900_00_cld|クラウド|手こずってたな|Has sufrido lo tuyo.
+$C2630_MAIN_5150_1000_00_blt|バレット|うるせえ|Calla.
+$C2630_MAIN_5200_0010_00_plm|パルマー|うひょー　もうヤケクソだもんねー！|<i>¡Ya no aguanto más!</i>
+$C2630_MAIN_5200_0010_11_plm|パルマー||
+$C2630_MAIN_5200_0010_13_lud|ルード||

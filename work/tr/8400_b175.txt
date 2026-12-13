@@ -1,0 +1,8 @@
+0| Mañana compite en el encuentro especial\nen la plaza de Combate, ¿no es así?
+1| ¿Desea irse ya a descansar?
+2| ¿Desea irse a descansar?
+3| ¿Quieres irte a la habitación?
+4| Sí.
+5| No.
+6| <button=main-story> Dormir hasta mañana.
+7| Le vitorearé a tumba abierta.

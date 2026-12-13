@@ -1,0 +1,13 @@
+0| Vamos a un sitio más tranquilo.
+1| Muy bien, sigue por ahí.
+2| Ya falta poco.
+3| Casi hemos llegado.
+4| Sigue por donde vas.
+5| Se ha largado, el muy listo.
+6| Joder... Me toca esperar aquí.
+7| ¡No creas que vas a librarte así de mí!
+8| El pringao pródigo...
+9| Te estaba esperando.
+10| Ven, vamos a seguir nuestro paseíto.
+11| ¡Hemos llegado!
+12| Aquí nadie nos vendrá a interrumpir.\nPodemos hacer lo que nos dé la gana.

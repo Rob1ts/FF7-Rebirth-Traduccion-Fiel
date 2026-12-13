@@ -1,0 +1,17 @@
+[
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Vaya novato más mandón.", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Buenos días.", "s": ["Tifa"]},
+ {"t": "Hola.", "s": ["Cloud"]},
+ {"t": "Parece que los demás han ido a ver la ciudad.", "s": ["Tifa"]},
+ {"t": "Eso parece.", "s": ["Cloud"]},
+ {"t": "Ese tanque... ¿no te recuerda a algo?", "s": ["Tifa"]},
+ {"t": "Ese tanque... ¿no te recuerda a algo?", "s": []},
+ {"t": "Es el sitio donde hicimos aquella promesa.", "s": []},
+ {"t": "Se parece a la torre de agua de Nibelheim.", "s": []},
+ {"t": "No es más que un tanque de mako.", "s": []},
+ {"t": "Sí, el sitio donde hicimos aquella promesa.", "s": ["Cloud"]},
+ {"t": "Aquel día llevaba mi vestido favorito.", "s": ["Tifa"]},
+ {"t": "Ah, sí, el que era como azul claro... o verde.", "s": ["Cloud"]}
+]

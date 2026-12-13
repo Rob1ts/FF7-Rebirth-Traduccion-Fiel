@@ -1,0 +1,11 @@
+0| Siempre serás más que bienvenido.
+1| ¿No me digas que tienes miedo?
+2| ¡Caray!\n¡Os doy la bienvenida a mi fiesta!
+3| ¿Tenéis ganas de conocer a los pichones de hoy?
+4| Hoy nos acompaña Cloud Tarifa, o algo así,\nganador de las carreras de chocobos, ¡y su panda!
+5| ¡Vamos que nos vamos!
+6| He elegido a sus contrincantes yo mismo:\n¡unas megabestias megabestiales!
+7| Muy bien, gente, ¿estáis listos para la gresca?\n¡La fiesta de Gas está a punto de arrancaaar!
+10| ¡Caray! Eres una caja\nde sorpresas, Cloud Tarifa.
+11| Para llegar tan lejos,\nhay que tener detrás un equipazo del copón.
+12| Pero se acabó vuestra suerte.\n¡Demos paso al plato principal!

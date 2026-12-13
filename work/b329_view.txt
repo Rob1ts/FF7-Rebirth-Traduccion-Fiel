@@ -1,0 +1,25 @@
+$GOLDS_BOS_18_7000_17900_00_koc|コッチ|おっと
+なんとか立ち上がったユフィ選手
+もう弱音を漏らしてる場合では
+ありません！|¡Hala! Yuffie ha logrado ponerse en pie, a pesar de sus heridas. ¡Aquí no hay quejas que valgan!
+$GOLDS_BOS_18_7000_18000_00_soc|ソッチ|戦いの場へと戻ってきたユフィ選手
+その目は復讐に燃えている～！|Yuffie vuelve a la acción. ¡Se le nota en los ojos que está deseando vengarse!
+$GOLDS_BOS_18_7000_1800_00_koc|コッチ|エアリス選手
+すかさず仲間をフォローする！|¡Quien tiene un amigo tiene un tesoro, y Aeris vale por dos!
+$GOLDS_BOS_18_7000_18100_00_koc|コッチ|ケット・シー選手　ふっか～つ！
+キッズの声援に応えます|¡Atención, público, que Cait Sith tenía más vidas! ¡Los más pequeños saltan de alegría!
+$GOLDS_BOS_18_7000_18200_00_soc|ソッチ|ケット・シー選手カムバックしました
+ゴールドソーサーに
+夢と希望を取り戻せるか！|Cait Sith tiene cuerda para rato. ¿Conseguirá devolver los sueños y esperanzas al Gold Saucer?
+$GOLDS_BOS_18_7000_1900_00_soc|ソッチ|エアリス選手がチームを支えます！|¡Aeris va a tope con su peña!
+$GOLDS_BOS_18_7000_2000_00_soc|ソッチ|エアリス選手　的確なサポートです！|¡Ole, Aeris! ¡Eso es apoyar al grupo y lo demás son tonterías!
+$GOLDS_BOS_18_7000_2100_00_koc|コッチ|レッド選手の爪が獲物へと食い込む！|¡Con esas garras que tiene, Red está listo para despedazar a su presa!
+$GOLDS_BOS_18_7000_2200_00_koc|コッチ|レッド選手の痛烈な一撃！|¡Red sabe dar donde duele!
+$GOLDS_BOS_18_7000_2300_00_soc|ソッチ|レッド選手
+容赦なく獲物を屠っていく！|¡Red va directo a la yugular, sí señor!
+$GOLDS_BOS_18_7000_2400_00_soc|ソッチ|わお　レッド選手の牙が
+獲物に襲いかかる！|¡Atiza! ¡Red piensa ganar el encuentro a bocados!
+$GOLDS_BOS_18_7000_2500_00_koc|コッチ|おお～　ユフィ選手
+ここぞとばかりに大暴れだ～！|¡Qué mal viaje está teniendo el rival de Yuffie!
+$GOLDS_BOS_18_7000_2600_00_koc|コッチ|ユフィ選手
+恐れを知らぬ猛攻を見せます！|¡Yuffie no sabe lo que es el miedo!

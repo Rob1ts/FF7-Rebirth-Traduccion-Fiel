@@ -1,0 +1,16 @@
+T = {
+    "$C2310_MAIN_4900_0100_00_mom": "Quería animarme, pero no ha salido como esperaba.",
+    "$C2310_MAIN_4900_0200_00_mom": "Da igual. Recuperaré lo perdido\r\ncon creces en Costa del Sol.",
+    "$C2310_MAIN_5000_0100_00_ani": "No está mal dejarse llevar por el viento y vagar por el mundo.\r\nEspero que volvamos a vernos.",
+    "$C2310_MAIN_5100_0100_00_wis": "Psss... Psss...",
+    "$C2310_MAIN_5100_0200_00_wis": "Esto es aquello y aquello es esto...",
+    "$C2310_MAIN_5100_0300_00_wis": "La próxima vez no perderé.",
+    "$C2310_MAIN_5100_0400_00_wis": "Me voy a actualizar a una nueva versión.",
+    "$C2310_MAIN_5200_0100_00_mma": "Ha estado maravilloso, señor Félix.",
+    "$C2310_MAIN_5200_0200_00_mfa": "¡Esa remontada me ha emocionado!",
+    "$C2310_MAIN_5200_0300_00_mfa": "Eres un hombre para todo, tú.",
+    "$C2310_MAIN_5200_0400_00_fre": "¡Ja, ja, ja, ja!",
+    "$C2310_MAIN_5200_0500_00_fre": "¿Qué pasa? ¿Aún quieres jugar?\r\nQué va, qué va... Ahora toca descansar.",
+    "$C2310_MAIN_5300_0100_00_chd": "Hoy me tomo un descanso de mis informes.\r\nEl mar es hermoso, ¿verdad?",
+    "$C2310_MAIN_5300_0200_00_chd": "Quizá sea por cómo se funde lo azul con lo rojo,\r\nque dan ganas de sumergirse en él.",
+}

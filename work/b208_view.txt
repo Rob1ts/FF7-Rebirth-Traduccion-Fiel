@@ -1,0 +1,23 @@
+$C3230_MAIN_1780_0100_11_cld|クラウド||
+$C3230_MAIN_1780_0200_00_yfi|ユフィ|おいしいとこもってくねえ|Sal a robarme el protagonismo.
+$C3230_MAIN_1780_0300_00_rus||<i>あなたと出会った街は</i>|<i>Caminando por calles de adoquines viejos</i>
+$C3230_MAIN_1780_0400_00_rus||<i>忙しい足音に急かされて</i>|<i>oigo a la gente que corre y me pasa de largo.</i>
+$C3230_MAIN_1780_0500_00_rus||<i>時計さえ　早く刻んでた</i>|<i>La vida me pasa de largo.
+Nunca pensé en cómo vuelan los años</i>
+$C3230_MAIN_1780_0600_00_rus||<i>昨日までは</i>|<i>Hasta que te conocí.</i>
+$C3230_MAIN_1780_0700_00_rus||<i>運命なんて</i>|<i>No diré que fue inevitable</i>
+$C3230_MAIN_1780_0800_00_rus||<i>信じたくないから</i>|<i>ni que nos unió el destino.</i>
+$C3230_MAIN_1780_0900_00_rus||<i>この出会いは</i>|<i>Pero entonces, ¿qué fue...?</i>
+$C3230_MAIN_1780_1000_00_rus||<i>ねえ　なんて呼ぼう</i>|<i>¿lo que te trajo a mí?</i>
+$C3230_MAIN_1780_1100_00_rus||<i>偶然？</i>|<i>¿Fue una casualidad?</i>
+$C3230_MAIN_1780_1200_00_rus||<i>明日も会いたいな</i>|<i>Algún día nos veremos otra vez.</i>
+$C3230_MAIN_1780_1300_00_rus||<i>偶然　あの場所で</i>|<i>Cuándo y dónde, no lo sé.</i>
+$C3230_MAIN_1780_1400_00_rus||<i>信じたいの</i>|<i>Pero creo... Sé que ocurrirá.</i>
+$C3230_MAIN_1780_1500_00_rus||<i>約束なんていらないと</i>|<i>No hace falta que lo prometamos.</i>
+$C3230_MAIN_1780_1600_00_rus||<i>明日も会えるかな</i>|<i>Algún día nos veremos otra vez</i>
+$C3230_MAIN_1780_1700_00_rus||<i>偶然　あのかどで</i>|<i>en nuestro sitio de siempre; quiero creer</i>
+$C3230_MAIN_1780_1800_00_rus||<i>信じさせて</i>|<i>que llegarás, por casualidad,</i>
+$C3230_MAIN_1780_1900_00_rus||<i>この手　はなさないで</i>|<i>me cogerás de la mano y no me soltarás.</i>
+$C3230_MAIN_1780_2000_00_rus||<i>信じさせて</i>|<i>Cógeme de la mano y cree</i>
+$C3230_MAIN_1780_2100_00_rus||<i>その手　はなさないで</i>|<i>que estaremos juntos para siempre.</i>
+$C3230_MAIN_1780_2100_13_cld|クラウド||

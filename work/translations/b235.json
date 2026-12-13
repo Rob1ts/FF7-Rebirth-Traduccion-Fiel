@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_0200_1900_00_mmk": {"text": "Tiene el pelo de punta, como tú.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0200_2000_00_blt": {"text": "¿Eso no es Cloudipico?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_2100_00_mfk": {"text": "¿Cloudipico?", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_2200_00_blt": {"text": "Así se llama ese pájaro.\r\nLo rescatamos cuando lo atacaban unos monstruos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_2300_00_mmk": {"text": "¡Ah, ya!", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0200_2300_05_mmk": {"text": "", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0200_2400_00_mmk": {"text": "¡Oíd! El abuelo ha visto a Piojito\r\nirse hacia el desierto.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0200_2600_00_mfk": {"text": "¿En serio? ¿El desierto? ¿Y ahora qué hacemos?", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_2700_00_blt": {"text": "Dejadlo en manos de los mayores. Os lo encontramos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_2800_00_mfk": {"text": "¿De verdad?", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_2900_00_blt": {"text": "Pues claro.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_3000_00_mmk": {"text": "El abuelo dice que en el desierto quedan\r\nvarias pajareras de la época de la República.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0200_3100_00_mmk": {"text": "Y que está bien ponerles trampas.", "subs": {"ACTOR": "Niño"}}
+}

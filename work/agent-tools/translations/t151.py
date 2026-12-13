@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_8600_00_ttv": "Y ahora, Cloud:\r\n¿qué hará en su próxima partida?",
+    "$C2310_MAIN_1100_8610_00_ttv": "Puede cambiar de rival,\r\no puede retar al mismo de antes.",
+    "$C2310_MAIN_1100_8700_00_ttv": "Todo depende de la estrategia de Cloud.",
+    "$C2310_MAIN_1100_8800_00_ttv": "Y ahora, Cloud:\r\n¿qué hará en su próxima partida?",
+    "$C2310_MAIN_1100_8900_00_ttv": "¡Atentos a si sigue retando al mismo\r\no busca uno más asequible!",
+    "$C2310_MAIN_1100_9000_00_ttv": "Veamos si Cloud se repone\r\ny se la juega otra vez.",
+    "$C2310_MAIN_1100_9100_00_ttv": "Y ahora, Cloud.",
+    "$C2310_MAIN_1100_9110_00_ttv": "¿Se rendirá llegado a este punto\r\no seguirá luchando con tenacidad?",
+    "$C2310_MAIN_1100_9200_00_ttv": "Mientras, veamos cómo van los demás.",
+    "$C2310_MAIN_1100_9300_00_ttv": "¿Cómo les irá\r\na los demás jugadores?",
+    "$C2310_MAIN_1100_9400_00_ttv": "Veamos cómo marcha la competición.",
+    "$C2310_MAIN_1100_9500_00_ttv": "Ya tenemos los resultados de esta ronda.\r\nRepasemos la clasificación de cada jugador.",
+    "$C2310_MAIN_1100_9600_00_ttv": "Hasta aquí el repaso.\r\n¡Seguimos pendientes del torneo!",
+}

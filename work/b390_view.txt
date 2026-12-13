@@ -1,0 +1,17 @@
+$SHOOT_QST_01_0400_1510_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1520_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1600_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1610_00_mma|宇宙騎士||
+$SHOOT_QST_01_0400_1620_00_mma|宇宙騎士||
+$SHOOT_QST_01_0500_0100_00_mma|宇宙騎士|君のおかげで　宇宙の平和は守られた
+宇宙騎士団に栄光あれ！|Gracias a ti, hemos podido salvaguardar la paz del universo. ¡Gloria a los cadetes espaciales!
+$SHOOT_QST_01_0500_0200_00_mma|宇宙騎士|ギルガメッシュ軍の脅威は去った
+君こそ　宇宙騎士団の英雄だ！|El batallón Gilgamesh ya no es una amenaza. ¡Te has convertido en un héroe de la galaxia!
+$SHOOT_QST_01_0500_0300_00_mma|宇宙騎士|おのれ　ギルガメッシュ軍め！
+宇宙に平和のあらんことを……|Ojalá un agujero negro se trague al batallón Gilgamesh... ¡por la paz en el universo!
+$UNDRS_BOS_09_1100_0100_00_dyn|ダイン|かくれんぼか　バレット？|¿Quieres jugar al escondite, Barret?
+$UNDRS_BOS_09_1100_0200_00_dyn|ダイン|相変わらず逃げてばっかだな　おまえは！|¡Siempre se te ha dado muy bien huir!
+$UNDRS_BOS_09_1100_0300_00_dyn|ダイン|俺を助けんじゃねえのかよ！|¡¿No decías que ibas a ayudarme?!
+$UNDRS_BOS_09_1100_0400_00_dyn|ダイン|昔よくネズミ捕りをしたっけな
+おまえ　間違って罠にかかったろ|¿Te acuerdas de cuando pusimos trampas para las ratas y te pillaste la mano en una?
+$UNDRS_BOS_09_1100_0500_00_dyn|ダイン|あの時は笑ったぜ　アハハハってなあ！|¡Qué risa me eché aquel día!

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_9700_00_ttv": "¡Una victoria espléndida de Aeris!\r\n¿Conseguirá colarse entre los mejores?",
+    "$C2310_MAIN_1100_9800_00_ttv": "¡Gana Aeris!\r\nParece que tiene maña con las cartas.",
+    "$C2310_MAIN_1100_9900_00_ttv": "Barret va bien, ¿eh?\r\n¡Hasta tararea una canción de victoria!",
+    "$C2310_MAIN_1200_0100_00_cld": "Voy a ganar.",
+    "$C2310_MAIN_1200_0200_00_cld": "No pienso contenerme.",
+    "$C2310_MAIN_1200_0300_00_cld": "Vamos a empezar.",
+    "$C2310_MAIN_1200_0400_00_cld": "Allá voy.",
+    "$C2310_MAIN_1200_0500_00_cld": "Parece que esta la gano.",
+    "$C2310_MAIN_1200_0600_00_cld": "La cosa va bien. Siga así.",
+    "$C2310_MAIN_1200_0700_00_cld": "¿Con esto basta?",
+    "$C2310_MAIN_1200_0800_00_cld": "Me guardaré el as en la manga.",
+    "$C2310_MAIN_1200_0900_00_cld": "¿No hay ninguna jugada para remontar?",
+    "$C2310_MAIN_1200_1000_00_cld": "Así voy a perder.",
+}

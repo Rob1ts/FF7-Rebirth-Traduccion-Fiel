@@ -1,0 +1,13 @@
+0| Ya estaba débil y se empecinó en\nayudarme a escapar. Se fatigó demasiado.
+1| Seguro que fue por eso.
+2| Bueno... Al menos consiguió lo que quería.
+3| Supongo...
+4| ¡Deberías honrar su memoria\ndisfrutando de la vida que te dio!
+5| Sí, ¡tienes razón!
+6| No sé si os habéis enterado...
+7| Wutai por fin se ha movilizado.\nOtra guerra más...
+8| Midgar está patas arriba,\nasí que Shinra debe de estar contra las cuerdas.
+9| ¡Cosechas lo que siembras!
+10| Pero un conflicto así son palabras mayores.
+11| Sí... Solo traerá sufrimiento.
+12| Igual que con Sephiroth.

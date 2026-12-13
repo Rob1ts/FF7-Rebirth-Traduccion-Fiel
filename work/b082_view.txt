@@ -1,0 +1,16 @@
+$C2620_MAIN_6500_0500_00_mma|警備員|了解しました|Entendido.
+$C2620_MAIN_6500_0600_00_mma|警備員|失礼しました　お通りください|De acuerdo. Adelante.
+$C2620_MAIN_6600_0100_00_mma|警備員|なぜ　こんな恐ろしいことに|¿Cómo ha podido ocurrir algo así?
+$C2620_MAIN_6600_0200_00_mma|警備員|足が震えています……|Me tiemblan las piernas.
+$C2620_MAIN_6900_0100_00_cld|クラウド|バレット……|Barret...
+$C2620_MAIN_6900_0200_00_cat|ケット・シー|神羅の兵隊さんが　襲撃されたんや
+それで――|Dejó a las tropas de Shinra como un colador de pasta, y luego...
+$C2620_MAIN_6900_0300_00_dio|ディオ|私から話そう|Déjame hablar a mí.
+$C2620_MAIN_6900_0400_00_dio|ディオ|私は園長のディオ|Soy Dio, el director del parque.
+$C2620_MAIN_6900_0500_00_dio|ディオ|若者たちよ　我が輝きの楽園
+ゴールドソーサーへ　ようこそ|Zagales, os doy la bienvenida al Gold Saucer, nuestro paraíso dorado.
+$C2620_MAIN_6900_0500_05_dio|ディオ||
+$C2620_MAIN_6900_0600_00_dio|ディオ|君は　すでに戦友だったな
+再戦はいつでも　受け付けているよ|Tú eres mi rival de antes... Espero la revancha.
+$C2620_MAIN_6900_0700_00_cld|クラウド|そんな話はいい|Ahora no es el momento.
+$C2620_MAIN_6900_0800_00_dio|ディオ||

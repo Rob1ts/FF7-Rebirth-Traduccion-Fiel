@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"text": "¡Miau buenas! ¿Qué problema hay?", "subs": {"ACTOR": "Cait Sith"}},
+ "2": {"text": "¡Si es el pesado este!", "subs": {"ACTOR": "Barret"}},
+ "3": {"text": "Yo puedo conseguiros habitaciones.", "subs": {"ACTOR": "Cait Sith"}},
+ "4": {"subs": {"ACTOR": "Barret"}},
+ "5": {"text": "Tú lo que quieres es timarnos.", "subs": {"ACTOR": "Barret"}},
+ "6": {"text": "¡Prrr mis bigotes!\r\nSi no os iba a costar ni un guil.", "subs": {"ACTOR": "Cait Sith"}},
+ "7": {"text": "Ahora sí que apesta a timo.", "subs": {"ACTOR": "Cloud"}},
+ "8": {"text": "¡Qué gente más desconfiada!", "subs": {"ACTOR": "Cait Sith"}},
+ "9": {"text": "Disculpa, ¿podrías comprrrbarlo de nuevo?", "subs": {"ACTOR": "Cait Sith"}},
+ "10": {"subs": {"ACTOR": "Recepcionista"}},
+ "11": {"subs": {"ACTOR": "Recepcionista"}},
+ "12": {"subs": {"ACTOR": "Recepcionista"}}
+}

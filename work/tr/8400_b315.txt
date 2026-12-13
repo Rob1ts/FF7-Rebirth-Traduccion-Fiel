@@ -1,0 +1,13 @@
+0| ¡Demasiado amor para la tropa de Dio!\nEso sí, Don Corneo aprovecha\npara alegrarse la vista.
+1| ¡Apsito va a por todas!\n¿Serán capaces de soportar tanto apego?
+2| ¡Hala!\n¿Qué le pasará a Apsito?
+3| ¡Se ve que nuestro Apsito\nya no puede con su alma!
+4| Parece que Apsito\nempieza a cansarse, ¿no?
+5| Uuuy...\n¿Te has quedado sin aliento, Apsito?
+6| ¡Halaaa!\n¡Apsito ha caídooo!
+7| ¡Apsito ha mordido el polvo!\n¡Don Corneo ya no puede contar con su apoyo!
+8| ¡Apsito cae a la lona!\nAhora, ¡la tropa de Dio tiene vía libre!
+9| ¡Apsito cae, y sacude el recinto con su peso!\n¿Podrá recomponerse?
+10| ¡Esto está que echa chispas!\nNos vamos a achicharrar.
+11| ¡Están flambeando al pobre de Apsito!\n¿Qué será de Don Corneo?
+12| ¡Ostras! ¡Una bala perdida\nha alcanzado a Don Corneo!

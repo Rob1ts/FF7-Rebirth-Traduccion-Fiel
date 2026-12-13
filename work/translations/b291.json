@@ -1,0 +1,16 @@
+{
+ "$COSTT_NPC_10_0200_8600_00_mma": {"text": "Alquila un birrueda, recorre las calles a toda velocidad\r\ny consigue premios.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8700_00_mma": {"text": "Los kilómetros en birrueda son...", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8800_00_mma": {"text": "Vaya, no has batido ningún récord.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8900_00_mma": {"text": "¡Sigue recorriendo Costa del Sol a toda velocidad\r\nen birrueda y disfruta del viaje!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9300_00_mma": {"text": "Enhorabuena.\r\n¡Has conseguido el carnet de novato!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9400_00_mma": {"text": "El birrueda consume muy poca energía mako,\r\nes un vehículo respetuoso con el planeta.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9500_00_mma": {"text": "Sigue disfrutando de tu birrueda.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9600_00_mma": {"text": "Enhorabuena.\r\n¡Has conseguido el carnet de veterano!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9700_00_mma": {"text": "Qué tal se porta el birrueda. Hmm,\r\nesa cara es de satisfacción.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9800_00_mma": {"text": "Bueno, aquí tienes tu premio.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_9900_00_mma": {"text": "Enhorabuena.\r\n¡Has conseguido el carnet de experto!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0300_0100_00_mma": {"text": "Aquí hay mucha gente elegante."},
+ "$COSTT_NPC_10_0300_0200_00_mma": {"text": "Me quedaré en el chalet\r\nhasta que se vayan los turistas."},
+ "$COSTT_NPC_10_0300_0300_00_mma": {"text": "Si hemos venido a Costa,\r\nhay que divertirse como sea."}
+}

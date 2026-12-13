@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_0800_0400_00_art": "La gente del pueblo está enfadada porque no les da el sol.",
+    "$C2120_MAIN_0800_0500_00_art": "Así que cuando me pareció agradable estar a la sombra\r\nme sentí mal por ellos.",
+    "$C2120_MAIN_0900_0100_00_tif": "Para subir a la ciudad de arriba\r\nno hay más remedio que usar el ascensor.",
+    "$C2120_MAIN_0900_0200_00_tif": "Está muy bien vigilado.\r\nMejor no acercarse.",
+    "$C2120_MAIN_1100_0100_00_sma": "Bienvenido.",
+    "$C2120_MAIN_1100_0200_00_sma": "¿Viene solo?",
+    "$C2120_MAIN_1100_0300_00_prs": "¡Que alguien venga a ayudar! ¡Es terrible!",
+    "$C2120_MAIN_1100_0400_00_sma": "¿Eh?",
+    "$C2120_MAIN_1100_0500_00_prs": "¡Es urgente, que venga alguien!",
+    "$C2120_MAIN_1100_0600_00_sma": "Disculpe, señor.\r\nLe he visto esa espada a la espalda... Se lo suplico.",
+    "$C2120_MAIN_1100_0700_00_sma": "Esa voz era de Priscila, una niña del pueblo.\r\n¿No iría a ver qué pasa? ¡Hágame el favor!",
+    "$C2120_MAIN_1200_0100_00_prs": "¡Rápido, por aquí!\r\n¡Hay una barca a la deriva!",
+    "$C2120_MAIN_1200_0200_00_prs": "¡Por aquí! ¡Date prisa!",
+}

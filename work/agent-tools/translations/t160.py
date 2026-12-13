@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_2700_0300_00_ani": "Pasemos un rato los dos solos.",
+    "$C2310_MAIN_2700_0400_00_ani": "No me decepciones, Cloud.",
+    "$C2310_MAIN_2700_0410_00_ani": "No me decepciones.",
+    "$C2310_MAIN_2700_0500_00_ani": "¿Se te da mejor bailar?",
+    "$C2310_MAIN_2700_0600_00_ani": "Ya que es solo un juego, vayamos en serio.",
+    "$C2310_MAIN_2700_0610_00_ani": "¿Te enseño a bailar con elegancia?",
+    "$C2310_MAIN_2700_0700_00_ani": "Buen ataque, Cloud.",
+    "$C2310_MAIN_2700_0710_00_ani": "Buen ataque.",
+    "$C2310_MAIN_2700_0800_00_ani": "Venga, arremete contra mí.",
+    "$C2310_MAIN_2700_0900_00_ani": "Me lo estoy pasando bien, ¿eh?",
+    "$C2310_MAIN_2800_0100_00_ani": "Piensa en tu castigo por perder.\r\nVe pensándolo.",
+    "$C2310_MAIN_2800_0200_00_ani": "Cloud, eres auténtico.\r\nTienes un talento natural para las cartas y el baile.",
+    "$C2310_MAIN_2800_0300_00_ani": "No eres solo monoso. Eres una estrella de verdad.",
+}

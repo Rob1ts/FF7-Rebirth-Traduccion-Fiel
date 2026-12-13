@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_4100_0200_00_ttv": "Ante una victoria tan imprevista,\r\nel público está que arde.",
+    "$C2310_MAIN_4150_0100_00_mma": "¡Señor Strife!\r\nSe ha impuesto en la primera ronda sin problemas.",
+    "$C2310_MAIN_4150_0200_00_mma": "Señor Strife,\r\n¡magnífica victoria en la segunda ronda!",
+    "$C2310_MAIN_4150_0300_00_mma": "Señor Strife,\r\n¡enhorabuena por ganar la tercera ronda!",
+    "$C2310_MAIN_4150_0550_00_mma": "¡Ánimo en la primera ronda!",
+    "$C2310_MAIN_4150_0600_00_mma": "¡Ánimo también en la segunda ronda!",
+    "$C2310_MAIN_4150_0700_00_mma": "¡Espero que me traiga la noticia de su victoria en la tercera ronda!",
+    "$C2310_MAIN_4150_0800_00_mma": "¡Le deseo mucha suerte en la cuarta ronda!",
+    "$C2310_MAIN_4200_0100_00_mfa": "A ver... ¿es que se retira?",
+    "$C2310_MAIN_4200_0110_00_mfa": "Llegar hasta aquí...",
+    "$C2310_MAIN_4200_0120_00_mfa": "Al ver las partidas del señor Strife,\r\nse me han saltado las lágrimas.",
+    "$C2310_MAIN_4200_0130_00_mfa": "Con lo lejos que ha llegado... ¿de verdad se retira?",
+    "$C2310_MAIN_4200_0200_00_sys": "¿Quieres retirarte del torneo?",
+}

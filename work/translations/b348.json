@@ -1,0 +1,11 @@
+{
+ "$COSTT_QST_06_0900_1000_00_mom": {"text": "De eso me encargo yo.\r\nHay gastos de gestión, de intermediación y, claro...", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0900_1100_00_ani": {"text": "Ah, y sobre el pianista que se fugó...", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1200_00_ani": {"text": "Parece que se ha ido a una ciudad donde nadie\r\nmoleste, junto a la pareja que ama.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1300_00_ani": {"text": "Tu interpretación no solo ha salvado este hotel:\r\ntambién a dos enamorados.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1300_07_ani": {"text": "", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1310_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0900_1400_00_ani": {"text": "La próxima vez ven también a mi escenario,\r\nhermosos cupidos del amor.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1400_05_ani": {"text": "", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0900_1500_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}}
+}

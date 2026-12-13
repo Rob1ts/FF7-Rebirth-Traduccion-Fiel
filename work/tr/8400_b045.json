@@ -1,0 +1,13 @@
+{
+ "0": {"text": "Me infiltro, consigo lo que quiero, ¡y a correr!", "subs": {"ACTOR": "Yuffie"}},
+ "1": {"text": "Bueno, ¡vámonos!", "subs": {"ACTOR": "Yuffie"}},
+ "2": {"text": "¿Estoy soñando?", "subs": {"ACTOR": "Cloud"}},
+ "3": {"text": "Debería despejarme un poco.", "subs": {"ACTOR": "Cloud"}},
+ "4": {"text": "¿Desea ir a la recepción?", "subs": {"ACTOR": "Personal"}},
+ "6": {"subs": {"ACTOR": "Barret"}},
+ "7": {"subs": {"ACTOR": "Barret"}},
+ "8": {"subs": {"ACTOR": "Barret"}},
+ "10": {"subs": {"ACTOR": "Barret"}},
+ "11": {"subs": {"ACTOR": "Barret"}},
+ "13": {"text": "Perdón...", "subs": {"ACTOR": "Barret"}}
+}

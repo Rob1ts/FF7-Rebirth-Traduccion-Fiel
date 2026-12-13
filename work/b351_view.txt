@@ -1,0 +1,33 @@
+$GOLDS_NPC_10_0200_5400_00_cat|ケット・シー|さあ　みなさんご注目！|¡Atención, prrr favor!
+$GOLDS_NPC_10_0200_5500_00_cat|ケット・シー|ニャー　ボクの見せ場や！|¡Vais a ver algo miau interesante!
+$GOLDS_NPC_10_0300_0100_00_mma||ゴールドソーサー
+黄金の楽園だよな～|Definitivamente, ¡el Gold Saucer es un paraíso dorado!
+$GOLDS_NPC_10_0300_0200_00_mma||どのアトラクションからまわる？|¿Por dónde empezamos?
+$GOLDS_NPC_10_0300_0300_00_mma||オレ　ゴールドソーサーに来るたびに
+いっつも迷子になっちゃうんだよな|Siempre me pierdo en el Gold Saucer.
+$GOLDS_NPC_10_0300_0400_00_mma||遊んでると時間を忘れちまうよ|El tiempo vuela cuando te lo estás pasando bien.
+$GOLDS_NPC_10_0300_0500_00_mma||どこもかしこもキラキラで
+クラクラする……|Tanto brillito me está dando jaqueca...
+$GOLDS_NPC_10_0300_0600_00_mma||Ｇモーグリにガイドを頼んでみるか|¿Y si le preguntamos a la moguía?
+$GOLDS_NPC_10_0300_0700_00_mma||楽しみで昨日は一睡もできなかったよ|No he pegado ojo en toda la noche de los nervios.
+$GOLDS_NPC_10_0300_0800_00_mma||うわ～　世界中から人が集まってるな|¡Halaaa! ¡Hay gente de todas partes!
+$GOLDS_NPC_10_0300_0900_00_mma||とにかく全部まわってみようぜ！|¡No quiero perderme nada!
+$GOLDS_NPC_10_0300_10000_00_mfa||マジカルでファンシー
+ふんわりおいしい！|¡Nunca han probado una esponjosidad tal! ¡Pura fantasía!
+$GOLDS_NPC_10_0300_1000_00_mma||スクエアごとに作り込まれているから
+ぜんぜん飽きないんだよな|Es imposible aburrirse con tantas zonas.
+$GOLDS_NPC_10_0300_10010_00_mfa||刺激的なわたあめは
+いかがですか～？|¿Les apetece un algodón de azúcar? Verán qué textura.
+$GOLDS_NPC_10_0300_10100_00_mfa||『サンダー』はバチバチ！|¡Electro les hará chisporrotear!
+$GOLDS_NPC_10_0300_10110_00_mfa||『ブリザド』はヒエヒエ！|¡Hielo les refrescará!
+$GOLDS_NPC_10_0300_10120_00_mfa||『ファイア』はヒリヒリ！|¡Piro les hará entrar en calor!
+$GOLDS_NPC_10_0300_10130_00_mfa||どれもオススメですよ～|¡Les recomiendo que prueben todos los sabores!
+$GOLDS_NPC_10_0300_10200_00_mfa||遊び疲れたあとは『ケアル』味！
+優しい甘みが体に染みわたりますよ～|Divertirse también cansa, así que prueben el sabor Cura. ¡Les sosegará con su dulzor!
+$GOLDS_NPC_10_0300_10300_00_mma||ポッとはじける
+チョコボ豆のポップコーン！|¡Miren qué crujientes nuestras palomitas de alubias de chocobo!
+$GOLDS_NPC_10_0300_10310_00_mma||アツアツできたて
+ポップコーンはいかが？|¡Están calentitas! ¿Les apetecen unas palomitas recién hechas?
+$GOLDS_NPC_10_0300_10400_00_mma||お好みのフレーバーをお選びくださ～い|¡Tienen diferentes sabores para elegir!
+$GOLDS_NPC_10_0300_10410_00_mma||なんでもござれの
+ミックスもありますよ～！|¡También tenemos una versión mixta para que los degusten todos!

@@ -1,0 +1,14 @@
+$C2630_MAIN_4100_0900_18_cat|ケット・シー||
+$C2630_MAIN_4200_0100_00_cat|ケット・シー|えらい目にあいましたわ|¡Prrr! ¡Hemos acabado miaulamente!
+$C2630_MAIN_4200_0200_00_red|レッドXIII||
+$C2630_MAIN_4200_0200_06_yfi|ユフィ||
+$C2630_MAIN_4200_0300_00_tif|ティファ|バレット　よかった　無事だったんだね|¡Barret! ¡Menos mal que estás bien!
+$C2630_MAIN_4200_0400_00_yfi|ユフィ|脱獄した？|¡¿Te has escapado?!
+$C2630_MAIN_4200_0500_00_blt|バレット|んなワケねえだろ！|¿Qué dices?
+$C2630_MAIN_4200_0500_03_yfi|ユフィ||
+$C2630_MAIN_4200_0510_00_blt|バレット|なんで　おまえらがここに|¿Qué pintáis vosotros aquí?
+$C2630_MAIN_4200_0600_00_cld|クラウド|ゴールドソーサーで起こった事件の
+犯人を追っている|Tratando de encontrar al tirador del Gold Saucer.
+$C2630_MAIN_4200_0600_05_tif|ティファ||
+$C2630_MAIN_4200_0700_00_tif|ティファ|犯人は　片腕が銃の男だって|Parece que... tenía un arma en vez de brazo.
+$C2630_MAIN_4200_0700_05_blt|バレット||

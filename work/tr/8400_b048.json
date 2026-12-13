@@ -1,0 +1,13 @@
+{
+ "0": {"text": "¡Bienvenidos al Gold Saucer, kupó!", "subs": {"ACTOR": "Moguía"}},
+ "1": {"text": "El acceso al parque es por aquí.\r\n¡Pasadlo de lujo, kupó!", "subs": {"ACTOR": "Moguía"}},
+ "2": {"text": "¡Esta es la plaza Maravilla, kupó!\r\n¡Adelante y a disfrutar, kupó!", "subs": {"ACTOR": "Moguía"}},
+ "3": {"text": "¡Esta es la plaza Chocobo, kupó!\r\n¡Aquí se disputan las carreras más plumíferas!", "subs": {"ACTOR": "Moguía"}},
+ "4": {"text": "¡Esta es la plaza Vórtice, kupó!\r\n¡Un nuevo horizonte del Gold Saucer!", "subs": {"ACTOR": "Moguía"}},
+ "5": {"text": "¡Esta es la plaza de Combate, kupó!\r\n¡Aquí se viene a dar guerra!", "subs": {"ACTOR": "Moguía"}},
+ "6": {"text": "¡Esta es la plaza de Eventos, kupó!\r\n¡Ven a vivir momentos inolvidables!", "subs": {"ACTOR": "Moguía"}},
+ "7": {"text": "¡Esta es la plaza de la Noria, kupó!\r\n¡Un destino que da mil vueltas al resto!", "subs": {"ACTOR": "Moguía"}},
+ "11": {"subs": {"ACTOR": "Dio"}},
+ "13": {"subs": {"ACTOR": "Dio"}},
+ "9": {"text": "A ver, a ver... ¡Ajá!", "subs": {"ACTOR": "Turista"}}
+}

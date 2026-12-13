@@ -1,0 +1,15 @@
+$C3210_MAIN_2600_1000_00_cld|クラウド|届く|Sí puedes.
+$C3210_MAIN_2600_1100_00_cld|クラウド|俺たちは　もう
+ニブル山から転げ落ちた子供じゃない|Ya no somos aquellos críos que rodaron por la ladera del monte Nibel.
+$C3210_MAIN_2600_1110_00_cld|クラウド|強くなったし　仲間もいる|Ahora somos más fuertes y no estamos solos.
+$C3210_MAIN_2600_1200_00_cld|クラウド|だから　やれる|Lo conseguiremos.
+$C3210_MAIN_2600_1210_00_cld|クラウド|まだ途中だ　あせらなくていい|A nuestro ritmo, pero lo haremos.
+$C3210_MAIN_2600_1300_00_tif|ティファ|うん　そうだね……うん！|Supongo que tienes razón.
+$C3210_MAIN_2600_1400_00_tif|ティファ|ディオ　早く見つけなくちゃ|Ahora lo importante es encontrar a Dio.
+$C3210_MAIN_2600_1500_00_cld|クラウド|ああ|Vamos.
+$C3210_MAIN_2600_1600_00_cat|ケット・シー|届かんわあ|No puedo más...
+$C3210_MAIN_2600_1700_00_tif|ティファ|ディオ園長　どこにいるのかな？|¿Dónde se puede haber metido Dio?
+$C3210_MAIN_2610_0100_00_mma|スタッフ|カップルの皆様|¡Damas y caballeros!
+$C3210_MAIN_2610_0110_00_mma|スタッフ|スペシャルマッチのチケットが
+残り少なくなっております|Las entradas para el encuentro especial se están agotando.
+$C3210_MAIN_2610_0200_00_mma|スタッフ|明日　バトルスクエアで開催される特別な祭典|No se pierdan la pelea de mañana en la plaza de Combate.

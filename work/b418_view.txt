@@ -1,0 +1,19 @@
+$UNDRS_QST_03_0300_0300_00_mma|酒浸りのウサン|ベイル・ジャンパーっていう酒場に行ってみな
+名物の『ウスザケ』が　やみつきになるぜ～|Pásate por el Libertad Provisional y pide una copita de su especialidad: el licor casi virgen.
+$UNDRS_QST_03_0300_0400_00_mma|酒浸りのウサン|プリズンの酒場はいいぜえ
+ウス～い酒が　たらふく飲めるからよ|Los bares de la cárcel son la hostia. Como sirven licores con poco alcohol, te puedes hartar a beber sin emborracharte.
+$UNDRS_QST_03_0300_0500_00_mma|酒浸りのウサン|うへへへ……|
+$UNDRS_QST_03_0300_0501_00_mma|酒浸りのウサン|うへへへ……|
+$UNDRS_QST_03_0300_0600_00_mma|酒浸りのウサン|ああ～？|
+$UNDRS_QST_03_0300_0601_00_mma|酒浸りのウサン|ああ～？|
+$UNDRS_QST_03_0350_0100_00_mma|マスター|おっ　いい飲みっぷりだね～
+そいつは当店の名物『ウスザケ』よ|¡Oye, tú tienes pinta de ser de buen beber! Acabas de probar nuestro famoso licor casi virgen.
+$UNDRS_QST_03_0350_0200_00_mma|マスター|限界までウスめられた　奥深い味が最高だろ？|No lleva casi nada de alcohol. ¿A que está rico?
+$UNDRS_QST_03_0350_0300_00_mma|マスター|自慢の『ウスザケ』　結構イケるだろ|Se le coge el gusto al licor casi virgen, ¿eh?
+$UNDRS_QST_03_0350_0400_00_mma|マスター|うちの酒は　ウスくてうまいだろ？|Como casi no sabe a alcohol, entra suave, ¿eh?
+$UNDRS_QST_03_0400_0100_00_mfa|百戦錬磨のトロイ|武器屋の店長　ああ見えて意外とドジなんだよね
+だって　間違って『ポーション』を売ってるのよ|Al armero de la cárcel le falta un hervor... ¿Dónde se ha visto que en una armería vendan pociones?
+$UNDRS_QST_03_0400_0200_00_mfa|百戦錬磨のトロイ|武器屋には行った？
+騒がしい店だったでしょ|¿Has visitado la armería? Siempre hay alguien cuchicheando ahí, ¿a que sí?
+$UNDRS_QST_03_0400_0300_00_mfa|百戦錬磨のトロイ|『ポーション』も売ってるから
+私は癒やされたいときに行くの|Venden sales de amoníaco, así que voy cuando necesito despertarme bien despierta.

@@ -1,0 +1,16 @@
+0| Lo siento, pero no quedan plazas. Está todo reservado.
+1| Este helicóptero se dirige a Costa del Sol.
+2| ¿Desea montarse?
+3| ¿Quiere coger el helicóptero?
+4| Sí.
+5| No.
+6| ¡Gracias y buen viaje en las alturas!
+7| Sin problemas. Diviértase en el Gold Saucer.
+8| Le doy la bienvenida al Gold Saucer.\n¿El vuelo ha sido de su agrado?
+9| Este aparcamiento está reservado.\nSolo pueden utilizarlo quienes tienen vehículos todoterreno.
+10| Por aquí se va al Infrasaucer.\n¿Quiere usar el todoterreno?
+11| ¿Quieres montarte en un todoterreno?
+12| Sí.
+13| No.
+14| ¡Que vaya bien!
+15| Aquí estaré si necesita un vehículo todoterreno.

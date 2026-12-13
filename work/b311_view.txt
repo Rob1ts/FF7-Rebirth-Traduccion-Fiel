@@ -1,0 +1,29 @@
+$GOLDS_BOS_17_7100_2800_00_koc|コッチ＆ソッチ||
+$GOLDS_BOS_17_7100_3000_00_soc|ソッチ|さあ　目にも止まらぬ速さで
+リングを駆けるコルテンダーたち！|¡Aquí llegan los cornilios a la velocidad del rayo, vistos y no vistos!
+$GOLDS_BOS_17_7100_3100_00_koc|コッチ|エサやりや散歩にも
+たいへん苦労いたしました|¡Ha sido una movida de la hostia darles de comer y sacarlos a pasear!...
+$GOLDS_BOS_17_7100_3200_00_koc|コッチ|コル美　コル夫　コル吉……
+愛情を込めてつけた名前も
+いまだにどれが誰だかサッパリです！|Cornelia, Cornelión, Cornelín... Los hemos nombrado con todo el amor del mundo, pero ¡yo aún no los distingo!
+$GOLDS_BOS_17_7100_3400_00_soc|ソッチ|なるほど　調教に苦労されたんですね
+ためになるお話　ありがとうございます|¡Telita! O sea, que adiestrarlos ha sido una movida, pero ¡el público lo agradece!
+$GOLDS_BOS_17_7100_3600_00_soc|ソッチ|そんなコルテンダーたちですが
+ディオ軍団を勢いに乗らせない
+秘策はありますか？|Y ahora la pregunta que más nos interesa: ¿podrán estos amiguitos con púas pararle los pies a la tropa de Dio?
+$GOLDS_BOS_17_7100_3700_00_koc|コッチ|ディオ軍団を針のむしろに！
+あっという間に
+人間サボテンダーのできあがり～|¡Hombre que sí! ¡Pronto, la tropa de Dio va a parecer un alfiletero con patas!
+$GOLDS_BOS_17_7100_3800_00_soc|ソッチ|ウォール・マーケット仕込みの
+過激なニードル・パフォーマンスを
+お楽しみください！|¡Señoras y señores! ¡No se pierdan esta lluvia de púas patrocinada por el mercado Muro!
+$GOLDS_BOS_17_7100_3900_00_koc|コッチ|お～っと　コルテンダー
+パワーアップしているのか～？|¡Halaaa! ¡Los cornilios vienen cargaditos!
+$GOLDS_BOS_17_7100_4000_00_soc|ソッチ|まだまだ　ホヒホヒ級ってところだ！|¡Y aún no han acabado! ¡Tienen púas para dar y tomar!
+$GOLDS_BOS_17_7100_4100_00_soc|ソッチ|コルテンダー　攻撃を重ね
+遂に最大出力に達したようだ！|Señoras y señores, ¡los cornilios están que lo petan!
+$GOLDS_BOS_17_7100_4200_00_koc|コッチ|その一撃はもはや
+ホヒホヒのホヒホヒホヒホヒ級～！|¡Pobres de sus rivales! ¡La risa del don será lo último que oigan antes de morir!
+$GOLDS_BOS_17_7100_4300_00_koc|コッチ|本日のスペシャルマッチも
+クライマックスを
+迎えようとしております！|¡El encuentro especial de hoy está siendo una montaña rusa de emociones!

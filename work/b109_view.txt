@@ -1,0 +1,15 @@
+$C2630_MAIN_3000_0400_05_mfa|キャスト||
+$C2630_MAIN_3000_0500_00_plm|パルマー|でしょ？　だから今日は
+勝てる気がするんだよねえ|¿Verdad? Hoy me sonríe el destino, así que seguro que voy a ganar las apuestas.
+$C2630_MAIN_3000_0500_05_mfa|キャスト||
+$C2630_MAIN_3000_0500_07_mfa|キャスト||
+$C2630_MAIN_3000_0500_09_mfa|キャスト||
+$C2630_MAIN_3000_0500_11_mfa|キャスト||
+$C2630_MAIN_3000_0600_00_plm|パルマー|そのパフェ　ラード入ってる？
+たっぷりね　たぷたぷ|¿Le han echado manteca? Me gusta que lleve mucha.
+$C2630_MAIN_3000_0600_02_mfa|キャスト||
+$C2630_MAIN_3000_0600_03_mfa|キャスト||
+$C2630_MAIN_3000_0600_04_mfa|キャスト||
+$C2630_MAIN_3000_0600_05_plm|パルマー||
+$C2630_MAIN_3000_0600_06_mfa|キャスト||
+$C2630_MAIN_3000_0600_07_mfa|キャスト||

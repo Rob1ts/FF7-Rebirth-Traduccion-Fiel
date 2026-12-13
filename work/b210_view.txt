@@ -1,0 +1,14 @@
+$C3230_MAIN_1800_0800_05_blt|バレット||
+$C3230_MAIN_1800_0910_00_red|レッドXIII|あの女優さん　キレイだった|Esa actriz era guapísima...
+$C3230_MAIN_1800_1010_00_cld|クラウド|ああ　俺よりうまいな|Sí, y actuaba de maravilla.
+$C3230_MAIN_1800_1090_11_cid|シド||
+$C3230_MAIN_1800_1100_00_cid|シド|なかなかよかったな
+あの女優　覚えとけよ|Me voy a quedar con el nombre de esa actriz. Ha estado impresionante.
+$C3230_MAIN_1800_1200_00_cid|シド|これから　伸びるぜ|Va a ser muy famosa, os lo digo yo.
+$C3230_MAIN_1800_1200_05_cid|シド||
+$C3230_MAIN_1800_1300_00_mfa|アナウンス|本公演はお客様参加型の特別プログラムとなります|<i>Bienvenidos a esta representación interactiva.</i>
+$C3230_MAIN_1800_1310_00_mfa|アナウンス|お客様自身が物語の主人公となり舞台が進行します|<i>Hoy tendrán la oportunidad de convertirse en los protagonistas de esta obra...</i>
+$C3230_MAIN_1800_1320_00_mfa|アナウンス|悪竜王に打ち勝ち　姫との愛を紡ぎましょう|<i>derrotando al Rey Dragón y jurando amor eterno a la princesa.</i>
+$C3230_MAIN_1830_0050_05_art|エアリス||
+$C3230_MAIN_1830_0050_07_art|エアリス||
+$C3230_MAIN_1830_0050_08_cld|クラウド||

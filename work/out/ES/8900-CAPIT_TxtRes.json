@@ -1,0 +1,3235 @@
+{
+ "language": "JP",
+ "entries": [
+  {
+   "id": "$C3510_MAIN_0100_0100_00_sep",
+   "text": "Cloud, este es el mundo tal y como es.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0200_0100_00_sep",
+   "text": "Cuando el muro del destino se rompe,\r\nnace un mundo nuevo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0100_00_sep",
+   "text": "En este planeta hay mundos y mundos, capa sobre capa.\r\nY el mundo engendrado--",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0200_00_sep",
+   "text": "Unos perduran,\r\notros se desvanecen al instante.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0201_00_sep",
+   "text": "Aunque duren mucho, algún día se desvanecen.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0300_00_sep",
+   "text": "Pero no hay motivo para afligirse.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0310_00_sep",
+   "text": "El mundo que se desvanece no hace más que regresar al planeta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0300_0400_00_sep",
+   "text": "Y así se enlaza la vida del planeta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0400_0100_00_sep",
+   "text": "La vida circula por el planeta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0400_0110_00_sep",
+   "text": "Pero cuando el planeta perezca, eso también terminará.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0400_0200_00_art",
+   "text": "A Sephiroth solo le importan el planeta y él mismo.\r\nPor protegerlos, sería capaz de cualquier cosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0400_0300_00_art",
+   "text": "Yo creo que eso está mal.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0500_0100_00_sep",
+   "text": "¿Me oyes, Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0500_0110_00_sep",
+   "text": "La alegría del planeta. La bendición del planeta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0500_0200_00_cld",
+   "text": "No. Eso son gritos de dolor.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0500_0300_00_sep",
+   "text": "Parece que aún vemos el mundo de forma distinta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0600_0100_00_sep",
+   "text": "Necesito tu fuerza, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0600_0101_00_sep",
+   "text": "¿Y si nos enfrentamos juntos al destino?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0600_0200_00_sep",
+   "text": "El futuro depende de ti,\r\nCloud--",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0700_0100_00_sep",
+   "text": "Corta de una vez con el pasado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0700_0200_00_sep",
+   "text": "El mundo se reunirá.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0700_0300_00_sep",
+   "text": "Todo se reunirá en nuestro mundo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0700_0400_00_cld",
+   "text": "La reunión...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0800_0100_00_mnt",
+   "text": "Reu......nión......",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Capas Negras"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0800_0200_00_mnt",
+   "text": "Reu......nión......",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Capas Negras"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0900_0100_00_mnt",
+   "text": "Reu......nión......",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Capas Negras"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_0900_0200_00_cld",
+   "text": "Reu......nión......",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0000_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0100_00_cld",
+   "text": "No es asunto mío.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0200_00_sep",
+   "text": "¿Todavía con esas?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0300_00_sep",
+   "text": "No hay remedio. Te echaré una mano.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0400_00_sep",
+   "text": "(Je, je, je...)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1000_0500_00_sep",
+   "text": "Te concederé una bendición.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1200_0100_00_cld",
+   "text": "¿Este sitio...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1200_0200_00_sep",
+   "text": "Hum. Así que has traído algo extraño.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1200_0300_00_sep",
+   "text": "Hará falta un castigo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0100_00_art",
+   "text": "¿Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0200_00_art",
+   "text": "Nos hemos vuelto a ver.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0300_00_cld",
+   "text": "Veo que estás bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0400_00_cld",
+   "text": "Sephiroth está aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0410_00_cld",
+   "text": "Está cerca, observándonos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0500_00_art",
+   "text": "Mm.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0600_00_art",
+   "text": "Pero tú piensa solo en ti, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0700_00_cld",
+   "text": "Estoy bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0800_00_art",
+   "text": "Encuentra tu verdadero yo\r\ny piensa solo en ti.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_0900_00_cld",
+   "text": "¿Eh?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1000_00_art",
+   "text": "Déjame Sephiroth a mí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1100_00_art",
+   "text": "Sephiroth usará la Materia Negra, seguro.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1200_00_art",
+   "text": "Solo yo puedo detenerlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1300_00_art",
+   "text": "Solo los cetra pueden.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1400_00_cld",
+   "text": "(¿¡!?)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1500_00_art",
+   "text": "Gracias.\r\nLo he recibido, sí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1600_00_art",
+   "text": "Toma, esto es para ti.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1700_00_cld",
+   "text": "Parece una canica.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1800_00_cld",
+   "text": "¿Aeris?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1300_1900_00_cld",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1500_0100_00_cld",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1500_0200_00_cld",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0100_00_tif",
+   "text": "¿Aeris? ¿Dónde estás?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0200_00_yfi",
+   "text": "¡Aeris~!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0300_00_cat",
+   "text": "Aeris... ¿dónde andas?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0400_00_red",
+   "text": "¡Aeris! ¡Eh!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0500_00_blt",
+   "text": "¡Aeris! ¡Aeriiis!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0600_00_blt",
+   "text": "¿Mm?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0700_00_blt",
+   "text": "¡Eh, espera un momento!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0800_00_blt",
+   "text": "¡Cloud!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0900_00_tif",
+   "text": "¡Cloud!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_0900_05_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1000_00_tif",
+   "text": "¿Cloud, estás bien?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1100_00_cld",
+   "text": "Estoy bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1200_00_blt",
+   "text": "Pensé que lo de la intoxicación por mako o la degradación\r\nse te había llevado del todo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1300_00_cld",
+   "text": "Siento las molestias.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1400_00_blt",
+   "text": "Ya me darás las gracias con creces luego.\r\nPrimero, Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1500_00_red",
+   "text": "Dicen que al cruzar este bosque hay una ciudad antiquísima\r\ny que allí está el altar de los cetra.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1600_00_red",
+   "text": "Aeris va a ir allí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1700_00_yfi",
+   "text": "Sephiroth nos robó la Materia Negra, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1710_00_yfi",
+   "text": "Si la usa, este planeta se va a pique.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1800_00_yfi",
+   "text": "Y dijo que los cetra podían\r\nimpedirlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_1900_00_cld",
+   "text": "¿Dónde está la ciudad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2000_00_red",
+   "text": "Solo lo sabe Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2100_00_tif",
+   "text": "La niebla era tan densa que nos separamos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2200_00_tif",
+   "text": "La dejé ir sola.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2300_00_cld",
+   "text": "Será mejor darse prisa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2400_00_cld",
+   "text": "Es por ahí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2500_00_blt",
+   "text": "Vaya, qué confianza tan repentina.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1600_2600_00_cld",
+   "text": "El destino me guía.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0100_00_yfi",
+   "text": "Oye, Cloud.\r\nMe lo ha contado Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0200_00_yfi",
+   "text": "¿Que en el Templo de los Ancianos Sephiroth\r\nte dio una paliza de las buenas?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0300_00_cld",
+   "text": "No... no creo que pasara eso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0400_00_yfi",
+   "text": "¿Ah, sí?\r\nEntonces, ¿por qué le entregaste la Materia Negra?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0500_00_cld",
+   "text": "Eso es que...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0600_00_yfi",
+   "text": "Ya no hace falta que te hagas el duro, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0700_00_cld",
+   "text": "Tienes razón.\r\nMe dio una paliza y me la quitó.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0800_00_cld",
+   "text": "Lo siento.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1700_0900_00_yfi",
+   "text": "Yo también lo siento por no haber podido ir a ayudarte.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0100_00_blt",
+   "text": "¿Es que has estado todo el rato viendo un sueño?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0110_00_blt",
+   "text": "Te he abierto el ojo a la fuerza y solo se te movían las pupilas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0200_00_cld",
+   "text": "No lo llamaría un sueño.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0300_00_blt",
+   "text": "¿Entonces sí que estabas viendo algo?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0400_00_cld",
+   "text": "Sí. Estaba en otro mundo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0500_00_cld",
+   "text": "Parece que en este planeta hay varios mundos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0600_00_blt",
+   "text": "Ya veo...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0700_00_cld",
+   "text": "Aunque no creo que sepa explicártelo bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1800_0800_00_blt",
+   "text": "Sí, y ahora mismo yo tampoco quiero oírlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0100_00_red",
+   "text": "Cloud, esta niebla--\r\nno es normal, ¿verdad?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0200_00_cld",
+   "text": "Sí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0300_00_red",
+   "text": "¿A veces no te parecen los Susurros?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0400_00_cld",
+   "text": "Sí, los veo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0500_00_red",
+   "text": "Los Susurros son los guardianes del destino.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0600_00_red",
+   "text": "Entonces... ¿será mi destino\r\nsepararme de Aeris y acabar perdido?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0700_00_cld",
+   "text": "Quién sabe.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_1900_0800_00_red",
+   "text": "No las tengo todas conmigo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0100_00_tif",
+   "text": "Cloud, una cosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0200_00_tif",
+   "text": "Si te encuentras mal o se te ocurre algo raro,\r\ncuéntanoslo enseguida, ¿vale?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0300_00_cld",
+   "text": "¿Algo raro como qué?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0400_00_tif",
+   "text": "Por ejemplo...\r\nque pienses que yo soy una impostora.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0500_00_cld",
+   "text": "Perdona.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0600_00_tif",
+   "text": "No te sientas mal, pero quiero que nos lo cuentes.\r\nA mí o a cualquiera de los demás.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2000_0700_00_cld",
+   "text": "Sí, lo haré.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0100_00_cat",
+   "text": "Cloud...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0200_00_cat",
+   "text": "Ya me he disculpado con todos,\r\npero me ha parecido que contigo todavía no.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0300_00_cat",
+   "text": "Lo de Gold Saucer...\r\nperdón de todo corazón.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0400_00_cat",
+   "text": "Pensé que la Piedra Angular era algo peligroso\r\ny que era mejor dársela antes a Shinra.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0500_00_cld",
+   "text": "Déjalo. Lo olvido.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0600_00_cat",
+   "text": "Ay, gracias.\r\nEres muy magnánimo, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0700_00_cld",
+   "text": "No. Es que no tengo tiempo\r\npara pensar en lo que has hecho.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2100_0800_00_cat",
+   "text": "¿Ah, sí? Pues en ese caso,\r\n¡déjame el apoyo a mí!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2200_0100_00_vin",
+   "text": "La Ciudad Olvidada, donde antaño se reunían los cetra\r\npara elevar sus plegarias--",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vincent"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2200_0200_00_vin",
+   "text": "No pensé que llegaría a verla con mis propios ojos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vincent"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0000_05_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0100_00_tif",
+   "text": "¿Es aquí...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0200_00_red",
+   "text": "¡Ah, claro!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0300_00_red",
+   "text": "Sí, seguro que es aquí.\r\nLa ciudad se llama \"Ciudad Olvidada\".",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0400_00_red",
+   "text": "Mi abuelo me contó una vez que había una ciudad de los cetra\r\nque recibía ese nombre.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0500_00_yfi",
+   "text": "Seguro que también hay un altar, ¿no?\r\n¡El ambiente lo dice todo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0600_00_blt",
+   "text": "Venga, vamos a buscar a Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0700_00_blt",
+   "text": "¿Otra vez los Susurros?\r\nVaya ganas de molestar que tienen.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0800_00_tif",
+   "text": "Este Susurro...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_0900_00_cld",
+   "text": "Sí. Los negros no son guardianes del destino.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_1000_00_cld",
+   "text": "Estos son esbirros de Sephiroth.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_1100_00_sep",
+   "text": "Ven de una vez, Cloud.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2300_1100_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0000_03_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0000_06_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0100_00_blt",
+   "text": "¿Qué pasa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0200_00_red",
+   "text": "¡Uf! ¿Esto qué es?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0200_01_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0200_03_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0200_11_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0200_13_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0300_00_cld",
+   "text": "Sephiroth.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0400_00_sep",
+   "text": "Aeris, reza.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0500_00_sep",
+   "text": "La reunión.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0600_00_sep",
+   "text": "Los mundos se entrecruzan y se fusionan.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0700_00_sep",
+   "text": "La ira y la tristeza se multiplican y se convierten en la energía del planeta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0800_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0800_03_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0900_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_0900_03_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2400_1000_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2600_0100_00_red",
+   "text": "Los Susurros... son blancos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2600_0200_00_cld",
+   "text": "Sí. ¿Por qué atacan?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0100_00_yfi",
+   "text": "¡¿Qué?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0200_00_blt",
+   "text": "Otra vez. Es ese muro del destino.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0300_00_tif",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0400_00_red",
+   "text": "¿Cómo lo abrimos?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0500_00_blt",
+   "text": "Déjamelo a mí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0510_00_blt",
+   "text": "Ya he superado muros como este un montón de veces.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0600_00_blt",
+   "text": "Es como decirle a papá: \"me voy\", ¿sabes?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0700_00_blt",
+   "text": "(¡¿Qué?!)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0800_00_yfi",
+   "text": "¡Que no, que no! ¡Paso!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_0900_00_tif",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1000_00_cld",
+   "text": "Aeris.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1000_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1100_00_tif",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1200_00_yfi",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1300_00_red",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1400_00_blt",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1500_00_cld",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1600_00_blt",
+   "text": "¡Cloud, ve!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1700_00_tif",
+   "text": "(¡Ah!)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2700_1800_00_vin",
+   "text": "Cloud, adelante.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vincent"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0100_00_art",
+   "text": "Planeta... cetra...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0200_00_art",
+   "text": "Prestadme vuestra fuerza, os lo ruego.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0300_00_red",
+   "text": "¡No te rindas!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0400_00_cat",
+   "text": "¡Cloud, ánimo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0500_00_yfi",
+   "text": "¡Venga, levántate!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0600_00_art",
+   "text": "Ya solo quedo yo entre los cetra.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0700_00_art",
+   "text": "Y aun así, ni siquiera sé las palabras de la plegaria.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0800_00_tif",
+   "text": "¡Cloud!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_0900_00_blt",
+   "text": "¿Qué haces?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_1000_00_art",
+   "text": "Es que a todos os quiero.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_1100_00_art",
+   "text": "Por eso quiero protegeros.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_1200_00_art",
+   "text": "Es lo único que deseo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_1300_00_art",
+   "text": "Planeta... cetra...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_2900_1400_00_art",
+   "text": "Guiadme, os lo ruego.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3000_0100_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3000_0200_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3000_0300_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3000_0400_00_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0000_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0100_00_cld",
+   "text": "(Grito)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0200_00_cld",
+   "text": "¡Sephiroth!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0300_00_cld",
+   "text": "(Con la fuerza de su voluntad, aparta la espada)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0400_00_art",
+   "text": "Gracias.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0500_00_cld",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0600_00_sep",
+   "text": "(Risa de júbilo)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0700_00_sep",
+   "text": "No te aflijas.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0800_00_sep",
+   "text": "Y deja de fingir que estás furioso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_0900_00_sep",
+   "text": "Tú no tienes nada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1000_00_art",
+   "text": "Cloud va a estar bien.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1100_00_cld",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1200_00_tif",
+   "text": "¡Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1300_00_blt",
+   "text": "¡Cabrón!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1400_00_sep",
+   "text": "Bien, ahora empieza.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1500_00_sep",
+   "text": "Los mundos, cargados de todas las emociones, se mezclarán.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1600_00_sep",
+   "text": "Las emociones negativas son fuertes.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1700_00_sep",
+   "text": "Engullen cualquier alegría insignificante\r\ny, además, la convierten en ira, tristeza y odio.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1800_00_sep",
+   "text": "Ah... qué onda tan poderosa.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_1900_00_cld",
+   "text": "Espera.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_2000_00_sep",
+   "text": "Aunque puede que tú ni te enteres.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_2200_00_cld",
+   "text": "¡Cállate!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_2300_00_sep",
+   "text": "Porque--",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3100_2400_00_sep",
+   "text": "Tú eres una marioneta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3200_0100_00_blt",
+   "text": "¿Qué pasa?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0100_00_zax",
+   "text": "No importa cuánto avance: todo blanco.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0200_00_zax",
+   "text": "¡Eh!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0300_00_zax",
+   "text": "¡Oh!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0400_00_zax",
+   "text": "¡¿Eh?!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0500_00_zax",
+   "text": "¿Qué hacéis ahí parados como pasmarotes?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0600_00_zax",
+   "text": "¿Qué está pasando aquí?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0700_00_zax",
+   "text": "Ah.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0800_00_zax",
+   "text": "Me da que hay algo que no me gusta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_0900_00_zax",
+   "text": "¡Uah, uah, uah!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_1000_00_cld",
+   "text": "(Se le corta la respiración)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_1100_00_cld",
+   "text": "¿Zack...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_1200_00_zax",
+   "text": "Vaya, las charlas para luego.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_1300_00_zax",
+   "text": "¡Sephiroth!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3300_1400_00_cld",
+   "text": "¡Sephiroth!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3400_0100_00_sep",
+   "text": "Los mundos se encuentran y se separan.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3400_0200_00_cld",
+   "text": "(Ngh)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3400_0300_00_zax",
+   "text": "¡Cloud, con Aeris!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3400_0400_00_sep",
+   "text": "Vamos, Cloud. Divirtámonos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0100_00_blt",
+   "text": "¿Y Cloud?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0200_00_red",
+   "text": "¿Se lo habrán tragado los Susurros?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0300_00_yfi",
+   "text": "¿O sea que lo han mandado a saber dónde?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0400_00_blt",
+   "text": "Ahora que lo dices, el tío ese\r\niba diciendo algo de otro mundo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0500_00_tif",
+   "text": "¡Ya vienen!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0600_00_red",
+   "text": "Sephiroth...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3600_0700_00_blt",
+   "text": "¡Es la hora de la venganza!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3900_0100_00_zax",
+   "text": "¿Aeris...?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3900_0200_00_zax",
+   "text": "Ya no entiendo nada.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3900_0300_00_zax",
+   "text": "Abraza tus sueños.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_3900_0310_00_zax",
+   "text": "Y pase lo que pase,\r\nnunca sueltes el orgullo de un SOLDIER.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4400_0100_00_cid",
+   "text": "¡Toma, toma, toma, toma!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4400_0200_00_yfi",
+   "text": "¡Cid! ¡Vincent!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4400_0300_00_vin",
+   "text": "Ya viene.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Vincent"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4400_0400_00_cat",
+   "text": "¡Anda ya, la que se ha armado!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4400_0500_00_blt",
+   "text": "¡No pienso perder!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4500_0100_00_blt",
+   "text": "Cloud, te toca.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4500_0200_00_cld",
+   "text": "Vamos a zanjarlo.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4500_0300_00_art",
+   "text": "Sí, ¡acabemos con esto!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4500_0400_00_sep",
+   "text": "Voy a ser sincero.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4500_0500_00_sep",
+   "text": "Te subestimaba.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Sephiroth"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4600_0100_00_cld",
+   "text": "Todavía sonríe.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4600_0200_00_art",
+   "text": "Es que aún no ha terminado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4600_0300_00_art",
+   "text": "Vamos. Todos nos esperan.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4700_0100_00_zax",
+   "text": "¡Lo hemos logrado!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4700_0200_00_zax",
+   "text": "¿Adiós?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4700_0300_00_zax",
+   "text": "¿Me voy?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4700_0400_00_zax",
+   "text": "No, no.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4700_0500_00_zax",
+   "text": "¡Hasta luego!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Zack"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_4800_0100_00_cld",
+   "text": "Aeris, despierta.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0100_00_blt",
+   "text": "Ya basta. Vámonos de aquí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0200_00_cld",
+   "text": "Sí, tienes razón.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0300_00_art",
+   "text": "Mm.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0300_05_tif",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0400_00_tif",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5000_0500_00_cld",
+   "text": "Tifa, vamos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0100_00_rgs",
+   "text": "Me ha parecido oír que me llamaban.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0200_00_ruf",
+   "text": "Qué casualidad.\r\nPresentía que vendrías.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0300_00_rgs",
+   "text": "Por cierto, ¿no conoces al gobernador Sufur?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0400_00_rgs",
+   "text": "Me ha dejado plantado en una conferencia importante\r\ny no sé qué hacer.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0500_00_ruf",
+   "text": "¿Una conferencia importante?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0600_00_ruf",
+   "text": "A un sitio tan cutre para una conferencia...\r\nno creo que nadie quiera acudir.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0700_00_rgs",
+   "text": "Y yo que me había esforzado...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0800_00_rgs",
+   "text": "Pero bueno, lo cierto es que el ánimo de guerra\r\nva subiendo sin parar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_0900_00_rgs",
+   "text": "Ha surtido efecto.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1000_00_ruf",
+   "text": "Sobre eso--",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1100_00_ruf",
+   "text": "Estoy furioso.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1200_00_ruf",
+   "text": "La guerra es solo un juguete para\r\napartarme de Sephiroth.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1300_00_rgs",
+   "text": "¿Te has dado cuenta?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1400_00_pre",
+   "text": "¿Cuándo sabremos algo de la Tierra Prometida?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Presidente"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1500_00_pre",
+   "text": "Haced lo posible sin vacilar.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Presidente"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1600_00_rgs",
+   "text": "Alégrate, Rufus.\r\nYa no hace falta buscar la Tierra Prometida.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1700_00_rgs",
+   "text": "Podemos crearla con nuestras propias manos.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1800_00_rgs",
+   "text": "¡El sueño de tu infancia se hará realidad!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_1900_00_ruf",
+   "text": "Lo que yo quiero es la de verdad.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Rufus"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5100_2000_00_rgs",
+   "text": "Hay que saber cuál es su sitio, ¿no?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Glenn"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0100_00_cid",
+   "text": "(Tararea el tema de FF)",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0200_00_cat",
+   "text": "¿No me lo sube un poco más?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0300_00_blt",
+   "text": "Qué pesado. ¿Y así?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Barret"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0400_00_cat",
+   "text": "¡Buenísimo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cait Sith"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0500_00_cid",
+   "text": "Y... ¿al final qué hizo Aeris?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0600_00_cid",
+   "text": "¿Ah?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0700_00_cid",
+   "text": "¡Uah!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0800_00_cid",
+   "text": "¡Venga, el cielo nos espera!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_0900_00_yfi",
+   "text": "Pero qué...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Yuffie"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5400_1000_00_red",
+   "text": "Aeris...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Red XIII"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0100_00_cld",
+   "text": "La reunión.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0200_00_cid",
+   "text": "Venga, sube, sube.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0300_00_cld",
+   "text": "Sí, ya voy.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0400_00_tif",
+   "text": "¿Y ahora qué hacemos?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Tifa"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0500_00_cld",
+   "text": "Pues...",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0600_00_cld",
+   "text": "Vamos hacia el norte.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0610_00_cld",
+   "text": "Sephiroth está allí.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0700_00_art",
+   "text": "¿Estás bien?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0800_00_cld",
+   "text": "Sí, creo que ya me he acostumbrado.",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0900_00_cid",
+   "text": "¿Qué demonios es eso?",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_0910_00_cid",
+   "text": "¡Eh, mira arriba! ¡El cielo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cid"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_1000_00_art",
+   "text": "¡No!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_1100_00_art",
+   "text": "¡No mires al cielo!",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Aeris"
+    }
+   ]
+  },
+  {
+   "id": "$C3510_MAIN_5600_1100_05_cld",
+   "text": "",
+   "sub_entries": [
+    {
+     "id": "ACTOR",
+     "text": "Cloud"
+    }
+   ]
+  }
+ ]
+}

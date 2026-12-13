@@ -1,0 +1,15 @@
+{
+ "$COSTT_NPC_10_0200_6400_00_mfa": {"text": "Pero hoy es día de evento, así que\r\nhay que llevar ropa de resort para entrar en la playa.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6500_00_mfa": {"text": "Poneos algo cómodo y elegante y salid a pasear.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6600_00_mfa": {"text": "Hablando de hoteles, los dos más famosos son el Royal Coast\r\ny el Costa del Sol Resort.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6700_00_mfa": {"text": "Hay muchos más, claro,\r\npero están todos llenos.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6710_00_mfa": {"text": "Alojarse sin reserva es bastante complicado.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6800_00_mfa": {"text": "Ah, sí.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6810_00_mfa": {"text": "El nuevo hotel \"Seaside Johnny\" ha reabierto\r\nen un sitio tranquilo a las afueras de la ciudad.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6900_00_mfa": {"text": "Parece que va a tener éxito, y yo le deseo lo mejor.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_7000_00_mfa": {"text": "En el Bar del Sol, el famoso local de Costa,", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_7010_00_mfa": {"text": "tienen platos de marisco e incluso bebidas tropicales,\r\nmenús típicos de la zona.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_7100_00_mfa": {"text": "No os paséis ni con la comida ni con la bebida.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_7200_00_mma": {"text": "¡Costa! Hoy estás de suerte.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7300_00_mma": {"text": "Tenemos de todo para que disfrutéis aún más\r\nde vuestra visita a Costa.", "subs": {"ACTOR": "Personal de Rodando Voy"}}
+}

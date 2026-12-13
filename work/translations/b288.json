@@ -1,0 +1,23 @@
+{
+ "$COSTT_NPC_10_0200_16400_00_mfa": {"text": "Esto es el taller de alquiler de birruedas\r\nde dos ruedas para ir de pie,\r\n\"Birrueda para Ti\"."},
+ "$COSTT_NPC_10_0200_16500_00_mfa": {"text": "Con un birrueda,\r\nmoverse es cómodo y divertido."},
+ "$COSTT_NPC_10_0200_16600_00_mfa": {"text": "Para que no os canséis mientras\r\nvisitáis una ciudad tan grande,\r\nos recomendamos usarlo."},
+ "$COSTT_NPC_10_0200_1700_00_mfa": {"text": "Si hay alguien guapo,\r\nme apunto."},
+ "$COSTT_NPC_10_0200_1800_00_mfa": {"text": "Lo que yo quiero es ver\r\nmúsculos como piedras."},
+ "$COSTT_NPC_10_0200_2700_00_mfa": {"text": "¡Costa! ¡Bienvenidos al paraíso del sol!"},
+ "$COSTT_NPC_10_0200_2800_00_mfa": {"text": "¡Menea, menea! ¡Para un lado, para otro!\r\n¡A divertirse!"},
+ "$COSTT_NPC_10_0200_3100_00_mfa": {"text": "¡Uníos a la Costa\r\ndel Amor!"},
+ "$COSTT_NPC_10_0200_3200_00_mfa": {"text": "¡Menea, menea! ¡Para un lado, para otro!\r\n¡A buscar el amor!"},
+ "$COSTT_NPC_10_0200_5300_00_mfa": {"text": "¡Costa! Aquí te informamos\r\nde los puntos turísticos recomendados.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_5400_00_sys": {"text": "¿Qué te interesa?"},
+ "$COSTT_NPC_10_0200_5500_00_sys": {"text": "La avenida principal"},
+ "$COSTT_NPC_10_0200_5600_00_sys": {"text": "La playa"},
+ "$COSTT_NPC_10_0200_5700_00_sys": {"text": "<button=ex-story>El hotel"},
+ "$COSTT_NPC_10_0200_5710_00_sys": {"text": "El hotel"},
+ "$COSTT_NPC_10_0200_5800_00_sys": {"text": "El restaurante"},
+ "$COSTT_NPC_10_0200_5810_00_sys": {"text": "No quiero preguntar nada"},
+ "$COSTT_NPC_10_0200_5900_00_mfa": {"text": "En la avenida principal hay toda clase de tiendas.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6000_00_mfa": {"text": "Si queréis ir de compras, os recomiendo\r\nmoveros en birrueda.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6200_00_mfa": {"text": "En las playas de Costa podéis nadar,\r\nhacer surf, bucear o subir a un chocobo-barca.", "subs": {"ACTOR": "Guía turística"}},
+ "$COSTT_NPC_10_0200_6300_00_mfa": {"text": "Podréis disfrutar de todo tipo de deportes marinos.", "subs": {"ACTOR": "Guía turística"}}
+}

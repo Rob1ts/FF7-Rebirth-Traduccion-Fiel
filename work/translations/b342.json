@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_05_0500_0300_00_snk": {"text": "¡Oh, el Cactus Feliz!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0400_00_snk": {"text": "Así, repitiendo encuentros,\r\nnuestros sentimientos crecen.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0500_00_snk": {"text": "¡Vamos, el siguiente!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0600_00_snk": {"text": "Hola, pequeño feliz.\r\nMe da un poco de vergüenza.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0700_00_snk": {"text": "Ya no concibo mis días sin ti.\r\n¡Quiero estar contigo a diario!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0800_00_snk": {"text": "He empezado a sentir eso.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_0900_00_snk": {"text": "Mi dulce feliz... ¿Qué es esta tristeza?", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1000_00_snk": {"text": "¿Me habré dejado lo importante\r\npor entregarme al trabajo?", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1100_00_snk": {"text": "Pero el espíritu de Shinra que arde en mi pecho\r\nno se abandona tan fácilmente.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1200_00_snk": {"text": "¿Qué debo hacer...?", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1300_00_snk": {"text": "No, no, esta vez no me engañas.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1400_00_snk": {"text": "Tú no eres el auténtico.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0500_1500_00_snk": {"text": "¡Ja, ja, no me dejé engañar!", "subs": {"ACTOR": "Gerente de Shinra"}}
+}

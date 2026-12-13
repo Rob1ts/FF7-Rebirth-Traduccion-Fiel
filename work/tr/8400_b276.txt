@@ -1,0 +1,9 @@
+0| Que, por cierto, de eso quería hablarte.
+1| Tengo un trabajito para ti: quiero que vayas a la fiesta\ny ganes el "premio" del juego.
+3| Sigues siendo mercenario, ¿no?
+4| Pues sí.
+5| Te lo pido yo.
+7| De acuerdo.
+9| El juego es en equipos de cinco personas...
+10| y son cinco combates cronometrados.
+12| Los integrantes de los equipos deben ser humanos.

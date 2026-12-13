@@ -1,0 +1,17 @@
+{
+ "$COSTT_QST_03_0200_1100_00_sys": {"text": "No"},
+ "$COSTT_QST_03_0200_1200_00_mfa": {"text": "¡Vuelve cuando estés listo!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0300_0100_00_mfa": {"text": "¡A correr con todas nuestras fuerzas!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0300_0200_00_mfa": {"text": "¡Venga, libera tu instinto salvaje!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0300_0300_00_mfa": {"text": "¡Vuelve pronto!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0300_0400_00_mfa": {"text": "¡Buen chico!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0400_0100_00_red": {"text": "Gruu...", "subs": {"ACTOR": "Red XIII"}},
+ "$COSTT_QST_03_0400_0200_00_sys": {"text": "¿Quieres intentarlo otra vez?"},
+ "$COSTT_QST_03_0400_0300_00_sys": {"text": "Sí"},
+ "$COSTT_QST_03_0400_0400_00_sys": {"text": "No"},
+ "$COSTT_QST_03_0500_0100_00_mfa": {"text": "¡Buen chico! ¡Me alegro mucho por ti!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0500_0200_00_mfa": {"text": "Os regalamos una carta de amor al dueño.\r\n¡Volved pronto!", "subs": {"ACTOR": "Criadora"}},
+ "$COSTT_QST_03_0500_0300_00_art": {"text": "¿Qué? ¿Está rica?", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_03_0500_0300_05_red": {"text": "", "subs": {"ACTOR": "Red XIII"}},
+ "$COSTT_QST_03_0500_0400_00_red": {"text": "La mejor de mi vida. Gracias por el convite.", "subs": {"ACTOR": "Red XIII"}}
+}

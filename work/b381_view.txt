@@ -1,0 +1,42 @@
+$GOLDS_NPC_10_1000_1500_00_mfk||おはなしは難しかったけど
+キレイだったね|El argumento era un poco enrevesado, pero lo he disfrutado.
+$GOLDS_NPC_10_1000_1600_00_mfk||あんないっぱいのセリフ
+どうやって覚えるんだろ？|¿Cómo es posible que se acuerden de todos los diálogos?
+$GOLDS_NPC_10_1000_1700_00_mma||当日券は　もうないってよ！|¡Ya no quedan entradas para hoy!
+$GOLDS_NPC_10_1000_1800_00_mma||ＶＩＰ席を予約しておいたから
+ワインを飲みながら　ゆっくり見ようよ|Tengo asientos VIP, así que veremos el espectáculo con copita de vino incluida.
+$GOLDS_NPC_10_1000_1900_00_mma||この劇場
+ドレスコードってあったっけ？|¿Hay algún código de etiqueta?
+$GOLDS_NPC_10_1000_2000_00_mma||街の小さな劇場とは　なにもかも違うな|Ni punto de comparación con los teatrillos de barrio.
+$GOLDS_NPC_10_1000_2100_00_mma||うしろの席から見ると
+役者の実力がわかるぞ|Hasta desde las filas de atrás se aprecia la calidad del elenco.
+$GOLDS_NPC_10_1000_2200_00_mma||不朽の名作をどうアレンジしてるか
+見ものだな|Tengo muchas ganas de ver su interpretación de la obra.
+$GOLDS_NPC_10_1000_2300_00_mma||いつか俺も　ここの舞台に立つぞ！|Algún día, yo también subiré al escenario.
+$GOLDS_NPC_10_1000_2400_00_mfa||ギリギリでナイトショーが取れたよ|Casi me quedo sin entradas para la sesión de esta noche.
+$GOLDS_NPC_10_1000_2500_00_mfa||かなり難解な話だけど　寝ないでね|La trama es un tanto liosa, así que intenta no perder el hilo...
+$GOLDS_NPC_10_1000_2600_00_mfa||神席すぎて　心臓が持つか心配|No me creo que tenga unos asientos tan buenos.
+$GOLDS_NPC_10_1000_2700_00_mfa||開演の前に　お化粧を直しとこっと|Voy a retocarme el maquillaje antes de que empiece.
+$GOLDS_NPC_10_1000_2800_00_mfa||ホテルがサプライズでＶＩＰ席を
+用意してくれたの　新婚祝いだって！|El hotel nos regaló asientos VIP por nuestra luna de miel.
+$GOLDS_NPC_10_1000_2900_00_mfa||ＶＩＰ席のお料理
+どれも美味しかった～|La comida de los asientos VIP es exquisita.
+$GOLDS_NPC_10_1000_3000_00_mfa||トップスターもいいけど
+私は脇役のほうが味わい深くて好き|Los protagonistas han estado estupendos, pero prefiero a los secundarios. Le dan más profundidad a la obra.
+$GOLDS_NPC_10_1000_3100_00_mma||今夜の『LOVELESS』は　演出も音楽も
+すべてが特別な豪華版らしいよ|Dicen que el musical de <i>Loveless</i> de esta noche va a ser espectacular. ¡Se han currado un montón la escenografía y la música!
+$GOLDS_NPC_10_1000_3200_00_mma||歌詞コンテストは俺がもらったぜ
+最高傑作を応募したからな！|Para mí que voy a ganar el concurso de letristas. Lo que les he enviado es una obra maestra.
+$GOLDS_NPC_10_1000_3300_00_mma||この公演をずっと楽しみにしてたんだよ
+まさか　上演してくれるとは|Siempre he soñado con ver este musical. ¡No me creo que por fin haya llegado el día!
+$GOLDS_NPC_10_1000_3400_00_mma||『Gエディション』は
+観客参加型の特別なプログラムらしいぜ|La versión G es diferente, ya que el público también participa.
+$GOLDS_NPC_10_1000_3500_00_mfa||歌詞コンテストの作品を読んだけど
+フラワーなんとかって人のが良かったな|Me he leído las letras de los candidatos del concurso de letristas y me ha encantado la de una tal Flora.
+$GOLDS_NPC_10_1000_3600_00_mfa||歌詞コンテストの結果　楽しみだよね|A ver qué canción gana el concurso...
+$GOLDS_NPC_10_1000_3700_00_mfa||『LOVELESS・Gエディション』は
+主演女優が降板して
+ずっとお蔵入りしてたんだって|La versión G de <i>Loveless</i> ha estado mucho tiempo sin representarse por problemas con la protagonista.
+$GOLDS_NPC_10_1000_3800_00_mfa||わたし　八番街育ちだからね
+『LOVELESS』にはうるさいわよ|Lo sé todo sobre <i>Loveless</i> porque soy del sector 8.
+$GOLDS_NPC_10_1000_3900_00_mma||新機軸の『LOVELESS』だったな！|¡El musical de <i>Loveless</i> de hoy me ha parecido muy innovador!

@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0400_1900_00_msg": {"text": "Más adelante he detectado una reacción biológica poco común.", "subs": ["MAI"]},
+ "$WORLD_PCV_01_0400_2000_00_msg": {"text": "Hay monstruos merodeando por los alrededores.\nManteneos alerta.", "subs": ["MAI"]},
+ "$WORLD_PCV_01_0500_0100_00_blt": {"text": "Oye, ¿eso no brilla?", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0500_0200_00_tif": {"text": "¿Eso será... el flujo vital?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0500_0300_00_art": {"text": "¡Es increíble! ¡Todo eso es flujo vital!", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0500_0400_00_red": {"text": "¿Esa fuente es flujo vital?", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_0500_00_red": {"text": "Hala... qué olor tan familiar.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0500_0600_00_yfi": {"text": "¿Eso no será una materia gigante?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0500_0700_00_cat": {"text": "Vaya, vaya, qué fuente más bonita, ¿eh?", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0500_0800_00_blt": {"text": "¿Examinamos el punto de flujo vital?", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0500_0900_00_blt": {"text": "Se nota la fuerza del planeta.", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0500_1000_00_blt": {"text": "El flujo vital nos está llamando.", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0500_1100_00_tif": {"text": "Aquí brota el flujo vital.", "subs": ["Tifa"]}
+}

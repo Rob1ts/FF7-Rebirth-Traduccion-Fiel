@@ -1,0 +1,25 @@
+0| Vete antes de que te eche a patadas.
+1| ¡¿Qué haces merodeando?!
+2| ¿Un chocobo o un moguri? Lo mismo un cactilio...
+3| ¿O quizá un tomberi? ¡Un molbol es más guay!
+4| "¡A las armas!", "¡Fuera Wutai!", "Paz en el desierto"...
+5| ¿Qué podría escribir?
+6| ¡Ya lo tengo! "¡Bienvenido, comité anti-Shinra!".
+7| Qué suerte que podáis comer tantas verduras.\nNo pasará nada si me agencio unas poquitas, ¿no?
+8| ¿En serio les gustan los baños de arena?\nLo mismo debería probarlo yo también...
+9| Tienes un plumaje la mar de lustroso.\nTú vas a ganar a la próxima, te lo digo yo.
+10| No hay que encariñarse de los chocobos,\nque si no sufres mucho cuando se van.
+11| Los baños de arena no solo dejan a los chocobos\nbien limpitos, sino que también los relajan.
+12| ¿Te parece una pamplina?
+13| Créeme que funciona. ¡Marca un antes y un después!
+14| Además, es todo un espectáculo verlos revolcarse en la arena.
+15| Compruébalo y verás.
+16| ¿Una copita?
+17| Mira esta preciosidad. No está mal, ¿eh?
+18| Yo prefiero la palestra de las bestias\na las carreras de chocobos, la verdad.
+19| Pronto debería birlar otro chocobo.
+20| No ensucies nada.
+21| El señor Gas está currando.
+22| ¿Quieres divertirte un rato?
+23| ¿Ya te has iniciado, pipiolo?
+24| ¿Cómo nos ha ido este mes con la recaudación?

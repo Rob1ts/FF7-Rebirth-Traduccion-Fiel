@@ -1,0 +1,27 @@
+$C3230_MAIN_1760_0800_00_art|ルーザ|勝てたの
+わたしが助けてあげたおかげ　かな？|De haber luchado sin mí,
+¿habríais caído ante el déspota, sí o sí?
+$C3230_MAIN_1760_0810_00_art|ルーザ|勇者さん　しっかりしてね|Si un héroe vais a ser,
+os lo habréis de merecer.
+$C3230_MAIN_1760_0900_00_tif|ルーザ|厳しい戦いだったね|Ha sido una ardua lid.
+$C3230_MAIN_1760_0910_00_tif|ルーザ|女神様の加護がなければ負けていたかも
+感謝しなきゃね|Demos gracias a la diosa
+de la que sois adalid
+por tal gloria milagrosa.
+$C3230_MAIN_1760_1000_00_yfi|ルーザ|だらしな～い！|¡Por la diosa! ¡¿De qué vais?!
+$C3230_MAIN_1760_1010_00_yfi|ルーザ|アタシだったら楽勝だったのに
+シュシュシュってね！|¡De haber dependido de mí la cosa,
+como que me llamo Rosa,
+habría ganado sin más!
+$C3230_MAIN_1760_1010_11_blt|ヴァルヴァドス||
+$C3230_MAIN_1760_1100_00_blt|ヴァルヴァドス|おまえの行く先に待ち受けているのは
+女神の贈り物か　はたまた復讐の業火か|Llegado al cabo de tan ardua senda
+¿os consumirán el odio y el miedo
+o seréis un héroe de leyenda?
+$C3230_MAIN_1760_1200_00_blt|ヴァルヴァドス|せいぜい踊り続けることだ　勇者アルフリードよ|Aun sin saber vuestro sino, Alfredo,
+por siempre a su son habréis de bailar...
+$C3230_MAIN_1760_1300_00_blt|ヴァルヴァドス|運命の糸が切れる　その時まで|hasta cortarse, fatídico, el hilo
+que a esta vida os osa amarrar.
+$C3230_MAIN_1770_0100_00_art|ルーザ|ねえ　見て|¡Mirad, Alfredo!
+$C3230_MAIN_1770_0200_00_tif|ルーザ|ねえ　見て|¡Mirad, Alfredo!
+$C3230_MAIN_1770_0300_00_yfi|ルーザ|ねえ　見て|¡Mirad, Alfredo!

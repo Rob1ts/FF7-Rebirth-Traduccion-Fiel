@@ -1,0 +1,16 @@
+{
+ "0": {"text": "<i>Siento no haber podido ayudarte.</i>", "subs": {"ACTOR": "<i>¿?</i>"}},
+ "1": {"text": "¿Quieres descansar?", "subs": {}},
+ "2": {"text": "Sí.", "subs": {}},
+ "3": {"text": "No.", "subs": {}},
+ "4": {"text": "<i>¡De verdad, de verdad!</i>", "subs": {"ACTOR": "<i>¿?</i>"}},
+ "5": {"subs": {"ACTOR": "Cloud"}},
+ "6": {"subs": {"ACTOR": "Cloud"}},
+ "7": {"subs": {"ACTOR": "Cloud"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Estaba preocupada...", "subs": {"ACTOR": "Aeris"}},
+ "10": {"subs": {"ACTOR": "Aeris"}},
+ "11": {"text": "No hay motivo.", "subs": {"ACTOR": "Cloud"}},
+ "12": {"text": "¿Estás mejor?", "subs": {"ACTOR": "Aeris"}},
+ "13": {"text": "Sí, dormir me ha venido bien.", "subs": {"ACTOR": "Cloud"}}
+}

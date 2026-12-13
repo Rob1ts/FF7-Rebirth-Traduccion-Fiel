@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_3600_0100_00_ldn": "La verdad es que las materias que tenía en casa\r\nhan desaparecido todas.",
+    "$C2120_MAIN_3600_0110_00_ldn": "Parece que me las han robado.",
+    "$C2120_MAIN_3600_0200_00_ldn": "Total, como no sé usarlas bien,\r\npuede decirse que no me importa mucho.",
+    "$C2120_MAIN_3600_0300_00_ldn": "No quiero sospechar de nadie, pero me temo que ha sido Yuffie.",
+    "$C2120_MAIN_3600_0400_00_ldn": "¿Eh? Priscila está por la playa, si la buscas.",
+    "$C2120_MAIN_3700_0100_00_prs": "¡Ah, hola, chicos!",
+    "$C2120_MAIN_3700_0200_00_cld": "Queremos subir arriba.\r\nYuffie nos ha dicho que te pidiéramos ayuda.",
+    "$C2120_MAIN_3700_0300_00_prs": "¡Qué alegría! ¡Claro, contad conmigo!",
+    "$C2120_MAIN_3700_0400_00_prs": "A ver... Yuffie ha estado investigando",
+    "$C2120_MAIN_3700_0500_00_prs": "y dice que, para llegar a Junon, lo más fácil de todo\r\nes usar ese barco.",
+    "$C2120_MAIN_3700_0600_00_prs": "Mira, desde ahí se maneja.",
+    "$C2120_MAIN_3700_0700_00_red": "Que alguien vaya a la sala de control y baje el barco.",
+    "$C2120_MAIN_3700_0800_00_red": "Y el resto del grupo sube a bordo\r\ny lo recoge, ¿no?",
+}

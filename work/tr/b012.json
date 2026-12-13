@@ -1,0 +1,15 @@
+[
+ {"t": "\"Soldadito dormilón:\r\n hoy tienes todo el día libre\".", "s": ["Broden"]},
+ {"t": "\"Ya que estás, aprovecha para revisar el equipo\".", "s": ["Broden"]},
+ {"t": "...Eso es lo que dice.", "s": ["Broden"]},
+ {"t": "¿Qué tal si empieza por la armería?", "s": ["Broden"]},
+ {"t": "Eso haré.", "s": ["Cloud"]},
+ {"t": "Y otra cosa, Cloud:\r\nlleva encima el \"Manual de destrezas\", ¿verdad?", "s": ["Broden"]},
+ {"t": "Sí.", "s": ["Cloud"]},
+ {"t": "En ese caso, ¿por qué no se pasa también\r\npor la librería?", "s": ["Broden"]},
+ {"t": "La librería de Kalm es la primera tienda de la prestigiosa cadena Grimorio.", "s": ["Broden"]},
+ {"t": "Creo que la primera vez te hacen un descuento.", "s": ["Broden"]},
+ {"t": "Allí un experto en la materia\r\nsaca a relucir las nuevas aptitudes del cliente:", "s": ["Broden"]},
+ {"t": "le personalizan el manual de destrezas, ¿sabe?", "s": ["Broden"]},
+ {"t": "Kalm es un pueblo sencillo y agradable.", "s": ["Broden"]}
+]

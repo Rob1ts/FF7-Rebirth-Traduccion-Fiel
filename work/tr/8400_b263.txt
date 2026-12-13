@@ -1,0 +1,9 @@
+1| Tenemos un invitado sorpresa que hará\nlas delicias de este encuentro.
+2| Un fuerte aplauso para...
+3| ¡el nuevo presidente de la compañía Shinra!\n¡Rufus Shinra!
+6| ¡Inauditooo!\n¡Esto no tiene precedentes!
+7| ¡El presidente de Shinra nos honra con su presencia!
+8| ¿Qué pretende, señor?
+10| Oficialmente, sigues siendo miembro de Shinra.
+11| He venido a despedirte en persona.
+12| Pero bueno...

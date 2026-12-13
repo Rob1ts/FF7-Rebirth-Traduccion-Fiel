@@ -1,0 +1,40 @@
+$GOLDS_NPC_10_0400_2608_00_mfa|||
+$GOLDS_NPC_10_0400_2609_00_mfa|||
+$GOLDS_NPC_10_0400_2610_00_mfa|||
+$GOLDS_NPC_10_0400_2611_00_mfa|||
+$GOLDS_NPC_10_0400_2700_00_mma||クラウドのおかげで勝てたよ！|¡Me has hecho triunfar, Cloud!
+$GOLDS_NPC_10_0400_2800_00_mma||くっそ～
+クラウドに賭けときゃよかった|Si es que debería haber apostado por Cloud...
+$GOLDS_NPC_10_0400_2900_00_mma||クラウドなら勝ってくれるって
+信じてたぞ～！|¡Sabía que ibas a ganar!
+$GOLDS_NPC_10_0400_3000_00_mfa||クラウド　勝ってくれて
+本当にありがとう！|¡Gracias, Cloud! ¡No sabes lo feliz que me has hecho!
+$GOLDS_NPC_10_0400_3100_00_mfa||クラウド騎手のファンになっちゃった|Ya soy admiradora tuya, para que lo sepas.
+$GOLDS_NPC_10_0400_3200_00_mfa||クラウドさん　最高のレースでした！|Cloud, ¡me has tenido mordiéndome las uñas!
+$GOLDS_NPC_10_0400_3300_00_mma||ゴールドカップのジョーは別格さ
+完璧に仕上げてくるからな|¿Joe el de la Copa de Oro? Ese tipo está en otra liga. Va a triunfar.
+$GOLDS_NPC_10_0400_3400_00_mma||まさかグリン牧場のチョコボが
+ゴールドカップに出るとはな|Nunca pensé que vería un chocobo de Bill en la Copa de Oro.
+$GOLDS_NPC_10_0400_3500_00_mma||最高峰のレースだ
+俺も最高額で応えるぜ～！|Este es el punto culminante de la temporada de carreras. ¡Voy a ir a saco!
+$GOLDS_NPC_10_0400_3600_00_mma||さすがはゴールドカップ
+選りすぐりのチョコボが集まったな|Estos chocobos han sido minuciosamente seleccionados. ¡Por algo es la Copa de Oro!
+$GOLDS_NPC_10_0400_3700_00_mfa||ゴールドカップ　誰が勝つのかな？|¿Quién ganará la Copa de Oro?
+$GOLDS_NPC_10_0400_3800_00_mfa||どのチョコボも
+ゴールドカップに合わせて
+調整してきてるわね|Cada uno de estos chocobos ha sido entrenado especialmente para la Copa de Oro.
+$GOLDS_NPC_10_0400_3900_00_mfa||今回のゴールドカップも
+ジョーのトウホウフハイで決まりでしょ|Seguro que Joe y su Hiperión ganan de nuevo la Copa de Oro.
+$GOLDS_NPC_10_0400_4000_00_mfa||わたし　大穴中の大穴
+グリン牧場に賭けてみようかな|No sé si arriesgarme y apostar por el rancho de Bill.
+$GOLDS_NPC_10_0400_4100_00_mma||ゴールドカップ優勝　おめでとう！|¡Enhorabuena por la Copa de Oro!
+$GOLDS_NPC_10_0400_4200_00_mma||まさかグリン牧場が優勝するなんてな|Vamos, me llegan a decir que iba a ganar el rancho de Bill...
+$GOLDS_NPC_10_0400_4300_00_mma||クラウド騎手　最高のレースだった
+一瞬たりとも目が離せなかったよ|¡Has estado fantástico en la carrera, Cloud! Eres hipnótico como jinete.
+$GOLDS_NPC_10_0400_4400_00_mma||これからのチョコボ界を担う
+スター騎手の登場だな！|Ha nacido una nueva estrella en el mundo chocobil.
+$GOLDS_NPC_10_0400_4500_00_mfa||まさか　トウホウフハイが
+負けるなんて……|No me creo que Hiperión haya perdido...
+$GOLDS_NPC_10_0400_4600_00_mfa||今回のクラウド騎手とチョコボの走りは
+歴史に残るわね|Cloud y su chocobo pasarán a la historia gracias a esta carrera.
+$GOLDS_NPC_10_0400_4700_00_mfa||最高のレースだったわよ　おめでとう！|¡Menuda carrera! ¡Bravísimo!

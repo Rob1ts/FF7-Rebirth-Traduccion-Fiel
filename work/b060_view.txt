@@ -1,0 +1,17 @@
+$C2620_MAIN_4000_0600_05_tif|ティファ||
+$C2620_MAIN_4000_0700_00_art|エアリス|あ～あ　うらやましいな～
+こういうところは　やっぱりカップルだよね|¡Qué envidia! Este lugar es ideal para parejas...
+$C2620_MAIN_4000_0800_00_art|エアリス|だれか　いないかな～
+いっしょに楽しんでくれそうなひと|A ver si encuentro a alguien para pasar el rato...
+$C2620_MAIN_4000_0900_00_cld|クラウド|ダメだ|Para el carro.
+$C2620_MAIN_4000_1000_00_art|エアリス|ん？|
+$C2620_MAIN_4000_1100_00_cld|クラウド|そういうのはよくない|Puede ser peligroso, ¿no?
+$C2620_MAIN_4000_1200_00_tif|ティファ|……と　クラウドが言ってます|Si Cloud lo dice...
+$C2620_MAIN_4000_1200_05_cld|クラウド||
+$C2620_MAIN_4000_1300_00_cld|クラウド|良さそうに見えても　危険なヤツかもしれない
+変なヤツかもしれない|Hay gente que parece maja, y luego es todo lo contrario. O le falta un tornillo.
+$C2620_MAIN_4000_1400_00_cld|クラウド|神羅の罠の可能性もある|O es un cebo de Shinra.
+$C2620_MAIN_4000_1400_04_tif|ティファ||
+$C2620_MAIN_4000_1400_05_art|エアリス||
+$C2620_MAIN_4000_1500_00_art|エアリス|もうすこし　見る目
+あると思いますけど　わたし|Creo que me daría cuenta.

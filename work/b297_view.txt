@@ -1,0 +1,17 @@
+$GOLDE_QST_03_0200_0200_00_cld|クラウド|あんたは　神羅の……|Tú eres el de Shinra...
+$GOLDE_QST_03_0200_0300_00_snk|神羅課長|イエーイ！|¡Eso es!
+$GOLDE_QST_03_0200_0300_06_cld|クラウド||
+$GOLDE_QST_03_0200_0400_00_cld|クラウド|ここで　踊ってるのか|¿Te ha dado por el baile o qué?
+$GOLDE_QST_03_0200_0500_00_snk|神羅課長|はい　そのとおり！|Pues sí. ¡Me chifla!
+$GOLDE_QST_03_0200_0600_00_snk|神羅課長|長年会社に身を捧げていた　いち会社員が
+ホンモノの遊びに目覚めたってところです|Tras años de sacrificio por la empresa, este pobre esclavo por fin sabe lo que es divertirse.
+$GOLDE_QST_03_0200_0600_05_snk|神羅課長||
+$GOLDE_QST_03_0200_0700_00_snk|神羅課長|コスタの始末書を提出したあと|Quise tomarme un respiro después de lo de Costa del Sol.
+$GOLDE_QST_03_0200_0800_00_snk|神羅課長|なにもかもが嫌になったあたしは
+休暇を取って　この楽園へ辿り着いたんです～！|Estaba hasta la coronilla de todo, ¡así que me he venido a este paraíso a tumbarme a la bartola!
+$GOLDE_QST_03_0200_0800_05_snk|神羅課長||
+$GOLDE_QST_03_0200_0900_00_snk|神羅課長|これまでの鬱憤を晴らすべく　遊び回っていたら|Quería soltar tanto estrés acumulado y me puse a darle al juego.
+$GOLDE_QST_03_0200_1000_00_snk|神羅課長|ゴールドソーサー中のアトラクションで
+最高スコアを　叩きだしてしまいましてね|Sin comerlo ni beberlo, he batido todos los récords del Gold Saucer.
+$GOLDE_QST_03_0200_1100_00_snk|神羅課長|いまでは『究極の遊び人』なんて呼ばれてます
+いやはや　お恥ずかしい|Ahora me llaman Don Jugón. No es un mote muy agradable, pero bueno...

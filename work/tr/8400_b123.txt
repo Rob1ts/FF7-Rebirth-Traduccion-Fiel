@@ -1,0 +1,5 @@
+0| ¡Barret!
+4| ¡Dyne!
+7| ¡¿Qué estáis haciendo, par de idiotas?!
+11| Nadie puede enterarse de lo que\nrealmente ha ocurrido en el reactor. ¿Entendéis?
+12| Perdonadme, ¿vale?

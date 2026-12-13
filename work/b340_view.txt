@@ -1,0 +1,25 @@
+$GOLDS_BOS_18_7100_4700_00_soc|ソッチ|おっと　なにやら
+不穏な動きを見せるタークスペア！|¡Hala! ¡Los Turcos se traen algo entre manos! Y no cualquier cosa.
+$GOLDS_BOS_18_7100_4800_00_dio|ディオ|これは……くるね|A ver... Ahí van.
+$GOLDS_BOS_18_7100_4900_00_koc|コッチ|会場を包む　ただならぬ緊張感
+ここで戦況が大きく動くか？|El público aguanta la respiración. ¿Está a punto de dar un vuelco el encuentro?
+$GOLDS_BOS_18_7100_5000_00_koc|コッチ|リング中央で構えるタークスペア
+ここで勝負を決める気でしょうか？|¡Los Turcos se colocan en el centro de la arena! ¿Pretenden poner fin al combate de una vez por todas?
+$GOLDS_BOS_18_7100_5100_00_soc|ソッチ|さあ　タークスペアが
+連携の構えに入りました！|¡Los Turcos se preparan para lanzar uno de sus ataques combinados!
+$GOLDS_BOS_18_7100_5200_00_dio|ディオ|注目　タークスが本気になったようだね|Ojito: los Turcos se han puesto muy serios.
+$GOLDS_BOS_18_7100_5300_00_koc|コッチ|すさまじい～～～！
+タークスの制裁が戦意ごと奪い去ります|¡Increíbleee! ¡Los Turcos han dejado para el arrastre a su oponente!
+$GOLDS_BOS_18_7100_5400_00_soc|ソッチ|絶対的な力の差を見せつける
+タークスペア！
+これこそが神羅カンパニーの底力です|¡Los Turcos están a otro nivel! ¡El poderío de Shinra se respira en el ambiente!
+$GOLDS_BOS_18_7100_5500_00_dio|ディオ|ブラボー　タークス！
+ふう　敵にまわしたくないものだね|¡Bravísimo! ¡No me gustaría que los Turcos me tuvieran enfilado, la verdad!
+$GOLDS_BOS_18_7100_5590_00_koc|コッチ|お～っと　ここで電話だ～！
+こっち　そっち　どっち？|¡Halaaa! ¡Suena un teléfono! ¿Es mío? ¿Tuyo? ¿De quién?
+$GOLDS_BOS_18_7100_5600_00_dio|ディオ|うん？　もしもし――
+ああ　社長……|¿Sí, diga? Ah, hola, señor presidente...
+$GOLDS_BOS_18_7100_5700_00_dio|ディオ|すまない　急用が入ったようだ
+私はいったん中座させてもらうよ|Disculpad, me ha surgido un asunto y debo ausentarme. Os dejo todo el protagonismo.
+$GOLDS_BOS_18_7100_5800_00_koc|コッチ|おっと　ディオ園長
+なにかのトラブルでしょうか？|¡Hala! ¿Se habrá metido en algún lío nuestro director?

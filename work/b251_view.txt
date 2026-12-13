@@ -1,0 +1,15 @@
+$C3230_MAIN_5600_0700_00_cln|コルネオ||
+$C3230_MAIN_5600_0700_08_cln|コルネオ||
+$C3230_MAIN_5600_0800_00_soc|ソッチ|あ～っと　ドンの奇襲は失敗だー！|<i>¡Hala! ¡El ataque furtivo de Don Corneo ha acabado siendo un chasco!</i>
+$C3230_MAIN_5600_0800_08_cln|コルネオ||
+$C3230_MAIN_5600_0900_00_koc|コッチ|皆様　大変なことになりました
+我らがドン・コルネオ　自ら出陣です！|<i>Señoras y señores, esto está que arde. ¡Nuestro Don Corneo sale a la cancha!</i>
+$C3230_MAIN_5600_0900_08_cln|コルネオ||
+$C3230_MAIN_5600_1000_00_cln|コルネオ|ほひ～　いいの～いいの～！|¡Qué guapas! ¡Qué bien!
+$C3230_MAIN_5600_1100_00_yfi|ユフィ|うへえ　気持ちワル～|¡Das una grima que te cagas!
+$C3230_MAIN_5600_1200_00_cld|クラウド|見た目にまどわされるな|¡Que no te distraiga!
+$C3230_MAIN_5600_1200_11_yfi|ユフィ||
+$C3230_MAIN_5600_1300_00_cln|コルネオ|品定めといこうか　お嬢さんがた|Va siendo hora de un buen repaso, gatitas...
+$C3230_MAIN_5600_1400_00_soc|ソッチ|これは予想外の展開　ここにきて
+ドンによる公開嫁オーディションの開幕だ～！|<i>¡Estamos ante un giro inesperado! ¡Empiezan las pruebas de selección de chica de compañía de Don Corneo!</i>
+$C3230_MAIN_5710_0100_00_cln|コルネオ|おら　しっかりしろ！|¡Venga, levanta!

@@ -1,0 +1,9 @@
+2| ¿Lo has encontrado?
+3| <i>¡Qué más dará ahora eso!</i>
+4| ¡Me voy a desmayar\ndel calorazo que hace aquí!
+6| Explícamelo...\n¿Por qué tenemos que ir de negro?
+8| <i>En cuanto termine, voy para allá.</i>
+9| ¡Date prisa, jolín!
+10| Y hazme el favor de traerme un refresco.\n¡O mejor un helado!
+11| <i>¿De vainilla?</i>
+12| No, de vainilla no.

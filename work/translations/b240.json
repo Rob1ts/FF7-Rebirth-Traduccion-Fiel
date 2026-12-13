@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_1000_0700_00_blt": {"text": "Se enfadó y me dijo que Marlene necesitaba\r\nun sitio limpio y seguro donde poder dormir tranquila.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_0800_00_blt": {"text": "Hasta entonces dormíamos al raso.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_0900_00_cld": {"text": "Estás mal de la cabeza.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1000_1000_00_blt": {"text": "Me lo pensé muy a fondo.\r\nY luego lo de Avalancha...", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1100_00_blt": {"text": "Iba como una locomotora desbocada:\r\nactuaba sin pensar y arrastraba a los demás.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1200_00_blt": {"text": "Al final, solo corría, no pensaba.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1300_00_blt": {"text": "Chocaba y descarrilaba a menudo,\r\ny me metía en líos que no hacían falta.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1400_00_cld": {"text": "Ya, pero ahora no llegas a tanto.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1000_1500_00_blt": {"text": "La gente con la que me cruzo me ha cambiado.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1600_00_blt": {"text": "Conoceros a vosotros, conocer a Cloudipico...\r\nSeguro que todo tiene un sentido.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_1700_00_blt": {"text": "Cuidemos lo que tenemos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1100_0100_00_blt": {"text": "Hala, ya hemos colocado todas las trampas.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1100_0200_00_cld": {"text": "Igual ya ha caído\r\nen alguna de las otras.", "subs": {"ACTOR": "Cloud"}}
+}

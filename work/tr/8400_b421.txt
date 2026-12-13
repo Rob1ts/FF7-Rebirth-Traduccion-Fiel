@@ -1,0 +1,17 @@
+0| ¿Has probado los desafíos de la palestra de las bestias?\nHay un monstruo, el cero pelotero, que es brutal...
+1| Me han dicho que en la palestra de las bestias\nhay un monstruo llamado el espécimen cero.
+2| Si te atreves a luchar en la palestra de las bestias,\nte puedes enfrentar al espécimen cero.
+3| Juju...
+4| ¡Ujuju!
+5| ¿Has adivinao quién te decía la verdá?
+6| ¿Sabes qué aprendiz dice la verdad?
+7| Sí.
+8| No.
+9| ¡Qué chasco, te faltan perras pa pagar la contribución!\nPos sin apoquinar no puedes participar.
+10| Si quieres, date un garbeo e investiga cada lugar,\na ver quién t'ha mentío.
+11| <button=RS> ¿Quién dice la verdad?
+12| Usain el Achispao.
+13| Trini la Curtida.
+14| Santi el Garabatos.
+15| Lena la Miope.
+16| Jorge el Fanfarrón.

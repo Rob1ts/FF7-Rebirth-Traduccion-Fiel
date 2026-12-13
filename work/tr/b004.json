@@ -1,0 +1,15 @@
+[
+ {"t": "Aeris, ¿te has dormido?", "s": ["Tifa"]},
+ {"t": "No, por los pelos.", "s": ["Aeris"]},
+ {"t": "Cloud...\r\n¿Qué habrá hecho durante estos cinco años y dónde?", "s": ["Tifa"]},
+ {"t": "¿Eso me lo preguntas a mí?", "s": ["Aeris"]},
+ {"t": "Es que parece que lo sabe todo...", "s": ["Tifa"]},
+ {"t": "Creo que antes lo sabía.", "s": ["Aeris"]},
+ {"t": "Pero me lo quitaron.", "s": ["Aeris"]},
+ {"t": "...¿Me lo borraron?", "s": ["Aeris"]},
+ {"t": "¿Los Ecos?", "s": ["Tifa"]},
+ {"t": "Puede.", "s": ["Aeris"]},
+ {"t": "¿Y a mí? ¿A mí también me habrán quitado algo?", "s": ["Tifa"]},
+ {"t": "¿El qué?", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]}
+]

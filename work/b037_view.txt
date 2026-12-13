@@ -1,0 +1,14 @@
+$C2610_MAIN_2000_1600_00_blt|バレット|『求めれば　必ず会えます
+　しかし　最も大切なものを失います』|"Quien busca, encuentra, pero pierde lo que más aprecia".
+$C2610_MAIN_2000_1700_00_cat|ケット・シー|ええんか悪いんか　ようわからんなあ|¡Prrr, ja, ja! No sé si es bueno o miaulo...
+$C2610_MAIN_2000_1700_05_blt|バレット||
+$C2610_MAIN_2000_1800_00_blt|バレット|どうした？|¿Qué?
+$C2610_MAIN_2000_1900_00_cld|クラウド|最も大切なものって　なんだろうな|¿Qué es lo que más aprecio? No lo sé...
+$C2610_MAIN_2000_2000_00_blt|バレット||
+$C2610_MAIN_2000_2100_00_blt|バレット|めんどくせえこと　言うんじゃねえ！|¡Nada más que dices chorradas!
+$C2610_MAIN_2000_2200_00_cat|ケット・シー|えらい　すんません|Lo siento miaucho...
+$C2610_MAIN_2000_2200_05_blt|バレット||
+$C2610_MAIN_2100_0100_00_cat|ケット・シー|いつもは　もっとうまくやれるんやけど|Normiaulmente me va muy bien...
+$C2610_MAIN_2100_0200_00_cat|ケット・シー|調子悪いんかなあ|Estoy prrrdiendo facultades.
+$C2610_MAIN_2200_0100_00_sma|スタッフ|地獄行きのエレベーターにようこそ|Bienvenidos al ascensor al infierno.
+$C2610_MAIN_2200_0200_00_cld|クラウド|４階を頼む|Al cuarto piso.

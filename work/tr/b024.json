@@ -1,0 +1,19 @@
+[
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Red XIII"]},
+ {"t": "¡Adelante!", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Escuadrón A, escuadrón B, separaos!\r\nBuscad a Avalancha.", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Vamos!", "s": ["Soldado de búsqueda"]},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "¿Nos estarán buscando?", "s": ["Aeris"]},
+ {"t": "Probablemente.", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "", "s": []},
+ {"t": "", "s": []}
+]

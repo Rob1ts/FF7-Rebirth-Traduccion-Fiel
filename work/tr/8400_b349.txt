@@ -1,0 +1,20 @@
+0| ¡No pienso irme hasta que lo haya visto todo!
+1| ¿Puedo ir a saludar a las mascotas del parque?
+2| Uy, no sé por dónde empezaaar.
+3| ¡Yo también quiero un globo!
+4| Me muero de ganas de ir a la plaza Maravilla.
+5| ¡Qué chulo es todooo!
+6| Cha-ra-ran, ran-ran-ran...\n¡Ran, ran, ran, raaán!
+7| Quiero pasear con un chocobo-cactus.
+8| Hoy pienso conseguir un moguri supergordito XXL.
+9| ¡Vengaaa! ¡Que quiero jugaaar ya!
+10| ¡Os doy la bienvenida al Gold Saucer!\n¿Lo estáis pasando bien?
+11| ¡No os podéis ni imaginar la fiesta sorpresa\nque os tenemos preparada!
+12| ¡Os doy la bienvenida al Gold Saucer!\n¿Lo estáis pasando bien?
+13| ¡No os podéis ni imaginar la fiesta sorpresa\nque os tenemos preparada!
+14| ¡Júrame amor eterno!
+15| Cla-claro...
+16| ¡Dime que estarás a mi lado por siempre jamás!
+17| Cla-claro...
+18| ¡Felicidades!\n¡Un gran aplauso para esta encantadora parejita!
+19| ¡Venga, vamos a celebrarlo todos juntos!

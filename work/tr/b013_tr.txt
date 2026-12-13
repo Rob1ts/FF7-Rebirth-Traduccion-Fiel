@@ -1,0 +1,13 @@
+L2: Yuffie
+L4: Yuffie
+L6: Yuffie
+L8: Yuffie
+L10: Yuffie
+L12: Yuffie
+L14: Yuffie
+L16: Sephiroth
+L18: Sephiroth
+L20: Sephiroth
+L22: Sephiroth
+L24: Sephiroth
+L26: Sephiroth

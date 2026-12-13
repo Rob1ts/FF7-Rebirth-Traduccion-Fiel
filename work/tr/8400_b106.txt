@@ -1,0 +1,12 @@
+0| Este es Cloud.
+1| Digamos que es nuestra nueva estrella.\nNo le quites el ojo de encima.
+2| Se nota que le has caído bien a Ester...
+3| Se habrá fijado en tu talento,\no en tu cara bonita. Una de dos.
+5| Ambas, quizá.
+6| A ver si cumples las expectativas.\nMe gusta que mis rivales estén a la altura.
+7| Mucha suerte, Cloud.
+8| Bueno, ahora solo queda esperar\na que empiecen las carreras.
+9| Puedes utilizar ese simulador de ahí\npara practicar un poco.
+10| Es tu primera carrera, ¿no?\nYo practicaría un poco.
+11| Hiperión, el chocobo de Joe,\nes la mar de veloz, y tiene mucho aguante.
+12| ¡Mucho ánimo! Estoy segura de que tendrás un debut estelar.

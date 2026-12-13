@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_0600_0300_00_blt": "No me lo puedo creer... quiero decir, es increíble.",
+    "$CHADL_QST_02_0600_0400_00_chd": "Qué pasada. Que pueda ocurrir algo así...",
+    "$CHADL_QST_02_0600_0410_00_chd": "¡Ni en mi base de datos\r\nhay un caso parecido!",
+    "$CHADL_QST_02_0600_0500_00_chd": "¿Cómo se habrá producido?\r\nSi esos valores anómalos...",
+    "$CHADL_QST_02_0600_0600_00_cld": "Tranquilo, Chadley.",
+    "$CHADL_QST_02_0600_0700_00_blt": "Bueno, ¿y ahora qué?",
+    "$CHADL_QST_02_0600_0800_00_blt": "¿No ha resultado que los de dentro\r\nse han quedado con la materia de los ancestros?",
+    "$CHADL_QST_02_0600_0900_00_chd": "Es cierto... la materia de los ancestros...",
+    "$CHADL_QST_02_0600_1000_00_chd": "Aunque es débil,\r\nconfirmo energía de materia de los ancestros.",
+    "$CHADL_QST_02_0600_1100_00_chd": "Eso quiere decir que puede que la entrada a Fuerte Cóndor\r\nvuelva a estar abierta.",
+    "$CHADL_QST_02_0600_1200_00_chd": "¡Vamos a comprobarlo ahora mismo!",
+    "$CHADL_QST_02_0600_1400_00_chd": "Confirmada la desaparición de la materia de los ancestros.",
+    "$CHADL_QST_02_0600_1500_00_chd": "Parece que se ha absorbido al mundo\r\nde Fuerte Cóndor.",
+}

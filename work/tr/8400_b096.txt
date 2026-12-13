@@ -1,0 +1,7 @@
+1| Gusano.
+3| ¡No, imbécil!
+4| Mi nombre es Gas.
+6| ¡Decidido!
+7| En cuanto a las carreras,\nque te informe mi colega de ahí.
+8| ¡A la orden, jefe!
+9| ¡Mucha suerte!

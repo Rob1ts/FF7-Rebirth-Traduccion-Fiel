@@ -1,0 +1,9 @@
+0| ¡A ver si hay huevos de recogerlo!
+1| ¡Venga, échale un par!
+4| ¡Musculófilos!
+5| ¡¿Habéis entrenado a fondo para el día de hoy?!
+6| Mirad la que me ha caído encima.
+7| Yo ya había aceptado mi sino.\nY entonces llegasteis vosotros...
+8| ¡Como agua de mayo! ¡Esto es cosa del destino!
+9| ¿Qué me decís? ¿Os unís a mi tropa\npara derrotar al clan Corneo?
+10| ¡Cuenta conmigo!

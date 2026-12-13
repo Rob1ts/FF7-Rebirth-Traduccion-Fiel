@@ -1,0 +1,13 @@
+0| Esperamos que hayan disfrutado\nde la actuación de hoy.
+1| Les animamos a que conserven sus entradas.
+2| Podrán canjearlas por un viaje\nen la noria situada en la plaza.
+3| No dejen pasar esta oportunidad\nde acercarse a las estrellas en el Gold Saucer.
+4| Cantar delante de tanta gente me ha cambiado.
+5| Ya me imagino... Podrías dedicarte a la música.
+6| ¡No estaría mal!
+7| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+8| ¡Tenemos que darnos prisa!
+9| ¡Apresúrense!
+10| ¡Aeris ha estado estupenda!
+11| Me daban ganas de decirle a todo el mundo:\n"¡Esa cantante es amiga mía!"...
+12| Algún día me gustaría oírte cantar a ti.

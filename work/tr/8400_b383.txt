@@ -1,0 +1,23 @@
+0| Por favor, póngase en la cola si quiere comprar una entrada.
+1| Cada función es diferente,\nasí que nunca te aburres.
+2| La trama es la misma, pero el elenco sabe darle\nmucha personalidad a cada interpretación.
+3| Yo ya me sé la obra de memoria,\nasí que me gusta cuando los actores meten la pata.
+4| A mí también. Es mucho mejor cuando se ponen a improvisar.
+5| Pensé que podría aprender algo que aplicar a las actuaciones\nde nuestra compañía de teatro, pero esto está a otro nivel.
+6| El libreto a mí me ha parecido inmejorable.
+7| Pienso que el tamaño del teatro es lo de menos.
+8| El problema es cuando los actores\nno estamos a la altura del libreto.
+9| Como no tengo experiencia dirigiendo teatro,\nno estoy lista para encabezar el elenco...
+10| Pero tras ver cómo actúan los grandes,\nsiento que he descubierto el camino a seguir.
+11| Eso es. ¡Hay que ensayar más!
+12| ¡Muy buenas! Aquí pueden reservar\nel álbum de Alfredo.
+13| ¡La primera edición vendrá firmada!
+14| Si lo reservan ahora, el mismo actor\nse lo entregará en persona en un encuentro con los fans.
+15| ¡Se trata de una oportunidad única!
+16| El musical que vamos a ver hoy, LOVELESS,\nestá basado en un poema muy antiguo.
+17| Presta mucha atención,\nporque en esta vida hay que tener cultura.
+18| Si el poema lo he leído,\npero no entendí muy bien el final.
+19| Y con razón, hijo mío,\nporque el capítulo final aún no ha sido descubierto.
+20| Es un misterio que fascina a mucha gente.\nYo me incluyo.
+21| Un misterio que le da a la obra cierto halo de inmortalidad.\nLe va que ni pintado...
+22| ¡Os doy la bienvenida a la plaza de Eventos!\nEn breve comenzará Cactilius Rex.

@@ -1,0 +1,15 @@
+$UNDRS_BOS_10_1100_0700_00_plm|パルマー|うひょ～　結果オ～ライ！|¡Todo en ordeeen!
+$UNDRS_BOS_10_1100_0800_00_plm|パルマー|もしかして　わし　うまい？|Oye, pues no se me da mal...
+$UNDRS_BOS_10_1100_0900_00_plm|パルマー|ワザとだもんね！|¡El que sirve sirve!
+$UNDRS_BOS_10_1100_1000_00_plm|パルマー|おほほほ　やったやった！|¡Muuuy bieeen!
+$UNDRS_BOS_10_1100_1100_00_cld|クラウド|後悔させてやる|Te vas a arrepentir.
+$UNDRS_BOS_10_1100_1200_00_art|エアリス|うわ～　腹立つ～！|¡Qué mosqueooo!
+$UNDRS_BOS_10_1100_1300_00_tif|ティファ|イラっとしちゃった|Me estoy hartando.
+$UNDRS_BOS_10_1100_1400_00_red|レッドXIII|舐められたものだ|¿Cómo te atreves?
+$UNDRS_BOS_10_1100_1500_00_yfi|ユフィ|ム～カ～ツ～ク～！|¡Qué rabiaaa!
+$UNDRS_BOS_10_1100_1600_00_mfa|アナウンス|ワーニング　出力１２０パーセント
+脚部への負荷が増大中|<i>Advertencia: potencia al 120<nbsp>%. La mitad inferior está sufriendo una sobrecarga.</i>
+$UNDRS_BOS_10_1100_1700_00_plm|パルマー|さっさと片付ければ　問題な～し！|¡Pues enseguida aplasto a esta gentuza y apañado!
+$UNDRS_BOS_10_1100_1800_00_mfa|アナウンス|両脚部の損傷を確認
+コントロール不能　転倒に注意してください|<i>Se ha perdido el control de ambas piernas debido a los daños. Se ruega precaución en el descenso.</i>
+$UNDRS_BOS_10_1100_1900_00_plm|パルマー|ゲコゲコ～？|Ay, ay, ay...

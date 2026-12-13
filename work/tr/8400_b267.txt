@@ -1,0 +1,9 @@
+0| No debería andar muy lejos.
+1| ¡Allí!
+2| Miauuu...
+3| ¡Ji, ji, ji!
+4| Prrr...
+5| ¡Miau!
+7| ¡Para!
+11| ¡Miaaau!
+12| ¡Miau!

@@ -1,0 +1,79 @@
+{
+ "0": {
+  "text": "Creo que me iré pronto a dormir.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "1": {
+  "text": "Los chocobos me han recordado a Piko.\r\n¡Lo echo de menos!",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "2": {
+  "text": "Pero ¡¿qué haces?! ¡No te salgas, no te salgas!\r\n¡Concéntrate, concéntrate!",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "3": {
+  "text": "¡Me va a dar un infarto!\r\n¡Vamos, aligera! ¡Casi lo tienes!",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "4": {
+  "text": "Nada, que no hay manera...",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "5": {
+  "text": "Veamos si a la siguiente...\r\nLa salida lo es todo, eso sí.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "6": {
+  "text": "Vaya, no ha empezado mal.\r\nA ver si sigue igual...",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "7": {
+  "text": "¿Eh? ¡Pero bueno!\r\n¡Eso es una infracción!",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "8": {
+  "text": "¡Aaah! Será...",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "9": {
+  "text": "¡Tú puedes, vamos!\r\n¡Remonta, saco de plumas!",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "11": {
+  "text": "Anda, Cloud.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "12": {
+  "text": "No esperaba que nos encontrásemos aquí.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "10": {
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ }
+}

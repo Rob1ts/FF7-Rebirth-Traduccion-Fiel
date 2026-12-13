@@ -1,0 +1,77 @@
+{
+ "$area2660_valley": {
+  "text": "Cuenca del río Gunsler"
+ },
+ "$area4000_sbil_63F": {
+  "text": "Edificio Shinra, planta 63"
+ },
+ "$area4000_sbil_64F": {
+  "text": "Edificio Shinra, planta 64"
+ },
+ "$area4000_sbil_67F": {
+  "text": "Edificio Shinra, planta 67"
+ },
+ "$area4000_sbil_70F": {
+  "text": "Edificio Shinra, planta 70"
+ },
+ "$area4000_sbil_CityDevelopmentRoom": {
+  "text": "Oficina del departamento de desarrollo urbano"
+ },
+ "$area4000_sbil_Drum": {
+  "text": "Centro de investigación ultrasecreto Drum"
+ },
+ "$area4000_sbil_ExecutiveMeetingRoom": {
+  "text": "Sala de reuniones del consejo"
+ },
+ "$area4000_sbil_president": {
+  "text": "Despacho del presidente"
+ },
+ "$bt_2Faced_AtkCurse": {
+  "text": "Maldición"
+ },
+ "$bt_2Faced_AtkLastBomb": {
+  "text": "Ataque final"
+ },
+ "$bt_2Faced_AtkLastHeel": {
+  "text": "Curación final"
+ },
+ "$bt_2Faced_LastRoulette": {
+  "text": "Ruleta final"
+ },
+ "$bt_2Faced_Roll": {
+  "text": "Oportunidad de ruleta"
+ },
+ "$bt_2Faced_Roulette": {
+  "text": "Ruleta"
+ },
+ "$bt_2Faced_RouletteChance": {
+  "text": "Oportunidad de ruleta"
+ },
+ "$bt_8eye_Concentration": {
+  "text": "Refuerzo del ojo mágico"
+ },
+ "$bt_8eye_DrainEye": {
+  "text": "Ojo drenador"
+ },
+ "$bt_8eye_Guard": {
+  "text": "Anulación de Espejo"
+ },
+ "$bt_8eye_Guard_Blizzard": {
+  "text": "Modo absorción de hielo"
+ },
+ "$bt_8eye_Guard_Fire": {
+  "text": "Modo absorción de fuego"
+ },
+ "$bt_8eye_Guard_Thunder": {
+  "text": "Modo absorción de rayo"
+ },
+ "$bt_8eye_Riflec": {
+  "text": "Activación de Espejo"
+ },
+ "$bt_8eye_StoneEye": {
+  "text": "Ojo de piedra"
+ },
+ "$bt_Adamantaimai_AngerCharge": {
+  "text": "Embestida furiosa"
+ }
+}

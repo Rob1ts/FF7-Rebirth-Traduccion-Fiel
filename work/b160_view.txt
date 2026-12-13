@@ -1,0 +1,21 @@
+$C3210_MAIN_2100_0200_00_cid|シド|いまでもそうだぜ？
+うまく使えば　便利な会社だ|Y ahora también. Son buenos clientes, si sabes cómo tratar con ellos.
+$C3210_MAIN_2100_0300_00_blt|バレット|気に入らねえな
+オレたちは反神羅の旗を掲げてるんだ|No sé yo. Que sepas que nosotros nos oponemos a Shinra.
+$C3210_MAIN_2100_0400_00_cid|シド|それを言うなら　オレは反権力よ|A ver, yo lo que detesto es la autoridad.
+$C3210_MAIN_2100_0500_00_cid|シド|誰だろうと　上からなんか言ってくるやつが
+大っ嫌いでよ|A mí nadie me habla con condescendencia. ¡Es que la lío!
+$C3210_MAIN_2100_0600_00_blt|バレット|ふん|
+$C3210_MAIN_2100_0700_00_cid|シド|だからオレは　空の上が好きなんだ
+上には誰もいねえからな|Por eso me flipa el cielo: ¡allí yo soy el rey!
+$C3210_MAIN_2100_0800_00_cid|シド|せいぜい　下から叫んでろって
+聞こえねえぞ……ってな！|¡Que me griten todo lo que quieran desde abajo, que allí no llega!
+$C3210_MAIN_2100_0900_00_cid|シド|くう～　飛びてえなあ|Ojalá tuviese alas...
+$C3210_MAIN_2200_0100_00_cld|クラウド|ケット・シー
+いまのうちにキーストーンの話を頼む|Cait, háblanos de la piedra angular.
+$C3210_MAIN_2200_0200_00_cat|ケット・シー|はいな！|Prrr supuesto.
+$C3210_MAIN_2200_0300_00_cat|ケット・シー|２０年ほど前の話なんですが
+とある骨董好き社員が会社を説得して|Hace unos veinte años, un aficionado a las antigüedades convenció a la emprrrsa...
+$C3210_MAIN_2200_0400_00_cat|ケット・シー|考古の館という博物館を建てたんです|para construir un miauseo: el Jardín de las Reliquias.
+$C3210_MAIN_2200_0500_00_cat|ケット・シー|記録によると　そこにキーストーンが
+保管されとったみたいですね|Según los registros, ahí es donde custodiaban la piedra angular.

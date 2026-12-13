@@ -1,0 +1,13 @@
+0| ¿No te gustaría trabajar para mí, Cloud?\n¿Qué me dices?
+1| Ganarías un buen dinero\nentre carreras y combates, ¿no?
+2| ¡Anda, el mercenario! ¿Qué te cuentas?
+3| ¡Como la líes en el territorio de Gas, te crujo!
+4| Hacía mucho que no ganaba uno de nuestros chocobos.\n¡Verá cuando se lo cuente al abuelo y a Cloe!
+5| Voy a hacer que el rancho de Bill esté en boca de todos.
+6| ¡Piko le espera para competir otra vez!
+7| Barret nunca haría algo así.
+8| Pero ¿quién más tiene un arma por brazo?
+9| Estoy segura de que no ha sido él.
+10| Pronto lo sabremos.
+11| ¡Pío, pío!
+12| ¡Pío, pío!

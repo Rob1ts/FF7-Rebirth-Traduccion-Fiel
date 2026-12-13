@@ -1,0 +1,14 @@
+$C2630_MAIN_4680_0700_00_blt|バレット|ダイン……|Dyne...
+$C2630_MAIN_4680_0800_00_blt|バレット|絶対に　助けてやるからな！|Confía en mí. ¡Quiero ayudarte!
+$C2630_MAIN_4700_0000_03_dyn|ダイン||
+$C2630_MAIN_4700_0000_05_dyn|ダイン||
+$C2630_MAIN_4700_0100_00_dyn|ダイン|やれよ|Vamos...
+$C2630_MAIN_4700_0200_00_blt|バレット|ダイン　終わりだ|Dyne, se acabó.
+$C2630_MAIN_4700_0300_00_dyn|ダイン|終わり　終わりだと？|¿Qué? ¡¿Cómo que se acabó?!
+$C2630_MAIN_4700_0300_05_blt|バレット||
+$C2630_MAIN_4700_0310_00_dyn|ダイン|なにも終わっちゃいねえだろうが！|¡Nada de esto ha acabado!
+$C2630_MAIN_4700_0400_00_blt|バレット|だったら　オレを殺せ
+それで　終わりにしてくれ|Pues venga, mátame, y así le ponemos punto y final.
+$C2630_MAIN_4700_0500_00_tif|ティファ|バレット！|¡Barret!
+$C2630_MAIN_4700_0600_00_blt|バレット|来るな！|¡No te acerques!
+$C2630_MAIN_4700_0700_00_dyn|ダイン|おまえだけ死んで　楽になろうってか|Cobarde... Así, si mueres, no tendrás que sufrir más, ¿no?

@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Voy a darme una vuelta.", "subs": {"ACTOR": "Barret"}},
+ "1": {"text": "Vale.", "subs": {"ACTOR": "Cloud"}},
+ "2": {"text": "Que no me voy de juerga, ¿eh? Solo a tomar el aire.", "subs": {"ACTOR": "Barret"}},
+ "3": {"text": "Y tú deberías descansar un poco.\r\nA veces estás como ido.", "subs": {"ACTOR": "Barret"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "Sí, no te preocupes.", "subs": {"ACTOR": "Cloud"}},
+ "6": {"text": "PURIFICAR... el... aire.", "subs": {"ACTOR": "Tomberrobot"}},
+ "7": {"text": "HUMIDIFICAR... la... estancia.", "subs": {"ACTOR": "Tomberrobot"}},
+ "8": {"text": "DESPEJAR... el... malhumor.", "subs": {"ACTOR": "Tomberrobot"}},
+ "9": {"text": "Beri, beri...", "subs": {"ACTOR": "Tomberrobot"}},
+ "10": {"subs": {"ACTOR": "Cloud"}},
+ "11": {"text": "Va a ser que necesito dormir.", "subs": {"ACTOR": "Cloud"}},
+ "12": {"subs": {"ACTOR": "Cloud"}}
+}

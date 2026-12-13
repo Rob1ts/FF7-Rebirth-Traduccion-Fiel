@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_0100_1400_00_ldn": "Si no os gusta el sitio, ya sabéis dónde está la puerta.",
+    "$C2120_MAIN_0100_1500_00_ldn": "El hostal está por allá.",
+    "$C2120_MAIN_0100_1600_00_ldn": "Aquí no hay ni un alma. Haced lo que queráis.",
+    "$C2120_MAIN_0100_1700_00_cld": "¿No habéis visto pasar a unos tipos con túnicas negras?",
+    "$C2120_MAIN_0100_1800_00_ldn": "Pues no, la verdad.",
+    "$C2120_MAIN_0100_1900_00_ldn": "En cambio, unos trajeados de negro sí que vinieron.\r\nDos hombres y una mujer.",
+    "$C2120_MAIN_0100_2000_00_blt": "¿Ah, sí?",
+    "$C2120_MAIN_0100_2100_00_ldn": "Subieron en ese ascensor.",
+    "$C2120_MAIN_0100_2200_00_blt": "¡Anda, anda!",
+    "$C2120_MAIN_0100_2300_00_ldn": "¿Y qué pensáis hacer?",
+    "$C2120_MAIN_0100_2400_00_ldn": "Seguro que ya lo sabéis, pero arriba está Junon,\r\nla ciudad fortaleza de Shinra.",
+    "$C2120_MAIN_0100_2500_00_ldn": "El ascensor es solo para el personal de Shinra.",
+    "$C2120_MAIN_0100_2600_00_ldn": "Parece que se prepara algo arriba y han reforzado la vigilancia.\r\nLos soldados están que se suben por las paredes.",
+}

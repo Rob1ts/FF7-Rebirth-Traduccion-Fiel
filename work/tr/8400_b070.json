@@ -1,0 +1,79 @@
+{
+ "0": {
+  "text": "¿Ya te encuentras mejor?",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "2": {
+  "text": "¿Qué haces aquí?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "text": "Me escondo de un hatajo de críos.\r\nSe creen que llevo un disfraz.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "4": {
+  "text": "¿Pasaste antes por mi habitación?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "5": {
+  "text": "Quería ver cómo estabas,\r\npero preferí dejarte dormir.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "6": {
+  "text": "No, lo mismo\r\nfue Barret.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "7": {
+  "text": "Puede.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "text": "No le des muchas vueltas.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "9": {
+  "text": "Si vas a apuntarte al coliseo,\r\ncuenta conmigo.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "10": {
+  "text": "Si vas a apuntarte al coliseo,\r\ncuenta conmigo.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "11": {
+  "text": "Voy a quedarme por aquí un rato.",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "12": {
+  "text": "¿Ya te encuentras mejor?",
+  "subs": {
+   "ACTOR": "Red XIII"
+  }
+ },
+ "1": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

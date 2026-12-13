@@ -1,0 +1,15 @@
+{
+ "$WORLD_QST_01_0300_1500_00_red": {"text": "Se dice que dividió en cuatro partes y selló\nlo más valioso de todos sus tesoros.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1510_00_red": {"text": "Junto con los monstruos que custodian el tesoro, claro.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1600_00_red": {"text": "Parece que este mapa indica\nel escondite del tesoro del Rey Pirata.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1700_00_red": {"text": "Y ahora el sello del tesoro ha sido roto.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1800_00_red": {"text": "Nos enfrentamos al ejército del Rey Pirata, despertado de su sueño.\nNo será fácil hacerse con el tesoro.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_1900_00_red": {"text": "Pero precisamente por eso...", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0300_2000_00_red": {"text": "¡Qué emoción!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0400_0100_00_red": {"text": "Cloud, parece que ya tenemos todas las reliquias del Rey Pirata.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0400_0200_00_red": {"text": "Venga, vamos a resucitar el tesoro.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0500_0100_00_red": {"text": "¡Cloud, vamos, fabrícalo ya!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0500_0200_00_red": {"text": "¿Adónde vas?\nFabriquémoslo aquí mismo.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_0100_00_red": {"text": "¡Oye, mira, el mapa del tesoro!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_0200_00_red": {"text": "<i>Valiente que has conseguido mi tesoro:</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]}
+}

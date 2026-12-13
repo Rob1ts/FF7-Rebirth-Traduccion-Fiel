@@ -1,0 +1,22 @@
+$GOLDS_NPC_10_1000_8700_00_mma|キャスト|準備は　よろしいですか？|¿Hay nervios?
+$GOLDS_NPC_10_1000_8800_00_mma|キャスト|それでは　灼熱の砂漠に
+皆様をご案内しましょう！|¡Pues sujetaos, porque nos vamos rumbo a las dunas!
+$GOLDS_NPC_10_1000_8900_00_mma|キャスト|ある日　キッドＧという名前のゴブリンが
+サボテン王国を目指して旅をしていました|Érase una vez un goblin llamado el Niño G que emprendió un viaje hacia el Reino de los Cactilios.
+$GOLDS_NPC_10_1000_9000_00_mma|キャスト|何日も何日も砂漠を歩き続け
+ようやく　サボテン王国に辿り着きます|Tras caminar días y días por las dunas, llegó finalmente a su destino.
+$GOLDS_NPC_10_1000_9100_00_mma|キャスト|しかし　そこに立ちふさがる
+色とりどりのサボテンダーたち！|No obstante, ¡allí se encontró con cactilios de todos los colores que le cortaron el paso!
+$GOLDS_NPC_10_1000_9200_00_mma|キャスト|キッドＧは好戦的な笑みを浮かべ
+グローブを握りしめます|El Niño G se frotó las manos enguantadas mientras sonreía con bravura.
+$GOLDS_NPC_10_1000_9300_00_mma|キャスト|カーンと鳴り響くゴング！|¡Y el gong sonó a su alrededor!
+$GOLDS_NPC_10_1000_9400_00_mma|キャスト|すばやく動きまわるサボテンダーたち
+華麗なフットワークで応戦するキッドＧ|Los cactilios se movían a toda velocidad; pero el Niño G aguantó el tipo, con su ágil juego de pies.
+$GOLDS_NPC_10_1000_9500_00_mma|キャスト|ジャブ　ジャブ　ストレート！|¡Un golpe, otro golpe! ¡Y un gancho!
+$GOLDS_NPC_10_1000_9600_00_mma|キャスト|強烈なパンチが次々と決まり
+見事ノックアウト　カンカンカン！|Uno tras otro, los noqueó. ¡Todos acabaron fuera de combate! ¡Pim, pam, pum!
+$GOLDS_NPC_10_1000_9700_00_mma|キャスト|すると　激しい戦いを終えたキッドＧのまえに
+王冠を被ったサボテン大王がやってきました|Tras tan feroz contienda, frente al Niño G apareció Cactilius Rex con su resplandeciente corona.
+$GOLDS_NPC_10_1000_9800_00_mma|キャスト|キッドＧは大王に　いにしえの盟約に従い
+砂漠の秘宝を守りにきたのだと告げました|El Niño G le dijo a Cactilius Rex que estaba allí para proteger la joya del desierto, tal y como le habían encomendado sus antepasados.
+$GOLDS_NPC_10_1000_9900_00_mma|キャスト|大王に認められたキッドＧは|A Cactilius Rex le sorprendió el valor del Niño G.

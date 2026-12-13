@@ -1,0 +1,26 @@
+$GOLDS_BOS_17_7100_4400_00_soc|ソッチ|ドンのためにも　我々は
+負けるわけにはいきません！|La derrota no es una opción. ¡No podemos dejar mal a Don Corneo!
+$GOLDS_BOS_17_7100_4500_00_koc|コッチ|ホームだった
+ウォール・マーケットを追い出され|Nos echaron del mercado Muro, ¡que era nuestro hogar!
+$GOLDS_BOS_17_7100_4600_00_koc|コッチ|ネオ・ウォール・マーケット計画も
+頓挫したいま
+コルネオランドが頼みの綱！|Y mandaron a la mierda nuestros planes de renovarlo. ¡Corneolandia es nuestra única esperanza!
+$GOLDS_BOS_17_7100_4700_00_soc|ソッチ|ドンは　嫁オーディションの禁断症状に
+苦しんでいます！|¡Don Corneo está sufriendo sin sus pruebas de selección de chicas!
+$GOLDS_BOS_17_7100_4800_00_koc|コッチ|一刻もはやくビューティーガールを集め
+ドンのお嫁さんを選ばねばなりません！|¡Tenemos que encontrarle a un puñado de bellezones que le alegren el día!
+$GOLDS_BOS_17_7100_4900_00_soc|ソッチ|そのためには
+コルネオランドが必要不可欠！|¡Y Corneolandia es indispensable para hacer ese sueño realidad!
+$GOLDS_BOS_17_7100_4910_00_soc|ソッチ|ファミリーは決して
+ドンの期待を裏切りません！|¡Don Corneo ha depositado su confianza en nosotros, su clan, y no vamos a fallarle!
+$GOLDS_BOS_17_7100_5000_00_koc|コッチ|さあ　我々の野望を背負い
+トンベリたちが
+ゆっくりと前進していきます！|¡Conscientes de todo lo que está en juego, los tomberis avanzan cautelosos, con astucia en sus ojitos!
+$GOLDS_BOS_17_7100_5100_00_soc|ソッチ|その包丁で　ファミリーの未来を
+切りひらいてくれ！|¡Ahí van, con el cuchillo en la mano y el futuro del clan a sus espaldas!
+$GOLDS_BOS_17_7100_5200_00_soc|ソッチ|ここでトンベリの
+うらみ節が炸裂だ～！|¡Cuánta ira esconden en sus cuerpecitos! ¡Ojo por ojo!
+$GOLDS_BOS_17_7100_5300_00_koc|コッチ|ディオ軍団に天罰が下ったのかー！|¡A la tropa de Dio le ha caído un castigo divino!
+$GOLDS_BOS_17_7100_5400_00_koc|コッチ|ディオ軍団　フリーーーズ！|¡La tropa de Dio no se puede mover!
+$GOLDS_BOS_17_7100_5500_00_soc|ソッチ|積もり積もったトンベリのうらみが
+ディオ軍団へと襲いかかります！|¡Los tomberis han desatado su ira acumulada sobre la tropa de Dio!

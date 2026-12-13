@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_7600_00_ttv": "¡Una victoria sólida para Cloud!\r\nHa sabido esquivar un ataque feroz.",
+    "$C2310_MAIN_1100_7700_00_ttv": "¡Cloud gana!\r\nSube posiciones con paso firme.",
+    "$C2310_MAIN_1100_7800_00_ttv": "¡Cloud vence!\r\nUna partida buenísima, llena de momentos memorables.",
+    "$C2310_MAIN_1100_7900_00_ttv": "Cloud, ve a informar de tu victoria\r\nen la mesa del torneo.",
+    "$C2310_MAIN_1100_8000_00_ttv": "Cloud, informa por favor de la victoria\r\nen la mesa del torneo.",
+    "$C2310_MAIN_1100_8100_00_ttv": "¡Cloud se ha quedado cerca!\r\nLe ha faltado muy poco para ganar.",
+    "$C2310_MAIN_1100_8200_00_ttv": "¡Cloud pierde! Pero parece\r\nque ha sido una partida muy reñida.",
+    "$C2310_MAIN_1100_8300_00_ttv": "¡Cloud pierde por los pelos!",
+    "$C2310_MAIN_1100_8310_00_ttv": "Habría sido justo que ganara\r\ncualquiera de los dos.",
+    "$C2310_MAIN_1100_8400_00_ttv": "¡Cloud ha perdido!",
+    "$C2310_MAIN_1100_8410_00_ttv": "¡Por poco, ha estado por poco!\r\nEsperemos que la próxima le salga mejor.",
+    "$C2310_MAIN_1100_8500_00_ttv": "¡Uy! ¿Qué ha pasado?\r\n¡Cloud pierde por los pelos!",
+    "$C2310_MAIN_1100_8510_00_ttv": "Se ha quedado a un paso.",
+}

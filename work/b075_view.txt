@@ -1,0 +1,16 @@
+$C2620_MAIN_6100_1200_00_cat|ケット・シー|実は　コロシアムのロビーで
+銃撃事件がありまして|Se han liado a tiros... en el vestíbulo.
+$C2620_MAIN_6100_1300_00_cat|ケット・シー|目撃者によりますと
+犯人は『片腕が銃の男』やったそうです|Según los testigos, ¡ha sido un menda con un arma en vez de brazo!
+$C2620_MAIN_6100_1300_04_cld|クラウド||
+$C2620_MAIN_6100_1300_06_art|エアリス||
+$C2620_MAIN_6100_1400_00_cat|ケット・シー|お仲間には　ボクが伝えますから
+急いで　コロシアムへ～！|Yo se lo digo a tus compis. ¡Venga, dales caña a esas almohadillas!
+$C2620_MAIN_6100_1500_00_art|エアリス|うそ　だよね？|No puede ser, ¿no?
+$C2620_MAIN_6100_1500_05_cld|クラウド||
+$C2620_MAIN_6100_1600_00_cld|クラウド|とにかく　行ってみよう|¡Vamos a comprobarlo!
+$C2620_MAIN_6200_0000_05_tif|ティファ||
+$C2620_MAIN_6200_0100_00_tif|ティファ|楽しみだね|¡Qué ganas!
+$C2620_MAIN_6200_0100_02_cld|クラウド||
+$C2620_MAIN_6200_0100_03_tif|ティファ||
+$C2620_MAIN_6200_0100_04_cld|クラウド||

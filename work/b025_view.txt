@@ -1,0 +1,14 @@
+$C2610_MAIN_1000_1010_00_art|エアリス|休んだほうがいいと思う|Quizá deberías descansar.
+$C2610_MAIN_1000_1100_00_cld|クラウド|いや　大丈夫だ|No... Estoy bien.
+$C2610_MAIN_1000_1200_00_blt|バレット|べつに　遊びたいわけじゃねえんだろ？
+おとなしく宿で休んどけよ|No te veo yo con muchas ganas de fiesta. Descansa un poco, anda.
+$C2610_MAIN_1000_1200_03_art|エアリス||
+$C2610_MAIN_1000_1200_04_tif|ティファ||
+$C2610_MAIN_1000_1300_00_cld|クラウド|わかった|De acuerdo.
+$C2610_MAIN_1000_1400_00_yfi|ユフィ|じゃあ　アタシたちは行っちゃおう！|Muy bien, ¡pues andando!
+$C2610_MAIN_1000_1400_03_yfi|ユフィ||
+$C2610_MAIN_1000_1400_05_art|エアリス||
+$C2610_MAIN_1000_1400_09_yfi|ユフィ||
+$C2610_MAIN_1000_1500_00_tif|ティファ|ちゃんと　休んでね|Tienes que descansar.
+$C2610_MAIN_1000_1500_07_blt|バレット||
+$C2610_MAIN_1000_1600_00_blt|バレット|ホテルは……あっちか？|El hotel está por ahí... ¿no?

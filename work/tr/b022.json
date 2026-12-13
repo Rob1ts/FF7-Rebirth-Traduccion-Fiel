@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Aeris"]},
+ {"t": "¡Cloud, aquí, aquí!", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Venga, ¿vamos?", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Midgar estaba por ahí, ¿no?", "s": ["Aeris"]},
+ {"t": "Debería estar por ahí.", "s": ["Cloud"]},
+ {"t": "Desde aquí parece pequeñísima.", "s": ["Aeris"]},
+ {"t": "Es por la distancia.", "s": ["Cloud"]},
+ {"t": "Oye, ¿ha pasado algo con Tifa?", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Es que compartíamos habitación, ya sabes.", "s": ["Aeris"]},
+ {"t": "¿Ha dicho algo?", "s": ["Cloud"]}
+]

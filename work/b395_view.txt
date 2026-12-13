@@ -1,0 +1,24 @@
+$UNDRS_NPC_10_0200_11820_00_mfa|司会|ボスに感謝しつつ
+競りを始めていきましょう|Muy generoso por su parte. Bien pues... ¡demos inicio a la subasta!
+$UNDRS_NPC_10_0200_11900_00_mfa|司会|では　最初の商品は
+１０００ギルからスタートです|La puja inicial de nuestro primer artículo es de 1000 guiles.
+$UNDRS_NPC_10_0200_12000_00_mma||１５００！|¡1500!
+$UNDRS_NPC_10_0200_1200_00_mfa||痛い目にあわないうちに
+出ていきな|Vete, si es que aprecias tu vida.
+$UNDRS_NPC_10_0200_12100_00_mfa||２０００よ|¡2000!
+$UNDRS_NPC_10_0200_12200_00_mma||４０００だ！|¡4000!
+$UNDRS_NPC_10_0200_12300_00_mfa||１８００！|¡1800!
+$UNDRS_NPC_10_0200_12400_00_mma||俺は３０００だ|¡Ofrezco 3000!
+$UNDRS_NPC_10_0200_12500_00_mfa||５０００よ|¡Aquí 5000!
+$UNDRS_NPC_10_0200_12600_00_mma||１３００！|¡1300!
+$UNDRS_NPC_10_0200_12700_00_mma||３０００でどうだ|¡Por aquí 3000!
+$UNDRS_NPC_10_0200_12800_00_mfa||４５００！|¡4500!
+$UNDRS_NPC_10_0200_12900_00_mfa|司会|さあ　ほかにいらっしゃいませんか？|Vamos, ¡a ver esas pujas!
+$UNDRS_NPC_10_0200_13000_00_mfa|司会|早くしないと
+落札してしまいますよ？|El tiempo apremia. ¿Seguro que no hay ninguna persona más interesada?
+$UNDRS_NPC_10_0200_1300_00_mfa||あんた　目をつけられてるよ|Yo que tú no me pavonearía tanto.
+$UNDRS_NPC_10_0200_13100_00_mfa|司会|いいですか皆様　後悔しませんか？|No querrán arrepentirse, ¿verdad?
+$UNDRS_NPC_10_0200_13200_00_mma||じゃあ　５３００！|¡Yo ofrezco 5300!
+$UNDRS_NPC_10_0200_13300_00_mfa||こっちは７０００よ|¡Pues yo 7000!
+$UNDRS_NPC_10_0200_13400_00_mma||９０００でどうだ|¡Aquí 9000!
+$UNDRS_NPC_10_0200_13500_00_mfa||６０００ギル！|¡6000 guiles!

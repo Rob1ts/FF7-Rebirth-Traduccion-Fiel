@@ -1,0 +1,16 @@
+T = {
+    "$C2120_MAIN_1900_0800_00_sma": "De acuerdo.",
+    "$C2120_MAIN_1900_0900_00_sma": "Ah, y no os preocupéis por el pago.\r\nEs mi agradecimiento por haber ayudado a Priscila.",
+    "$C2120_MAIN_1900_1000_00_blt": "Pues nada, hoy toca descansar tranquilos.",
+    "$C2120_MAIN_2000_0100_00_sma": "Las habitaciones son pequeñas,\r\npero poneos cómodos.",
+    "$C2120_MAIN_2000_0200_00_sma": "Hacía mucho que no las tenía todas ocupadas.",
+    "$C2120_MAIN_2100_0100_00_blt": "Está libre.",
+    "$C2120_MAIN_2100_0200_00_blt": "La chica a la que hemos salvado, Yuffie,\r\ndice que quiere pedirnos un favor.",
+    "$C2120_MAIN_2100_0300_00_blt": "¿Qué crees que será?",
+    "$C2120_MAIN_2100_0310_00_sys": "¿Qué crees que nos va a pedir Yuffie?",
+    "$C2120_MAIN_2100_0320_00_sys": "Que le firme un autógrafo",
+    "$C2120_MAIN_2100_0330_00_sys": "Entrar en Avalancha",
+    "$C2120_MAIN_2100_0340_00_sys": "Que va a delatarnos a Shinra",
+    "$C2120_MAIN_2100_0400_00_cld": "Puede que quiera tu autógrafo.",
+    "$C2120_MAIN_2100_0500_00_blt": "Ja, ja... Qué duro es ser popular.",
+}

@@ -1,0 +1,13 @@
+0| Con este manojo van tres.
+1| En cuanto le demos la verdura a Piko,\nestará lo bastante recuperado como para competir.
+2| No sé qué equipamiento nos vendrá mejor para la carrera.\nDebe ser funcional, pero también bonito, ¿no cree?
+3| Quiero que Piko llame la atención del público.\nAsí que el equipo debería resaltar su guapura natural.
+4| No podemos perder esta carrera.
+5| Es el primer paso en nuestro ascenso a la cima del mundillo:\n¡la Copa de Oro!
+6| Como jinete, usted también debería prepararse a fondo\npara estar a la altura de Piko.
+7| Con este, van seis manojos de verduras...\nYo creo que ya es bastante.
+8| Vamos a hablar con Ester.
+9| Choque en el desierto:\n¡un juego exclusivo patrocinado por don Gas!
+10| Ahora, solo por tiempo limitado,\n¡el premio por batir el récord son manojos de verdura fresca!
+11| ¿Te atreves a probar suerte?
+12| ¿Quieres jugar a Choque en el desierto?

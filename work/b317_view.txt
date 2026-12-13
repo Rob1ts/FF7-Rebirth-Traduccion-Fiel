@@ -1,0 +1,13 @@
+$GOLDS_BOS_18_1100_0900_00_eln|イリーナ|先輩　キメますよ|Se van a enterar.
+$GOLDS_BOS_18_1100_1000_00_lud|ルード|もちろんだ|Vaya que sí.
+$GOLDS_BOS_18_1100_1100_00_lud|ルード|いろいろと　リベンジだ|La venganza se sirve fría.
+$GOLDS_BOS_18_1100_1200_00_eln|イリーナ|まとめて返すぞ　っと|No saben lo que se les viene encima.
+$GOLDS_BOS_18_1100_1300_00_eln|イリーナ|タークスの本気！|Se van a enterar...
+$GOLDS_BOS_18_1100_1400_00_lud|ルード|見せてやる|¡de lo que valen los Turcos!
+$GOLDS_BOS_18_1100_1500_00_cld|クラウド|リベンジはどうした？|¿No queríais venganza?
+$GOLDS_BOS_18_1100_1600_00_cld|クラウド|かっこ悪いぞ　と|Mucho ruido y pocas nueces.
+$GOLDS_BOS_18_1100_1700_00_cld|クラウド|タークス……弱いな|Sois más bien un dúo cómico.
+$GOLDS_BOS_18_1100_1800_00_tif|ティファ|打たせない！|¡De eso nada!
+$GOLDS_BOS_18_1100_1900_00_tif|ティファ|負けないよ！|¡Lo tenéis difícil!
+$GOLDS_BOS_18_1100_2000_00_tif|ティファ|ふふっ　どう？|¿Queréis más?
+$GOLDS_BOS_18_1100_2100_00_art|エアリス|暴力　はんたい！|¡No me gusta la violencia!

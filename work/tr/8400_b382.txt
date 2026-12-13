@@ -1,0 +1,11 @@
+0| ¿Cómo se llamaba la persona que ha cantado al final?
+1| La canción del final era del concurso de letristas, ¿verdad?
+2| Me ha encantado la actriz que hacía de diosa.\nNo pienso perderme ni una de sus actuaciones.
+3| Estoy tan emocionado...\nMe he quedado sin... palabras...
+4| ¡Nunca he visto un espectáculo tan bonito!
+5| La letra de la Guardiana de las Flores me ha emocionado sobremanera.
+6| ¡Pienso comprarme el single de la última canción cuando salga!
+7| Me he enamorado de Alfredo.
+8| Me han hecho sentirme como una protagonista más.
+21| Lo sentimos, las entradas anticipadas se han agotado.
+22| Las entradas restantes podrán adquirirse\nuna hora antes de la función.

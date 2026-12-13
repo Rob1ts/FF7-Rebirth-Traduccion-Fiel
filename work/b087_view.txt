@@ -1,0 +1,18 @@
+$C2620_MAIN_7200_0100_00_cat|ケット・シー|これから行くんは　アンダーソーサーゆうて|Vamos rumbo al Infrasaucer.
+$C2620_MAIN_7200_0110_00_cat|ケット・シー|昔は　ここで働くスタッフが
+住んでいたとこなんやけど|Hace miaucho tiempo, el personal de este parque tenía aquí sus casas.
+$C2620_MAIN_7200_0200_00_cat|ケット・シー|いつからか　モンスターが入り込むようになって
+上に宿舎を移したんです|Pero empezaron a aparecer monstruos, así que trasladaron a la gente arriba.
+$C2620_MAIN_7200_0300_00_cat|ケット・シー|そしたらなんと　大陸中から
+ならず者が集まって　住みついてしもたんです|Después de eso, todo fue raspa abajo. ¡Ahora solo vive ahí la peor calaña!
+$C2620_MAIN_7200_0400_00_cat|ケット・シー|い～や～ホンマ　難儀やわ～|Prrr, se me erizan los bigotes solo de pensarlo...
+$C2620_MAIN_7200_0500_00_art|エアリス|ウォール・マーケットみたいだね|Me recuerda al mercado Muro.
+$C2620_MAIN_7200_0600_00_cat|ケット・シー|ああ～あそこより　さらにタチが悪い！|Sí, pero ¡miaucho peor!
+$C2620_MAIN_7200_0700_00_cat|ケット・シー|いちど足を踏み入れたら　二度と
+出られへんって言われてます|Dicen que, una vez metes la patita, ya no hay vuelta atrás.
+$C2620_MAIN_7200_0800_00_cat|ケット・シー|せやから　いまではこう呼ばれてます|Es por eso que... le pusieron otro nombre.
+$C2620_MAIN_7200_0810_00_cat|ケット・シー|コレルプリズンって|La prisión de Corel.
+$C2620_MAIN_7200_0900_00_cat|ケット・シー|まさしく　砂漠の監獄|¡Un miauténtico infierno en el desierto!
+$C2620_MAIN_7200_0910_00_cat|ケット・シー|盗む　襲う　殺す　なんでもアリ！|Hurto. Violencia. Homicidio. ¡De todo!
+$C2620_MAIN_7200_1000_00_cat|ケット・シー|というワケで　みなさん
+せいぜい　気をつけてくださいね～|Ya sabéis... Miaucho cuidadín, camaradas.

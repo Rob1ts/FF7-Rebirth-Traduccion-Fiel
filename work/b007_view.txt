@@ -1,0 +1,14 @@
+$C2610_MAIN_0300_0500_00_blt|バレット|なんだ？|Pero, ¿qué...?
+$C2610_MAIN_0300_0600_00_dio|？？？？|若者よ　君が今宵のチャレンジャーだ！|Zagal, ¡tú serás el contrincante de esta noche!
+$C2610_MAIN_0300_0600_03_cld|クラウド||
+$C2610_MAIN_0300_0600_04_mma|||
+$C2610_MAIN_0300_0600_06_cld|クラウド||
+$C2610_MAIN_0300_0700_00_dio|？？？？|ようこそ
+黄金の楽園　ゴールドソーサーへ|Bienvenido al paraíso dorado, ¡el Gold Saucer!
+$C2610_MAIN_0300_0800_00_dio|ディオ|私は　園長のディオ|Soy Dio, el director.
+$C2610_MAIN_0300_0810_00_dio|ディオ|若者よ　名前は？|¿Con quién tengo el placer de hablar?
+$C2610_MAIN_0300_0900_00_cld|クラウド|クラウド|Cloud.
+$C2610_MAIN_0300_0900_03_cld|クラウド||
+$C2610_MAIN_0300_0900_05_dio|ディオ||
+$C2610_MAIN_0300_1000_00_dio|ディオ|よろしい　では勝負だ！|Muy bien. ¡Que empiece el combate!
+$C2610_MAIN_0300_1000_05_cld|クラウド||

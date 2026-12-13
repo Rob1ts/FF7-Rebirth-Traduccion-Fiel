@@ -1,0 +1,26 @@
+$GOLDS_BOS_18_7000_9900_00_soc|ソッチ|炸裂する　強烈な一撃！
+さすがのディオ軍団も
+タダでは済みません|¡Eso ha tenido que doler! Debe de haber hecho mella en la tropa de Dio.
+$GOLDS_BOS_18_7100_0100_00_koc|コッチ|チョン　チョチョン
+チョン　チョチョン♪|
+$GOLDS_BOS_18_7100_0200_00_koc|コッチ|さあ　突如として始まりました
+リベンジマーッチ！|¡Arriba el telón para esta repentina revancha!
+$GOLDS_BOS_18_7100_0300_00_soc|ソッチ|先ほど激戦を終えたばかりのディオ軍団
+vs 黒いスーツに身を包んだ
+神羅の特殊部隊　タークス！|La tropa de Dio, tras un extenuante combate, ¡se enfrenta a los Turcos, la unidad especial de Shinra!
+$GOLDS_BOS_18_7100_0400_00_koc|コッチ|見事勝利をおさめ　キーストーンを
+手に入れるのはどっちだ！|¿Quién se alzará con la victoria y, de paso, con la piedra angular?
+$GOLDS_BOS_18_7100_0500_00_soc|ソッチ|さて　今回は解説として
+ディオ園長にお越しいただいております
+よろしくお願いします|Como comentarista, tenemos con nosotros a Dio, director del Gold Saucer. ¿Qué tal, caballero?
+$GOLDS_BOS_18_7100_0600_00_dio|ディオ|よろしく|Muy buenas.
+$GOLDS_BOS_18_7100_0600_05_koc|コッチ|よろしく|Gracias por acompañarnos.
+$GOLDS_BOS_18_7100_0700_00_soc|ソッチ|いきなりですが　園長は
+タークスとやりあったことがあるとか|Vamos al grano: ¿es cierto que te has dado de tortas con los Turcos?
+$GOLDS_BOS_18_7100_0800_00_dio|ディオ|ああ　スキンヘッドの彼と
+すこしばかりね|Así es. Tuve una pequeña riña con el calvorotas.
+$GOLDS_BOS_18_7100_0800_05_koc|コッチ|ほう！|
+$GOLDS_BOS_18_7100_0900_00_dio|ディオ|つかみあった瞬間に　肉体だけでなく
+技術も極限まで練りあげられていると
+わかったよ|No solo tiene el físico de un armario ropero; también sabe desenvolverse en combate. Solo hay que verlo.
+$GOLDS_BOS_18_7100_0900_05_koc|コッチ|ははん！|

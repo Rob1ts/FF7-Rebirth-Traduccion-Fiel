@@ -1,0 +1,13 @@
+0| <i>A este paso, ¡me voy a quedar más seca\nque una momia! ¿Me oyes?</i>
+1| <i>¿Rude? ¡Rude!</i>
+2| Ojalá estuviera aquí Reno...
+3| ¡Qué palizón te han dado!
+4| Tch, no importa.\nYa remontarás en la siguiente carrera.
+5| Dame un toque cuando estés listo.
+6| Debería poner a punto\nsu equipo para las carreras.
+7| Si te han sobrado verduras,\npodría canjeártelas por accesorios para la carrera.
+8| Dame un toque cuando estés listo.
+9| Oye, tú, ¿todo bien?\nMe empiezas a preocupar.
+10| Hazme el favor de quedar primero en la próxima.
+11| Dame un toque cuando estés listo.
+12| Diría que necesitas más accesorios.

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_2400_0800_00_mom": "Vaya, ya no estoy en mi mejor momento.",
+    "$C2310_MAIN_2400_0900_00_mom": "¡A ti se te está subiendo a la cabeza!",
+    "$C2310_MAIN_2500_0100_00_mom": "He ganado yo.\r\nY me alegro de que no fuera una apuesta.",
+    "$C2310_MAIN_2500_0200_00_mom": "Has ganado tú, Cloud.\r\nMuy bien jugado. Luego te doy un masaje.",
+    "$C2310_MAIN_2600_0100_00_ani": "Cloud, cuánto tiempo.",
+    "$C2310_MAIN_2600_0200_00_cld": "Sí...",
+    "$C2310_MAIN_2600_0300_00_ani": "Tranquilo, no voy a pedirte que bailes.\r\nSolo he venido a disfrutar de una partida.",
+    "$C2310_MAIN_2600_0400_00_cld": "Ah... Ya.",
+    "$C2310_MAIN_2600_0500_00_ani": "Je. Si pierdes, habrá prenda.",
+    "$C2310_MAIN_2600_0600_00_ani": "Cuando quieras.",
+    "$C2310_MAIN_2600_0610_00_ani": "Cuando quieras.",
+    "$C2310_MAIN_2700_0100_00_ani": "Vamos, que empiece el espectáculo.",
+    "$C2310_MAIN_2700_0200_00_ani": "Te voy a ofrecer una victoria hermosa.",
+}

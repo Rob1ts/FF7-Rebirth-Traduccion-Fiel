@@ -1,0 +1,16 @@
+$C3210_MAIN_1500_1100_00_cid|シド|コレルの山を抜けて　コスタ・デル・ソルの海！|Las aguas de Costa del Sol quedan pasado el monte Corel.
+$C3210_MAIN_1500_1110_00_cid|シド|そっから先は……|Y a partir de ahí...
+$C3210_MAIN_1500_1200_00_cat|ケット・シー|陸路ですな！|¡vamos a patita!
+$C3210_MAIN_1500_1300_00_blt|バレット|おっし　決まり！
+さっさと海まで行こうぜ|¡Pues ánimo! Que el mar nos espera.
+$C3210_MAIN_1500_1400_00_art|エアリス|船長　コスタ・デル・ソル　お願いします！|¡Capitán! ¡A Costa del Sol, por favor!
+$C3210_MAIN_1500_1500_00_cid|シド|アイサー　全速前進！|Oído cocina. ¡A toda vela!
+$C3210_MAIN_1800_0100_00_tif|ティファ|ジョニーのケガ　治ったかな|Esperemos que Johnny esté mejor.
+$C3210_MAIN_1800_0200_00_art|エアリス|シーサイド・ジョニー　繁盛してるといいね|Ojalá le vaya bien con el Vistamar.
+$C3210_MAIN_1800_0300_00_blt|バレット|どうだか|No sé yo...
+$C3210_MAIN_1800_0400_00_blt|バレット|うさんくさい儲け話にむしり取られて
+ヒーヒー泣いてんじゃねえか？|Seguro que lo de la estafa lo tiene llorando por los rincones.
+$C3210_MAIN_1900_0050_05_yfi|ユフィ||
+$C3210_MAIN_1900_0100_00_cid|シド|このたびは　ブロンコ海運をご利用いただき
+誠にありがとうございました～っと|¡Les agradecemos que hayan depositado su confianza en Cruceros Potrillo!
+$C3210_MAIN_1900_0200_00_tif|ティファ|あれ　会社の名前変わったね|Uy, ¿has cambiado el nombre?

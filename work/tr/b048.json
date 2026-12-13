@@ -1,0 +1,15 @@
+[
+ {"t": "Mientras el camión vaya bien,\r\niré a revisar un par de carteles.", "s": ["Gurin"]},
+ {"t": "Parece que el ejército de Shinra ha cerrado Kalm.\r\nVosotros, ¿sabéis algo?", "s": ["Gurin"]},
+ {"t": "¡Bienvenidos!", "s": ["Guringurin"]},
+ {"t": "He visto el cartel.\r\nQueremos alquilar chocobos para el marjal.", "s": ["Cloud"]},
+ {"t": "Ah... señores, mala suerte.", "s": ["Guringurin"]},
+ {"t": "¿Señores...?", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Todos los chocobos de alquiler están fuera.", "s": ["Guringurin"]},
+ {"t": "¡Pero si tienes un montón!", "s": ["Barret"]},
+ {"t": "Los que hay o están convalecientes o ya tienen dueño.", "s": ["Guringurin"]},
+ {"t": "", "s": ["Guringurin"]},
+ {"t": "Pero bueno...", "s": ["Guringurin"]},
+ {"t": "Si me pagáis un poco más,\r\nos los puedo ceder.", "s": ["Guringurin"]}
+]

@@ -1,0 +1,6 @@
+0| <i>Oye, Aeris... Creo que Cloud está empezando a recordar...</i>
+2| <i>al Zack de hace cinco años.</i>
+4| ¿A qué te refieres?\nNo hemos hablado de nada en especial.
+5| Vale...
+7| ¿Aeris?...
+8| Anda, hasta que lleguemos abajo.

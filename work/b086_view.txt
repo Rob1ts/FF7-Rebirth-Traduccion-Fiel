@@ -1,0 +1,15 @@
+$C2620_MAIN_6900_3700_05_dio|ディオ||
+$C2620_MAIN_6900_3800_00_dio|ディオ|さあ　若者たちよ
+犯人は下へ行ったぞ！|¡Ánimo, zagales! El tirador está abajo, en alguna parte.
+$C2620_MAIN_6900_3810_00_dio|ディオ|友のために　走りたまえ！|¡Vuestro amigo cuenta con vosotros!
+$C2620_MAIN_6900_3900_00_cat|ケット・シー|ボクも　手伝いまっせ！|¡Yo también os echo una patita!
+$C2620_MAIN_6900_4000_00_cat|ケット・シー|案内人は　必要でっしゃろ|Necesitáis un guía, ¿no?
+$C2620_MAIN_6900_4010_00_cat|ケット・シー|地上へおりるリフトは　こっちです|¡El ascensor es prrr aquí!
+$C2620_MAIN_7000_0100_00_cat|ケット・シー|こっち　こっち！|¡Prrr aquííí!
+$C2620_MAIN_7000_0200_00_cat|ケット・シー|はよはよ～|¡Aligerad esas patitas!
+$C2620_MAIN_7100_0100_00_dio|ディオ|犯人は必ず捕らえる|Es imperativo atrapar al tirador.
+$C2620_MAIN_7100_0110_00_dio|ディオ|そして　私の楽園に泥を塗ったことを
+後悔させてやる|Haré que se arrepienta de haber trastornado mi paraíso.
+$C2620_MAIN_7100_0200_00_dio|ディオ|急いだほうが　いいのではないか？|¿No deberíais daros prisa?
+$C2620_MAIN_7200_0000_02_cat|ケット・シー||
+$C2620_MAIN_7200_0000_05_art|エアリス||

@@ -1,0 +1,13 @@
+$C2610_MAIN_1700_0200_00_blt|バレット|客を休ませる気はねえのか　このホテルはよ|Se supone que aquí se viene a relajarse, pero no hay más que jaleo.
+$C2610_MAIN_1800_0000_05_cld|クラウド||
+$C2610_MAIN_1800_0100_00_blt|バレット|なんだ　誰もいねえのか|¿No hay na...?
+$C2610_MAIN_1800_0100_03_blt|バレット|すいま――|¿Hola?...
+$C2610_MAIN_1800_0100_05_cld|クラウド||
+$C2610_MAIN_1800_0200_03_sma|フロント||
+$C2610_MAIN_1800_0200_05_blt|バレット||
+$C2610_MAIN_1800_0200_07_sma|フロント||
+$C2610_MAIN_1800_0200_09_sma|フロント||
+$C2610_MAIN_1800_0300_00_sma|フロント|いらっしゃいませ|Bienvenidos.
+$C2610_MAIN_1800_0400_00_blt|バレット|おどろかすんじゃねえ！|¡Qué susto, macho!
+$C2610_MAIN_1800_0500_00_sma|フロント|ひひひ　申し訳ございません|Ju, ju. Discúlpenme.
+$C2610_MAIN_1800_0600_00_blt|バレット|部屋はあるか　男２　女３|¿Tienen habitaciones libres? Para dos hombres y tres mujeres.

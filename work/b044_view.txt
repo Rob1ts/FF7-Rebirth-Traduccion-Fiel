@@ -1,0 +1,18 @@
+$C2620_MAIN_0300_0700_00_cld|クラウド|ティファは違うのか？|¿A ti te cuesta más?
+$C2620_MAIN_0300_0800_00_tif|ティファ|どうだろう|Quizá.
+$C2620_MAIN_0300_0900_00_tif|ティファ|そういうフリはしてるかも
+子供の頃からね|Desde fuera puedo dar otra impresión...
+En fin, siempre he sido así.
+$C2620_MAIN_0300_1000_00_tif|ティファ|ねえ　いっしょに散歩しない？
+いやなら　いいけど|Oye, ¿damos un paseo? Si te apetece, claro.
+$C2620_MAIN_0300_1100_00_cld|クラウド|いやなはずないだろう|¿Cómo no me va a apetecer?
+$C2620_MAIN_0400_0100_00_yfi|ユフィ|ああ　起きてた？　よかった～！|¿Ya estás despierto? ¡Genial!
+$C2620_MAIN_0400_0200_00_yfi|ユフィ|あのさ　ゴールドソーサーまわるの
+つきあってくんない？|Oye, ¿quieres dar una vueltecilla por el Gold Saucer?
+$C2620_MAIN_0400_0210_00_yfi|ユフィ|ひとりじゃ　遊べないヤツがあるんだよね|Hay atracciones a las que no dejan subir sola.
+$C2620_MAIN_0400_0300_00_cld|クラウド|エアリスたちは？|¿Y Aeris y Tifa?
+$C2620_MAIN_0400_0400_00_yfi|ユフィ|ふたりで　ゴンドラに乗ってる
+新参者への配慮ってもんがないよ～|En la noria, las dos juntitas. Pasan de la chica nueva, ¿sabes?
+$C2620_MAIN_0400_0400_05_cld|クラウド||
+$C2620_MAIN_0400_0500_00_cld|クラウド|おまえは　ずっと一緒にいるような態度だけどな|Es que no das la impresión de ser nueva.
+$C2620_MAIN_0400_0600_00_yfi|ユフィ|得意なんだよね|Ese es mi superpoder.

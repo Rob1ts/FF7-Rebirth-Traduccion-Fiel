@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_5658_0600_00_mfa": "La Séptima Compañía de Infantería de Midgar,\r\nque cerró el desfile, ha estado bastante sólida.",
+    "$C2210_MAIN_5658_0700_00_mfa": "Qué ganas de saber cómo valora\r\nel presidente Rufus esta actuación tan segura.",
+    "$C2210_MAIN_5658_0800_00_mfa": "¡Escuchen!",
+    "$C2210_MAIN_5658_0810_00_mfa": "Aplausos y vítores atronadores\r\npara la Séptima Compañía de Infantería de Midgar.",
+    "$C2210_MAIN_5658_0900_00_mfa": "Su actuación\r\nquedará grabada en la historia de Shinra.",
+    "$C2210_MAIN_5658_1000_00_mfa": "¿Qué compañía se llevará la medalla del presidente?\r\n¡La ceremonia de entrega es justo ahora!",
+    "$C2210_MAIN_5659_0100_00_mfa": "¿Qué habrá pasado?",
+    "$C2210_MAIN_5659_0200_00_mfa": "No hay ninguna coordinación.",
+    "$C2210_MAIN_5659_0300_00_mfa": "Se mueven con desgana.",
+    "$C2210_MAIN_5659_0400_00_mfa": "Parece que deberían reorganizarse.",
+    "$C2210_MAIN_5659_0500_00_mfa": "Parece que las órdenes del capitán no llegan.",
+    "$C2210_MAIN_5659_0600_00_mfa": "Está claro que les falta entrenamiento.",
+    "$C2210_MAIN_5659_0700_00_mfa": "Los pequeños errores se notan mucho.",
+}

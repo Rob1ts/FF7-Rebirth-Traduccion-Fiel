@@ -1,0 +1,9 @@
+1| Tiene que ser increíble estar ahí.
+2| Desde allí abajo no es para tanto.
+3| Yo me apunto a la próxima.
+4| Qué bonito...
+7| ¿Has hablado con Aeris?
+9| <i>Oye, Aeris...</i>
+10| Aún no.
+11| Vale...
+12| Supongo que aún siente algo por él.

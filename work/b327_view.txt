@@ -1,0 +1,27 @@
+$GOLDS_BOS_18_7000_15500_00_koc|コッチ|クラウド選手　ダウーーーン！
+これはまさかの展開だ～！|¡Cloud queda fuera de combate! ¡Qué giro más inesperado!
+$GOLDS_BOS_18_7000_15600_00_soc|ソッチ|クラウド選手　戦線を離脱～！
+ディオ軍団の主力がここで撃沈です|¡Cloud cae a la lona! ¡La tropa de Dio acaba de perder a su cabecilla!
+$GOLDS_BOS_18_7000_15700_00_koc|コッチ|バレット選手　ダウーーーン！
+はりきりすぎたのでしょうか～？|¡Barret queda fuera de combate! ¿Será que ha ido demasiado a lo loco?
+$GOLDS_BOS_18_7000_15800_00_soc|ソッチ|バレット選手　倒れてしまった！
+ディオ軍団の主砲もここまでか～|¡Barret ha caído! ¡Adiós a la metralleta humana de la tropa de Dio!
+$GOLDS_BOS_18_7000_15900_00_koc|コッチ|ティファ選手　ダウーーーン！
+もっと早く助けられなかったのか～！|¡Tifa queda fuera de combate! ¿No podían haberle echado una manita sus colegas?
+$GOLDS_BOS_18_7000_16000_00_soc|ソッチ|力尽きるティファ選手
+おつかれ　ゆっくり休んでくれ～！|Tifa ya no puede más con su cuerpo. ¡Le espera un descanso bien merecido!
+$GOLDS_BOS_18_7000_1600_00_soc|ソッチ|ティファ選手
+確実に獲物を追い詰めていく！|¡Esta Tifa es como una tigresa en plena caza!
+$GOLDS_BOS_18_7000_16100_00_koc|コッチ|エアリス選手　ダウーーーン！
+こうなる前に手は打てなかったのか～？|¡Aeris queda fuera de combate! ¿No se podría haber evitado este desenlace?
+$GOLDS_BOS_18_7000_16200_00_soc|ソッチ|崩れ落ちるエアリス選手
+ディオ軍団　ピーンチです！|¡Aeris no podía más! Sin duda, un serio revés para la tropa de Dio.
+$GOLDS_BOS_18_7000_16300_00_koc|コッチ|悔しさとともに倒れるレッド選手
+自慢の肉球もしぼんでいくようだ！|Red cae a la lona, aún rugiendo de rabia... ¡Hasta su instinto guerrero tiene un límite!
+$GOLDS_BOS_18_7000_16400_00_soc|ソッチ|レッド選手　ダウーーーン！
+忍耐強さがあだとなったか～|¡Red queda fuera de combate! Su obstinación ha jugado en su contra.
+$GOLDS_BOS_18_7000_16500_00_koc|コッチ|あら～
+へたりこんでしまったユフィ選手
+やる気はまだ残っているのか～？|Anda, ¡Yuffie se ha desplomado! ¿Se habrá hartado de pelear?
+$GOLDS_BOS_18_7000_16600_00_soc|ソッチ|ユフィ選手　ダウーーーン！
+がむしゃらに攻めすぎたようです|¡Yuffie queda fuera de combate! Esto le pasa por jugar tan agresivo.

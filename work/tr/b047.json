@@ -1,0 +1,17 @@
+[
+ {"t": "¿Tienes alguna pregunta?", "s": []},
+ {"t": "Sobre la Midgardsormr.", "s": []},
+ {"t": "Sobre los chocobos.", "s": []},
+ {"t": "No, ninguna.", "s": []},
+ {"t": "La Midgardsormr es una serpiente monstruosa que vive en el marjal\r\ny supera los diez metros de largo.", "s": ["Gurin"]},
+ {"t": "Detecta la presencia de personas y animales que se adentran en el pantano,\r\nse acerca sin hacer ruido y ¡zas!, ataca de golpe.", "s": ["Gurin"]},
+ {"t": "Y ni siquiera ella puede alcanzar\r\nla velocidad de un chocobo.", "s": ["Gurin"]},
+ {"t": "En fin, estos son los detalles básicos\r\nque conoce cualquier viajero con experiencia.", "s": ["Gurin"]},
+ {"t": "Tú, desde luego, pareces saberlo ya.", "s": ["Gurin"]},
+ {"t": "¿Verdad que sí?", "s": ["Gurin"]},
+ {"t": "Tengo buen ojo para los chocobos\r\ny para la gente.", "s": ["Gurin"]},
+ {"t": "La Midgardsormr es una serpiente monstruosa\r\nque vive en el marjal.", "s": ["Gurin"]},
+ {"t": "Para no toparos con ella,\r\nlo mejor es un chocobo, sin duda.", "s": ["Gurin"]},
+ {"t": "Si queréis más detalles,\r\npreguntad a Guringurin en la caseta de los chocobos.", "s": ["Gurin"]},
+ {"t": "Ah, ¿así que vais a capturar al chocobo que se ha escapado?\r\nOs lo agradezco.", "s": ["Gurin"]}
+]

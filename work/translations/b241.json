@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_1100_0300_00_blt": {"text": "Venga, volvamos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1200_0100_00_blt": {"text": "¡Pero bueno! ¡Serás...!", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1300_0100_00_blt": {"text": "¡Bah! ¡Me has destrozado una trampa recién hecha!", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1300_0200_00_cld": {"text": "Ya habrá otra ocasión.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1400_0100_00_blt": {"text": "¡Oye, oye! ¡No te comas la comida de Cloudipico!", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1500_0100_00_blt": {"text": "¡Qué desastre!", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1500_0200_00_cld": {"text": "Todavía quedan trampas.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1510_0100_00_blt": {"text": "Aquí no ha caído nada todavía.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1510_0200_00_cld": {"text": "Vamos a comprobar las demás.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1600_0100_00_blt": {"text": "Anda, si es Cloudipico.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1600_0200_00_cld": {"text": "¡Mira!", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1600_0300_00_anm": {"text": "¡Píííí!", "subs": {"ACTOR": "Cloudipico"}},
+ "$CORLE_QST_05_1600_0400_00_blt": {"text": "¡Eso ni lo sueñes!", "subs": {"ACTOR": "Barret"}}
+}

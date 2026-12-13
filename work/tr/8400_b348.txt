@@ -1,0 +1,24 @@
+0| Le doy la bienvenida al paraíso dorado.\n¿Cómo le fue en el desierto?
+1| ¿Quieres montarte en el teleférico?
+2| Sí.
+3| No.
+4| Me lo estoy pasando genial,\npero ya me noto cansado.
+5| ¡Tenemos que aprovechar el día!
+6| Quiero probarlo todooo.
+7| Cha-ra-ran, ran-ran-ran...\n¡Ran, ran, ran, raaán!
+8| Veo a los cactilios de muy buen humor.
+9| A ver si consigo alguna cita.
+10| Debería decidir ya\npor dónde empezar.
+11| Me pongo supernervioso cada vez que vengo.
+12| Como te cueles, va a venir un tomberi a apuñalarte.
+13| ¿Dónde se hace la foto de recuerdo?
+14| Pienso llevarme el pase a casa para enmarcarlo.
+15| ¡Primero nos dan la bienvenida!
+16| ¿No te dan un poco de yuyu los tomberis?
+17| Cha-ra-ran, ran-ran-ran...\n¡Ran, ran, ran, raaán!
+18| No me voy de aquí sin montarme en la noria.
+19| Hoy no pienso dejarme ni una zona.
+20| ¡Voy a montarme en todas las atracciones!
+21| Ayyy, ¡se me ha olvidado la guía!
+22| De los chocobo-cactus,\n¿cuál te gusta más?
+23| Oye, ¿por dónde empezamos?

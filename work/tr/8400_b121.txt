@@ -1,0 +1,8 @@
+1| En cualquier caso, hay que avisar a todo el pueblo.
+2| Pero ¿qué...?
+4| ¡Barret! ¡Dyne!
+5| ¡Alcalde!
+7| ¡Las tropas de Shinra están arrasando la aldea!
+8| Pretenden lavarse las manos\nhaciéndonos responsables de la explosión...
+10| ¡Alcalde!
+12| Salvad... al pueblo...

@@ -1,0 +1,26 @@
+$GOLDS_BOS_18_7000_4000_00_koc|コッチ|ディオ軍団　まだ攻め口を
+決めかねているのでしょうか？|Con esos ataques, la tropa de Dio no va a ninguna parte. ¿Tendrán que cambiar de estrategia?
+$GOLDS_BOS_18_7000_4100_00_soc|ソッチ|ディオ軍団
+思うようにダメージが入りません！|¡La tropa de Dio pega al rival, pero no le hace ni cosquillas!
+$GOLDS_BOS_18_7000_4200_00_soc|ソッチ|おっと　ディオ軍団
+これは作戦を見誤ったか？|Ojo, ¿se habrá confundido de estrategia la tropa de Dio?
+$GOLDS_BOS_18_7000_4300_00_dio|ディオ|いまのは　あまり効いてないようだね|No parece muy efectivo.
+$GOLDS_BOS_18_7000_4400_00_dio|ディオ|う～ん　もうすこし相手の性質を
+見極める必要がありそうだね|A ver... Hay que fijarse más en las características del oponente.
+$GOLDS_BOS_18_7000_4500_00_koc|コッチ|渾身の一撃を阻止したディオ軍団
+さあ攻守交代　一気に攻めかかる～！|¡La tropa de Dio le ha parado los pies al oponente! Sujétense bien, ¡que vienen curvas!
+$GOLDS_BOS_18_7000_4600_00_koc|コッチ|ディオ軍団　相手の攻撃を防ぎ
+チャンスを作り出しました！|¡La tropa de Dio le ha dado la vuelta a la tortilla! ¡Llegó su oportunidad!
+$GOLDS_BOS_18_7000_4700_00_soc|ソッチ|迫りくる危機を
+全力で回避するディオ軍団
+ピンチをチャンスに変えていく！|A la tropa de Dio se le venía encima una buena, ¡pero se han librado y ahora llevan la voz cantante!
+$GOLDS_BOS_18_7000_4800_00_soc|ソッチ|あ～っと　まさかの形勢逆転！
+ディオ軍団　この隙を見逃しません|¡Qué ven mis ojos! ¡Nadie esperaba esta remontada! ¡La tropa de Dio no tira la toalla!
+$GOLDS_BOS_18_7000_4900_00_koc|コッチ|ディオ軍団
+息の合った連携を見せます！|¡La tropa de Dio se compenetra que da gusto verlos!
+$GOLDS_BOS_18_7000_5000_00_koc|コッチ|さあ　ディオ軍団
+力を合わせて立ち向かう！|¡La tropa de Dio no se achanta ante nada!
+$GOLDS_BOS_18_7000_5100_00_soc|ソッチ|ディオ軍団
+さすがのチームワークです！|¡Eso es, chavales! ¡Uno para todos y todos para uno!
+$GOLDS_BOS_18_7000_5200_00_soc|ソッチ|絶妙なコンビネーションで
+翻弄する　ディオ軍団！|¡Qué maravilla, qué forma de luchar en equipo! ¡Ojito con la tropa de Dio!

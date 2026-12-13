@@ -1,0 +1,13 @@
+0| ¡Hemos llegado al clímax de este enfrentamiento\nentre la tropa de Dio y los Turcos!
+1| Por supuesto, ¡nosotros dos seguiremos comentando las jugadas\npara que no se pierdan ni un detalle!
+2| ¡Rude cae al suelo!\n¡Este luchador implacable de los Turcos se viene abajo!
+3| ¡Ahora todo queda en manos de Elena!
+4| ¡¿Sabrá la joven promesa de los Turcos\nsacarse las castañas del fuego?!
+5| ¡Elena se ha caído de bruceees!
+6| ¡Rude se ha quedado solo!\n¿Podrá superar este bache y alzarse con la victoria?
+7| ¡Rufus! ¡Rufus Shinra! ¡Nuestro nuevo presi!
+8| ¡Menuda vuelta de tortilla, director!\n¡Esto no se lo esperaba nadie!
+9| Para mí también fue una sorpresa\nque el presidente me pidiera participar.
+10| Vamos al grano.\n¿Qué podemos esperar del nuevo presidente, director?
+11| Es el jefe de Shinra, así que no estamos ante un hombre corriente.\nEso sí, desconocemos por completo su destreza en combate.
+12| ¡Eso es precisamente lo más acojonante del tema!

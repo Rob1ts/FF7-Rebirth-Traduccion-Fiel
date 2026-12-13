@@ -1,0 +1,20 @@
+$C3230_MAIN_1770_0400_00_art|ルーザ|どうしても行くの？|¿De veras debéis marcharos?
+$C3230_MAIN_1770_0500_00_tif|ルーザ|どうしても行くの？|¿De veras debéis marcharos?
+$C3230_MAIN_1770_0600_00_yfi|ルーザ|どうしても行くの？|¿De veras debéis marcharos?
+$C3230_MAIN_1770_0700_00_cld|アルフリード|大好きな人たちが待ってるんだ|Mi gente, ansiosa, me espera.
+$C3230_MAIN_1770_0800_00_art|ルーザ|わからない
+わからないけど……でも|¿Por eso os vais de mi vera?
+$C3230_MAIN_1770_0810_00_art|ルーザ|絶対に　死なないで|Cuidaos, pues, de la muerte.
+$C3230_MAIN_1770_0900_00_tif|ルーザ|わからない
+わからないけど……でも|¿Por eso os vais de mi vera?
+$C3230_MAIN_1770_0910_00_tif|ルーザ|絶対に　死なないで|Cuidaos, pues, de la muerte.
+$C3230_MAIN_1770_1000_00_yfi|ルーザ|わからない
+わからないけど……でも|¿Por eso os vais de mi vera?
+$C3230_MAIN_1770_1010_00_yfi|ルーザ|絶対に　死なないで|Cuidaos, pues, de la muerte.
+$C3230_MAIN_1770_1100_00_cld|アルフリード|もちろん　ここに帰ってくるよ|Aun me abandone la suerte,
+sola no habré de dejaros.
+$C3230_MAIN_1770_1200_00_cld|アルフリード|約束なんかなくても
+待っていてくれる人がいること　俺は知ってるから|Creed en mí;
+si vos me esperáis aquí,
+regresaré a reencontraros.
+$C3230_MAIN_1780_0100_00_tif|ティファ|がんばれ|Tú puedes.

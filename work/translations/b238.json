@@ -1,0 +1,16 @@
+{
+ "$CORLE_QST_05_0400_0800_00_cld": {"text": "Ya.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0400_0900_00_blt": {"text": "Hubo un tiempo en que no hacía más\r\nque buscarme excusas para no cargar con nada.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0400_1000_00_blt": {"text": "Pero así no me quedo tranquilo.\r\nCon Corel, pienso cargar con todo hasta las últimas consecuencias.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0400_1100_00_cld": {"text": "No te pases.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0400_1200_00_blt": {"text": "Buscar a Cloudipico también es una forma de expiar mis culpas.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0400_1300_00_blt": {"text": "No es por los niños.\r\nAl final, es por mí.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0500_0100_00_blt": {"text": "Vaya, con esto seguro que\r\natrapamos a Cloudipico, ¿no?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0600_0100_00_blt": {"text": "Pues ya solo queda colocarlas en el desierto.\r\n¡Aguanta, Cloudipico!", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0700_0100_00_blt": {"text": "No te habrás olvidado de buscar a Cloudipico, ¿eh?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0700_0200_00_cld": {"text": "Vamos a colocar las trampas.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0700_0300_00_sys": {"text": "¿Quieres colocar la trampa para pájaros?"},
+ "$CORLE_QST_05_0700_0400_00_sys": {"text": "Sí"},
+ "$CORLE_QST_05_0700_0500_00_sys": {"text": "No"},
+ "$CORLE_QST_05_0800_0100_00_cld": {"text": "Toca esperar un rato.", "subs": {"ACTOR": "Cloud"}}
+}

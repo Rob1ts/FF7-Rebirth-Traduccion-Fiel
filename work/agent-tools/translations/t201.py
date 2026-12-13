@@ -1,0 +1,16 @@
+T = {
+    "$CHADL_QST_02_0800_0400_00_chd": "Es un fenómeno difícil de creer,\r\npero para resolver este misterio...",
+    "$CHADL_QST_02_0800_0500_00_chd": "¡Sigue investigando, por favor!",
+    "$CHADL_QST_02_0900_0100_00_chd": "Detecto reacciones de materia de los ancestros\r\nalrededor de Fuerte Cóndor.",
+    "$CHADL_QST_02_0900_0200_00_chd": "Tal como pensaba, parece que ahí está la entrada.",
+    "$CHADL_QST_02_0900_0300_00_blt": "Pues nada,\r\na darles una paliza a los de Shinra.",
+    "$CHADL_QST_02_0900_0400_00_tif": "Entrar está bien, pero... ¿seguro que podremos volver?",
+    "$CHADL_QST_02_0900_0500_00_chd": "Según los datos de la vez anterior,\r\nsi la partida termina, deberíais volver.",
+    "$CHADL_QST_02_0900_0600_00_chd": "Y si pasara algo,\r\n¡yo os traería de vuelta sin falta!",
+    "$CHADL_QST_02_1000_0100_00_sys": "¿Quieres ir al mundo de Fuerte Cóndor?",
+    "$CHADL_QST_02_1000_0200_00_sys": "Sí",
+    "$CHADL_QST_02_1000_0300_00_sys": "No",
+    "$CHADL_QST_02_1100_0100_00_tif": "Esta sensación... no me acostumbro.",
+    "$CHADL_QST_02_1100_0200_00_cld": "No está tan mal.",
+    "$CHADL_QST_02_1100_0210_00_tif": "¿Eh...?",
+}

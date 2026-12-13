@@ -1,0 +1,14 @@
+$C2610_MAIN_0400_0080_15_blt|バレット||
+$C2610_MAIN_0400_0090_00_red|レッドXIII|クラウド　さすがだ|Impresionante, Cloud.
+$C2610_MAIN_0400_0090_05_dio|ディオ||
+$C2610_MAIN_0400_0100_00_dio|ディオ|やるな　若者よ|Eres duro de roer, zagal.
+$C2610_MAIN_0400_0200_00_cld|クラウド||
+$C2610_MAIN_0500_0080_02_mma|||
+$C2610_MAIN_0500_0080_03_mma|||
+$C2610_MAIN_0500_0080_10_art|エアリス||
+$C2610_MAIN_0500_0080_13_yfi|ユフィ||
+$C2610_MAIN_0500_0080_15_blt|バレット||
+$C2610_MAIN_0500_0090_00_red|レッドXIII|クラウド　がんばったな|Has hecho lo que has podido, Cloud.
+$C2610_MAIN_0500_0090_05_dio|ディオ||
+$C2610_MAIN_0500_0100_00_dio|ディオ|いい勝負だったな　若者よ|Me has hecho sudar, zagal.
+$C2610_MAIN_0500_0200_00_cld|クラウド||

@@ -1,0 +1,18 @@
+$C3210_MAIN_2610_0210_00_mma|スタッフ|決して　お買い逃がしのないように|¡Espero verles en la arena de combate!
+$C3210_MAIN_2700_0100_00_blt|バレット|おう　ここにディオはいねえみてえだな|Yo a Dio no lo veo por ningún lado.
+$C3210_MAIN_2700_0200_00_blt|バレット|おまえ　ジェシーがここで
+女優やってたって知ってたか？|Oye, ¿sabías que Jessie trabajaba aquí como actriz?
+$C3210_MAIN_2700_0300_00_cld|クラウド|ああ|Sí.
+$C3210_MAIN_2700_0400_00_blt|バレット|そうか……|Vaya.
+$C3210_MAIN_2700_0500_00_blt|バレット|あいつらがいっしょだったら
+きっと　にぎやかに騒いでたんだろうな|Menudo jaleo habría montado si hubiéramos venido todos a verla.
+$C3210_MAIN_2700_0600_00_blt|バレット|いや　ちがうか|O quizá no.
+$C3210_MAIN_2700_0700_00_blt|バレット|魔晄の浪費をやめさせようなんて話に
+なってたかもな|Quizá estaríamos planeando cómo poner fin a este desperdicio de mako.
+$C3210_MAIN_2700_0800_00_cld|クラウド|どっちにしても　にぎやかだ|Un buen jaleo, en cualquier caso.
+$C3210_MAIN_2700_0900_00_blt|バレット|ああ　ちがいねえ|Ya te digo...
+$C3210_MAIN_2700_1000_00_blt|バレット|星　救わねえとな|El planeta depende de nosotros.
+$C3210_MAIN_2710_0100_00_mfa|スタッフ|バトルスクエアにて明日開催される
+スペシャルマッチは　すでにご存知でしょうか？|¿Está al tanto del encuentro especial que se celebrará mañana en la plaza de Combate?
+$C3210_MAIN_2710_0200_00_mfa|スタッフ|マッスルコロシアムで繰り広げられる
+魂を懸けたバトルロイヤル！|Será una lucha al límite en pleno Musculiseo.

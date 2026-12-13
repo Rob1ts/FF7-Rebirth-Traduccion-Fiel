@@ -1,0 +1,15 @@
+[
+ {"t": "Tómese su tiempo para visitar la ciudad.", "s": ["Broden"]},
+ {"t": "¿Ya ha pasado por la armería y la librería?", "s": ["Broden"]},
+ {"t": "Ya te has levantado.", "s": ["Red XIII"]},
+ {"t": "Parecías muy cansado.", "s": ["Red XIII"]},
+ {"t": "¿Me estabas esperando?", "s": ["Cloud"]},
+ {"t": "No te había dado las gracias.", "s": ["Red XIII"]},
+ {"t": "Gracias a vosotros escapé de Hojo.", "s": ["Red XIII"]},
+ {"t": "Fue cosa de las circunstancias.", "s": ["Cloud"]},
+ {"t": "Aun así, os lo debo y lo pagaré.", "s": ["Red XIII"]},
+ {"t": "De momento, seguiré con vosotros.", "s": ["Red XIII"]},
+ {"t": "Ah, otra cosa.", "s": ["Red XIII"]},
+ {"t": "Si vas a revisar el equipo, ocúpate también del mío.", "s": ["Red XIII"]},
+ {"t": "Entendido.", "s": ["Cloud"]}
+]

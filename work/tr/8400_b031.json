@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Se supone que aquí se viene a relajarse, pero no hay más que jaleo.", "subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Cloud"}},
+ "2": {"text": "¿No hay na...?", "subs": {"ACTOR": "Barret"}},
+ "3": {"text": "¿Hola?...", "subs": {"ACTOR": "Barret"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "5": {"subs": {"ACTOR": "Recepcionista"}},
+ "6": {"subs": {"ACTOR": "Barret"}},
+ "7": {"subs": {"ACTOR": "Recepcionista"}},
+ "8": {"subs": {"ACTOR": "Recepcionista"}},
+ "9": {"text": "Bienvenidos.", "subs": {"ACTOR": "Recepcionista"}},
+ "10": {"text": "¡Qué susto, macho!", "subs": {"ACTOR": "Barret"}},
+ "11": {"text": "Ju, ju. Discúlpenme.", "subs": {"ACTOR": "Recepcionista"}},
+ "12": {"text": "¿Tienen habitaciones libres? Para dos hombres y tres mujeres.", "subs": {"ACTOR": "Barret"}}
+}

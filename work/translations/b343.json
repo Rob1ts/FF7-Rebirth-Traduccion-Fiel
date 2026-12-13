@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_05_0600_0100_00_mfa": {"text": "Uno, dos...", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0600_0110_00_mfa": {"text": "¡Enhorabuena!\r\n¡Habéis completado el Cactus Feliz!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0600_0200_00_snk": {"text": "Gracias a vosotros, siento que he recuperado\r\nel amor que casi había olvidado.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0400_00_snk": {"text": "Esa foto del Cactus Feliz...\r\n¿puedo enviársela a mi familia?", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0500_00_snk": {"text": "Mi mujer y mi hija lo han pasado mal por mi culpa.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0600_00_art": {"text": "Claro.", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_05_0600_0600_05_snk": {"text": "", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0700_00_snk": {"text": "Para animar a mi familia,\r\nprimero tengo que estar bien yo.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0700_05_snk": {"text": "", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0700_08_snk": {"text": "", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0800_00_snk": {"text": "Sí, soy yo... Ah, disculpe,\r\n¡ahora mismo voy!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0800_05_snk": {"text": "", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0600_0900_00_art": {"text": "Gracias por todo.", "subs": {"ACTOR": "Aeris"}}
+}

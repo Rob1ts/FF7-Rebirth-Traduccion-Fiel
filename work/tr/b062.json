@@ -1,0 +1,15 @@
+[
+ {"t": "Cloud, ¡es por aquí!", "s": ["Chadley"]},
+ {"t": "¡Sígueme sin perder de vista!", "s": ["Chadley"]},
+ {"t": "Aquí es.", "s": ["Chadley"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Chadley"]},
+ {"t": "¡Confirmada la activación de la torre de comunicaciones!", "s": ["Chadley"]},
+ {"t": "De inmediato, inicio la exploración de la zona de praderas", "s": ["Chadley"]},
+ {"t": "y voy calculando los hábitats de los monstruos\r\ny los materiales que se pueden recolectar.", "s": ["Chadley"]},
+ {"t": "Vosotros vais a ir\r\nal marjal, ¿verdad?", "s": ["Gurin"]},
+ {"t": "Sí, esa es la idea.", "s": ["Aeris"]},
+ {"t": "Resulta que hace un rato, mientras revisaba los carteles...", "s": ["Gurin"]},
+ {"t": "vi a unos tipos con capas negras\r\nque se metían en el marjal sin más.", "s": ["Gurin"]}
+]

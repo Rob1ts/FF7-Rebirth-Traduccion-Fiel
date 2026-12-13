@@ -1,0 +1,11 @@
+0| ¡Cloud, aprisa!
+1| ¡Hemos clavado la hora!
+2| ¿Viene al espectáculo?
+3| Lo siento.
+4| No puedo dejarle pasar\nsi no tiene entrada.
+5| ¿Quieres entrar al teatro?
+6| Sí.
+7| No.
+8| La función comenzará en breve. Por favor, procuren no llegar tarde.
+9| Ya ha concluido la función de hoy.\nEsperamos que vuelva en otra ocasión.
+13| Atención. Tenemos un mensaje para una espectadora.

@@ -1,0 +1,14 @@
+$C2610_MAIN_1800_1500_05_blt|バレット||
+$C2610_MAIN_1800_1600_00_cat|ケット・シー|もしもし　お困りですか？|¡Miau buenas! ¿Qué problema hay?
+$C2610_MAIN_1800_1700_00_blt|バレット|また　おまえか！|¡Si es el pesado este!
+$C2610_MAIN_1800_1800_00_cat|ケット・シー|よければ　ボクが部屋　用意しましょか？|Yo puedo conseguiros habitaciones.
+$C2610_MAIN_1800_1900_00_blt|バレット||
+$C2610_MAIN_1800_2000_00_blt|バレット|ぼったくろうってのか|Tú lo que quieres es timarnos.
+$C2610_MAIN_1800_2100_00_cat|ケット・シー|そんなことしませんて
+なんやったら　お代もボクが出させてもらいます|¡Prrr mis bigotes! Si no os iba a costar ni un guil.
+$C2610_MAIN_1800_2200_00_cld|クラウド|余計に　あやしい|Ahora sí que apesta a timo.
+$C2610_MAIN_1800_2300_00_cat|ケット・シー|うたぐり深いひとやな～！|¡Qué gente más desconfiada!
+$C2610_MAIN_1800_2400_00_cat|ケット・シー|キミ　悪いけど　もういちど確認してんか？|Disculpa, ¿podrías comprrrbarlo de nuevo?
+$C2610_MAIN_1800_2400_05_sma|フロント||
+$C2610_MAIN_1800_2400_08_sma|フロント||
+$C2610_MAIN_1800_2500_00_sma|フロント||

@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_05_0200_0200_05_mfa": {"text": "", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0200_0300_00_mfa": {"text": "Pues me pones en un aprieto...", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0200_0310_00_mfa": {"text": "¡Que pase el siguiente!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0200_0400_00_snk": {"text": "¡Vaya, vosotros por aquí!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_0500_00_snk": {"text": "Como hasta más tarde no llegan los peces gordos\r\na recibirme...", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_0600_00_snk": {"text": "estaba haciendo una inspección, o sea, turismo.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_0700_00_snk": {"text": "Ya he terminado el trabajo de hoy,\r\nasí que ahora es mi tiempo libre.", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_0800_00_art": {"text": "Ah... Ya veo.\r\nSi quieres, ¿lo hacemos juntos?", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_05_0200_0810_00_tif": {"text": "¿Eh?", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_05_0200_0900_00_snk": {"text": "¿De verdad?", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_1000_00_art": {"text": "Claro que sí.", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_05_0200_1100_00_snk": {"text": "¡Muchas gracias!", "subs": {"ACTOR": "Gerente de Shinra"}},
+ "$COSTT_QST_05_0200_1200_00_snk": {"text": "Entonces me adelanto\r\ny busco al Cactus Feliz.", "subs": {"ACTOR": "Gerente de Shinra"}}
+}

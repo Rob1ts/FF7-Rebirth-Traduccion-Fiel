@@ -1,0 +1,15 @@
+$C3230_MAIN_3900_2600_00_blt|バレット|だから　動けなくなっちまう
+もっと　ガーっといかねえと！|Por eso se te ha pasado la ocasión. Tienes que ser más lanzado, ¡tirarte a la piscina!
+$C3230_MAIN_3900_2700_00_cld|クラウド|あんたは　考えなさすぎる|Tú sí que piensas demasiado.
+$C3230_MAIN_3900_2800_00_blt|バレット|あー　たしかに……|No te lo niego...
+$C3230_MAIN_3900_2810_00_blt|バレット|オレたち　いいコンビかもな|No nos complementamos nada mal tú y yo.
+$C3230_MAIN_3900_2900_00_cld|クラウド|かもな|Puede ser.
+$C3230_MAIN_3900_3000_00_blt|バレット||
+$C3230_MAIN_3900_3000_05_blt|バレット||
+$C3230_MAIN_3900_3100_00_blt|バレット|ただな　もし想いがあるなら
+しっかり伝えておけよ|Antes hablaba en serio. Si quieres a alguien, dile lo que sientes...
+$C3230_MAIN_3900_3110_00_blt|バレット|後悔しないようにな|para no arrepentirte cuando sea tarde.
+$C3230_MAIN_3900_3200_00_cld|クラウド|ああ|Ya.
+$C3230_MAIN_4000_0000_07_red|レッドXIII||
+$C3230_MAIN_4000_0100_00_cld|クラウド|おちつけ|Tranquilízate.
+$C3230_MAIN_4000_0200_00_red|レッドXIII|無理だよ！|¡No puedo!

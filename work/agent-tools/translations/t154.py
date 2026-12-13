@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1500_0100_00_tif": "Voy a por todas.",
+    "$C2310_MAIN_1500_0200_00_tif": "¡Venga, ánimo!",
+    "$C2310_MAIN_1500_0300_00_tif": "¡No pienso perder!",
+    "$C2310_MAIN_1500_0400_00_tif": "Creo que gano. La suerte está de mi parte.",
+    "$C2310_MAIN_1500_0500_00_tif": "Sí, voy bien.",
+    "$C2310_MAIN_1500_0600_00_tif": "¡Ahora toca atacar! Qué emoción.",
+    "$C2310_MAIN_1500_0700_00_tif": "Voy a perder... ¡¿Qué hago?!",
+    "$C2310_MAIN_1500_0800_00_tif": "Ay... ¡Calma, calma!",
+    "$C2310_MAIN_1500_0900_00_tif": "¡Aún no me rindo!",
+    "$C2310_MAIN_1600_0100_00_tif": "¡¿Cómo?! ¡Bien, he ganado!",
+    "$C2310_MAIN_1600_0200_00_tif": "He perdido...\r\nCloud, eres demasiado bueno.",
+    "$C2310_MAIN_1700_0100_00_art": "¡Pues vamos a jugar una!",
+    "$C2310_MAIN_1700_0200_00_cld": "¿Hace falta que me contenga?",
+}

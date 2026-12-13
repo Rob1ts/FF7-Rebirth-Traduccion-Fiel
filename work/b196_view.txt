@@ -1,0 +1,21 @@
+$C3230_MAIN_1700_0410_00_cat|道化師|彼の名はアルフリード
+女神の贈り物を求め　旅に出た男のひとり|De nombre Alfredo, vino de otra tierra
+buscando el don de una diosa amada.
+$C3230_MAIN_1700_0500_00_cat|道化師|英雄になることを願い　戦いに身を投じたものの
+いまは　このように囚われの身でございます|Quiso ser un héroe, mas fracasó,
+y preso se halla tras la contienda.
+$C3230_MAIN_1710_0100_00_sys||<button=RS> 進むべき道を選ぼう|<button=RS> Elige qué quieres hacer.
+$C3230_MAIN_1710_0200_00_sys||腕を試す（チュートリアル）|Ver el tutorial de combate.
+$C3230_MAIN_1710_0300_00_sys||出口へ向かう|Salir y emprender la historia.
+$C3230_MAIN_1710_0310_00_sys||もう一度（チュートリアル）|Repetir el tutorial.
+$C3230_MAIN_1715_0050_00_cld|アルフリード|我が剣よ　ともに舞い踊ろう|¡Hora de empuñar la espada!
+Mi acero ansía danzar.
+$C3230_MAIN_1715_0100_00_cld|アルフリード|進むべきか　とどまるべきか|Avanzar o no avanzar...
+$C3230_MAIN_1720_0050_00_cld|アルフリード|先を急ごう|¡El tiempo apremia!
+$C3230_MAIN_1720_0100_00_cld|アルフリード|いまこそ鎖を断ち切り　飛び立とう|Es la hora de romper las cadenas
+y alzar el vuelo.
+$C3230_MAIN_1720_0200_00_cld|アルフリード|出せ　我が剣は復讐のためにある！|¡Soltadme! Mi espada clama venganza.
+$C3230_MAIN_1720_0300_00_art|ルーザ|アルフリード　だいじょうぶ？|Alfredo, ¿os han lastimado?...
+$C3230_MAIN_1720_0400_00_tif|ルーザ|アルフリード　助けにきたよ|Alfredo, ¡si os han apresado!...
+$C3230_MAIN_1720_0500_00_yfi|ルーザ|アルフリード　助けにきてあげたよ|Alfredo, vengo a vuestro lado.
+$C3230_MAIN_1720_0600_00_cld|アルフリード|ルーザ　どうしてここに？|¡Rosa! ¡¿Qué hacéis aquí?!

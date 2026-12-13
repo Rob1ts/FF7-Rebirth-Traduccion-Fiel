@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_0200_3200_00_mfk": {"text": "Las trampas para pájaros se pueden\r\nfabricar con el taller de objetos.", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_3300_00_blt": {"text": "Ya veo. Entonces\r\nprimero hay que hacer la trampa.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_3300_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0200_3400_00_blt": {"text": "Tranquilos.\r\nUna trampa para pájaros la hacemos en un momento, ¿verdad?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_3500_00_blt": {"text": "Tranquilos.\r\nYa tenemos la trampa para pájaros.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_3600_00_mmk": {"text": "¿En serio?\r\n¡Pues ya solo queda colocarla en el desierto!", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0300_0100_00_mmk": {"text": "Dicen que en la época de la República la gente cazaba pájaros a menudo.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0300_0200_00_mfk": {"text": "Qué pena me dan...", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0300_0300_00_mmk": {"text": "El abuelo dice que usaban trampas que no los herían,\r\npero que ya no se venden.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0300_0400_00_mmk": {"text": "Entonces no queda otra que hacerlas desde cero.", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0300_0500_00_mmk": {"text": "¡El señor mayor dice que ha conseguido el plano de la trampa!", "subs": {"ACTOR": "Niño"}},
+ "$CORLE_QST_05_0300_0600_00_mfk": {"text": "¡Cómo no! ¡Pues ya solo falta fabricarla!", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0300_0700_00_mfk": {"text": "¡Oye! ¡Dicen que la trampa para pájaros ya está lista!", "subs": {"ACTOR": "Niña"}}
+}

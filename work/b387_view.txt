@@ -1,0 +1,13 @@
+$SHOOT_QST_01_0200_0700_00_mma|宇宙騎士|いいぞ　敵を翻弄してやれ！|Vamos, ¡que sepan lo que es bueno!
+$SHOOT_QST_01_0200_0800_00_mma|宇宙騎士|よくやった　その調子で頼む！|Buen trabajo, ¡seguid así!
+$SHOOT_QST_01_0200_0900_00_mma|宇宙騎士|全機撃墜だ　すごいじゃないか！|No queda ninguna nave en pie. ¡Impresionante!
+$SHOOT_QST_01_0200_1000_00_mma|宇宙騎士|すばらしい命中率だ！|¡Tenéis una puntería excelente!
+$SHOOT_QST_01_0200_1100_00_mma|宇宙騎士|敵部隊の殲滅を確認　次の襲撃に備えろ！|Objetivos aniquilados. ¡Preparaos para el próximo asalto!
+$SHOOT_QST_01_0200_1200_00_mma|宇宙騎士|君の活躍には　目を見張るものがあるな|Ha sido un trabajo encomiable.
+$SHOOT_QST_01_0200_1300_00_mma|宇宙騎士|よーし　敵の戦力を大幅に削ったな！|¡Habéis diezmado las fuerzas enemigas!
+$SHOOT_QST_01_0200_1400_00_mma|宇宙騎士|勝利は目前だ　必ず勝って帰るぞ！|La victoria está al alcance de la mano. ¡Pronto volveremos a casa!
+$SHOOT_QST_01_0200_1500_00_mma|宇宙騎士|宇宙は広く美しい　我々の手で守らねばな|El universo es vasto y hermoso. Es nuestra responsabilidad protegerlo.
+$SHOOT_QST_01_0300_0100_00_mma|宇宙騎士|大丈夫か！|¡¿Estás bien?!
+$SHOOT_QST_01_0300_0200_00_mma|宇宙騎士|相手の動きを　よく見ろ！|¡Nunca pierdas de vista al enemigo!
+$SHOOT_QST_01_0300_0300_00_mma|宇宙騎士|持ち直せるか？|¿Puedes seguir adelante?
+$SHOOT_QST_01_0300_0400_00_mma|宇宙騎士|機体の損耗が激しい　回復を急げ！|El chasis ha sufrido graves daños. ¡Espabila!

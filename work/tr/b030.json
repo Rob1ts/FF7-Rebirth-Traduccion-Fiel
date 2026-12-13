@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "El pasadizo subterráneo llega hasta las afueras.\r\nPor ahora seguro que no hay nadie al acecho.", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Cuando salgáis, buscad una granja que hay cerca:\r\nes de un conocido mío, podéis fiaros de él.", "s": ["Broden"]},
+ {"t": "Y una cosa más...", "s": ["Broden"]},
+ {"t": "", "s": ["Broden"]},
+ {"t": "Toma.", "s": ["Broden"]},
+ {"t": "Es un terminal de fabricación.", "s": ["Broden"]},
+ {"t": "Una antigualla de la época de la República,\r\npero sirve para «fabricar objetos».", "s": ["Broden"]},
+ {"t": "Si te parece bien, úsalo.", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Broden"]}
+]

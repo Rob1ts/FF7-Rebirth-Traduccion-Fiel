@@ -1,0 +1,17 @@
+$GOLDE_QST_03_1700_0400_07_cld|クラウド||
+$GOLDE_QST_03_1700_0400_09_mfa|ダンサー|さあ　見てて！|¡Ya veréis!
+$GOLDE_QST_03_1700_0400_11_mfa|||¿Y bien?
+$GOLDE_QST_03_1700_0400_17_cld|クラウド||
+$GOLDE_QST_03_1700_0400_19_mfa|||
+$GOLDE_QST_03_1700_0400_21_mma|||
+$GOLDE_QST_03_1700_0400_27_cld|クラウド||
+$GOLDE_QST_03_1700_0400_35_mfa|||
+$GOLDE_QST_03_1700_0500_00_snk|神羅課長|おっと　失礼|Uy, un segundo...
+$GOLDE_QST_03_1700_0500_05_cld|クラウド||
+$GOLDE_QST_03_1700_0500_07_cld|クラウド||
+$GOLDE_QST_03_1700_0600_00_snk|神羅課長|どうしました
+えっ……ちょっと落ちついて|¿Qué pasa? Tranqui... más despacio.
+$GOLDE_QST_03_1700_0610_00_snk|神羅課長|ええ　それで状況は？
+なるほど……|Ajá. ¿Y cómo va la cosa? Entiendo...
+$GOLDE_QST_03_1700_0700_00_snk|神羅課長|わかりました　すぐに戻ります|Muy bien. En un rato me tenéis allí.
+$GOLDE_QST_03_1700_0700_05_snk|神羅課長||

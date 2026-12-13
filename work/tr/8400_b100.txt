@@ -1,0 +1,13 @@
+0| Kuééé...
+1| Muuuy bien. Cloud, lo primero que harás será\nbuscarle algo que echarle al buche.
+2| De acuerdo.
+3| Venga, yo le ayudo.
+4| Cuando tengas la comida,\ntráemela.
+5| Vaya, ¿no has encontrado verduritas?\nA ver, que piense...
+6| Yo preguntaría al del bar. Creo que tiene un huerto.
+7| He visto comprar verduras a ese timador\nque da "conferencias"...
+8| Quizá... deshacerse de esos pesados\nsea de utilidad, ¿no?
+9| El coleccionista que lleva el torneo de cartas\ndebe de tener un suministro de verduras... Pregúntale.
+10| Creo que en el juego ese\nde Choque en el Desierto daban verduras.
+11| ¿Por qué no participas en los desafíos\ndel club del combate? Está en el sótano.
+12| Ya verás como al final encuentras algo.

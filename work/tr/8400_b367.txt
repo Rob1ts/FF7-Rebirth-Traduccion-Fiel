@@ -1,0 +1,18 @@
+0| ¡El más musculitos es el director Dio!
+1| ¡Todos los luchadores son buenísimos!
+2| Hay centinelas de Shinra.\n¿Qué habrá pasado?
+3| Han reforzado la seguridad.
+4| Quizá ha venido algún pez gordo.
+5| ¿Qué hacen los centinelas aquí?
+6| Debe de haber algún alto cargo de Shinra.
+7| ¿Los centinelas también participan en el Musculiseo?
+8| Primero, pregunta a los testigos\ny luego, informa al director.
+9| ¿Has encontrado algún sitio para dejar los cuerpos?
+10| Echa un ojo también a las otras zonas.
+11| Sí, estamos en ello. Aún no sabemos nada.
+12| Lo primero es evacuar a los visitantes.
+13| La zona está cerrada al público.
+14| Lo siento, el acceso está restringido.
+15| Diría que es el mayor evento\ndesde que se abrió el Musculiseo.
+16| Me recuerda al mercado Muro.
+17| ¿Quién estará en la tropa de Dio?

@@ -1,0 +1,55 @@
+{
+ "0": {
+  "text": "¡Pásense a disfrutar del viaje\r\nen góndola por los aires de la plaza de la Noria!",
+  "subs": {
+   "ACTOR": "Megafonía"
+  }
+ },
+ "12": {
+  "text": "¿Qué narices pasa?",
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "14": {
+  "text": "¡Oye!...",
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "1": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "7": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "10": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ },
+ "13": {
+  "subs": {
+   "ACTOR": "Barret"
+  }
+ }
+}

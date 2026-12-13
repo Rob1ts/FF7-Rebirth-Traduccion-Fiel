@@ -1,0 +1,14 @@
+$C3230_MAIN_6050_0400_00_eln|イリーナ|させない！|¡Ni lo intentes!
+$C3230_MAIN_6050_0400_05_tif|ティファ||
+$C3230_MAIN_6050_0500_00_lud|ルード|よくやった|Muy bien.
+$C3230_MAIN_6050_0600_00_eln|イリーナ|まだまだです！|¡Pues aún no has visto nada!
+$C3230_MAIN_6100_0000_05_eln|イリーナ||
+$C3230_MAIN_6100_0000_08_lud|ルード||
+$C3230_MAIN_6100_0100_00_soc|ソッチ|お～っと　これは勝負あったか？|<i>¡Hala! ¡¿Ya está el pescao vendido?!</i>
+$C3230_MAIN_6100_0200_00_eln|イリーナ|笑わせないで　ねっ先輩！|¡Ni de coña! ¿Eh, Rude?
+$C3230_MAIN_6100_0200_05_lud|ルード||
+$C3230_MAIN_6100_0300_00_lud|ルード|ああ　勝負はこれからだ|Sí. Esto solo acaba de empezar.
+$C3230_MAIN_6100_0300_06_lud|ルード||
+$C3230_MAIN_6100_0400_00_dio|ディオ|ハローエブリワン！
+皆様　コロシアム中央にご注目ください|<i>¡Muy buenas, damas y caballeros! Les pido que dirijan su mirada al centro del coliseo.</i>
+$C3230_MAIN_6100_0400_11_lud|ルード||

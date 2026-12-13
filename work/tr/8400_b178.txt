@@ -1,0 +1,11 @@
+0| Lo de la noria fue un fiasco,\n¿no?
+1| La noria tiene una oferta\npara parejas ahora mismito.
+2| ¿Parejas... en plan tándem?
+3| Pues quién sabe...
+4| ¿Y los demás?
+5| Uy... a saber.
+7| ¿Estás listo?
+8| ¿Estabas dormido?
+9| Qué va.
+10| ¿Y de dónde salen esas marcas?
+12| Va, me has pillado.

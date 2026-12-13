@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_0970_00_ttv": "Y ahora, echemos un vistazo\r\na cómo va el torneo.",
+    "$C2310_MAIN_1100_0980_00_ttv": "Los jugadores que ya han perdido\r\ndisfrutan de partidas de exhibición.",
+    "$C2310_MAIN_1100_0990_00_ttv": "Siguen las partidas de exhibición\r\nde los jugadores eliminados.",
+    "$C2310_MAIN_1100_0991_00_ttv": "¡Empezamos con la primera partida!",
+    "$C2310_MAIN_1100_0992_00_ttv": "¡Seguimos con la segunda partida!",
+    "$C2310_MAIN_1100_0993_00_ttv": "¡Y la tercera partida!",
+    "$C2310_MAIN_1100_0994_00_ttv": "¡Y ahora la cuarta partida!",
+    "$C2310_MAIN_1100_0995_00_ttv": "¡Seguimos con la quinta partida!",
+    "$C2310_MAIN_1100_0996_00_ttv": "¡Para terminar, la sexta partida!",
+    "$C2310_MAIN_1100_0997_00_ttv": "Esto es todo por ahora.\r\n¡Sigue la emoción en cada partida!",
+    "$C2310_MAIN_1100_0998_00_ttv": "Esto es todo por ahora.\r\n¡No se despeguen de las partidas!",
+    "$C2310_MAIN_1100_0998_01_ttv": "Y ahora, seguimos\r\ninformando del torneo.",
+    "$C2310_MAIN_1100_0998_02_ttv": "Y ahora, seguimos\r\ninformando de las partidas.",
+}

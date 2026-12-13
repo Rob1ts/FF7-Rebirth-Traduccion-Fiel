@@ -1,0 +1,21 @@
+0| Si hubieran continuado,\nya estaríamos yendo rumbo a las estrellas.
+1| Otra vez no he podido ni clasificarme...
+2| Es que no sabes jugar.
+3| No puedes perder de vista al oponente.\nTienes que sentirlo en tus carnes.
+4| Si no pones todo tu ser,\n¡nunca podrás entrar en la clasificación!
+5| Vale, ¡te haré caso!
+6| Yo lo hago la próxima vez.\n¡Tendrás que observarme con atención!
+7| Mil gracias. ¡No te quitaré ojo de encima!
+8| Muy buenas, recluta espacial. ¿Quieres canjear tus puntos?
+9| ¿Quieres canjear los puntos antes de salir?
+10| ¡Gloria a los cadetes espaciales!
+11| ¡Nos vemos! ¡Mucha suerte!
+12| ¿Qué combates hay hoy?
+13| Estoy como un flan. ¡Qué ganazas!
+14| ¡Ese golpe final ha sido tremendo!
+15| Debería pillar un batido proteico antes de entrar.
+16| ¡Que esto ya va a empezaaar!
+17| El combate real es mucho más intenso que el 3D.
+18| ¡La tensión que paso con estos combates\nme mejora hasta la circulación!
+19| Bueno, ¿qué? ¿Vamos a ver músculos?
+20| Hoy compite un luchador que me encanta.

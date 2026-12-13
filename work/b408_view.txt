@@ -1,0 +1,41 @@
+$UNDRS_NPC_10_0600_1100_00_mfa||ぶっ飛ばされるまえに
+出ていくんだね|Vete antes de que te eche a patadas.
+$UNDRS_NPC_10_0600_1200_00_mfa||ウロチョロすんじゃないよ|¡¿Qué haces merodeando?!
+$UNDRS_NPC_10_0600_2500_00_mfa||チョコボか　モーグリか
+サボテンダーか……|¿Un chocobo o un moguri? Lo mismo un cactilio...
+$UNDRS_NPC_10_0600_2600_00_mfa||いっそ　トンベリ？
+どっきりでモルボル？|¿O quizá un tomberi? ¡Un molbol es más guay!
+$UNDRS_NPC_10_0600_2700_00_mfa||『戦争上等』
+『来やがれウータイ！』
+『砂漠でピース』……|"¡A las armas!", "¡Fuera Wutai!", "Paz en el desierto"...
+$UNDRS_NPC_10_0600_2710_00_mfa||う～ん　なんて描こうかな|¿Qué podría escribir?
+$UNDRS_NPC_10_0600_2800_00_mfa||『ようこそ　反神羅連絡会』
+とかでもいいかも！|¡Ya lo tengo! "¡Bienvenido, comité anti-Shinra!".
+$UNDRS_NPC_10_0600_2900_00_mma||いいよな　おまえらは野菜が食えて
+ちょっとぐらい俺が食っても
+バレねえよな？|Qué suerte que podáis comer tantas verduras. No pasará nada si me agencio unas poquitas, ¿no?
+$UNDRS_NPC_10_0600_3100_00_mma||砂あびって　気持ちいいのか？
+俺もやってみようかな|¿En serio les gustan los baños de arena? Lo mismo debería probarlo yo también...
+$UNDRS_NPC_10_0600_3300_00_mfa||この毛並みなら　いけそうだね
+次のレースは死んでも勝ちな|Tienes un plumaje la mar de lustroso. Tú vas a ganar a la próxima, te lo digo yo.
+$UNDRS_NPC_10_0600_3500_00_mfa||世話なんて　適当でいいんだよ
+情が移ると別れがつらくなっちまうだろ|No hay que encariñarse de los chocobos, que si no sufres mucho cuando se van.
+$UNDRS_NPC_10_0600_3700_00_mma||チョコボの砂あびはね
+体をキレイにするだけじゃなく
+リラックス法でもあるんだ|Los baños de arena no solo dejan a los chocobos bien limpitos, sino que también los relajan.
+$UNDRS_NPC_10_0600_3800_00_mma||やっても　変わらないと思う？|¿Te parece una pamplina?
+$UNDRS_NPC_10_0600_3900_00_mma||でもね　やるのとやらないのとじゃ
+ぜんぜん違うよ|Créeme que funciona. ¡Marca un antes y un después!
+$UNDRS_NPC_10_0600_4000_00_mma||なにより　羽で砂が舞う光景が
+美しくてね|Además, es todo un espectáculo verlos revolcarse en la arena.
+$UNDRS_NPC_10_0600_4010_00_mma||君もいちど　見てみるといいよ|Compruébalo y verás.
+$UNDRS_NPC_10_0600_4100_00_mma||おまえも飲むか？|¿Una copita?
+$UNDRS_NPC_10_0600_4200_00_mma||見ろよこの銃　すげえだろ|Mira esta preciosidad. No está mal, ¿eh?
+$UNDRS_NPC_10_0600_4300_00_mma||俺はチョコボレースより
+ビーストバトルグラウンド派だね|Yo prefiero la palestra de las bestias a las carreras de chocobos, la verdad.
+$UNDRS_NPC_10_0600_4400_00_mma||また　チョコボを盗んでこねえと|Pronto debería birlar otro chocobo.
+$UNDRS_NPC_10_0600_4500_00_mma||部屋を荒らすんじゃねえぞ|No ensucies nada.
+$UNDRS_NPC_10_0600_4600_00_mfa||ゲス様は仕事中よ|El señor Gas está currando.
+$UNDRS_NPC_10_0600_4700_00_mfa||あら　遊びにきたの？|¿Quieres divertirte un rato?
+$UNDRS_NPC_10_0600_4800_00_mfa||うふふ　新入りの洗礼は受けた？|¿Ya te has iniciado, pipiolo?
+$UNDRS_NPC_10_0600_6100_00_mma||今月のみかじめ料はどうなってる|¿Cómo nos ha ido este mes con la recaudación?

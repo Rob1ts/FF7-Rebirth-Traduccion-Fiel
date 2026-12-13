@@ -1,0 +1,26 @@
+$GOLDS_BOS_18_7000_16700_00_koc|コッチ|ケット・シー選手　ダウーーーン！
+こうなっては　ただのぬいぐるみです！|¡Cait Sith queda fuera de combate! ¡Se le han quedado ojitos de muñeco!
+$GOLDS_BOS_18_7000_16800_00_soc|ソッチ|ケット・シー選手　故障か～？
+キッズの夢を壊すなよ～|¿Habrá tenido Cait Sith un cortocircuito? ¡Tapen los ojos a los más pequeños!
+$GOLDS_BOS_18_7000_16900_00_koc|コッチ|クラウド選手　立ち上がった～！
+さあ　ここから反撃です！|¡Cloud se pone en pie! ¡Aún le queda mucha guerra que dar!
+$GOLDS_BOS_18_7000_17000_00_soc|ソッチ|クラウド選手が戦線へと復帰！
+ここから　挽回したいところです|¡Cloud vuelve a la acción! Veamos si puede remontar.
+$GOLDS_BOS_18_7000_1700_00_koc|コッチ|エアリス選手
+見事なサポートを見せます！|¡Aeris sí que sabe lo que es apoyar a los colegas!
+$GOLDS_BOS_18_7000_17100_00_koc|コッチ|立ち上がるバレット選手
+借りは気合いで返してもらいましょう！|Barret aún quiere dar caña. ¿Vendrá con fuerzas renovadas?
+$GOLDS_BOS_18_7000_17200_00_soc|ソッチ|戦線に復帰するバレット選手
+豪快に　戦局をひっくり返せるか！|Barret vuelve a la acción. ¡Vamos a ver si logra tomar la delantera a base de disparos!
+$GOLDS_BOS_18_7000_17300_00_koc|コッチ|さあ　戦線に戻ったティファ選手
+観客席に歓喜の雄叫びがこだまします！|Tifa se levanta para seguir peleando. ¡El público estalla de alegría!
+$GOLDS_BOS_18_7000_17400_00_soc|ソッチ|再び立ち上がるティファ選手
+勝利への執念を見せつけられるか！|Tifa se alza de nuevo. ¡Esta chica no se rinde mientras la victoria está en juego!
+$GOLDS_BOS_18_7000_17500_00_koc|コッチ|エアリス選手が戻ってきました
+慎重に攻めていきましょう！|Aeris está de vuelta con nosotros. ¡Esta vez deberá ser más precavida!
+$GOLDS_BOS_18_7000_17600_00_soc|ソッチ|懸命に立ち上がるエアリス選手！
+観客席からも安堵の吐息が漏れます|¡Aeris se alza con la cabeza bien alta! ¡Se palpa en el ambiente el alivio del público!
+$GOLDS_BOS_18_7000_17700_00_koc|コッチ|レッド選手が戦線へと復帰！
+これ以上人前で無様な姿はさらせません|¡Red ha vuelto a sacar las garras! ¡Y no está dispuesto a volver a caer redondo delante del público!
+$GOLDS_BOS_18_7000_17800_00_soc|ソッチ|立ち上がり　奮い立つレッド選手
+獣の誇りをかけ　再び戦いに挑みます！|¡Red nos enseña los caninos! ¡Volverá a poner en juego su orgullo!

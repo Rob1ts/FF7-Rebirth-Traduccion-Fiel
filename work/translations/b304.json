@@ -1,0 +1,16 @@
+{
+ "$COSTT_NPC_10_0600_18400_00_sfa": {"text": "¡Hola!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18500_00_sfa": {"text": "Si quieres alquilar un chocobo,\r\nprimero compra el bono de alquiler.", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18600_00_sfa": {"text": "¡Hola! Si es sobre chocobos,\r\n¡déjamelo a mí!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18700_00_sfa": {"text": "¡Gracias!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18800_00_sfa": {"text": "Ya estás registrado como socio de alquiler\r\nde chocobos, así que úsalos cuando quieras.", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_18900_00_sfa": {"text": "¡Muchas gracias!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_19000_00_sfa": {"text": "¡Esperamos que vuelvas pronto!", "subs": {"ACTOR": "Moza de cuadra"}},
+ "$COSTT_NPC_10_0600_20000_00_mfa": {"text": "¡Bienvenido!", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_20100_00_mfa": {"text": "¡Muchas gracias!", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_20200_00_mfa": {"text": "¡Bienvenido!", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_20300_00_mfa": {"text": "¡Muchas gracias!", "subs": {"ACTOR": "Dependienta"}},
+ "$COSTT_NPC_10_0600_2100_00_mma": {"text": "Oye, ¿no has visto a mi pareja de juego?"},
+ "$COSTT_NPC_10_0600_2200_00_mma": {"text": "¡No encuentro pareja de juego!"},
+ "$COSTT_NPC_10_0600_2300_00_mma": {"text": "Antes me he acercado a mi pareja con demasiada agresividad\r\ny me ha dado una bofetada."}
+}

@@ -1,0 +1,21 @@
+$UNDRS_QST_05_0200_0300_00_mma|カードコレクター|私は　カジノを仕切っていてね
+連中には手を焼いていたんだ|Verás, ese casino lo llevo yo, y ya no sabía qué hacer con esos tres.
+$UNDRS_QST_05_0200_0400_00_mma|カードコレクター|カードバウターは全員で３人
+その調子で　残りも倒してもらえると助かる|Quiero que ganes a los tres. Vas bien, así que sigue así. Me harás un favor enorme.
+$UNDRS_QST_05_0200_0500_00_mma|カードコレクター|そうだな　報酬は野菜でどうかな？
+よろしく頼むよ|Si los ganas a todos, te regalo verdura de premio, ¿va? ¡Mucha suerte!
+$UNDRS_QST_05_0200_0510_00_mma|カードコレクター|カードバウターは全員で３人
+その調子で　残りも倒してもらえると助かる|Quiero que ganes a los tres. Vas bien, así que sigue así. Me harás un favor enorme.
+$UNDRS_QST_05_0200_0520_00_mma|カードコレクター|よろしく頼むよ|¡Mucha suerte!
+$UNDRS_QST_05_0200_0600_00_mma|カードコレクター|それじゃあ　うちのカードを見ていってくれ
+カードバウトの役に立つかもしれない|Echa un vistazo a mi colección. No te vendría mal mejorar tu baraja.
+$UNDRS_QST_05_0200_0700_00_mma|カードコレクター|助かったよ　これは礼だ
+受け取ってくれ|Me has ayudado un montón, así que toma un regalito.
+$UNDRS_QST_05_0200_0800_00_mma|カードコレクター|そうだ　きみのような凄腕バウターに
+オススメのカードがあるんだ|Hay cartas que serían idóneas para un jugador tan ducho como tú.
+$UNDRS_QST_05_0200_0900_00_mma|カードコレクター|ぜひ　見ていってくれ|Echa un vistazo.
+$UNDRS_QST_05_0900_0100_00_mma|カードコレクター|来たね　なんでも屋くん|Muy buenas, mercenario.
+$UNDRS_QST_05_0900_0200_00_mma|カードコレクター|きみが勝ってくれたおかげで|Gracias a tu racha de victorias...
+$UNDRS_QST_05_0900_0210_00_mma|カードコレクター|下火になっていたクイーンズ・ブラッドに
+また　火がついたよ|se está reavivando el interés por el sangre de la reina.
+$UNDRS_QST_05_0900_0300_00_mma|カードコレクター|これで　しばらくは稼げそうだ|Así que el negocio va viento en popa.

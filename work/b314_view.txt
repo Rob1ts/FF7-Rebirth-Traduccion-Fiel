@@ -1,0 +1,24 @@
+$GOLDS_BOS_17_7100_7000_00_soc|ソッチ|主人の受けた仕打ちに　アプスちゃんも
+ヨダレをダラダラと垂らして
+怒っております！|Apsito ya saliva, deseoso de vengarse. ¡No soporta que traten mal a su amo!
+$GOLDS_BOS_17_7100_7100_00_koc|コッチ|心の傷を癒やすには
+新たなお嫁さんとの恋しかありません！|¡El mal de amores solo se cura con el cariño de una moza nueva!
+$GOLDS_BOS_17_7100_7200_00_soc|ソッチ|みなさま　ドンのラブゲームを
+いっしょに応援しましょう！|¡Señoras y señores! ¡Animemos juntos a Don Corneo en su búsqueda amorosa!
+$GOLDS_BOS_17_7100_7300_00_koc|コッチ|アプスちゃん　ゴクゴクターイム！|¡Un brindis por Apsito!
+$GOLDS_BOS_17_7100_7400_00_koc|コッチ|さあ　鼻息荒く興奮するアプスちゃん
+もう止められません！|Ya no hay quien calme a Apsito. ¡Va a estallar de furia!
+$GOLDS_BOS_17_7100_7500_00_soc|ソッチ|アプスちゃん　ギンギンです！
+警告　逃げろ逃げろ～|¡Apsito está que echa humo! ¡Mejor salir pitando!
+$GOLDS_BOS_17_7100_7600_00_soc|ソッチ|大興奮のアプスちゃんに
+観客席も煽られております！|¡La furia de Apsito abruma incluso a nuestro querido público!
+$GOLDS_BOS_17_7100_7700_00_koc|コッチ|これぞ　ドン・コルネオ！
+ありったけのラブをアピールだ|¡Bravo, Don Corneo! ¡Un día más, vuelve a triunfar el amor!
+$GOLDS_BOS_17_7100_7800_00_koc|コッチ|みなさま
+いまがシャッターチャンスで～す！|¡Señoras y señores! ¡No olviden inmortalizar este momento!
+$GOLDS_BOS_17_7100_7900_00_soc|ソッチ|ドン＆アプスちゃん
+おおいに会場を沸かせます！|¡Don Corneo y Apsito hacen enloquecer a nuestro público!
+$GOLDS_BOS_17_7100_8000_00_soc|ソッチ|アプスちゃん　実にイイ笑顔です！|¡Miren qué sonrisa nos regala Apsito!
+$GOLDS_BOS_17_7100_8100_00_koc|コッチ|アプスちゃんの熱烈ハ～グ！
+もう　アナタを離さない|¡Qué apretujón más apasionado! ¡Apsito no quiere volver a decir adiós!
+$GOLDS_BOS_17_7100_8200_00_koc|コッチ|アプスちゃん　強引に押し倒した～！|¡Apsito es capaz de tumbar a cualquiera en un pispás!

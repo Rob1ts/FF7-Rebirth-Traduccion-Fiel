@@ -1,0 +1,17 @@
+[
+ {"t": "Hola. ¿Qué haces?", "s": ["Cloud"]},
+ {"t": "Te estaba buscando, Cloud.", "s": ["Aeris"]},
+ {"t": "Ah, ¿sí?", "s": ["Cloud"]},
+ {"t": "¿Tienes algo que hacer en la librería?", "s": ["Aeris"]},
+ {"t": "Oye, ¿tienes un rato después?", "s": ["Aeris"]},
+ {"t": "¿No te apetece subir a lo alto de la torre?", "s": ["Aeris"]},
+ {"t": "¿No te apetece subir a lo alto de la torre?", "s": []},
+ {"t": "Venga, vamos.", "s": []},
+ {"t": "No hay más remedio...", "s": []},
+ {"t": "No tengo tiempo.", "s": []},
+ {"t": "Venga, vamos.", "s": ["Cloud"]},
+ {"t": "¿En serio? ¡Bien!", "s": ["Aeris"]},
+ {"t": "No hay más remedio...", "s": ["Cloud"]},
+ {"t": "¡Qué forma de decirlo!", "s": ["Aeris"]},
+ {"t": "Pero bueno, da igual.", "s": ["Aeris"]}
+]

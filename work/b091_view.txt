@@ -1,0 +1,15 @@
+$C2630_MAIN_0400_0510_00_ges|ロンリー・ゲス|クラウド？　クラウドだったよな|Cloud... Así se llamaba, ¿no?
+$C2630_MAIN_0400_0600_00_gas|ブラザー・ガス|クラウドであってます　ボス|Eso es, jefe.
+$C2630_MAIN_0400_0700_00_ges|ロンリー・ゲス|で　そのクラウドってのは|A ver que le ponga cara...
+$C2630_MAIN_0400_0710_00_ges|ロンリー・ゲス|おまえか？　おまえか？　おまえか？|¿Eres tú? ¿O tú? ¿O más bien tú?
+$C2630_MAIN_0400_0710_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_0800_00_ges|ロンリー・ゲス|それともまさか　おまえか？|¿No me digas que eres tú?
+$C2630_MAIN_0400_0800_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_0900_00_ges|ロンリー・ゲス|って　本当はわかってるよ
+おまえが　クラウドだろ！|¡Ya sé, ya sé! ¡Tú eres Cloud!
+$C2630_MAIN_0400_0900_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_1000_00_cld|クラウド|どこかで会ったか？|¿Nos conocemos?
+$C2630_MAIN_0400_1100_00_ges|ロンリー・ゲス|おいおい　初対面に決まってんだろ|¡Juas! ¡Te aseguro que nunca nos hemos visto!
+$C2630_MAIN_0400_1100_05_gas|ブラザー・ガス||¡Eso fijo!
+$C2630_MAIN_0400_1110_00_ges|ロンリー・ゲス|オレ様と会って
+オレ様を忘れるヤツがいるもんか|¡Lo tendrías grabado a fuego, créeme!

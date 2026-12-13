@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_0600_0100_00_red": "Antaño, en estos mares\r\nestuvo la capital de la República de Junon.",
+    "$C2120_MAIN_0600_0200_00_red": "Dicen que era una ciudad sobre el mar,\r\nformada por enormes barcos unidos entre sí.",
+    "$C2120_MAIN_0600_0300_00_red": "Pero aquella ciudad floreciente\r\nsucumbió al ataque de Shinra y yace en el fondo del mar.",
+    "$C2120_MAIN_0600_0400_00_red": "Y en tierra firme, mirando al mar, Shinra levantó\r\nuna ciudad de acero que no se hunde.",
+    "$C2120_MAIN_0600_0500_00_red": "Es como el túmulo de la República...\r\nAl menos, así me contaron la historia.",
+    "$C2120_MAIN_0700_0100_00_blt": "Esto es un pueblo pesquero,\r\nasí que barcos hay, claro.",
+    "$C2120_MAIN_0700_0200_00_blt": "Pero les llegó una orden de arriba para prohibir la pesca\r\ny no saben cuánto durará.",
+    "$C2120_MAIN_0700_0300_00_blt": "Si no queremos meter al pueblo en líos,\r\nva a ser difícil que nos presten un barco.",
+    "$C2120_MAIN_0700_0400_00_blt": "Dicen que antes salían un poco mar adentro\r\ny sacaban peces como casas.",
+    "$C2120_MAIN_0700_0500_00_blt": "Pero desde que hay un reactor de mako en el fondo del mar\r\nno paran de salir monstruos y no pescan nada.",
+    "$C2120_MAIN_0700_0600_00_blt": "Maldita sea Shinra... También han destrozado el mar.",
+    "$C2120_MAIN_0800_0100_00_art": "Dicen que Shinra prepara\r\nun evento enorme en la ciudad de arriba.",
+    "$C2120_MAIN_0800_0200_00_art": "¿Qué será?",
+}

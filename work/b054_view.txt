@@ -1,0 +1,16 @@
+$C2620_MAIN_2700_0500_00_mma||どっかに　いいチョコボと
+いい騎手が落ちてねえかな|Pues como no nos caigan del cielo...
+$C2620_MAIN_2800_0100_00_mma|スタッフ|こちらは　騎手控室です
+関係者以外は　お入りいただけません|Disculpe, este es el salón de los jinetes. Solo pueden pasar ellos.
+$C2620_MAIN_2800_0300_00_mma|スタッフ|お客様は入れません|Los espectadores no pueden entrar.
+$C2620_MAIN_2900_0100_00_tif|ティファ|クラウド　体調はいいの？|¡Cloud! ¿Ya estás mejor?
+$C2620_MAIN_2900_0200_00_cld|クラウド|ああ　寝たらよくなった|Sí, dormir me ha sentado bien.
+$C2620_MAIN_2900_0300_00_tif|ティファ|よかった|Me alegro.
+$C2620_MAIN_2900_0400_00_tif|ティファ|で　さっそく遊びまわってるんだ|¡Ya veo! Te ha faltado tiempo para irte por ahí...
+$C2620_MAIN_2900_0500_00_cld|クラウド|いや……|Bueno...
+$C2620_MAIN_2900_0600_00_art|エアリス|ティファは　休憩？|¿Descansando un poco, Tifa?
+$C2620_MAIN_2900_0700_00_yfi|ユフィ|ティファはなにしてんの　休憩？|¿Descansando las piernas, Tifa?
+$C2620_MAIN_2900_0800_00_tif|ティファ|うん　ちょっと目がチカチカしちゃって|Es que me sentía un poco mareada.
+$C2620_MAIN_2900_0900_00_cld|クラウド|大丈夫か？|¿Estás bien?
+$C2620_MAIN_2900_1000_00_tif|ティファ|うん　でも慣れないよね　こんなの
+キラキラして　別世界だもん|Sí, aunque creo que mis ojos no se acostumbrarán nunca a tanto brillo.

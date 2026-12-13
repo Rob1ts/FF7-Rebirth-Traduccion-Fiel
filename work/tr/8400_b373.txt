@@ -1,0 +1,13 @@
+0| Tengo muchas ganas de subirme a la noria.
+1| A mí lo que me gusta es la emoción de la espera.
+2| ¡Sabía que iba a haber un montón de parejas!
+3| Qué nervios me están entrando...
+4| La noria es parada obligatoria.
+10| La noria es una experiencia inolvidable;\n¡el mejor de los recuerdos!
+11| Disfrutarán en compañía de un maravilloso viaje\npor paisajes dorados.
+12| ¿Todo listo para subir a la noria?
+13| Vivirán momentos inolvidables junto a sus seres queridos.
+14| Con estos puntos, puede comprarle un bonito regalo\na esa persona tan especial.
+15| ¿Desea canjear sus puntos dorados?
+16| Dese una vuelta en la noria.\nLe aseguro que lo pasará de maravilla.
+17| Espero de corazón que esté disfrutando del Gold Saucer.

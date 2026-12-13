@@ -1,0 +1,11 @@
+0| Yo soy descendiente de los Cetra.
+1| Y esa piedra nos pertenece, ¿verdad?
+2| Vamos, que vienes a reclamarla, ¿no? Entiendo.
+4| Zagala, si lo que dices es cierto,\nestaré más que encantado de entregártela.
+5| Aunque con una condición.
+6| ¡El evento especial del Musculiseo!
+7| ¡El combate por el nombre del parque!
+8| ¡La tropa de Dio contra el clan Corneo!
+9| Si perdemos,\nel Gold Saucer se convertirá en Corneolandia.
+10| ¡¿Qué pasa, genteee?!
+11| ¡Se ha arrojado el guante!

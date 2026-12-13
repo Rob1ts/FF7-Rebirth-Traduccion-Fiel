@@ -1,0 +1,21 @@
+$UNDRS_QST_06_0100_0200_00_mma|マスター|あんた　野菜が欲しいんだって？|Me han dicho que buscas verdura, ¿no?
+$UNDRS_QST_06_0100_0210_00_cld|クラウド|ああ|Sí.
+$UNDRS_QST_06_0100_0300_00_mma|マスター|なら　崖の上に畑があるからよ
+勝手にとってっていいぞ|Pues estás de suerte. Tengo un huerto en el cabo; ve y coge lo que quieras.
+$UNDRS_QST_06_0100_0400_00_mma|マスター|ずっとほったらかしだが　なんかあるだろ
+ほら　これで行けるからよ|Hace tiempo que no subo a adecentarlo, pero algo habrá. Toma la llave.
+$UNDRS_QST_06_0100_0500_00_mma|マスター|ただ　あそこはモンスターが出るからよ
+気をつけるんだな|Suele haber monstruos por esos lares, así que estate atento.
+$UNDRS_QST_06_0200_0100_00_mma|マスター|日当たりがいいところに畑を作ったものの
+道が険しすぎてな　ほったらかしよ|Siempre quise un huerto donde diera bien la luz del sol. Pero es una zona peligrosa, y lo tengo abandonado.
+$UNDRS_QST_06_0200_0200_00_mma|マスター|ずっと　放置しちまってるが
+すこしは生き残ってんだろ|No lo he cuidado como es debido, pero seguro que queda algo de verdura.
+$UNDRS_QST_06_0300_0100_00_grb|グリングリン|邪魔になるから　ぼくはここで待ってるよ
+野菜　頼んだよ|No quiero estorbarle, así que le espero aquí. Suerte con la verdura.
+$UNDRS_QST_06_0300_0200_00_grb|グリングリン|また行くの？
+じゃあ　ここで待ってるね|¿Otra vez va a entrar? Le espero aquí.
+$UNDRS_QST_06_0500_0100_00_grb|グリングリン|野菜　なかったの？|¿No quedaba verdura?
+$UNDRS_QST_06_0500_0200_00_grb|グリングリン|野菜　手に入ったみたいだね！|¡Veo que trae un manojillo!
+$UNDRS_QST_06_0500_0300_00_grb|グリングリン|おかえり|Estupendo.
+$UNDRS_QST_06_0600_0100_00_mma|マスター|野菜は手に入ったか　そうか……
+ほったらかし農業　案外イケるもんだな|Así que ¿todavía había verdura en buen estado? Quién iba a pensar que la tierra se trabaja sola...

@@ -1,0 +1,15 @@
+[
+ {"t": "Claro.", "s": ["Cloud"]},
+ {"t": "Pues vamos a otro sitio.", "s": ["Tifa"]},
+ {"t": "Por aquí, por aquí.", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Tifa debería estar muerta: la maté yo.", "s": ["Sephiroth"]},
+ {"t": "¿Y entonces quién es esa?", "s": ["Sephiroth"]},
+ {"t": "Desde luego, no se puede uno descuidar ni un instante.", "s": ["Sephiroth"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Tiene mala cara, ¿eh?\r\n¿Le molesta alguna vieja herida de guerra?", "s": ["Encargado del hotel"]},
+ {"t": "Francamente, yo también vengo de Shinra.\r\nAhora regento una humilde posada, pero de vez en cuando las viejas heridas me duelen igual.", "s": ["Encargado del hotel"]}
+]

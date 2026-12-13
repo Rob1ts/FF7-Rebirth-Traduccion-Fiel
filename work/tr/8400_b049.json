@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Dio"}},
+ "1": {"text": "¡Mira, un juego de carreras!\r\nSeguro que te gusta.", "subs": {"ACTOR": "Aeris"}},
+ "2": {"text": "¿Una partida?", "subs": {"ACTOR": "Aeris"}},
+ "3": {"text": "Pero es solo un juego...", "subs": {"ACTOR": "Cloud"}},
+ "4": {"text": "¿No te apetece?", "subs": {"ACTOR": "Aeris"}},
+ "5": {"text": "Bueno, a ver cómo de realista es.", "subs": {"ACTOR": "Cloud"}},
+ "6": {"text": "¡Esto es genial!\r\n¡Si tienen hasta un juego de motos!", "subs": {"ACTOR": "Tifa"}},
+ "7": {"text": "Parece hecho para ti.", "subs": {"ACTOR": "Tifa"}},
+ "8": {"text": "Pero es solo un juego...", "subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Veo que no te interesa demasiado.", "subs": {"ACTOR": "Tifa"}},
+ "10": {"text": "Bueno, a ver cómo de realista es.", "subs": {"ACTOR": "Cloud"}},
+ "11": {"text": "¡El paraíso de los juegooos!\r\nVa, va. ¿Cuál probamos?", "subs": {"ACTOR": "Yuffie"}},
+ "12": {"text": "Te gustan las motos, ¿eh?\r\n¡Me lo chivaron Aeris y Tifa!", "subs": {"ACTOR": "Yuffie"}}
+}

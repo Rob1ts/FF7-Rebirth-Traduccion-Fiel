@@ -1,0 +1,13 @@
+0| el arte de la mentira tiene más miga de la que parece.
+1| Vamos a hacer un ejercicio en grupo\npara que sus deis cuenta de lo que digo.
+2| Vamos a contar mentiras.
+3| Y necesito que un voluntario intente adivinar\nquién dice la verdá y quién no.
+4| ¡Eh, tú! ¡Has venío en el mejor momento!
+5| ¿Te importa colaborar como voluntario pa la clase?
+6| Por supuesto, no te lo pido de gratis.\n¡Te tengo reservao un premio de aúpa!
+7| Ganarlo es muy fácil: solo necesito que hables con mis aprendices.
+8| Hay cuatro personas que te van a contar una mentira\ny una que dirá la verdá.
+9| ¡A esa es a la que tienes que encontrar!
+10| Por cierto, hay que abonar una pequeña aportación para participar.\nNo te importa, ¿no?
+11| ¡El mejor bebercio de la cárcel está en el Libertad Provisional!\n¡Es el único bar que sirve el cóctel Cañón Cosmo!
+12| ¿Conoces el Libertad Provisional?\n¡Ahí sirven licor de primera calidad, sin impurezas!

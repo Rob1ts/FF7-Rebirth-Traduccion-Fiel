@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"subs": {"ACTOR": "Barret"}},
+ "2": {"subs": {"ACTOR": "Barret"}},
+ "3": {"text": "¡Holitas!", "subs": {"ACTOR": "¿?"}},
+ "4": {"text": "¿Y esas caras tan largas?", "subs": {"ACTOR": "¿?"}},
+ "5": {"subs": {"ACTOR": "Barret"}},
+ "6": {"text": "¡Os puedo leer la patita si queréis!", "subs": {"ACTOR": "¿?"}},
+ "7": {"text": "Un prrrvenir felinástico...\r\nY si no es así, ¡no se admiten reclamaciones!", "subs": {"ACTOR": "¿?"}},
+ "8": {"text": "¿Y ahora esto qué es?", "subs": {"ACTOR": "Barret"}},
+ "9": {"text": "¡Aquí! ¡Un poquitito más arriba!", "subs": {"ACTOR": "¿?"}},
+ "10": {"subs": {"ACTOR": "Barret"}},
+ "11": {"text": "Me llamo Cait Sith, ¡y puedo prrrdecir el futuro!", "subs": {"ACTOR": "Cait Sith"}},
+ "12": {"text": "¡Miauncantado!", "subs": {"ACTOR": "Cait Sith"}}
+}

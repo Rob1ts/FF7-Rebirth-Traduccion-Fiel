@@ -1,0 +1,17 @@
+$C3230_MAIN_4600_0110_00_cld|クラウド|ああ|Bien.
+$C3230_MAIN_4600_0200_00_red|レッドXIII|つきあってくれて　ありがとね|Gracias por acompañarme hoy.
+$C3230_MAIN_4600_0200_05_cld|クラウド||
+$C3230_MAIN_4700_0000_05_cid|シド||
+$C3230_MAIN_4700_0100_00_cid|シド|明日は客席から応援するぜ　がんばれよ|Ey, mañana iré a animarte. ¡Te quiero dándolo todo!
+$C3230_MAIN_4700_0100_05_cat|ケット・シー||
+$C3230_MAIN_4800_0100_00_eln|イリーナ|わたし　よく知らなかったんで
+勉強したんですけど|Era un tanto ignorante, así que me puse a hincar los codos.
+$C3230_MAIN_4800_0200_00_eln|イリーナ|約束の地が　ついに判明なんて
+すごいことですよね|¡Y ahora no me creo que hayamos encontrado la tierra prometida!
+$C3230_MAIN_4800_0200_05_lud|ルード||
+$C3230_MAIN_4800_0300_00_lud|ルード|まだ　確実というわけではない|Aún no lo sabemos con certeza.
+$C3230_MAIN_4800_0400_00_tsu|ツォン|『古代種の神殿こそが約束の地である』
+その説は　昔から根強くあった|Siempre se ha dicho que el Templo de los Ancianos es, en realidad, la tierra prometida.
+$C3230_MAIN_4800_0400_05_eln|イリーナ||
+$C3230_MAIN_4800_0500_00_eln|イリーナ|古代種が行こうとしてるんだし
+絶対そうですよ　泳がせて正解でしたね|Hicimos bien en dejar a la de los Ancianos a su aire para que nos lleve hasta allí.

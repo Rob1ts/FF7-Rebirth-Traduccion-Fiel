@@ -1,0 +1,30 @@
+$GOLDS_NPC_10_0500_5200_00_mma||開発を進めてたらいまごろ
+宇宙に行けたかもしれないのにな|Si hubieran continuado, ya estaríamos yendo rumbo a las estrellas.
+$GOLDS_NPC_10_0500_5300_00_mma||またランキングに入れなかった……|Otra vez no he podido ni clasificarme...
+$GOLDS_NPC_10_0500_5400_00_mfk||プレイが雑になってるよ|Es que no sabes jugar.
+$GOLDS_NPC_10_0500_5500_00_mfk||敵の挙動をもっとよく見ないと
+あと　音もちゃんと聞いてね|No puedes perder de vista al oponente. Tienes que sentirlo en tus carnes.
+$GOLDS_NPC_10_0500_5600_00_mfk||五感をフルに使わないと
+ランキング入りは難しいよ|Si no pones todo tu ser, ¡nunca podrás entrar en la clasificación!
+$GOLDS_NPC_10_0500_5700_00_mma||はい　師匠
+ありがとうございます！|Vale, ¡te haré caso!
+$GOLDS_NPC_10_0500_5800_00_mfk||次は　わたしがやるから
+しっかり目に焼きつけて|Yo lo hago la próxima vez. ¡Tendrás que observarme con atención!
+$GOLDS_NPC_10_0500_5900_00_mma||はい　師匠
+勉強させていただきます！|Mil gracias. ¡No te quitaré el ojo de encima!
+$GOLDS_NPC_10_0500_6000_00_sma|ポイント交換所|新兵諸君　ポイントを交換するかね？|Muy buenas, recluta espacial. ¿Quieres canjear tus puntos?
+$GOLDS_NPC_10_0500_6100_00_sma|ポイント交換所|出撃のまえに　ポイントを交換しておくか？|¿Quieres canjear los puntos antes de salir?
+$GOLDS_NPC_10_0500_6200_00_sma|ポイント交換所|宇宙騎士団に　栄光あれ！|¡Gloria a los cadetes espaciales!
+$GOLDS_NPC_10_0500_6300_00_sma|ポイント交換所|それでは　健闘を祈る！|¡Nos vemos! ¡Mucha suerte!
+$GOLDS_NPC_10_0600_0100_00_mma||今日はどんなバトルが見られるかな？|¿Qué combates hay hoy?
+$GOLDS_NPC_10_0600_0200_00_mma||このヒリつくような熱気
+たまんねえ～|Estoy como un flan. ¡Qué ganazas!
+$GOLDS_NPC_10_0600_0300_00_mma||最後の一撃　めっちゃよかったな！|¡Ese golpe final ha sido tremendo!
+$GOLDS_NPC_10_0600_0400_00_mma||入るまえに
+プロテインジュース買おうぜ|Debería pillar un batido proteico antes de entrar.
+$GOLDS_NPC_10_0600_0500_00_mma||急げ　目当ての試合が始まっちまう！|¡Que esto ya va a empezaaar!
+$GOLDS_NPC_10_0600_0600_00_mma||やっぱ　３Ｄバトラーより
+生身の殴りあいだよ|El combate real es mucho más intenso que el 3D.
+$GOLDS_NPC_10_0600_0700_00_mma||血沸き肉躍る戦いは　健康にいいぞ！|¡La tensión que paso con estos combates me mejora hasta la circulación!
+$GOLDS_NPC_10_0600_0800_00_mfa||さて　マッスルを愛でにいきますか|Bueno, ¿qué? ¿Vamos a ver músculos?
+$GOLDS_NPC_10_0600_0900_00_mfa||目を付けてるバトラーが出るんだよね|Hoy compite un luchador que me encanta.

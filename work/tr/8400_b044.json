@@ -1,0 +1,15 @@
+{
+ "0": {"text": "¿A ti te cuesta más?", "subs": {"ACTOR": "Cloud"}},
+ "1": {"text": "Quizá.", "subs": {"ACTOR": "Tifa"}},
+ "2": {"text": "Desde fuera puedo dar otra impresión...\r\nEn fin, siempre he sido así.", "subs": {"ACTOR": "Tifa"}},
+ "3": {"text": "Oye, ¿damos un paseo?\r\nSi te apetece, claro.", "subs": {"ACTOR": "Tifa"}},
+ "4": {"text": "¿Cómo no me va a apetecer?", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "¿Ya estás despierto? ¡Genial!", "subs": {"ACTOR": "Yuffie"}},
+ "6": {"text": "Oye, ¿quieres dar una vueltecilla\r\npor el Gold Saucer?", "subs": {"ACTOR": "Yuffie"}},
+ "7": {"text": "Hay atracciones a las que no dejan subir sola.", "subs": {"ACTOR": "Yuffie"}},
+ "8": {"text": "¿Y Aeris y Tifa?", "subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "En la noria, las dos juntitas.\r\nPasan de la chica nueva, ¿sabes?", "subs": {"ACTOR": "Yuffie"}},
+ "10": {"subs": {"ACTOR": "Cloud"}},
+ "11": {"text": "Es que no das la impresión de ser nueva.", "subs": {"ACTOR": "Cloud"}},
+ "12": {"text": "Ese es mi superpoder.", "subs": {"ACTOR": "Yuffie"}}
+}

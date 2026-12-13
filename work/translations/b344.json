@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_05_0700_0100_00_mfa": {"text": "¡Perdóóón!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0200_00_mfa": {"text": "El evento tan brillante empieza enseguida,\r\npero aún lo estamos preparando.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0300_00_mfa": {"text": "Vaya, qué pena.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0400_00_mfa": {"text": "Con esas papeletas\r\nno podéis participar en nuestro evento.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0500_00_mfa": {"text": "Seguid haciéndoos recuerdos felices en Costa.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0600_00_mfa": {"text": "¡Bienvenidos! ¡Pasad a ver las brillantes fotografías\r\nde las que nos sentimos tan orgullosos!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_05_0700_0700_00_mfa": {"text": "¿Qué? ¿Habéis encontrado alguna que os guste?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_06_0100_0100_00_mma": {"text": "Ya está abierto el registro para el\r\n\"Concierto del Royal\" de hoy.", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0100_0200_00_mma": {"text": "Si tenéis entrada,\r\ndirigíos al vestíbulo, por favor.", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0200_0100_00_ani": {"text": "Hola, Tifa.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0200_0200_00_ani": {"text": "Con el concierto de hoy...\r\nresulta que hay un pequeño problema.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0200_0300_00_mom": {"text": "El pianista se ha largado\r\ndejando una nota y sin decir nada.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_0400_00_mom": {"text": "Por lo visto se ha fugado con su pareja.", "subs": {"ACTOR": "Madame M"}}
+}

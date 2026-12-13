@@ -1,0 +1,13 @@
+$C2620_MAIN_5100_0500_00_mfa|観客|ええ～　また～？|¿Eh? ¿Otra vez?
+$C2620_MAIN_5200_0100_00_art|エアリス|終わっちゃった？　ざんねん|¿Ya ha terminado? ¡Qué pena!
+$C2620_MAIN_5200_0200_00_art|エアリス|ジェシー　この舞台に立ってたんだよね|Jessie... estuvo en este mismo escenario.
+$C2620_MAIN_5200_0300_00_cld|クラウド|たぶんな|Es probable.
+$C2620_MAIN_5200_0400_00_art|エアリス|観たかったね|Me gustaría haberla visto.
+$C2620_MAIN_5300_0100_00_tif|ティファ|休憩中みたいだね|Habrán hecho una pausa.
+$C2620_MAIN_5300_0200_00_tif|ティファ|ジェシー　ここでいろんな役を演じてたのかな|Seguro que Jessie representó muchos papeles aquí.
+$C2620_MAIN_5300_0300_00_cld|クラウド|たぶんな|Es probable.
+$C2620_MAIN_5300_0400_00_tif|ティファ|観たかったな|Ojalá la hubiera visto...
+$C2620_MAIN_5400_0100_00_yfi|ユフィ|ありゃ　やってないの～？|¡Hala! ¿No hay función?
+$C2620_MAIN_5400_0200_00_yfi|ユフィ|あの写真の人も　ここに出てたんだよね|Me imagino a la mujer de la foto dándolo todo...
+$C2620_MAIN_5400_0300_00_cld|クラウド|たぶんな|Es probable.
+$C2620_MAIN_5400_0400_00_yfi|ユフィ|ふ～ん|

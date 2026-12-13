@@ -1,0 +1,21 @@
+0| No ha habido muchos rezagados.\nA los morosos ya les daremos un toquecillo.
+1| Deja bien claro lo que pasa\ncuando no pagas durante más de tres meses.
+2| De acuerdo.
+3| Este es Rapaz, la mascota del señor Gas.
+4| Se orienta muy bien en el desierto.
+5| Si te pierdes en las dunas,\nsíguelo para encontrar el camino de vuelta.
+6| Ojalá el señor Gas me mimara tanto como a él...
+7| Si buscas a Rapaz, estará revoloteando por el desierto.
+8| Si te pierdes en las dunas,\nsíguelo para encontrar el camino de vuelta.
+9| Debo encontrar la forma de ser tan útil como ese buitre.
+10| ¡Venga! ¡Vamos, vamos, vamooos!
+11| ¡¿Qué haces, pajarraco?!
+12| ¡A por ellos! ¡Dales fuerte! ¡Sin piedad!
+13| ¡¿Qué haces?! ¡Ponle ganas!
+14| ¡Oye! ¡No te dejes pisotear!
+15| Te doy todas las verduras que quieres ¡¿y así me lo pagas?!
+16| La verdura de esta zona no está tan mal...
+17| No tiene ni por asomo la calidad de los cultivos\nque tenemos en los pastizales, claro.
+18| Pero no se pueden pedir milagros.
+19| ¿Sabía que a los chocobos del desierto\nse los lava con baños de arena?
+20| ¿Será que les va mejor eso que el cepillado de toda la vida?\nQuizá debería probarlo con Piko.

@@ -1,0 +1,17 @@
+$C2630_MAIN_0400_1110_05_gas|ブラザー・ガス||¡Justo, justo!
+$C2630_MAIN_0400_1200_00_ges|ロンリー・ゲス|ただ　オレ様は
+おまえのことを一方的に知っている|Si sé quién eres, es porque yo me entero de todo.
+$C2630_MAIN_0400_1210_00_ges|ロンリー・ゲス|なぜだかわかるか　なんでも屋のクラウド|¿Y sabes por qué, don mercenario?
+$C2630_MAIN_0400_1210_05_gas|ブラザー・ガス||¿Lo sabes?
+$C2630_MAIN_0400_1300_00_ges|ロンリー・ゲス|フォウ！　よし　教えてやろう|¡Va! ¡Te lo voy a decir!
+$C2630_MAIN_0400_1310_00_ges|ロンリー・ゲス|裏稼業は情報が命|En nuestro mundillo, la información lo es todo.
+$C2630_MAIN_0400_1310_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_1400_00_ges|ロンリー・ゲス|ましてや　コルネオファミリーを壊滅させた
+男がいるとなれば　調べないワケがないだろう|Y cuando se trata del fulano que acabó con el negocio de Don Corneo, hay que estar aún más al tanto.
+$C2630_MAIN_0400_1400_05_gas|ブラザー・ガス||¡Así es, pringao!
+$C2630_MAIN_0400_1410_00_ges|ロンリー・ゲス|おめでとう　パンパンパン！
+おまえは有名人だ|Felicidades. Ole, ole y ole. ¡Eres famoso!
+$C2630_MAIN_0400_1410_05_gas|ブラザー・ガス||¡Vivaaa!
+$C2630_MAIN_0400_1500_00_cld|クラウド|俺たちは　片腕が銃の――|Estamos buscando a un hombre con un ar...
+$C2630_MAIN_0400_1600_00_ges|ロンリー・ゲス|ああ　わかってるわかってる
+裏稼業は情報が命　二度も言わせるな|Lo sé, lo sé. Ya te he dicho que aquí estamos bien informados. No me hagas repetirlo.

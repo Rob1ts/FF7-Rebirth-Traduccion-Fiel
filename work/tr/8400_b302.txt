@@ -1,0 +1,12 @@
+1| ¡Enhorabuena por superar el quinto reto!\nEres la primera persona en llegar tan lejos.
+2| ¡Te has ganado el título de señor jugón!
+3| Pero aún no dominas tus dotes lúdicas a la perfección.
+4| En la cima sigo estando yo:\n¡Don Jugón!
+5| Así que si quieres arrebatarme el título,\n¡tendrás que vencerme en el combate 3D!
+6| Interesante. Me apunto.
+7| Genial.\nNos vemos delante del juego.
+9| Buenas, señor jugón...\nCloud.
+10| ¡Me muero de ganas por saber quién es el mejor jugón\ndel Gold Saucer! ¡¿Listo para darle caña?!
+11| <color=yellow>【3D BATALLA】</color>\n¿Quieres enfrentarte al gerente de Shinra en el combate 3D?
+12| Sí.
+13| No.

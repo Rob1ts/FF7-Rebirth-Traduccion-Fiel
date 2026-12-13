@@ -1,0 +1,32 @@
+$GOLDS_NPC_10_0600_10000_00_mfa||わあ　カワイイ～
+みんな連れて帰りたい！|¡Qué bonitos! ¡Los quiero todooos!
+$GOLDS_NPC_10_0600_1000_00_mfa||差し入れにプロテインを買ってきたの|¡He comprado batido de proteínas para regalar!
+$GOLDS_NPC_10_0600_10100_00_mma||ダメです　そんなに置くとこないだろ？
+１つだけならいいよ|Ni hablar, que no tenemos tanto espacio. Venga, elige uno.
+$GOLDS_NPC_10_0600_10200_00_mfa||そんな～　せめて２つ！|Nooo. ¡Dos, porfi!
+$GOLDS_NPC_10_0600_10300_00_mfa||デブチョコボとデブモーグリは
+絶対に連れて帰りたい～！|¡Quiero sí o sí al chocobo y al moguri supergorditos!
+$GOLDS_NPC_10_0600_10400_00_mma||だから　ダメだって|He dicho que uno.
+$GOLDS_NPC_10_0600_10500_00_mma||それによりによって
+なんでそのデカい２つなんだよ|Encima vas y eliges los más grandes...
+$GOLDS_NPC_10_0600_10600_00_mma||なんだ　いまのネコ？
+動いたぞ|¿Has visto al gato? Se ha movido.
+$GOLDS_NPC_10_0600_10700_00_mfa||ねえ　いまのネコちゃんが欲しい～！|¡Lo quiero! ¡Quiero a ese mininooo!
+$GOLDS_NPC_10_0600_10800_00_sma|ポイント交換所|ゴールドポイントの交換は
+こちらでお受けしておりマッスル！|Si ha venido a canjear sus puntos dorados, sea musculosamente bienvenido.
+$GOLDS_NPC_10_0600_10900_00_sma|ポイント交換所|ポイントを交換されマッスルか？|¿Desea canjear sus puntos?
+$GOLDS_NPC_10_0600_11000_00_sma|ポイント交換所|またのお越しを　お待ちしておりマッスル！|¡Venga a visitarnos otro día!
+$GOLDS_NPC_10_0600_1100_00_mfa||今日は荒々しい肉弾戦が見たいな～|Qué ganas de admirar unos músculos bien sudados.
+$GOLDS_NPC_10_0600_11100_00_sma|ポイント交換所|ありがとうございマッスル
+それでは　よい筋肉ライフを！|Muchísimas gracias. ¡Cuide bien de esos músculos!
+$GOLDS_NPC_10_0600_1200_00_mfa||昨日の一撃ＫＯの試合　見た？
+歓声でコロシアムが震えてたよ|¿Viste el noqueo de ayer? El Musculiseo retumbaba de tanto alarido.
+$GOLDS_NPC_10_0600_1300_00_mfa||うしろの席だから双眼鏡を持ってきたの
+これで汗の粒まで見えるわ|Estoy sentado lejos, pero he traído prismáticos. Seguro que les veo hasta el sudor.
+$GOLDS_NPC_10_0600_1400_00_mfa||あんなに体格差があったのに
+技術でねじ伏せちゃうなんてすごすぎ|Tenían una constitución muy diferente. ¡Me parece increíble que haya ganado solo con una buena técnica!
+$GOLDS_NPC_10_0600_1500_00_mmk||サボテンダーは試合に出る？|¿También participan cactilios?
+$GOLDS_NPC_10_0600_1600_00_mmk||さっきの必殺技　ボクもやりたい！|¡Quiero aprender ese movimiento tan guay!
+$GOLDS_NPC_10_0600_1700_00_mmk||次のバトル
+誰が勝つか予想しようよ！|¡¿Quién crees que va a ganar el próximo combate?!
+$GOLDS_NPC_10_0600_1800_00_mfk||鍛えたら　私もバトラーになれる？|Me pregunto si entrenando podré estar a la altura.

@@ -1,0 +1,14 @@
+{
+ "0": {"subs": {"ACTOR": "Barret"}},
+ "1": {"text": "Impresionante, Cloud.", "subs": {"ACTOR": "Red XIII"}},
+ "2": {"subs": {"ACTOR": "Dio"}},
+ "3": {"text": "Eres duro de roer, zagal.", "subs": {"ACTOR": "Dio"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "7": {"subs": {"ACTOR": "Aeris"}},
+ "8": {"subs": {"ACTOR": "Yuffie"}},
+ "9": {"subs": {"ACTOR": "Barret"}},
+ "10": {"text": "Has hecho lo que has podido, Cloud.", "subs": {"ACTOR": "Red XIII"}},
+ "11": {"subs": {"ACTOR": "Dio"}},
+ "12": {"text": "Me has hecho sudar, zagal.", "subs": {"ACTOR": "Dio"}},
+ "13": {"subs": {"ACTOR": "Cloud"}}
+}

@@ -1,0 +1,16 @@
+$C2610_MAIN_0960_0100_00_ani|アニヤン|踊りたくなったら声をかけてくれ
+役を用意して　待っているよ|Si te apetece bailar, dímelo. Siempre tendré un papel para ti.
+$C2610_MAIN_0960_0200_00_ani|アニヤン|クラウドが参加してくれれば
+いい刺激になると思うんだがな|Tu talento elevaría cualquier coreografía a la perfección.
+$C2610_MAIN_0960_0300_00_ani|アニヤン|お楽しみ中のようだな
+ここは黄金の楽園　存分に謳歌したまえ|Veo que estás disfrutando de tu estancia en este paraíso dorado.
+$C2610_MAIN_0990_0100_00_art|エアリス|では　わたしたちも　楽しんじゃいますか|Venga, vamos a desmelenarnos un poco.
+$C2610_MAIN_0990_0200_00_yfi|ユフィ|イシシシシ！|
+$C2610_MAIN_0990_0300_00_tif|ティファ|うん　そうしようか|Contad conmigo.
+$C2610_MAIN_0990_0400_00_blt|バレット|コスタでも遊んだじゃねえか|¿No os habéis desmelenado bastante en Costa del Sol?
+$C2610_MAIN_0990_0500_00_art|エアリス|じゃあ　多数決！|¡Pues la mayoría decide!
+$C2610_MAIN_1000_0600_00_yfi|ユフィ|ちょ～っとだけ遊ぶの　賛成のひと！|Bueeeno, ¿quién se apunta?
+$C2610_MAIN_1000_0600_03_yfi|ユフィ||
+$C2610_MAIN_1000_0600_04_art|エアリス||¡Yo!
+$C2610_MAIN_1000_0600_05_tif|ティファ||¡Yo!
+$C2610_MAIN_1000_0600_06_art|エアリス||

@@ -1,0 +1,13 @@
+0| ¡Les esperamos mañana en la plaza de Combate!\n¡Vengan con sus amigos!
+1| Conque guerra espacial, ¿eh?\nTiene que ser durete llegar hasta allí.
+2| Aunque iría sin dudarlo...
+3| Y también lucharía, por qué no. Ya que estamos...
+4| Algún día lucharé entre las estrellas.
+5| Ah, aquí no está Dio.
+6| ¡Atención, reclutas!
+7| ¿Están al tanto del encuentro especial\nque se librará mañana en la plaza de Combate?
+8| ¡Tropas del Gold Saucer!\nLa tropa de Dio aguarda con fervor sus palabras de ánimo.
+9| Me gusta. Parece acogedor.
+10| Sería agradable pasar ahí la noche.
+11| Dio no está por estos lares.
+12| ¡Salpicaduras de sangre! ¡Alaridos ensordecedores!

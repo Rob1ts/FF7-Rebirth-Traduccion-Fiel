@@ -1,0 +1,25 @@
+0| Bueeenas, chocombre.
+1| Uy, seguro que tiene hambre, ¿no?\n¡A ver qué le podemos dar!
+2| Ja, jajajaja.
+3| Ujú, jujujuju.\n¿Quieres un poco?
+4| Buf, necesitaba esto.
+5| Está riquísimo, pero a saber qué le ponen.
+6| Hoy lo han puesto bien cargado.\nEstoy empezando a ver doble...
+7| Qué calorcito me está entrando...
+8| ¿Tú crees?\nA mí me está dando un frío que pela.
+9| Creo que voy a vomitar...
+10| ¿Qué mierdas le han puesto a esto?
+11| Escucha bien, pipiolo.\nAquí solo hablamos el idioma del guil. ¡G-U-I-L!
+12| Sin dinero no vas a ninguna parte.\n¡Se te acabó la tranquilidad! ¿Me explico o no?
+13| ¡Q-que s-sí! ¡Me he enterado! ¡No me peguéis más!
+14| Así no se te olvida. ¡Te hacemos un favor!
+15| Te hemos enseñado una lección,\nasí que deberías agradecérnoslo.
+16| Bueno, ¿nos vas a comprar algo de tranquilidad o qué?
+17| P-pero es que no tengo ni un guil...
+18| No te preocupes, que hay muchas formas\nde hacer dinero por estos lares.
+19| Jefa, para el próximo encargo...
+20| Baja la voz.
+21| Hagámonos con un cargamento\ndel mercado negro de Midgar.
+22| ¿Ese dinero es tuyo?
+23| Tengo pensado ponerme a vender arena del desierto.
+24| Madre mía, ¡cómo han subido los precios!

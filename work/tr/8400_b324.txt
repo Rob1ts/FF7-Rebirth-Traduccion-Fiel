@@ -1,0 +1,13 @@
+0| ¿Podrá Red nadar a contracorriente?
+1| ¡Cuidado con esta bestia de la barriada, que muerde!
+2| ¡Qué descuido ha tenido Yuffie!
+3| ¡Yuffie está en una encrucijada del copón!
+4| ¡A Yuffie le han dado una buena!
+5| ¡Halaaa! ¡¿Podrá Yuffie salir de esta?!
+6| ¡Cait Sith ya no puede darle más caña a las almohadillas!
+7| ¡Menudo sardinazo se ha llevado Cait Sith!
+8| Esta vez, ¡el instinto felino de Cait Sith ha fallado!
+9| ¿Cuántas vidas le quedarán a este minino?
+10| ¡Halaaa! ¡Cloud se ha quedado más tieso que un palo!
+11| Uf... ¡Cloud se ha quedado hecho un bloque!
+12| ¡Tifa y sus puños de hierro, señoras y señores!

@@ -1,0 +1,9 @@
+0| Ha sido una pasada.
+2| ¡Te has superado, mercenario!\nNos has levantado la copa como si nada.
+3| La verdad es que Hiperión me ha hecho sudar.
+4| Y tú a él, seguro.
+6| Ha sido una derrota con todas las de la ley.\nEse chocobo está muy bien criado, ¿eh?
+7| No te habrás olvidado de nuestra conversación pendiente, ¿no?\nSobre mis padres.
+9| Además del rancho, también habían empezado otro negocio.\n¿Lo sabías?
+11| Querían proteger a los chocobos salvajes.
+12| Debido al deterioro del medio ambiente,\nla población salvaje de chocobos caía cada año...

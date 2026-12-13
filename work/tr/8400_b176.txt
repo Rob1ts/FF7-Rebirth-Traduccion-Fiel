@@ -1,0 +1,6 @@
+0| ¿Qué tal va eso, Aeris?
+1| De pena...
+2| ¿No te ves capaz de componer letras?
+4| Yo qué sé...\nQuería intentarlo.
+5| Me parece felinástico. ¡Quien no arriesga, no gana!
+12| ¿No sabes que la curiosidad mató al gato?

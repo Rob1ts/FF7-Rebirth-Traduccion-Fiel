@@ -1,0 +1,24 @@
+$GOLDE_QST_03_0200_1200_00_snk|神羅課長|ああ　そうそう|Ah, por cierto...
+$GOLDE_QST_03_0200_1210_00_snk|神羅課長|ちょうど『究極の遊び人からの挑戦状』という
+イベントが始まるんですよ|Pronto va a empezar un evento: el Desafío Jugón.
+$GOLDE_QST_03_0200_1300_00_snk|神羅課長|あたしが　各アトラクションで記録したスコアに
+みなさんで挑んでもらうんです|El objetivo es batir todas mis puntuaciones en los juegos.
+$GOLDE_QST_03_0200_1400_00_snk|神羅課長|このダンスは　イベントの宣伝も兼ねてましてね|El bailoteo es para promocionar el evento.
+$GOLDE_QST_03_0200_1400_06_cld|クラウド||
+$GOLDE_QST_03_0200_1500_00_snk|神羅課長|よかったら　参加してみてください|Anímate y participa, si te apetece.
+$GOLDE_QST_03_0200_1600_00_snk|神羅課長|それでは　挑戦お待ちしてますよ～！|¡Estoy deseando ver si tienes lo que hay que tener!
+$GOLDE_QST_03_0200_1600_05_snk|神羅課長||
+$GOLDE_QST_03_0300_0100_00_mma||なんか　イベントが始まるんだって？|¿Va a empezar un evento o qué?
+$GOLDE_QST_03_0300_0200_00_mma||究極の遊び人から　挑戦状だってよ|Parece que Don Jugón ha arrojado el guante.
+$GOLDE_QST_03_0300_0300_00_mma||俺　Ｇバイクならイケると思うんだよな|Yo creo que podría ganarle con la G-Bike.
+$GOLDE_QST_03_0300_0400_00_mma||挑戦状か　俺も
+究極の遊び人を目指してみるかな|Lo del desafío me está poniendo los dientes largos.
+$GOLDE_QST_03_0300_0500_00_mma||弟子にしてくださいって
+勇気を出して言えばよかった|Tengo que armarme de valor y pedirle que me enseñe sus trucos.
+$GOLDE_QST_03_0300_0600_00_mfa||あれ　神羅課長は？
+帰っちゃった？|¿Dónde está el gerente de Shinra? ¿Se ha pirado?
+$GOLDE_QST_03_0300_0700_00_mfa||実は　クイーンズ・ブラッドだけは
+自信あるんだよね|Si fuera el sangre de la reina, segurísimo que lo petaba.
+$GOLDE_QST_03_0300_0800_00_mfa||あ～　行っちゃった
+サイン欲しかったのに|Uy, pues sí que se ha ido. Y yo que quería su autógrafo...
+$GOLDE_QST_03_0300_0900_00_mfa||遊び人のスコアに勝てるわけないじゃん|No hay quien supere los récords de Don Jugón.

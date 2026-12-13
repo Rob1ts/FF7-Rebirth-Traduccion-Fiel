@@ -1,0 +1,13 @@
+0| Dame un toque cuando estés listo.
+1| Ya remontarás en la revancha.
+2| Si pierdes, vas a tener una reputación malísima.
+3| ¡Buenas, Cloud!
+4| Recuerda, si me traes verduras,\nte las canjeo por accesorios.
+5| Ya no tengo más accesorios.\n¡Gracias por traerme tanta verdura!
+6| Oye, ¿por qué no me contratas como ayudante para el establo?
+7| Si estalla la guerra, se llevarán\na nuestros mejores chocobos.
+8| No quiero ni pensarlo.
+9| ¡Conque la Copa de Oro!\n¡Enhorabuena!
+10| Joe se tiene que estar subiendo por las paredes...
+11| Piko está en perfecta forma. Si no gana,\nla culpa será suya, Cloud.
+12| Piko parece algo frustrado.\nSeguro que ganan a la próxima.

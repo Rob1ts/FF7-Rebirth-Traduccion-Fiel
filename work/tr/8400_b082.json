@@ -1,0 +1,78 @@
+{
+ "0": {
+  "text": "Entendido.",
+  "subs": {
+   "ACTOR": "Seguridad"
+  }
+ },
+ "1": {
+  "text": "De acuerdo. Adelante.",
+  "subs": {
+   "ACTOR": "Seguridad"
+  }
+ },
+ "2": {
+  "text": "¿Cómo ha podido ocurrir algo así?",
+  "subs": {
+   "ACTOR": "Seguridad"
+  }
+ },
+ "3": {
+  "text": "Me tiemblan las piernas.",
+  "subs": {
+   "ACTOR": "Seguridad"
+  }
+ },
+ "4": {
+  "text": "Barret...",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "5": {
+  "text": "Han atacado a las tropas de Shinra.\r\nY luego...",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "6": {
+  "text": "Déjame hablar a mí.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "7": {
+  "text": "Soy Dio, el director del parque.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "8": {
+  "text": "Zagales, os doy la bienvenida al Gold Saucer,\r\nnuestro paraíso dorado.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "10": {
+  "text": "Tú eres mi rival de antes...\r\nEspero la revancha.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "11": {
+  "text": "Ahora no es el momento.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "12": {
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ }
+}

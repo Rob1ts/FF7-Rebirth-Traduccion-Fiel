@@ -1,0 +1,15 @@
+$C3230_MAIN_5200_0400_00_anm|コルテンダー|ホヒホヒ　ホヒホヒ！|
+$C3230_MAIN_5200_0500_00_yfi|ユフィ||
+$C3230_MAIN_5200_0600_00_soc|ソッチ|砂漠のお調子者　サボテンダーの登場だー！|<i>¡De tierras áridas viene cactilio, nuestro bufón favorito!</i>
+$C3230_MAIN_5200_0700_00_koc|コッチ|毎日　ホヒホヒ声をかけて大切に育てました
+いまでは立派なファミリーの一員です！|<i>De tanto que lo hemos regado, ¡ahora es parte de la familia!</i>
+$C3230_MAIN_5200_0800_00_soc|ソッチ|皆様　流れ針にはご注意ください
+それではラウンド・ツー　かませ～！|<i>Señoras y señores, ojito con esas espinas. Ahora, ¡paso a la segunda ronda!</i>
+$C3230_MAIN_5400_0100_00_red|レッドXIII|とばすよ～！|¡Al galopeee!
+$C3230_MAIN_5400_0200_00_cat|ケット・シー|はいな～！|¡Tomiau yaaa!
+$C3230_MAIN_5400_0300_00_cat|ケット・シー|わ～お　さすがやわ～！|¡Prrr, nada mal!
+$C3230_MAIN_5400_0400_00_red|レッドXIII|しっかり　つかまって！|¡Agárrate fuerte!
+$C3230_MAIN_5400_0500_00_cat|ケット・シー|おっと　ネコなめたらアカンで～！|¡Vas a ver de qué están hechas estas almohadillas!
+$C3230_MAIN_5400_0600_00_cat|ケット・シー|どいてや　どかんとケガするで～！|¡Fueraaa! ¡O te arrepentirás!
+$C3230_MAIN_5400_0700_00_cat|ケット・シー||
+$C3230_MAIN_5400_0800_00_blt|バレット||

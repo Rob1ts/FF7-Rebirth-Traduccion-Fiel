@@ -1,0 +1,7 @@
+0| ¿Qué te pasa? Dispara.
+2| He venido a ayudarte.
+4| ¡¿Para ayudarme?! ¿Tú?
+5| ¡No me hagas reír!\nTe has levantado graciosillo hoy, Barret.
+6| Esas gilipolleces te las llevas a la tumba.
+9| ¡No te entrometas!
+11| Esto es cosa nuestra... Entre él y yo.

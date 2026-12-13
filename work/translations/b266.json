@@ -1,0 +1,23 @@
+{
+ "$CORLV_NPC_10_0200_1800_00_mfa": {"text": "Todos soñábamos con una vida gracias al reactor...\r\nY mira cómo acabamos."},
+ "$CORLV_NPC_10_0200_2100_00_mma": {"text": "¡Ah, ay! ¡Perdón!\r\n¡La próxima vez lo haré bien, no me pegues!"},
+ "$CORLV_NPC_10_0200_2200_00_mma": {"text": "Tranquilo. El jefe ya no está.\r\nNadie te va a dar una paliza."},
+ "$CORLV_NPC_10_0200_2300_00_mma": {"text": "De repente me vienen recuerdos del pasado."},
+ "$CORLV_NPC_10_0200_2310_00_mma": {"text": "No me deja de salir sudor frío.\r\nMe quedo en blanco."},
+ "$CORLV_NPC_10_0200_2400_00_mma": {"text": "La prisión de Corel era un infierno.\r\nNo me extraña que le afecte tanto recordarla."},
+ "$CORLV_NPC_10_0300_0400_00_mma": {"text": "En cuanto pegue el pelotazo,\r\nme largo de este pueblo tan deprimente y no vuelvo."},
+ "$CORLV_NPC_10_0300_0500_00_mma": {"text": "Ya te digo. Si te quedas aquí,\r\nla desgracia se te mete hasta los huesos."},
+ "$CORLV_NPC_10_0300_1600_00_sfa": {"text": "Date prisa, anda.", "subs": {"ACTOR": "Librera"}},
+ "$CORLV_NPC_10_0300_1700_00_sfa": {"text": "Qué lata...", "subs": {"ACTOR": "Librera"}},
+ "$CORLV_NPC_10_0300_1900_00_sfa": {"text": "Gracias.", "subs": {"ACTOR": "Librera"}},
+ "$CORLV_NPC_10_0300_2100_00_sfa": {"text": "¿Contento?", "subs": {"ACTOR": "Librera"}},
+ "$CORLV_NPC_10_0300_2200_00_mma": {"text": "Más que leer esto,\r\nprefiero trabajar."},
+ "$CORLV_NPC_10_0300_2300_00_mma": {"text": "Si es tan gordo, seguro que sirve para entrenar los brazos."},
+ "$CORLV_NPC_10_0300_2500_00_mfa": {"text": "No entiendo ni papa..."},
+ "$CORLV_NPC_10_0300_2600_00_mfa": {"text": "¡Hala! Qué portada tan bonita."},
+ "$CORLV_NPC_10_0400_0100_00_mma": {"text": "Cuando tengas hambre, acuérdate\r\nde algo rico que hayas comido antes\r\ny te sentirás lleno."},
+ "$CORLV_NPC_10_0400_0200_00_mma": {"text": "Y si te aburres, piensa en la época del carbón\r\ny te parecerá que has trabajado."},
+ "$CORLV_NPC_10_0400_0300_00_mma": {"text": "¡Ja, ja, ja! ¡Yo soy feliz!\r\nAhora es cuando soy más libre y más rico, ¿eh?"},
+ "$CORLV_NPC_10_0400_0400_00_mma": {"text": "Ir de compras... ¡qué privilegio!"},
+ "$CORLV_NPC_10_0400_0500_00_mma": {"text": "Si tienes dinero, ¿por qué no me das un poco?"}
+}

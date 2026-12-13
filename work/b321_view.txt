@@ -1,0 +1,14 @@
+$GOLDS_BOS_18_1100_6000_00_eln|イリーナ||¡No hay tiempo que perder!
+$GOLDS_BOS_18_2100_0100_00_ruf|ルーファウス|打突特化型銃器『神威』だ|Tengo una nueva arma muy especial: ¡Kamui!
+$GOLDS_BOS_18_2100_0200_00_cld|クラウド|軽いな|Pues vale.
+$GOLDS_BOS_18_2100_0300_00_ruf|ルーファウス|強がるなよ　元ソルジャー|No te hagas el duro conmigo, ex-Soldado.
+$GOLDS_BOS_18_2100_0400_00_ruf|ルーファウス|さあ　首輪をはめてやる|Te voy a meter en vereda.
+$GOLDS_BOS_18_2100_0500_00_cld|クラウド|やってみろ|Aquí te espero.
+$GOLDS_BOS_18_2100_0600_00_ruf|ルーファウス|吠えていられるのも　いまのうちだ|Perro ladrador, poco mordedor.
+$GOLDS_BOS_18_2100_0700_00_ruf|ルーファウス|Ｄ　バック！|¡Tiniebla, atrás!
+$GOLDS_BOS_18_7000_0100_00_koc|コッチ|渾身の一撃を叩き込むクラウド選手！|¡Cloud nos sorprende con un ataque bestial!
+$GOLDS_BOS_18_7000_0200_00_koc|コッチ|ここで　クラウド選手が決めたー！|¡Cloud va a por todas!
+$GOLDS_BOS_18_7000_0300_00_koc|コッチ|クラウド選手　勢いに乗っています！|¡Allá va Cloud, repartiendo leña!
+$GOLDS_BOS_18_7000_0400_00_koc|コッチ|クラウド選手　ノリノリだ～！|¡Cloud no deja títere con cabeza!
+$GOLDS_BOS_18_7000_0500_00_soc|ソッチ|クラウド選手の
+強烈な一撃が襲いかかる！|¡Este Cloud ha venido a repartir tortas y lo está haciendo!

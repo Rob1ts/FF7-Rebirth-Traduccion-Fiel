@@ -1,0 +1,13 @@
+0| Se acumulan los daños.\n¡Estás a nada de no contarlo!
+1| Te has quedado sin energía.\n¡Aguanta hasta que se complete la carga!
+2| Utiliza con cabeza los ataques\nque consuman mucha energía.
+3| ¡Una nave acorazada de clase Enkidu!
+4| Está dotada de un cañón de haz mako muy puntero.\nNo titubeéis.
+5| ¡La nave nodriza se acerca por la retaguardia!
+6| Es la flota principal del batallón Gilgamesh.\n¡Hay que acabar con ellos!
+7| ¡Que me sigan los más valientes!
+8| Primero hay que debilitarlos. ¡Apuntad a la artillería!
+9| ¡Que no quede ninguna unidad de artillería en pie!
+10| Que no escape. Atacaremos por la retaguardia. ¡Seguidme!
+11| Apuntad al núcleo motriz.\n¡Si estalla, están muertos!
+12| Hasta las naves más potentes se autodestruyen si se quedan sin energía.\n¡A por ellos!

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3800_0700_00_leg": "Da igual cuántas veces juegues: no me vas a ganar.",
+    "$C2310_MAIN_3900_0100_00_leg": "Las cartas ya están repartidas. A ver cómo te desenvuelves.",
+    "$C2310_MAIN_3900_0200_00_leg": "Bueno, ¿cómo quieres que te ataque?",
+    "$C2310_MAIN_3900_0300_00_leg": "Déjame divertirme un poco, ¿eh?",
+    "$C2310_MAIN_3900_0400_00_leg": "Ventaja... Tal como había previsto.",
+    "$C2310_MAIN_3900_0500_00_leg": "Esto es tan desigual que aburre.",
+    "$C2310_MAIN_3900_0600_00_leg": "No está mal.\r\nYa veo lo que vas a jugar.",
+    "$C2310_MAIN_3900_0700_00_leg": "Nada mal. Aunque sea solo un poquito.",
+    "$C2310_MAIN_3900_0800_00_leg": "Esto se pone interesante.",
+    "$C2310_MAIN_3900_0900_00_leg": "Hum. Ahora es cuando empiezo.",
+    "$C2310_MAIN_4000_0100_00_leg": "Bueno, era de esperar, no es como para presumir.\r\nAunque ha estado bastante igualado, la verdad.",
+    "$C2310_MAIN_4000_0200_00_leg": "Imposible... ¡Esto no puede ser!",
+    "$C2310_MAIN_4100_0100_00_ttv": "¡Cloud se lleva una victoria que nadie esperaba!",
+}

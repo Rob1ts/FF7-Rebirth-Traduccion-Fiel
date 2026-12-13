@@ -1,0 +1,17 @@
+$C2620_MAIN_6100_0410_00_mma|スタッフ|ただいま　園内において
+電気系統のトラブルが発生いたしました|Acabamos de confirmar una avería en la red eléctrica del recinto.
+$C2620_MAIN_6100_0500_00_mma|スタッフ|現在　原因を調査中ですが　万がいちを考え|Estamos investigando las posibles causas, pero hasta solucionar el problema...
+$C2620_MAIN_6100_0600_00_mma|スタッフ|これよりお客様を　安全なところまで
+誘導させていただきます|rogamos que sigan las instrucciones de evacuación.
+$C2620_MAIN_6100_0700_00_sfa|スタッフ|こちらへどうぞ
+前にいるスタッフの誘導に従ってください|Por aquí, por favor. Mis compañeros les indicarán adónde dirigirse.
+$C2620_MAIN_6100_0800_00_mfa|スタッフ|こちらでーす
+あせらず　ゆっくりとお進みくださーい！|¡Por aquí, por favor! Que no cunda el pánico.
+$C2620_MAIN_6100_0800_09_cld|クラウド||
+$C2620_MAIN_6100_0900_00_cat|ケット・シー|クラウドはん　大変や～！|¡Cloud! ¡Prrr mis bigotes!
+$C2620_MAIN_6100_0900_03_cld|クラウド||
+$C2620_MAIN_6100_0900_05_art|エアリス||
+$C2620_MAIN_6100_1000_00_art|エアリス|わっ　かわいい|¡Qué cucada!
+$C2620_MAIN_6100_1010_00_cld|クラウド|どうした？|¿Qué quieres?
+$C2620_MAIN_6100_1100_00_cat|ケット・シー|大至急　コロシアムに来てください！|¡Tienes que venir al coliseo de inmiaudiato!
+$C2620_MAIN_6100_1100_05_art|エアリス||

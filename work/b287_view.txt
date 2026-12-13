@@ -1,0 +1,20 @@
+$GOLDE_QST_02_0400_2400_00_sum|サム|そんな単純な話じゃねえよ|No es tan sencillo como lo pintas.
+$GOLDE_QST_02_0400_2500_00_sum|サム|でも　ガキにゃあまだ早い
+真相は大人になるまでガマンしな|Pero ¿qué vas a saber tú, si no eres más que un pipiolo? Cuando seas mayor, ya hablaremos.
+$GOLDE_QST_02_0400_2500_05_grb|グリングリン||
+$GOLDE_QST_02_0400_2600_00_grb|グリングリン|ぼくが　ガキかどうか
+レースで決めましょうよ|Ya veremos si soy un pipiolo cuando te gane.
+$GOLDE_QST_02_0400_2700_00_grb|グリングリン|うちのクラウドがゴールドカップで勝ったら
+ぜんぶ話してください|Si Cloud y yo nos llevamos la Copa de Oro, me lo vas a contar todo.
+$GOLDE_QST_02_0400_2800_00_sum|サム|いいだろう|Está bien.
+$GOLDE_QST_02_0400_2900_00_sum|サム|田舎牧場には無理だと思うが
+まあ　せいぜいがんばるんだな|No creo que un ranchito como el vuestro tenga posibilidades, pero por intentarlo que no quede, ¿no?
+$GOLDE_QST_02_0400_2900_07_joe|ジョー||
+$GOLDE_QST_02_0400_3000_00_tif|ティファ|クラウド　責任重大だよ|Cloud, menuda te ha caído encima.
+$GOLDE_QST_02_0400_3100_00_cld|クラウド|ああ　でも……勝てばいいんだろ？|Ya... pero yo gano y ya me desentiendo, ¿no?
+$GOLDE_QST_02_0500_0100_00_mma|実況アナウンス|さあ　歓声があふれんばかりの　ここ
+ゴールドソーサーチョコボレース場|<i>Aquí estamos en el circuito de carreras del Gold Saucer, con una multitud que espera alborozada.</i>
+$GOLDE_QST_02_0500_0200_00_mma|実況アナウンス|本日は　チョコボレーサーたちの頂点を決める
+ゴールドカップです|<i>Hoy, la Copa de Oro coronará al mejor jinete del circuito.</i>
+$GOLDE_QST_02_0500_0300_00_mma|実況アナウンス|ゴールドカップは　３レース行われ
+順位ポイントの合計で争われます|<i>Nuestros participantes disputarán tres carreras. ¡Quien puntúe más alto será nuestro campeón!</i>

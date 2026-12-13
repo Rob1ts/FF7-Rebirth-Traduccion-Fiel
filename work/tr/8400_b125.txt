@@ -1,0 +1,11 @@
+0| Dyne debió elegir igual.
+1| Sí, supongo que sí.
+2| Estaba convencido de que no había sobrevivido.\nDe haberlo sabido...
+3| ¿Así que Dyne también quería vengarse de Shinra?
+5| Yo qué sé...
+6| Lo vi alejándose del lugar del tiroteo, pero,\naun así, no me cabe en la cabeza que fuera él.
+7| Esa no es forma de vengarse.
+8| Tengo que hablar cara a cara con él.
+9| Tengo cosas que contarle.
+10| ¡Pues vámonos!
+12| Se supone que está ahí encerrado.

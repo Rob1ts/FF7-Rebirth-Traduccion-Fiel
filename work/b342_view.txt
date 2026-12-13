@@ -1,0 +1,27 @@
+$GOLDS_BOS_18_7200_0700_00_dio|ディオ|彼が勝算のない場に出てくるはずがない
+それだけ　自信があるんだろう|Si quiere participar, es porque sabe que puede ganar. Si no, no estaría aquí.
+$GOLDS_BOS_18_7200_0800_00_dio|ディオ|確実なのは　この１戦が
+今後語り継がれていくであろう
+伝説の試合になるということだけだ|Lo único que sabemos con certeza es que este enfrentamiento formará parte de los anales de la historia.
+$GOLDS_BOS_18_7200_0810_00_koc|コッチ|なるほど　なるほどなるほど！|¡Claro que sí, claro que sí!
+$GOLDS_BOS_18_7200_0900_00_koc|コッチ|ルーファウス選手の手厳しい一撃！|¡Rufus arremete con fuerza!
+$GOLDS_BOS_18_7200_1000_00_koc|コッチ|決まった～！
+社長自ら手を下すのが神羅流です|¡Qué poderío! En Shinra, ¡el presidente es el primero en atajar los problemas!
+$GOLDS_BOS_18_7200_1100_00_koc|コッチ|ルーファウス選手の
+懲戒処分が炸裂します！|¡Rufus está listo para tomar medidas disciplinarias!
+$GOLDS_BOS_18_7200_1200_00_soc|ソッチ|ルーファウス選手
+着実にクラウド選手を追い詰めていく！|¡Rufus tiene a Cloud contra las cuerdas!
+$GOLDS_BOS_18_7200_1300_00_soc|ソッチ|すさまじい熱血指導！
+クラウド選手の処分やいかに|¡Qué mano dura tiene Rufus! ¡Quiere mandar a Cloud de vuelta a casa con el rabo entre las piernas!
+$GOLDS_BOS_18_7200_1400_00_soc|ソッチ|神羅カンパニーの公開懲戒ショー！
+社長自ら部下を厳しく指導していきます|¡Estamos viendo en vivo y en directo cómo Shinra impone su autoridad! ¡El presidente reparte disciplina en persona!
+$GOLDS_BOS_18_7200_1500_00_dio|ディオ|あの身のこなし
+幼い頃からの訓練の賜物だろう
+お父上の愛情がうかがえるよ|Ha debido de entrenar mucho desde pequeño. ¡Se nota que su padre lo quería y quiso prepararlo bien!
+$GOLDS_BOS_18_7200_1600_00_dio|ディオ|いまの一撃……
+社長にしておくのが惜しいくらいだね|Menudo ataque... ¿No creen que es un desperdicio que solo ejerza como presidente?
+$GOLDS_BOS_18_7200_1700_00_koc|コッチ|ルーファウス選手
+まともに食らってしまった～！|¡Rufus se ha llevado una buena!
+$GOLDS_BOS_18_7200_1800_00_koc|コッチ|クラウド選手
+『社長だろうが関係ないね』と
+言わんばかりに攻め立てます！|Cloud tiene delante al mismísimo presidente, pero ¡parece importarle un rábano!

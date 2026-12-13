@@ -1,0 +1,15 @@
+{
+ "$WORLD_QST_01_0600_0210_00_red": {"text": "<i>Os entrego la brújula que\nguió a mi tripulación.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0300_00_red": {"text": "<i>En el mar no hay caminos, y las tormentas y la niebla\nos harán perder el rumbo más de una vez.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0400_00_red": {"text": "<i>A veces, sacudidos por las olas y doblegados por un destino cruel,\nestaréis a punto de rendiros.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0500_00_red": {"text": "<i>Mi tripulación acogía a monstruos como iguales\ny creció sin distinciones.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0600_00_red": {"text": "<i>Por eso, a menudo fuimos blanco de otras tripulaciones.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0610_00_red": {"text": "<i>Escuchadme: en los momentos difíciles, sonreíd.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0700_00_red": {"text": "<i>Confiad en vuestros compañeros y disfrutad de la aventura.\nSeguro que la brújula os será de ayuda.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0800_00_red": {"text": "<i>Que la fortuna os acompañe en vuestra travesía.</i>", "subs": ["<i>Palabras del Rey Pirata</i>"]},
+ "$WORLD_QST_01_0600_0900_00_red": {"text": "¡Eso dice!", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1000_00_red": {"text": "¡Es genial! Con esa brújula\nquizá encontremos un tesoro aún mejor.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1010_00_red": {"text": "Ya me estoy emocionando.", "subs": ["Red XIII"]},
+ "$WORLD_QST_01_0600_1100_00_cld": {"text": "No me interesa.", "subs": ["Cloud"]},
+ "$WORLD_QST_01_0600_1200_00_red": {"text": "Ja, ja... Ya, ya.", "subs": ["Red XIII"]}
+}

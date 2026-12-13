@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_2100_0600_00_blt": "La victoria está casi decidida.",
+    "$C2310_MAIN_2100_0700_00_blt": "¡Las situaciones chungas me encienden!",
+    "$C2310_MAIN_2100_0800_00_blt": "¡Marlene, dale fuerzas a papá!",
+    "$C2310_MAIN_2100_0900_00_blt": "¡Esto no ha acabado, voy a remontar!",
+    "$C2310_MAIN_2200_0100_00_blt": "¡Cha-cha-cha-chááá, chá...\r\nchá, chá-cha-chááá!",
+    "$C2310_MAIN_2200_0110_00_blt": "¡Toma ya!",
+    "$C2310_MAIN_2200_0200_00_blt": "¡Cha-cha-cha-chááá,\r\nchá, chá-cha-chááá!... Y eso.",
+    "$C2310_MAIN_2300_0100_00_mom": "Vaya, así que tú eres mi rival.",
+    "$C2310_MAIN_2300_0200_00_cld": "¿Eh?",
+    "$C2310_MAIN_2300_0300_00_mom": "¿Ya te has olvidado de Madame M, del mercado Muro?\r\nSi te di un masaje de los que dejan huella...",
+    "$C2310_MAIN_2300_0400_00_cld": "Claro que me acuerdo.",
+    "$C2310_MAIN_2300_0410_00_cld": "No, no... Es imposible olvidarlo.",
+    "$C2310_MAIN_2300_0500_00_cld": "Pero dejando eso a un lado, ¿qué haces aquí?",
+}

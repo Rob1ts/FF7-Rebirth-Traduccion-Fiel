@@ -1,0 +1,20 @@
+$C2630_MAIN_2300_0800_00_est|エスト|彼は　クラウド|Este es Cloud.
+$C2630_MAIN_2300_0900_00_est|エスト|ウチが送りだす　期待の新人ってところかしら
+チェックしておいて　損はないんだから|Digamos que es nuestra nueva estrella. No le quites el ojo de encima.
+$C2630_MAIN_2300_1000_00_joe|ジョー|へえ　エストのお気に入りか|Se nota que le has caído bien a Ester...
+$C2630_MAIN_2300_1100_00_joe|ジョー|ってことは　よほどの逸材か
+あるいは　顔がいいだけか|Se habrá fijado en tu talento, o en tu cara bonita. Una de dos.
+$C2630_MAIN_2300_1100_05_est|エスト||
+$C2630_MAIN_2300_1200_00_est|エスト|その両方かもね|Ambas, quizá.
+$C2630_MAIN_2300_1300_00_joe|ジョー|ライバルは歓迎さ
+見かけ倒しじゃなきゃいいがな|A ver si cumples las expectativas. Me gusta que mis rivales estén a la altura.
+$C2630_MAIN_2300_1400_00_joe|ジョー|期待しているよ　クラウド君|Mucha suerte, Cloud.
+$C2630_MAIN_2300_1500_00_est|エスト|それじゃあ　レースが始まるまで
+しばらく待機ね|Bueno, ahora solo queda esperar a que empiecen las carreras.
+$C2630_MAIN_2300_1600_00_est|エスト|もし　チョコボレースの練習がしたかったら
+あのシミュレーターを使ってちょうだい|Puedes utilizar ese simulador de ahí para practicar un poco.
+$C2630_MAIN_2500_0100_00_est|エスト|レースは初めてでしょ？
+練習はやっておいたほうがいいわよ|Es tu primera carrera, ¿no? Yo practicaría un poco.
+$C2630_MAIN_2500_0200_00_est|エスト|ジョーの相棒は『トウホウフハイ』
+スピードもスタミナも　最強のチョコボよ|Hiperión, el chocobo de Joe, es la mar de veloz, y tiene mucho aguante.
+$C2630_MAIN_2500_0300_00_est|エスト|鮮烈なデビュー戦　期待してるわね|¡Mucho ánimo! Estoy segura de que tendrás un debut estelar.

@@ -1,0 +1,41 @@
+$UNDRS_NPC_10_0300_1500_00_mfa||うふふ
+ボーッとしてるからすられるのさ|Como te despistes, te vacío los bolsillos.
+$UNDRS_NPC_10_0300_1600_00_mfa||さて　本日の収穫は……って
+１ギルも入ってないじゃないの！|Y el botín de hoy asciende a... pero ¡si aquí no hay ni un mísero guil!
+$UNDRS_NPC_10_0300_16100_00_mma||飲んだくれの酒場
+ベイル・ジャンパーへようこそオマエら
+行くぜ！|¡Bienvenidos a Libertad Provisional, el mejor bar de la cárcel! ¡A trincar!
+$UNDRS_NPC_10_0300_16200_00_mma||神羅もゴールドソーサーもクソくらえ
+監獄から　世界を変えるぞ！|¡Shinra y el Gold Saucer pueden irse a la mierda! ¡Nosotros cambiaremos el mundo desde el trullo!
+$UNDRS_NPC_10_0300_16300_00_mma||今日も　盗んだギターを
+かき鳴らしにきたぜ？|Vamos a darles caña a estas guitarras robadas.
+$UNDRS_NPC_10_0300_16310_00_mma||盛りあがっていけよ　オマエら！|¡¿Listos para liarla a lo grande?!
+$UNDRS_NPC_10_0300_16400_00_mma||クソみたいな世界を
+いっしょにブッつぶそうぜ！|¡Destruyamos este estercolero de mundo!
+$UNDRS_NPC_10_0300_16410_00_mma||行くぜ　オマエら！|¡Que se nos escuche!
+$UNDRS_NPC_10_0300_16500_00_mma||ワン　ツー
+ワンツースリーフォー！|¡Un, dos! ¡Un, dos, tres, cuatro!
+$UNDRS_NPC_10_0300_1700_00_mma||しっかり働いて
+ゲス様にショバ代を払えよ|¡A currar! ¡Todo el mundo tiene que pagar su parte al señor Gas!
+$UNDRS_NPC_10_0300_1710_00_mma||滞納は許されねえからな|¡Y a tiempo!
+$UNDRS_NPC_10_0300_1800_00_mma||ゲス様のおかげで
+安心して　店をやれてんだ|Gracias al señor Gas, podéis hacer negocios en paz.
+$UNDRS_NPC_10_0300_1810_00_mma||ちゃんと感謝しねえとな|Deberíais estar más que agradecidos.
+$UNDRS_NPC_10_0300_1900_00_mma||悪さしてる奴はいねえか？
+殴りたくて　ウズウズしてんだ|No habrá ningún maleante por aquí, ¿no? Que hoy tengo la mano larga.
+$UNDRS_NPC_10_0300_2000_00_mma||ルールを破った奴は出てこい
+気持ちよく殴らせてくれる奴でもいいぞ|Al que no le gusten las reglas, que venga por aquí, que tengo ganas de repartir hostias.
+$UNDRS_NPC_10_0300_2100_00_mma||これが今月分
+こっちは　先月分だ|Aquí tienes el pago de este mes y del mes pasado.
+$UNDRS_NPC_10_0300_2200_00_mfa||確かに　あとは先々月の分だね|Muy bien, pero aún falta el de hace dos meses.
+$UNDRS_NPC_10_0300_2300_00_mma||えっ　いや
+それは払ったはずだが|¿Cómo? Si ese ya te lo pagué.
+$UNDRS_NPC_10_0300_2400_00_mma||いや　受け取った覚えはねえなあ|Qué va, te estarás equivocando.
+$UNDRS_NPC_10_0300_2500_00_mma||ばかな　ゲス様に確認してくれ|No puede ser. Pregúntale al señor Gas.
+$UNDRS_NPC_10_0300_2600_00_mfa||なんだい
+アタシたちを疑ってんのかい？|¿Cómo? ¿Acaso nos estás acusando de algo?
+$UNDRS_NPC_10_0300_2610_00_mfa||ったく滞納しといて　ひどい話だよ|Para tener deudas, eres un tanto arrogante, ¿no?
+$UNDRS_NPC_10_0300_2700_00_mma||てめえ　こっちはいつでも
+値上げできるんだぞ？|Sabes que podemos subirte el precio cuando queramos, ¿verdad?
+$UNDRS_NPC_10_0300_2800_00_mma||わかった……払うよ|Olvídalo... Deja que te pague.
+$UNDRS_NPC_10_0300_2900_00_sma|武器屋|店で騒ぐヤツは　ぶっ飛ばす|A quien haga ruido en mi tienda lo mando a pastar.

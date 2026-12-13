@@ -1,0 +1,23 @@
+$GOLDS_NPC_10_0400_6500_00_mma|騎手|それは　クエクエをクエーッと
+クエしたからクエ！|¡Todo es kué-stión de estirar el kué-llo en la meta!
+$GOLDS_NPC_10_0400_6600_00_mfa|レポーター|なるほど！|¡Interesante!
+$GOLDS_NPC_10_0400_6610_00_mfa|レポーター|それでは最後に
+写真撮影をよろしいでしょうか|Y, por último, ¿nos honraría con una foto de recuerdo?
+$GOLDS_NPC_10_0400_6700_00_mfa|スタッフ|はい　チョコボにごほうびをあげてみて|Venga, vamos a darle un bocadito.
+$GOLDS_NPC_10_0400_6710_00_mfa|スタッフ|そっと　クチバシへ持っていってね|Acércasela al pico con cuidado.
+$GOLDS_NPC_10_0400_6800_00_mfa|スタッフ|みんなが怖がると
+チョコボも怖がっちゃいますからね～|Los chocobos huelen el miedo, así que con calma.
+$GOLDS_NPC_10_0400_6900_00_mfa||ジョーさんとトウホウフハイの走りは
+気品があるんだよね|Joe y su Hiperión hacen un tándem maravilloso.
+$GOLDS_NPC_10_0400_7000_00_mma||そうそう
+手綱さばきがセクシーなんだよな～|Ya ves. ¿Y has visto con qué firmeza sujeta las riendas?...
+$GOLDS_NPC_10_0400_7100_00_mfa||あのスピードとカリスマ性でしょ？
+いっしょに走る騎手はホント気の毒よね|Los otros jinetes no tienen nada que hacer ante tanta velocidad y carisma.
+$GOLDS_NPC_10_0400_7200_00_mma||ジョーさんの独壇場になっちゃうもんな|Joe se come él solito la pista, ¿a que sí?
+$GOLDS_NPC_10_0400_7300_00_mma||まあ　俺はジョーさんが見られれば
+それでいいんだけど|Yo solo tengo ojitos para Joe. Ay...
+$GOLDS_NPC_10_0400_7400_00_mfa|キャスト|チョッコボ　みんなのチョコボ～♪|¡Chocobo, amigo de todos!
+$GOLDS_NPC_10_0400_7500_00_mfa|キャスト|クエックエックエックエックエ～
+クエックエックエックエックエ～～～♪|¡Kué, kué, kué, kué, kuééé! ¡Kué, kué, kué, kué, kuééé!
+$GOLDS_NPC_10_0400_7600_00_mfa|キャスト|は～い　チョコボの大行進が通りますよ|¡Muy buenas! ¡El desfile de chocobos está a puntito de empezar!
+$GOLDS_NPC_10_0400_7610_00_mfa|キャスト|みなさん　手拍子をお願いしま～す！|¡Vamos a darles un gran aplauso!

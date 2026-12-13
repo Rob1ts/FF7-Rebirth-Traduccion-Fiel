@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Ju, ju. Espero que les gusten las habitaciones...", "subs": {"ACTOR": "Recepcionista"}},
+ "1": {"text": "¡porque no hay posibilidad de cambio! Ju, ju.", "subs": {"ACTOR": "Recepcionista"}},
+ "2": {"text": "¡Holitas!", "subs": {"ACTOR": "Cait Sith"}},
+ "3": {"text": "¿Qué tal si os leo la patita?\r\n¡Veamos ese futuro!", "subs": {"ACTOR": "Cait Sith"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "¿Solo ves el futuro?", "subs": {"ACTOR": "Cloud"}},
+ "6": {"text": "¿Prrr quién me tomas? Yo lo veo todo:\r\nobjetos prrrdidos, prrrsonas desaparecidas...", "subs": {"ACTOR": "Cait Sith"}},
+ "7": {"text": "Hay un Soldado al que consideraban un héroe...", "subs": {"ACTOR": "Cloud"}},
+ "8": {"text": "Se llama Sephiroth. ¿Sabes dónde está?", "subs": {"ACTOR": "Cloud"}},
+ "9": {"text": "Anda, conque... Sephiroth...", "subs": {"ACTOR": "Cait Sith"}},
+ "10": {"text": "¡Prrr, me llegan sus vibraciones!", "subs": {"ACTOR": "Cait Sith"}},
+ "11": {"subs": {"ACTOR": "Cait Sith"}},
+ "12": {"text": "\"La suerte te sonríe un poquito; te esperan gratas sorpresas\".", "subs": {"ACTOR": "Cloud"}}
+}

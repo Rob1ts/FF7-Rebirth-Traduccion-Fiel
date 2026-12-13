@@ -1,0 +1,15 @@
+$C2630_MAIN_5000_0400_00_dio|ディオ|若者たちよ　これに乗って逃げなさい|Zagales, os traigo el vehículo de la huida.
+$C2630_MAIN_5000_0500_00_cld|クラウド|園長？|¡¿Director?!
+$C2630_MAIN_5000_0500_04_dio|ディオ||
+$C2630_MAIN_5000_0500_07_cld|クラウド||
+$C2630_MAIN_5000_0500_09_dio|ディオ||
+$C2630_MAIN_5000_0500_12_cld|クラウド||
+$C2630_MAIN_5000_0600_00_dio|ディオ|これは　盗聴器にもなっていてね
+すべて聞かせてもらった|Los rastreadores llevaban micrófono integrado. Lo he oído todo.
+$C2630_MAIN_5000_0700_00_dio|ディオ|君は無実だ　疑ってすまなかった|Ahora sé que eres inocente. Siento haber sospechado de ti.
+$C2630_MAIN_5000_0710_00_dio|ディオ|あのバギーは　謝罪の気持ちだ
+受け取りたまえ|Ese todoterreno es mi modo de disculparme. Lleváoslo.
+$C2630_MAIN_5000_0710_05_yfi|ユフィ||
+$C2630_MAIN_5000_0710_09_dio|ディオ||
+$C2630_MAIN_5000_0800_00_dio|ディオ|彼は　私が責任をもって埋葬しよう|Yo me encargo de zanjar este asunto.
+$C2630_MAIN_5000_0900_00_cld|クラウド|助かる|Se agradece.

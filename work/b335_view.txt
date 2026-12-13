@@ -1,0 +1,21 @@
+$GOLDS_BOS_18_7000_9010_00_koc|コッチ|ディオ軍団
+最強の助っ人を迎え入れました！|¡Qué buenos fichajes tiene la tropa de Dio, señoras y señores!
+$GOLDS_BOS_18_7000_9100_00_soc|ソッチ|決闘の地に
+伝説の召喚獣が降り立ちました！|¡Una invocación legendaria ha aparecido para unirse a la trifulca!
+$GOLDS_BOS_18_7000_9110_00_soc|ソッチ|ここで脅威の破壊力を見せつけるのか！|¡Y seguro que viene con mucha mala leche!
+$GOLDS_BOS_18_7000_9200_00_soc|ソッチ|ディオ軍団に最強の助っ人が乱入だ
+召喚獣の勇姿を目に焼きつけましょう！|¡A la tropa de Dio no le falta de nada! Esta invocación no es moco de chocobo.
+$GOLDS_BOS_18_7000_9300_00_koc|コッチ|おっと　ここで隠し球が
+満を持しての登場だ～！|¡Hala! Aquí viene el as en la manga que tanto esperábamos.
+$GOLDS_BOS_18_7000_9310_00_koc|コッチ|どんな活躍を見せてくれるのか
+見守りましょう！|¡Veamos qué truquitos nos tiene preparados!
+$GOLDS_BOS_18_7000_9400_00_koc|コッチ|なんと　可愛らしい助っ人の登場だ～
+大丈夫か～？　がんばれ～！|¿No es encantador este pequeñín? ¡Mucho ánimo! ¡A por ellos!
+$GOLDS_BOS_18_7000_9500_00_soc|ソッチ|ディオ軍団　召喚獣の投入です！|¡La tropa de Dio trae una invocación al combate!
+$GOLDS_BOS_18_7000_9510_00_soc|ソッチ|さあ　存分に
+暴れまわっていただきましょう！|¡Veamos cuánta guerra nos da!
+$GOLDS_BOS_18_7000_9600_00_soc|ソッチ|んん？　あれは召喚獣でしょうか|Ostras, ¿eso es una invocación o qué?
+$GOLDS_BOS_18_7000_9610_00_soc|ソッチ|可愛らしい助っ人の活躍に
+期待しましょう！|Bueno, ¡esperemos que esa monada sepa arreglárselas!
+$GOLDS_BOS_18_7000_9700_00_koc|コッチ|ディオ軍団　これは大打撃です！|¡Duro golpe a la tropa de Dio!
+$GOLDS_BOS_18_7000_9800_00_koc|コッチ|過激な一撃がディオ軍団にヒーット！|¡La tropa de Dio ha sufrido un grave traspié!

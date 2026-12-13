@@ -1,0 +1,14 @@
+$C3230_MAIN_0300_0400_05_tif|ティファ||
+$C3230_MAIN_0300_0500_00_tif|ティファ|気分転換に　お芝居でもどう？
+『LOVELESS』やってるんだって|¿Qué tal un musical para distraernos? Están dando <i>Loveless</i>.
+$C3230_MAIN_0300_0510_00_tif|ティファ|チケット　あるんだけど|Y resulta que tengo entradas.
+$C3230_MAIN_0300_0510_05_cld|クラウド||
+$C3230_MAIN_0300_0600_00_cld|クラウド|いいな|Perfecto.
+$C3230_MAIN_0300_0700_00_tif|ティファ|そのあとゴンドラも　どうかな？|¿Y una vuelta en la noria después?
+$C3230_MAIN_0300_0800_00_cld|クラウド|前回は乗りそびれたからな|Claro, la otra vez no pudo ser.
+$C3230_MAIN_0300_0900_00_tif|ティファ|今度こそ　ね！|Pues de esta no pasa.
+$C3230_MAIN_0300_1000_00_cld|クラウド|いいコースだ|Qué buen plan.
+$C3230_MAIN_0300_1100_00_tif|ティファ|うん|¿Verdad?
+$C3230_MAIN_0400_0100_00_yfi|ユフィ|よう！|¡Holi!
+$C3230_MAIN_0400_0200_00_cld|クラウド|ああ|Hola.
+$C3230_MAIN_0400_0300_00_yfi|ユフィ|寝てた？|¿Estabas dormido?

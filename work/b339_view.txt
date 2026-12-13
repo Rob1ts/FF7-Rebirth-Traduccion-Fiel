@@ -1,0 +1,18 @@
+$GOLDS_BOS_18_7100_3400_00_dio|ディオ|イリーナ君のいまの一撃は大きいね|Ese ataque de Elena ha sido grandioso.
+$GOLDS_BOS_18_7100_3500_00_koc|コッチ|イリーナパンチ　決まったー！|¡Menudo leñazo por parte de Elena!
+$GOLDS_BOS_18_7100_3600_00_soc|ソッチ|まさかまさかの大当たり～！|¡Ha sabido dar donde más duele!
+$GOLDS_BOS_18_7100_3700_00_dio|ディオ|ハッハッー！
+見事に決まってしまったね|Formidable. ¡No se anda con rodeos!
+$GOLDS_BOS_18_7100_3800_00_koc|コッチ|イリーナ選手の猛打が
+一気に追い詰める！|¡Elena ha desatado toda su furia, que no es poca!
+$GOLDS_BOS_18_7100_3900_00_soc|ソッチ|イリーナ選手
+狙った獲物は逃しません！|¡Elena no piensa dejar escapar al rival!
+$GOLDS_BOS_18_7100_4000_00_dio|ディオ|ふ～む　イリーナ君のほうが
+上手だったようだね|Elena ha demostrado más habilidad en esa encrucijada.
+$GOLDS_BOS_18_7100_4100_00_koc|コッチ|ルード選手　たまらず崩れ落ちた～！|¡Rude no aguanta más golpes y se derrumba!
+$GOLDS_BOS_18_7100_4200_00_soc|ソッチ|あ～っと　ルード選手ダウーーーン！
+タークスペア　苦戦しております|¡Ahí lo han visto! ¡Rude queda fuera de combate! ¡Mal asunto para los Turcos!
+$GOLDS_BOS_18_7100_4300_00_dio|ディオ|あのルード君を崩すとは　やるね|Noquear a Rude no es moco de chocobo, ¿eh?
+$GOLDS_BOS_18_7100_4400_00_koc|コッチ|イリーナ選手　まさかのピーンチ！|¡Han podido con Elena!
+$GOLDS_BOS_18_7100_4500_00_soc|ソッチ|たまらず膝を折るイリーナ選手！|¡Elena muerde el polvo!
+$GOLDS_BOS_18_7100_4600_00_dio|ディオ|イリーナ君　頑張ってもらいたいね|Yo creo que a Elena aún le queda mucha guerra que dar.

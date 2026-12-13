@@ -1,0 +1,17 @@
+[
+ {"t": "¿Qué haces aquí?", "s": ["Cloud"]},
+ {"t": "Vigilar.\r\nNo sería raro que Shinra apareciera en cualquier momento.", "s": ["Red XIII"]},
+ {"t": "No sería raro que Shinra apareciera en cualquier momento.", "s": []},
+ {"t": "Vaya, sí que se puede contar contigo.", "s": []},
+ {"t": "Gracias, nos viene bien.", "s": []},
+ {"t": "Qué serio.", "s": []},
+ {"t": "Vaya, sí que se puede contar contigo.", "s": ["Cloud"]},
+ {"t": "Con halagos no sacarás nada de mí.", "s": ["Red XIII"]},
+ {"t": "Gracias, nos viene bien.", "s": ["Cloud"]},
+ {"t": "No hay de qué. Lo hago por mí mismo.", "s": ["Red XIII"]},
+ {"t": "Qué serio.", "s": ["Cloud"]},
+ {"t": "Es que nadie más lo hace.\r\nMe toca a mí por narices.", "s": ["Red XIII"]},
+ {"t": "Deja la vigilancia de mi cuenta.", "s": ["Red XIII"]},
+ {"t": "Por ahora no hay novedad.", "s": ["Red XIII"]},
+ {"t": "Cloud, buenos días.", "s": ["Aeris"]}
+]

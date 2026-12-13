@@ -1,0 +1,13 @@
+0| ¡Barret no puede mover ni un dedo!
+1| ¡¿Qué vemos?! ¡Barret se ha quedado quieto!
+2| Buf... ¡Tifa está que no se puede mover!
+3| ¡Tifa ya no tiene margen de maniobra!
+4| ¡Aeris está atada de pies y manos!
+5| ¡Parece que el cuerpo de Aeris no le responde!
+6| ¡Red se ha quedado como una estatua!
+7| ¡Halaaa! ¡Red ya no puede dar más brincos!
+8| ¡Yuffie se ha quedado petrificada!
+9| ¡Yuffie no puede mover ni el dedo gordo del pie!
+10| ¡Tifa es una damisela de armas tomar!
+11| ¡Cait Sith está tan quieto que parece un muñeco!
+12| Uuuy... ¡Cait Sith se ha quedado helado!

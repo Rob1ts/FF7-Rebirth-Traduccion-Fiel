@@ -1,0 +1,23 @@
+$UNDRS_QST_03_0100_0600_00_mma|詐欺師のカリオス|ところが　嘘とは実に奥深く
+繊細なものなのです|el arte de la mentira tiene más miga de la que parece.
+$UNDRS_QST_03_0100_0700_00_mma|詐欺師のカリオス|そのことを　みなさんに
+体験してもらおうと思います|Vamos a hacer un ejercicio en grupo para que sus deis cuenta de lo que digo.
+$UNDRS_QST_03_0100_0800_00_mma|詐欺師のカリオス|では　さっそく嘘をついてみましょう|Vamos a contar mentiras.
+$UNDRS_QST_03_0100_0900_00_mma|詐欺師のカリオス|せっかくなら　どなたかに
+嘘を見破ってもらいたいのですが……|Y necesito que un voluntario intente adivinar quién dice la verdá y quién no.
+$UNDRS_QST_03_0200_0100_00_mma|詐欺師のカリオス|あなた　いいところに来ました！|¡Eh, tú! ¡Has venío en el mejor momento!
+$UNDRS_QST_03_0200_0110_00_mma|詐欺師のカリオス|我が　詐欺師育成セミナーの
+お手伝いをしませんか？|¿Te importa colaborar como voluntario pa la clase?
+$UNDRS_QST_03_0200_0200_00_mma|詐欺師のカリオス|もちろん　タダとは言いません
+とても貴重なプレゼントを差し上げますよ|Por supuesto, no te lo pido de gratis. ¡Te tengo reservao un premio de aúpa!
+$UNDRS_QST_03_0200_0300_00_mma|詐欺師のカリオス|これから　受講生のみなさんに
+話しかけてください|Ganarlo es muy fácil: solo necesito que hables con mis aprendices.
+$UNDRS_QST_03_0200_0310_00_mma|詐欺師のカリオス|４人の嘘つきの中に
+１人の『正直者』が混ざっています|Hay cuatro personas que te van a contar una mentira y una que dirá la verdá.
+$UNDRS_QST_03_0200_0400_00_mma|詐欺師のカリオス|その正直者を当ててください|¡A esa es a la que tienes que encontrar!
+$UNDRS_QST_03_0200_0500_00_mma|詐欺師のカリオス|挑戦する際には手数料が掛かりますので
+ご了承ください|Por cierto, hay que abonar una pequeña aportación para participar. No te importa, ¿no?
+$UNDRS_QST_03_0300_0100_00_mma|酒浸りのウサン|プリズンの酒場といえば　ベイル・ジャンパー！
+『コスモキャニオン』が飲めるのは　あそこだけさ|¡El mejor bebercio de la cárcel está en el Libertad Provisional! ¡Es el único bar que sirve el cóctel Cañón Cosmo!
+$UNDRS_QST_03_0300_0200_00_mma|酒浸りのウサン|酒場のベイル・ジャンパーって知ってるか？
+混じりっけなしの高級酒を提供してくれるぜ|¿Conoces el Libertad Provisional? ¡Ahí sirven licor de primera calidad, sin impurezas!

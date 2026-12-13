@@ -1,0 +1,5 @@
+4| Oye...
+5| Anda, si también hay un Soldado.
+6| Desgraciado... Nos has vendido a Shinra.
+7| ¡No! ¡Te equivocas!
+12| ¡Ya basta, Dyne!

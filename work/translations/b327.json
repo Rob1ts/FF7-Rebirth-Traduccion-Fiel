@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_02_0450_0500_00_leg": {"text": "¡Oye, esa jugada no está nada mal!", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_0600_00_leg": {"text": "Bueno, tampoco está mal.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_0700_00_leg": {"text": "Vaya, no está mal.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_0800_00_leg": {"text": "Bien, sigue así.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_0900_00_leg": {"text": "¡Ay, ahí no!", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1000_00_leg": {"text": "Yo no lo haría así.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1100_00_leg": {"text": "Oye, ¿qué estás haciendo?", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1200_00_leg": {"text": "Hmm, mal.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1300_00_leg": {"text": "Bueno, aquí veamos cómo va.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1400_00_leg": {"text": "Anda, ya veo.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1500_00_leg": {"text": "Todavía no se sabe, ¿eh?", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1600_00_leg": {"text": "Hmm... sin riesgo.", "subs": {"ACTOR": "Regina"}},
+ "$COSTT_QST_02_0450_1700_00_leg": {"text": "Parece que sería mejor volver a empezar.", "subs": {"ACTOR": "Regina"}}
+}

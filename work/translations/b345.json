@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_06_0200_0500_00_tif": {"text": "¿Fugarse?", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0200_0600_00_ani": {"text": "Nadie puede frenar el amor que uno siente.\r\nPero si no hacemos nada, el concierto se cancela.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0200_0700_00_mom": {"text": "Nos han llamado para que busquemos\r\na un pianista sustituto, pero...", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_0800_00_mom": {"text": "Nuestros contactos, aquí,\r\ntienen un límite, claro.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_0800_05_mom": {"text": "", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_0900_00_mom": {"text": "Esas manos... esos dedos...", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1000_00_tif": {"text": "", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0200_1100_00_mom": {"text": "Fuertes como los de una luchadora,\r\npero con delicadeza.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1200_00_mom": {"text": "Tú has tocado el piano antes.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1300_00_tif": {"text": "Pues... sí.\r\nPero solo de niña, luego no volví a tocar.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0200_1500_00_mom": {"text": "No es momento de quejarse.\r\n¡Venga, échanos una mano y no pongas pegas!", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1600_00_mom": {"text": "¡Hala, tím, tím, tím...!", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1600_03_tif": {"text": "", "subs": {"ACTOR": "Tifa"}}
+}

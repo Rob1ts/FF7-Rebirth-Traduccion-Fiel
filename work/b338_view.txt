@@ -1,0 +1,16 @@
+$GOLDS_BOS_18_7100_2100_00_dio|ディオ|ぐう～　あの一撃があるから
+ルード君は恐ろしいんだよ|Uf. Rude tiene mucho peligro; ya lo acaban de ver.
+$GOLDS_BOS_18_7100_2200_00_dio|ディオ|おみごと　ここはルード君が決めたね|Me quito el sombrero ante Rude, la verdad.
+$GOLDS_BOS_18_7100_2300_00_koc|コッチ|ルード選手　渾身の一撃が決まったー！|¡Rude no se anda con miramientos!
+$GOLDS_BOS_18_7100_2400_00_soc|ソッチ|逃げることすら許されぬ爆風が
+ディオ軍団を襲う！|¡No hay quien escape de Rude! ¡Tiene a la tropa de Dio contra las cuerdas!
+$GOLDS_BOS_18_7100_2500_00_dio|ディオ|ぬおお　なんというパワーだ……！|¡Qué poderío tiene este hombre!...
+$GOLDS_BOS_18_7100_2600_00_koc|コッチ|イリーナ選手　ここでギアチェーンジ！|¡Elena va a toda máquina y sin frenos!
+$GOLDS_BOS_18_7100_2700_00_soc|ソッチ|スピードで翻弄するイリーナ選手！|¡Elena demuestra una velocidad sin igual!
+$GOLDS_BOS_18_7100_2800_00_dio|ディオ|う～ん　イリーナ君
+実にいい走りっぷりだね|Desde luego; Elena es ágil como pocas.
+$GOLDS_BOS_18_7100_2900_00_koc|コッチ|さあ　勢いに乗るイリーナ選手！|¡Ojo, que Elena está subiendo el ritmo!
+$GOLDS_BOS_18_7100_3000_00_koc|コッチ|イリーナ選手　強烈な一撃を放ちます！|¡Elena arremete con todas sus fuerzas!
+$GOLDS_BOS_18_7100_3100_00_soc|ソッチ|華麗に攻撃を決めていくイリーナ選手！|¡Elena pega duro, y encima con elegancia!
+$GOLDS_BOS_18_7100_3200_00_soc|ソッチ|イリーナ選手の攻撃がヒーット！|¡Imposible ignorar ese ataque de Elena!
+$GOLDS_BOS_18_7100_3300_00_dio|ディオ|イリーナ君　なかなか魅せてくれるね|¡Elena sabe encandilar al público!

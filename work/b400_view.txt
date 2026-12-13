@@ -1,0 +1,34 @@
+$UNDRS_NPC_10_0300_0400_00_mma||ったく　ロクなもんがねえな|Aquí solo venden basura.
+$UNDRS_NPC_10_0300_0700_00_mfa||いちどでいいから
+上で買い物したいな|Me encantaría ver las tiendas de la ciudad...
+$UNDRS_NPC_10_0300_0800_00_mfa||今日は水だけ
+お酒は買わない　絶対|Hoy solo compro agüita. ¡Nada de alcohol! Lo juro.
+$UNDRS_NPC_10_0300_10000_00_sma|宿屋|砂漠の巣穴へようこそ　兄弟|Bienvenido a la guarida del desierto, compadre.
+$UNDRS_NPC_10_0300_10100_00_sma|宿屋|独房のように　ぐっすり眠れるぜ|Aquí podrás dormir tan plácidamente como en una celda de aislamiento.
+$UNDRS_NPC_10_0300_10300_00_sma|宿屋|またいつでも来な　兄弟|Vuelve cuando quieras, compadre.
+$UNDRS_NPC_10_0300_10500_00_sma|宿屋|いい監獄ライフを　兄弟|Disfruta de la cárcel, compadre.
+$UNDRS_NPC_10_0300_11600_00_mfa||ねえ　そこのお兄さんに
+話しかけてみない？|Oye, ¿y si probamos con ese de ahí?
+$UNDRS_NPC_10_0300_11700_00_mma||はあ　おまえってホント
+面食いだな|Tú solo quieres guaperas, ¿no?
+$UNDRS_NPC_10_0300_11800_00_mfa||顔がイイに越したことないでしょ|¿Y qué hay de malo en eso?
+$UNDRS_NPC_10_0300_11900_00_mfa||あのね　そうやって選り好みするから
+ノルマを達成できないのよ|Por eso nunca llegas a fin de mes. ¡No se puede ser tan exigente!
+$UNDRS_NPC_10_0300_12400_00_mma||おい　砂が入ってんぞ？|¡Oye, hay arena en mi bebida!
+$UNDRS_NPC_10_0300_12500_00_mma||相変わらず　ウスいな！
+ここの酒はよ|Aquí siempre ponen las copas aguadas.
+$UNDRS_NPC_10_0300_12600_00_mma||いくら飲んでも酔えねえ
+どうなってんだ|He bebido como una cuba pero sigo sobrio. ¡No lo entiendo!
+$UNDRS_NPC_10_0300_12700_00_mma||クソ　有り金ぜんぶスっちまった|Joder, creo que tengo un agujero en el bolsillo.
+$UNDRS_NPC_10_0300_12800_00_mma||ひっく……
+サボテン酒の砂割り持ってこい！|Hic... ¡Un licor de cactilio con un chorrito de arena por aquí!
+$UNDRS_NPC_10_0300_1300_00_mma||あれ……？
+あれ　財布がない！|¿Ein? ¡Oye! ¡¿Y mi cartera?!
+$UNDRS_NPC_10_0300_13400_00_mfa||フワフワするぅ
+飛んでるみたぁ～い|Siento como si estuviera volandooo...
+$UNDRS_NPC_10_0300_13500_00_mfa||知ってる？　神羅の酒って
+魔晄の味がすんの|¿Sabías que el licor de Shinra sabe a mako?
+$UNDRS_NPC_10_0300_13600_00_mfa||おえ　このカクテル
+下水でも入ってんの？|¿Qué ponen en estos cócteles, agua estancada?
+$UNDRS_NPC_10_0300_1400_00_mma||まあ　いいか
+どうせ１ギルも入ってなかったし|Bah. De todas formas, estaba vacía...

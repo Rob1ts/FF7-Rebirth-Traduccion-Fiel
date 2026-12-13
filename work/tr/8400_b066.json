@@ -1,0 +1,78 @@
+{
+ "1": {
+  "text": "Pero si es...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "3": {
+  "text": "Jessie...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "4": {
+  "text": "No llevaba mucho en la barriada por aquel entonces\r\ny acabé metida en un buen lío.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "5": {
+  "text": "Jessie me salvó.\r\nAsí nació nuestra amistad.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "6": {
+  "text": "Entiendo.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "Sabía arreglárselas muy bien.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "8": {
+  "text": "Siempre con una sonrisa.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "9": {
+  "text": "Así era ella...",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "Le debo tanto...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "11": {
+  "text": "Gracias, Jessie...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "12": {
+  "text": "¡Mira qué actriz más guapa!...",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "0": {
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "2": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

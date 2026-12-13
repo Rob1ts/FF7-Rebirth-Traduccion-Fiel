@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_1000_0800_00_blt": "Aeris, no estarás pensando\r\nen irte de turisteo, ¿verdad?",
+    "$C2210_MAIN_1000_0900_00_art": "¡Qué va!",
+    "$C2210_MAIN_1000_1000_00_art": "¡Ah, mirad allí!",
+    "$C2210_MAIN_1000_1100_00_skf": "¡Atentos! La medalla del presidente\r\nva a ser para nosotros, la Séptima Compañía de Infantería de Midgar.",
+    "$C2210_MAIN_1000_1110_00_skf": "¡Vamos a lucir la elegante\r\nformación de Midgar!",
+    "$C2210_MAIN_1000_1200_00_skf": "¡Que se enteren los de Junon!",
+    "$C2210_MAIN_1000_1300_00_skm": "¡Sí, señor!",
+    "$C2210_MAIN_1000_1400_00_skm": "Muy bien.\r\n¡Descanso hasta el desfile!",
+    "$C2210_MAIN_1000_1410_00_skm": "¡Que cada uno\r\nrevise su formación!",
+    "$C2210_MAIN_1000_1500_00_skm": "¡A la orden!",
+    "$C2210_MAIN_1100_0100_00_tif": "¿Esos de antes saldrán en el desfile?",
+    "$C2210_MAIN_1100_0200_00_blt": "¿Querrán quedar bien ante el nuevo presidente?",
+    "$C2210_MAIN_1100_0300_00_blt": "Me he callado para no liarla, pero\r\nno puedo aguantarme más.",
+}

@@ -1,0 +1,25 @@
+$C3230_MAIN_1745_0600_00_cat|道化師|いやはや　彼を見守りし女神の微笑みが
+引きつっていなければよいのですが|Aun así, vela la diosa por su héroe sempiterno.
+Recemos por que así siga, sonriente y dadivosa...
+$C3230_MAIN_1745_0700_00_cat|道化師|では　失礼して|A otra cosa, mariposa...
+$C3230_MAIN_1745_0710_00_cat|道化師||
+$C3230_MAIN_1745_0800_00_cat|道化師|ご観劇の皆々様がた|Queridos espectadores.
+$C3230_MAIN_1745_0900_00_cat|道化師|英雄をめざす青年と勝気な姫君を巡る物語も
+残り　ひと幕とあいなりました|La historia de Alfredo y Rosa
+y la magnánima diosa
+toca a su acto final.
+$C3230_MAIN_1745_1000_00_cat|道化師|名残惜しいのは　この道化も同じ|Y, aunque me sepa mal,
+mi papel acaba igual...
+$C3230_MAIN_1745_1010_00_cat|道化師|しかし　出会いと別れは表裏一体でございます|Mas todas las despedidas
+traen un "hola" de la mano.
+$C3230_MAIN_1745_1100_00_cat|道化師|我々にできるのは　思い出をこの胸に刻むことだけ|Lo vivido no es en vano
+si nunca jamás lo olvidas.
+$C3230_MAIN_1745_1200_00_cat|道化師|皆様　悲しみを乗り越える準備はよろしいですか？|¡Queridos espectadores!
+¿Estáis listos para cantar victoria
+y abandonar los temores?
+$C3230_MAIN_1745_1300_00_cat|道化師|エクセレント！|¡Excelente!
+$C3230_MAIN_1745_1310_00_cat|道化師|この物語は『LOVELESS』|<i>Loveless</i> es nuestra historia...
+$C3230_MAIN_1745_1400_00_cat|道化師|愛なき世界に終止符を打つ時が参りました|Es hora de redimir
+este mundo desalmado.
+$C3230_MAIN_1745_1410_00_cat|道化師|悪竜王ヴァルヴァドスの弱点は　真実の愛|El vil rey dragón a un lado,
+que del amor quiere huir.

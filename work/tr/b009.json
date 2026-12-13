@@ -1,0 +1,15 @@
+[
+ {"t": "¿Y tú, Cloud?", "s": ["Tifa"]},
+ {"t": "¿Qué has hecho desde que te fuiste del pueblo?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "¿Y en estos cinco años?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Es un trabajo con muchos secretos.", "s": ["Cloud"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Eso me imagino.", "s": ["Tifa"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "Perdona, me vuelvo a la habitación.", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Tú y yo, con eso de que somos amigos de la infancia,\r\nen realidad no teníamos tanta confianza, ¿eh?", "s": ["Tifa"]},
+ {"t": "Puede ser.", "s": ["Cloud"]}
+]

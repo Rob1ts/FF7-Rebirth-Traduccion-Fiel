@@ -1,0 +1,17 @@
+$GOLDE_QST_02_1000_0300_00_tif|ティファ|ナイスレース|Ha sido una pasada.
+$GOLDE_QST_02_1000_0300_05_cld|クラウド||
+$GOLDE_QST_02_1000_0400_00_sum|サム|やりやがったな　この野郎！
+また　おいしいところをかっさらいやがって|¡Te has superado, mercenario! Nos has levantado la copa como si nada.
+$GOLDE_QST_02_1000_0500_00_cld|クラウド|トウホウフハイも悪くなかった|La verdad es que Hiperión me ha hecho sudar.
+$GOLDE_QST_02_1000_0600_00_sum|サム|はは　言うじゃねえか|Y tú a él, seguro.
+$GOLDE_QST_02_1000_0600_05_sum|サム||
+$GOLDE_QST_02_1000_0700_00_sum|サム|今回は完敗だ　いいチョコボを育てたな|Ha sido una derrota con todas las de la ley. Ese chocobo está muy bien criado, ¿eh?
+$GOLDE_QST_02_1000_0800_00_grb|グリングリン|約束　覚えてますよね？
+父さんと母さんのこと　話してください|No te habrás olvidado de nuestra conversación pendiente, ¿no? Sobre mis padres.
+$GOLDE_QST_02_1000_0800_05_sum|サム||
+$GOLDE_QST_02_1000_0900_00_sum|サム|おまえ　両親が牧場と並行して始めた
+新しい事業のことは知ってるのか？|Además del rancho, también habían empezado otro negocio. ¿Lo sabías?
+$GOLDE_QST_02_1000_0900_05_grb|グリングリン||
+$GOLDE_QST_02_1000_1000_00_sum|サム|野生のチョコボの保護だ|Querían proteger a los chocobos salvajes.
+$GOLDE_QST_02_1000_1100_00_sum|サム|環境の変化で　野生のチョコボが
+年々減ってきているのは　業界でも問題になっていた|<i>Debido al deterioro del medio ambiente, la población salvaje de chocobos caía cada año...</i>

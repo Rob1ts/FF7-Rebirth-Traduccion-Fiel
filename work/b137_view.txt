@@ -1,0 +1,15 @@
+$C2630_MAIN_4800_0300_00_yfi|ユフィ|クラウド　見て！|¡Cloud, mira!
+$C2630_MAIN_4800_0300_05_cld|クラウド||
+$C2630_MAIN_4800_0300_08_cld|クラウド||
+$C2630_MAIN_4900_0100_00_skm|<i>無線</i>|<i>アバランチを発見　応援を求む！</i>|<i>¡Avalancha a la vista! ¡Envíen refuerzos!</i>
+$C2630_MAIN_4900_0200_00_eln|イリーナ|ゲス野郎の情報は　本当だったみたいですね|Parece que el pirado de Gas tenía razón.
+$C2630_MAIN_4900_0300_00_lud|ルード|ああ|Pues sí.
+$C2630_MAIN_4900_0400_00_eln|イリーナ|にしても　統括に行かしちゃって
+大丈夫なんですか？|¿De verdad vamos a dejar que el director se meta en esto?
+$C2630_MAIN_4900_0500_00_lud|ルード|本人の希望だ|Si le hace ilusión...
+$C2630_MAIN_4900_0500_05_eln|イリーナ||
+$C2630_MAIN_4900_0600_00_lud|ルード|暴徒鎮圧用兵器を投入する
+各班　至急退避しろ|Desplegando equipo antidisturbios. A todas las unidades: evacúen de inmediato.
+$C2630_MAIN_4900_0700_00_eln|イリーナ|そんじゃいきますよ　と|Pues vamos a ello.
+$C2630_MAIN_4900_0800_00_yfi|ユフィ||
+$C2630_MAIN_4900_0900_00_plm|パルマー|統括なのに使いぱっしり　ホテルに部屋はない|<i>Me tratan como a un donnadie... Me anulan la reserva del hotel...</i>

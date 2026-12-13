@@ -1,0 +1,17 @@
+{
+ "$COSTT_QST_06_0200_1600_05_mom": {"text": "Je, je, je. ¡Tím, tím, tím...!", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_1700_00_tif": {"text": "Pam... pam...", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_06_0200_2100_00_mom": {"text": "Hum, qué poca cosa eres.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0200_2200_00_ani": {"text": "Si Tifa no quiere, bailo yo.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0300_0100_00_ani": {"text": "Solo podemos contar contigo.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0300_0200_00_ani": {"text": "Confío en que tú puedes.", "subs": {"ACTOR": "Anyan"}},
+ "$COSTT_QST_06_0400_0100_00_mom": {"text": "Mis masajes funcionan, claro que sí.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0400_0200_00_mom": {"text": "No hay tiempo que perder.", "subs": {"ACTOR": "Madame M"}},
+ "$COSTT_QST_06_0500_0100_00_mma": {"text": "Por favor, ayúdanos\r\na que el concierto salga bien.", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0700_0100_00_sys": {"text": "¿Empezamos el concierto de piano?"},
+ "$COSTT_QST_06_0700_0200_00_sys": {"text": "<button=main-story-point>Salir al escenario"},
+ "$COSTT_QST_06_0700_0300_00_sys": {"text": "Practicar"},
+ "$COSTT_QST_06_0700_0400_00_sys": {"text": "Dejarlo"},
+ "$COSTT_QST_06_0900_0100_00_mma": {"text": "Una melodía atrevida basada en la disonancia.\r\n¡Ha sido una interpretación muy vanguardista!", "subs": {"ACTOR": "Recepcionista"}},
+ "$COSTT_QST_06_0900_0200_00_mma": {"text": "¡Señoras y señores, una vez más,\r\nun gran aplauso para la pianista!", "subs": {"ACTOR": "Recepcionista"}}
+}

@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_4280_0300_00_skm": "¡Estamos preparados para todo!",
+    "$C2210_MAIN_4280_0400_00_skm": "¡Preparados para todo!",
+    "$C2210_MAIN_4280_0500_00_skm": "¡Firmes ante el capitán!",
+    "$C2210_MAIN_4280_0600_00_skm": "¡Capitán!",
+    "$C2210_MAIN_4280_0700_00_skm": "¡¿Qué tal las compras?!",
+    "$C2210_MAIN_4280_0800_00_skm": "¡¿Todo en orden?!",
+    "$C2210_MAIN_4280_0900_00_skm": "¡El capitán ha vuelto del hotel!",
+    "$C2210_MAIN_4280_1000_00_skm": "¡Buen trabajo!",
+    "$C2210_MAIN_4280_1100_00_skm": "¡Enhorabuena por su mejora de habilidades!",
+    "$C2210_MAIN_4280_1200_00_skm": "¡Enhorabuena!",
+    "$C2210_MAIN_4280_1300_00_skm": "¡Gracias por reservar\r\nel lugar de la celebración!",
+    "$C2210_MAIN_4280_1400_00_skm": "¡Gracias por el banquete!",
+    "$C2210_MAIN_4280_1500_00_skm": "¡Capitán, todos presentes!",
+}

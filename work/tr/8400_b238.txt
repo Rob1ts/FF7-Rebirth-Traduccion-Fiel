@@ -1,0 +1,9 @@
+0| ¿Qué?
+1| Juremos protegerla.
+3| Qué patas tan suaves...
+5| Nada. No he dicho nada.
+6| ¿Sentarse y ya está?\nMenudo muermo, ¡no hay ni botones!
+7| Bueno, ahí tienes un volante.
+10| Pero si esto es para niñatos.
+11| Prrr, ¡pues disfruta de las vistas!
+12| Mirad, si tenemos una batalla espacial al ladito.\n¡Felinástico!

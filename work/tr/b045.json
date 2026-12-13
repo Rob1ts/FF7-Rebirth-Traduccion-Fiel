@@ -1,0 +1,15 @@
+[
+ {"t": "Vaya, vaya, buenas a todos.\r\nBienvenidos al rancho de Gurin.", "s": ["Gurin"]},
+ {"t": "¿Ya has arreglado el camión?", "s": ["Aeris"]},
+ {"t": "No sé si es que se alegró al veros, las señoritas:\r\nel caso es que ha acabado arrancando.", "s": ["Gurin"]},
+ {"t": "Y hoy, ¿qué?\r\n¿Será que necesitáis chocobos?", "s": ["Gurin"]},
+ {"t": "Pues sí, queremos cruzar el marjal.", "s": ["Barret"]},
+ {"t": "Menuda vista tenéis, sí señor.", "s": ["Gurin"]},
+ {"t": "Antes había una red de transporte estatal,\r\npero como sabréis, hoy no sirve para nada.", "s": ["Gurin"]},
+ {"t": "¡Y en estos tiempos, lo más práctico son los chocobos!", "s": ["Gurin"]},
+ {"t": "Sobre todo en el marjal, donde son de lo más útil.", "s": ["Gurin"]},
+ {"t": "Oiga, señoritas:", "s": ["Gurin"]},
+ {"t": "¿Saben cómo cruzan los chocobos\r\nlas arenas movedizas?", "s": ["Gurin"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]}
+]

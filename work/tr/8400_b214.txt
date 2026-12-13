@@ -1,0 +1,12 @@
+0| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+1| Pues... entonces, ahora...
+2| ¡Cloud!\n¡Quiero subir a la noria!
+4| Pues ha estado bien.\nPor cierto, ¿alguien me explica por qué ha salido a cantar Aeris?
+5| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+6| A ver, prrrstadme atención.\n¿Os apetece una vueltecita en la noria?
+7| ¡Planazo en las alturas! ¡Cuenta conmigo!
+8| Esta franja horaria\nestá dedicada a las parejas.
+9| Vuelva con su pareja, o bien con un amigo,\ny disfrute del Gold Saucer por todo lo alto.
+10| Podrán contemplar las hermosas vistas, enmarcadas por la ventana\nde la cabina como si fueran un cuadro de un museo...
+11| Será una\nexperiencia inolvidable.
+12| Lo siento, caballero.

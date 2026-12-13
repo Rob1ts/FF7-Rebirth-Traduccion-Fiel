@@ -1,0 +1,25 @@
+L1: ¡Vaya, enhorabuena!
+L2: A partir del mes que viene ya formo parte del reparto oficial\nDe nuevo, encantado de saludaros
+L3: ¡Señoras y señores~\n¡Ha llegado «Chocosabotón»~!
+L4: Animador
+L5: ¡Venga, a bailar!
+L6: Animador
+L7: El amiguito sonriente, junto al chocobo,\nbate las alas y ¡posa, plaf-plaf!
+L8: Animador
+L9: Como todas las atracciones son geniales,\nno sabes por cuál decidirte, ¿eh?
+L10: El amigo vivaracho, con Cactilio,\ndobla los brazos y ¡posa cactus!
+L11: Animador
+L12: El amigo grandullón, con el Tombery,\n¡clava el cuchillo y posa!
+L13: Animador
+L14: La vainilla salada hecha con Cosmosol\ntriunfa entre adultos y niños
+L15: ¡No dejéis de probarlo~!
+L16: El producto en colaboración con Costa del Sol:\n¡el mix Marine Blue también es recomendable!
+L17: ¿Qué tal un helado cremoso\nhecho con leche traída directamente de las Llanuras~?
+L18: Es que soy un desastre para orientarme, ¿sabes?\n¿Por dónde quedaba la Plaza Chocobo?
+L19: Quedarme a vivir en el Gold Saucer\ny divertirme toda la vida~
+L20: ¿El uniforme de los del reparto\nno se podrá comprar en algún sitio?
+L21: ¡Uau, qué grande~!\nEs la primera vez que veo un parque de atracciones tan enorme
+L22: Sin un plan no vamos a ningún lado,\nque el tiempo es limitado
+L23: Moguía\n¡me lo quiero llevar a casa~!
+L24: Los pequeños detalles también son una monada, ¿eh?\nSe nota el mimo del director Dio
+L25: Por fin conseguí este descanso\n¡así que voy a aprovecharlo a tope!

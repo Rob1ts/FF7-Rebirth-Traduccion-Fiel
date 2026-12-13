@@ -1,0 +1,20 @@
+$C2620_MAIN_5500_0100_05_cld|クラウド||
+$C2620_MAIN_5500_0200_00_cld|クラウド|こんなところで　なにをしてる？|¿Qué haces aquí?
+$C2620_MAIN_5500_0300_00_red|レッドXIII|子供たちに追いかけ回されて　逃げてきたんだ
+着ぐるみだと　誤解されている|Me escondo de un hatajo de críos. Se creen que llevo un disfraz.
+$C2620_MAIN_5600_0100_00_red|レッドXIII|しばらく　ここに隠れていよう|Voy a quedarme por aquí un rato.
+$C2620_MAIN_5700_0100_00_mma|スタッフ|申し訳ございません！|¡Disculpe las molestias!
+$C2620_MAIN_5700_0110_00_mma|スタッフ|ただいま混雑のため
+入場を制限させていただいております！|Casi hemos alcanzado el aforo máximo. Por tanto, no se permitirá la entrada a más espectadores.
+$C2620_MAIN_5700_0200_00_art|エアリス|あ～あ　しかたない
+ほか　まわろっか|¡Mala suerte! Demos otra vuelta, a ver qué vemos.
+$C2620_MAIN_5700_0300_00_tif|ティファ|人気なんだね
+ほかを見てから　またこよう|Está petado. Vamos a otro sitio y ya volvemos después.
+$C2620_MAIN_5700_0400_00_yfi|ユフィ|え～　しゃーない
+ほかを遊び倒したら　またこよ！|¡Ni hablar! Nos divertimos en otro lado y luego venimos para acá.
+$C2620_MAIN_5800_0100_00_mma|スタッフ|ただいま　入場規制中です|El acceso está restringido por ahora.
+$C2620_MAIN_5800_0200_00_mma|スタッフ|もうしばらく　お待ちください|Rogamos paciencia.
+$C2620_MAIN_5810_0100_00_mma|アナウンス|ゴールドソーサーにご来場の皆様
+お待たせいたしました|<i>Se comunica a los visitantes al Gold Saucer...</i>
+$C2620_MAIN_5810_0200_00_mma|アナウンス|ただいま　スカイホイールスクエアの
+入場規制が解除されました|<i>que la plaza de la Noria vuelve a estar abierta al público.</i>

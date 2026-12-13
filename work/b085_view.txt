@@ -1,0 +1,15 @@
+$C2620_MAIN_6900_3000_00_dio|ディオ|では　こうしよう|Os propongo un trato.
+$C2620_MAIN_6900_3010_00_dio|ディオ|君たちの手で真犯人を捕まえ
+友の無実を　証明したまえ|Buscadme al tirador y demostrad así la inocencia de vuestro amigo.
+$C2620_MAIN_6900_3100_00_dio|ディオ|期限は２４時間|Os doy 24 horas.
+$C2620_MAIN_6900_3200_00_dio|ディオ|それまでに　真犯人を捕まえられない場合は
+君たち全員を捕らえ　神羅に引き渡す|Si no lo encontráis, os arrestaremos a todos y os entregaremos a Shinra.
+$C2620_MAIN_6900_3200_05_cld|クラウド||
+$C2620_MAIN_6900_3300_00_dio|ディオ|発信機だ|Esto es un rastreador.
+$C2620_MAIN_6900_3310_00_dio|ディオ|君たちが逃げないように　監視させてもらう|Estaréis bajo vigilancia para que no huyáis.
+$C2620_MAIN_6900_3400_00_cld|クラウド|俺たちは　逃げない|Nunca huimos.
+$C2620_MAIN_6900_3500_00_dio|ディオ|よろしい！|¡Me alegro!
+$C2620_MAIN_6900_3510_00_dio|ディオ|タークスに先を越されないように　頑張りたまえ|No dejéis que los Turcos se os adelanten. Buena suerte.
+$C2620_MAIN_6900_3600_00_art|エアリス|タークス　いるの？|¿Los Turcos están aquí?
+$C2620_MAIN_6900_3600_05_dio|ディオ||
+$C2620_MAIN_6900_3700_00_dio|ディオ|競争相手がいると　燃えるだろう？|Tener competencia hace el reto un poco más estimulante, ¿no es así?

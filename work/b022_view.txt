@@ -1,0 +1,14 @@
+$C2610_MAIN_0950_0500_00_ani|アニヤン|キュンとしたよ|Casi se me sale el corazón por la boca.
+$C2610_MAIN_0950_0600_00_ani|アニヤン|相変わらず　目立っていたな
+心を解き放っているようだ|Has estado arrebatador, como siempre. ¡Tu actuación ha sido un gozo para los sentidos!
+$C2610_MAIN_0950_0700_00_cld|クラウド|ここで　なにをしている？|¿Qué haces por aquí?
+$C2610_MAIN_0950_0800_00_ani|アニヤン|とある公演の監修を頼まれてね|Me han encargado que supervise...
+$C2610_MAIN_0950_0800_05_ani|アニヤン||
+$C2610_MAIN_0950_0800_06_ani|アニヤン||
+$C2610_MAIN_0950_0800_07_ani|アニヤン||
+$C2610_MAIN_0950_0800_08_ani|アニヤン||
+$C2610_MAIN_0950_0800_09_ani|アニヤン||
+$C2610_MAIN_0950_0810_00_ani|アニヤン|ダンスの振り付けをしにきたのさ|la coreografía de un espectáculo.
+$C2610_MAIN_0950_0900_00_ani|アニヤン|そうだ　よかったら――|Hablando de bailes...
+$C2610_MAIN_0950_1000_00_cld|クラウド|断る|Ni en broma.
+$C2610_MAIN_0950_1100_00_ani|アニヤン|つれないのも　相変わらずだな|La cortesía sigue sin ser tu punto fuerte.

@@ -1,0 +1,23 @@
+$GOLDE_QST_02_0500_0400_00_mma|実況アナウンス|世界中のチョコボファームから選ばれた
+選りすぐりのチョコボと騎手たちが|<i>Se han clasificado jinetes y chocobos de ranchos de todo el mundo.</i>
+$GOLDE_QST_02_0500_0500_00_mma|実況アナウンス|いま　スターティングゲートへと入っていきます|<i>Ahora mismo esperan tras la puerta de salida a que comience la carrera.</i>
+$GOLDE_QST_02_0500_0600_00_mma|実況アナウンス|１番人気はもちろん　サムズデリバリー所属
+ジョー＆トウホウフハイ|<i>Por supuesto, los favoritos son Joe y su querido Hiperión, del rancho de Sam.</i>
+$GOLDE_QST_02_0500_0700_00_mma|実況アナウンス|本日も精悍な顔つきで
+ゴールの先で輝く　栄光の杯を狙っております|<i>Tienen la mirada puesta en la gloria que aguarda a quien cruce primero la meta.</i>
+$GOLDE_QST_02_0500_0800_00_mma|実況アナウンス|さあ各チョコボ　ゲートに入り
+大舞台の準備は整いました|<i>Bueno, los chocobos están listos para la gran carrera.</i>
+$GOLDE_QST_02_0500_0900_00_mma|実況アナウンス|まもなく　ゴールドカップのスタートです|<i>Estamos a instantes de que comience la Copa de Oro.</i>
+$GOLDE_QST_02_0600_0100_00_mma|実況アナウンス|さあ　興奮さめやらぬなか|<i>Y ahora, con las emociones aún a flor de piel...</i>
+$GOLDE_QST_02_0600_0200_00_mma|実況アナウンス|ゴールドカップ第２レースが
+まもなく　始まろうとしています！|<i>¡la segunda carrera de la Copa de Oro está a punto de comenzar!</i>
+$GOLDE_QST_02_0700_0100_00_mma|実況アナウンス|熾烈な戦いを繰り広げてきました
+ゴールドカップも次が最終レースです|<i>Tras sudar mucho, hemos llegado a la última carrera de la Copa de Oro.</i>
+$GOLDE_QST_02_0700_0200_00_mma|実況アナウンス|各チョコボがゲートに入り　第３レースが
+いま　スタートしようとしています！|<i>Los chocobos se dirigen a sus posiciones de salida. ¡Que comience la tercera carrera!</i>
+$GOLDE_QST_02_0800_0100_00_grb|グリングリン|悔しいけど　仕方ないね
+次こそ　黄金のトロフィーを持ち帰ろう|Me da rabia, pero qué le vamos a hacer. Ya verá como a la próxima nos llevamos la copa a casa.
+$GOLDE_QST_02_0800_0200_00_grb|グリングリン|さすが最高峰のレース　簡単には勝てないね
+準備を整えて　また挑戦しよう|Por algo tiene el sobrenombre de "gran carrera"; no es un camino de rosas. Estaremos mejor preparados para la próxima.
+$GOLDE_QST_02_0800_0300_00_grb|グリングリン|ゴールドカップで勝つには　もっと強くならないと
+腕を磨いたら　再チャレンジしよう|Tenemos que mejorar si queremos ganar la Copa de Oro. Nos toca entrenar más y volver a intentarlo.

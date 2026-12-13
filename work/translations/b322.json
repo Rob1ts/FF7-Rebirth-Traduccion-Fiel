@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_01_0300_0200_00_blt": {"text": "Acabemos pronto con esto.", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0400_0100_00_mma": {"text": "¡Bienvenidos a \"Pirata al Abordaje\"!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0400_0200_00_mma": {"text": "Adelante, ¡apunta justo al centro!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0400_0300_00_blt": {"text": "¡Venga, dale un buen tiro!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0400_0400_00_mma": {"text": "Si tienes tiempo, vuelve, ¿eh?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0400_0500_00_mma": {"text": "Cuando te apetezca, sin problema.", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0500_0100_00_blt": {"text": "¡Vamos, Cloud!\r\n¡Dale, dale, dale!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0200_00_blt": {"text": "Hala, Cloud.\r\n¡Apunta bien, apunta, apunta!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0300_00_blt": {"text": "¡Concéntrate!\r\nConcentración, concentración... ¡zás!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0400_00_blt": {"text": "¡Toma ya! ¡Bien hecho!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0500_00_blt": {"text": "¡Bien! ¡Diana!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0600_00_blt": {"text": "¡Muy bien, justo ahí!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0500_0700_00_blt": {"text": "¡Qué rabia, tan cerca!", "subs": {"ACTOR": "Barret"}}
+}

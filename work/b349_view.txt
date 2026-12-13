@@ -1,0 +1,28 @@
+$GOLDS_NPC_10_0200_2100_00_mmk||ぜんぶ遊ぶまで帰らないからね！|¡No pienso irme hasta que lo haya visto todo!
+$GOLDS_NPC_10_0200_2200_00_mmk||着ぐるみのとこに行ってきていい？|¿Puedo ir a saludar a las mascotas del parque?
+$GOLDS_NPC_10_0200_2300_00_mmk||どこから遊ぼっかな～？|Uy, no sé por dónde empezaaar.
+$GOLDS_NPC_10_0200_2400_00_mmk||僕も風船ほしい～！|¡Yo también quiero un globo!
+$GOLDS_NPC_10_0200_2500_00_mmk||はやくワンダースクエアに行きたいな～|Me muero de ganas de ir a la plaza Maravilla.
+$GOLDS_NPC_10_0200_2600_00_mfk||すごいね　キラキラだね！|¡Qué chulo es todooo!
+$GOLDS_NPC_10_0200_2700_00_mfk||ちゃ～らら～
+らららっら　ららららら～♪|
+$GOLDS_NPC_10_0200_2800_00_mfk||チョコサボトンといっしょに
+まわりたいよ～|Quiero pasear con un cactobooo.
+$GOLDS_NPC_10_0200_2900_00_mfk||今日こそ　５Ｌサイズの
+デブモーグリをゲットするの！|Hoy pienso conseguir un moguri supergordito XXL.
+$GOLDS_NPC_10_0200_3000_00_mfk||はやく遊ぼ　遊ぼったら遊ぼ！|¡Vengaaa! ¡Que quiero jugaaar ya!
+$GOLDS_NPC_10_0200_3100_00_mma|キャスト|ウェルカム・トゥ・ゴールドソーサー！
+みんな　楽しんでるか～？|¡Os doy la bienvenida al Gold Saucer! ¿Lo estáis pasando bien?
+$GOLDS_NPC_10_0200_3200_00_mma|キャスト|さあ　サプライズパーティーの
+はじまりだ！|¡No os podéis ni imaginar la fiesta sorpresa que os tenemos preparada!
+$GOLDS_NPC_10_0200_3300_00_mfa|キャスト|ウェルカム・トゥ・ゴールドソーサー！
+みんな　楽しんでる？|¡Os doy la bienvenida al Gold Saucer! ¿Lo estáis pasando bien?
+$GOLDS_NPC_10_0200_3400_00_mfa|キャスト|さあ　サプライズパーティーの
+はじまりよ！|¡No os podéis ni imaginar la fiesta sorpresa que os tenemos preparada!
+$GOLDS_NPC_10_0200_3500_00_mma||俺と　永遠の愛を誓ってくれ！|¡Júrame amor eterno!
+$GOLDS_NPC_10_0200_3600_00_mfa||はい……！|Cla-claro...
+$GOLDS_NPC_10_0200_3700_00_mfa||私と　一生一緒に暮らしましょう！|¡Dime que estarás a mi lado por siempre jamás!
+$GOLDS_NPC_10_0200_3800_00_mma||はい……！|Cla-claro...
+$GOLDS_NPC_10_0200_3900_00_mma|キャスト|コングラチュレーション！
+このステキなカップルに盛大な拍手を～|¡Felicidades! ¡Un gran aplauso para esta encantadora parejita!
+$GOLDS_NPC_10_0200_4000_00_mma|キャスト|さあ　みんなで祝おうじゃないか！|¡Venga, vamos a celebrarlo todos juntos!

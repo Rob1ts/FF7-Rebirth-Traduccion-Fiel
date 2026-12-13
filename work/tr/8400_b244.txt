@@ -1,0 +1,13 @@
+1| Al parecer, la piedra angular es el premio\ndel encuentro especial que se libra hoy.
+2| ¿Qué desea que hagamos?
+3| Tengo un plan en mente.
+4| La victoria será nuestra.
+5| ¿Todo listo?\n¡El encuentro especial está a punto de comenzar!
+6| El público está esperando. ¡Escuche esos vítores!
+7| ¡El clan Corneo contra la tropa de Dio!\nContamos con usted, ¿verdad?
+8| ¡Vamos, dese prisa! ¡La competición aguarda!
+9| ¿Quieres competir en el encuentro especial?
+10| Sí.
+11| No.
+12| ¡Le deseamos la mejor de las suertes!
+13| Vaaaya. Aún no está preparado, ¿verdad?

@@ -1,0 +1,25 @@
+0| El argumento era un poco enrevesado,\npero lo he disfrutado.
+1| ¿Cómo es posible que se acuerden de todos los diálogos?
+2| ¡Ya no quedan entradas para hoy!
+3| Tengo asientos VIP,\nasí que veremos el espectáculo con copita de vino incluida.
+4| ¿Hay algún código de etiqueta?
+5| Ni punto de comparación con los teatrillos de barrio.
+6| Hasta desde las filas de atrás\nse aprecia la calidad del elenco.
+7| Tengo muchas ganas de ver su interpretación de la obra.
+8| Algún día, yo también subiré al escenario.
+9| Casi me quedo sin entradas para la sesión de esta noche.
+10| La trama es un tanto liosa,\nasí que intenta no perder el hilo...
+11| No me creo que tenga unos asientos tan buenos.
+12| Voy a retocarme el maquillaje antes de que empiece.
+13| El hotel nos regaló asientos VIP por nuestra luna de miel.
+14| La comida de los asientos VIP es exquisita.
+15| Los protagonistas han estado estupendos, pero prefiero a los secundarios.\nLe dan más profundidad a la obra.
+16| Dicen que el musical de LOVELESS de esta noche va a ser espectacular.\n¡Se han currado un montón la escenografía y la música!
+17| Para mí que voy a ganar el concurso de letristas.\nLo que les he enviado es una obra maestra.
+18| Siempre he soñado con ver este musical.\n¡No me creo que por fin haya llegado el día!
+19| La versión G es diferente,\nya que el público también participa.
+20| Me he leído las letras de los candidatos del concurso\ny me ha encantado la de una tal Flora.
+21| A ver qué canción gana el concurso...
+22| La versión G de LOVELESS ha estado mucho tiempo sin representarse\npor problemas con la protagonista.
+23| Lo sé todo sobre LOVELESS porque soy del sector 8.
+24| ¡El musical de LOVELESS de hoy me ha parecido muy innovador!

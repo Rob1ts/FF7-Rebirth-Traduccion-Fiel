@@ -1,0 +1,11 @@
+0| No es tan sencillo como lo pintas.
+1| Pero ¿qué vas a saber tú, si no eres más que un pipiolo?\nCuando seas mayor, ya hablaremos.
+3| Ya veremos si soy un pipiolo\ncuando te gane.
+4| Si Cloud y yo nos llevamos la Copa de Oro,\nme lo vas a contar todo.
+5| Está bien.
+6| No creo que un ranchito como el vuestro tenga posibilidades,\npero por intentarlo que no quede, ¿no?
+8| Cloud, menuda te ha caído encima.
+9| Ya... pero yo gano y ya me desentiendo, ¿no?
+10| Aquí estamos en el circuito de carreras del Gold Saucer,\ncon una multitud que espera alborozada.
+11| Hoy, la Copa de Oro\ncoronará al mejor jinete del circuito.
+12| Nuestros participantes disputarán tres carreras.\n¡Quien puntúe más alto será nuestro campeón!

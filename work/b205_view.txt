@@ -1,0 +1,25 @@
+$C3230_MAIN_1760_0100_00_cld|アルフリード|翼は断たれた　深淵で安らかに眠れ|Cortado he las alas al rey rapaz.
+Caed al averno, y yaced en paz.
+$C3230_MAIN_1760_0200_00_art|ルーザ|かっこよかったよ　勇者さん|Así lucha un héroe verdadero.
+$C3230_MAIN_1760_0210_00_art|ルーザ|真実の愛　見せつけちゃった　かな？|¿No os parece formidable
+el don del amor sincero?
+$C3230_MAIN_1760_0300_00_tif|ルーザ|アルフリード
+ありがとう　世界を救ってくれて|Alfredo, gracias a vos
+nuestro mundo se ha salvado.
+$C3230_MAIN_1760_0310_00_tif|ルーザ|本当に　英雄みたいだった|Sois un héroe, mi amado.
+$C3230_MAIN_1760_0400_00_yfi|ルーザ|やるじゃん　さすがは勇者|Eso es un héroe, y lo demás
+son tonterías.
+$C3230_MAIN_1760_0410_00_yfi|ルーザ|姫さまが　ホメてしんぜよう
+よくがんばりました！|Como princesa, os aplaudo
+y os brindo las gracias mías.
+$C3230_MAIN_1760_0500_00_art|ルーザ|ふう　ドキドキしちゃった|¡Ay, cómo me palpita el corazón!
+$C3230_MAIN_1760_0510_00_art|ルーザ|いっしょに戦えてうれしかった
+ありがと　勇者さん|Alfredo, luchar con vos
+me ha llenado de ilusión.
+$C3230_MAIN_1760_0600_00_tif|ルーザ|アルフリード　無事でよかった|Alfredo, doy gracias que bien os halléis.
+$C3230_MAIN_1760_0610_00_tif|ルーザ|私も　すこしは英雄の役に立てたかな|Espero haberos servido
+para vencer, como debéis.
+$C3230_MAIN_1760_0700_00_yfi|ルーザ|ヒヤヒヤしたけど　なんとか勝てたね|No inspirabais confianza;
+mas ganasteis, al final.
+$C3230_MAIN_1760_0710_00_yfi|ルーザ|これで　英雄にいっぽ近づいたんじゃない？|¿Os acerca esta venganza
+al exterminio del mal?

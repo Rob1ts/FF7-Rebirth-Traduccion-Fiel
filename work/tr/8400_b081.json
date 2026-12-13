@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "Según los testigos,\r\n¡ha sido un menda con un arma en vez de brazo!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "1": {
+  "text": "¡¿Qué?!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Yo se lo digo a tus compis.\r\n¡Venga, dales caña a esas almohadillas!",
+  "subs": {
+   "ACTOR": "Cait Sith"
+  }
+ },
+ "3": {
+  "text": "Vamos a llevar a cabo una inspección de las instalaciones.\r\nSigan las instrucciones de evacuación.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "4": {
+  "text": "Estamos investigando la causa de la avería.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "5": {
+  "text": "Les ruego que sigan las instrucciones del personal\r\ny mantengan la calma.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "6": {
+  "text": "El personal les dará las pautas a seguir.\r\nPor favor, continúen sin prisas.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "7": {
+  "text": "No hay peligro, pero debemos pedirles\r\nque evacúen la zona ordenadamente.",
+  "subs": {
+   "ACTOR": "Personal"
+  }
+ },
+ "8": {
+  "text": "Lo siento,\r\nel acceso está restringido en estos momentos.",
+  "subs": {
+   "ACTOR": "Guardia"
+  }
+ },
+ "9": {
+  "text": "<i>¡Miau buenas!</i>",
+  "subs": {
+   "ACTOR": "<i>Cait Sith</i>"
+  }
+ },
+ "10": {
+  "text": "Un momento, por favor.",
+  "subs": {
+   "ACTOR": "Guardia"
+  }
+ },
+ "11": {
+  "text": "<i>Déjales pasar, prrr favor.</i>",
+  "subs": {
+   "ACTOR": "<i>Cait Sith</i>"
+  }
+ },
+ "12": {
+  "text": "<i>Déjale pasar, prrr favor.</i>",
+  "subs": {
+   "ACTOR": "<i>Cait Sith</i>"
+  }
+ }
+}

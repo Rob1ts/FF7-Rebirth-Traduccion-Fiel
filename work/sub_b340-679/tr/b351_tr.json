@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0300_0500_00_red": {"text": "¡Oye, hay una casa de setas!", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0300_0600_00_yfi": {"text": "¡He encontrado algo raro!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0300_0700_00_cat": {"text": "Vaya, menuda seta más maja que ha salido, ¿eh?", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0300_0800_00_blt": {"text": "¡Ahí está la casita de setas!", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0300_0900_00_blt": {"text": "Je, je, vamos a jugar con el moguri.", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0300_1000_00_blt": {"text": "¡Kupó, kupó, kupó, kupó!", "subs": ["Barret"]},
+ "$WORLD_PCV_01_0300_1100_00_tif": {"text": "¿Pasamos por la casa del moguri?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0300_1200_00_tif": {"text": "Vamos a jugar un rato con el moguri.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0300_1300_00_tif": {"text": "¿Saludamos al moguri, kupó?", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0300_1400_00_art": {"text": "¡La casa del moguri, kupó!", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0300_1500_00_art": {"text": "¿Jugamos con los moguris?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0300_1600_00_art": {"text": "Esta casita de setas me daría ganas de vivir aquí.", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0300_1700_00_red": {"text": "Vamos a saludar al moguri.", "subs": ["Red XIII"]}
+}

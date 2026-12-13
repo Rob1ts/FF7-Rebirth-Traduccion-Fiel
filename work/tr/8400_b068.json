@@ -1,0 +1,79 @@
+{
+ "0": {
+  "text": "Qué ganas... de pizza.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "¿Jessie?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "3": {
+  "text": "Ojalá pudiera comer pizza contigo.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "4": {
+  "text": "<i>¡Ay, ay, ay...!</i>",
+  "subs": {
+   "ACTOR": "<i>Jessie</i>"
+  }
+ },
+ "5": {
+  "text": "<i>Lo que queda de recompensa\r\nte lo doy en casa, cuando bajes</i>",
+  "subs": {
+   "ACTOR": "<i>Jessie</i>"
+  }
+ },
+ "6": {
+  "text": "<i>Le pongo marché, luche,\r\nmillenta negra y pimencheli rojo</i>",
+  "subs": {
+   "ACTOR": "<i>Jessie</i>"
+  }
+ },
+ "7": {
+  "text": "<i>Es broma</i>",
+  "subs": {
+   "ACTOR": "<i>Jessie</i>"
+  }
+ },
+ "8": {
+  "text": "Jessie actuó en esta obra... Podría ir a verla.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "9": {
+  "text": "¿Vamos yendo?",
+  "subs": {
+   "ACTOR": "Espectador"
+  }
+ },
+ "10": {
+  "text": "Sí.",
+  "subs": {
+   "ACTOR": "Espectadora"
+  }
+ },
+ "11": {
+  "text": "¿Ahora adónde vamos?",
+  "subs": {
+   "ACTOR": "Espectadora"
+  }
+ },
+ "12": {
+  "text": "¿Te hace una carrera de chocobos?",
+  "subs": {
+   "ACTOR": "Espectador"
+  }
+ },
+ "1": {
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ }
+}

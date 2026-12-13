@@ -1,0 +1,28 @@
+$GOLDS_BOS_18_7000_14300_00_koc|コッチ|苦戦を強いられるディオ軍団
+これは　かなり厳しい状況です！|La tropa de Dio está en graves apuros. ¡No querría estar en su lugar ni pagado!
+$GOLDS_BOS_18_7000_14400_00_koc|コッチ|劣勢に追い込まれたディオ軍団
+はたして　立ち直せるのでしょうか？|Parece que la tropa de Dio tiene los minutos contados. ¿Podrá levantar cabeza?
+$GOLDS_BOS_18_7000_14500_00_soc|ソッチ|ディオ軍団　苦しい状況が続きます
+このまま押し切られてしまうのか～？|¡Qué mal lo está pasando la tropa de Dio! ¿Creen ustedes que aguantará?
+$GOLDS_BOS_18_7000_14600_00_soc|ソッチ|追い詰められたディオ軍団！
+なんとか耐えしのげるか|¡La tropa de Dio está que ni respira! ¿Podrá deshacerse de sus cadenas?
+$GOLDS_BOS_18_7000_14700_00_koc|コッチ|あ～っと　クラウド選手大ピンチ！
+ルーファウス選手が
+不敵な笑みを浮かべます！|¡Mal asunto para Cloud! Vemos que el presi se está sonriendo... ¡Pobre del Soldadito!
+$GOLDS_BOS_18_7000_14800_00_soc|ソッチ|苦しい表情をにじませるクラウド選手
+このまま　決着となってしまうのか？|Cloud no tiene cara de estar pasándolo muy bien que digamos. ¿Palmará el combate?
+$GOLDS_BOS_18_7000_14900_00_koc|コッチ|ディオ軍団
+なんとか体勢を立て直しました！
+さあ　ここから逆転なるか|¡La tropa de Dio ha conseguido reponerse! Veamos si consigue remontar del todo.
+$GOLDS_BOS_18_7000_15000_00_koc|コッチ|ディオ軍団　たまらず回復！
+これでピンチは脱したか～？|¡La tropa de Dio ha renacido de sus cenizas! ¿Podrá aprovechar esta oportunidad?
+$GOLDS_BOS_18_7000_1500_00_soc|ソッチ|さあ　ティファ選手の猛攻が続きます！|¡Allá va, Tifa no se cansa, zasca que te zasca!
+$GOLDS_BOS_18_7000_15100_00_soc|ソッチ|かろうじて持ち直したディオ軍団！
+しかし　予断は許しません|¡La tropa de Dio ha salido del paso, pero no puede permitirse otro despiste!
+$GOLDS_BOS_18_7000_15200_00_soc|ソッチ|ディオ軍団
+なんとか回復が間にあったようです
+さあ　ここから仕切り直したいところ！|¡La tropa de Dio ha logrado levantar cabeza por los pelos! A ver si toma la delantera.
+$GOLDS_BOS_18_7000_15300_00_koc|コッチ|ギリギリで持ち直したクラウド選手
+さあ　反撃が始まります！|¡Cloud ha aguantado por los pelos! ¡A ver si logra darle la vuelta a la tortilla!
+$GOLDS_BOS_18_7000_15400_00_soc|ソッチ|急場をしのいだクラウド選手！
+ここは　手堅くいきたいところです|¡Cloud ha salido de un buen marrón, pero aún no puede cantar victoria!

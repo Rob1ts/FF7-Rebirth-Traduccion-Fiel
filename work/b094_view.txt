@@ -1,0 +1,18 @@
+$C2630_MAIN_0400_2300_00_ges|ロンリー・ゲス|どこかのイカれたクソったれが
+勝手に神羅兵をブチ殺しやがったからな|¡Llega un pirado y se pone a disparar a las tropas de Shinra sin ton ni son! ¡Se carga a no sé cuántos!
+$C2630_MAIN_0400_2310_00_ges|ロンリー・ゲス|もう　犯人を引き渡すだけじゃ収まらねえ|¡Y aun así, la recompensa por entregarlo a las autoridades no me basta!
+$C2630_MAIN_0400_2310_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_2400_00_ges|ロンリー・ゲス|コレルプリズンを守るためには上納金が必要だ
+トンデモない額のな！|¡Para defender la prisión hace falta más que calderilla! ¡Se necesitan fajos tochos!
+$C2630_MAIN_0400_2400_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_2410_00_ges|ロンリー・ゲス|クソ　クソ　クソ　クソ
+クソがーーー！|¡Joder, joder, joder! ¡Mierda!
+$C2630_MAIN_0400_2410_02_gas|ブラザー・ガス||¡Joder, joder, joder!
+$C2630_MAIN_0400_2410_05_ges|ロンリー・ゲス|フォゥ……|
+$C2630_MAIN_0400_2500_00_ges|ロンリー・ゲス|そのカネを　なんでも屋のおまえに用意してもらう
+ああわかってる　心配するな|Vas a conseguirme ese dinero, don mercenario. Tranquilo, que te voy a decir cómo.
+$C2630_MAIN_0400_2600_00_ges|ロンリー・ゲス|カネを稼ぐ方法は考えてある|Escúchame muy atentamente.
+$C2630_MAIN_0400_2600_05_gas|ブラザー・ガス||
+$C2630_MAIN_0400_2700_00_ges|ロンリー・ゲス|なんでも屋には
+チョコボレースに出場し　優勝してもらう|Vas a participar en una carrera de chocobos, don mercenario. Y vas a ganar.
+$C2630_MAIN_0400_2700_05_gas|ブラザー・ガス||

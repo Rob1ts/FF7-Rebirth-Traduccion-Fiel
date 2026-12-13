@@ -1,0 +1,15 @@
+$C2630_MAIN_4300_3100_05_dyn|ダイン||
+$C2630_MAIN_4300_3200_00_scr|スカーレット|あら　がんばるわね　泣けるわ|No te rindes, ¿eh? Qué conmovedor.
+$C2630_MAIN_4300_3300_00_blt|バレット||
+$C2630_MAIN_4300_3300_05_dyn|ダイン||
+$C2630_MAIN_4300_3400_00_scr|スカーレット||
+$C2630_MAIN_4300_3400_07_dyn|ダイン||
+$C2630_MAIN_4300_3500_00_dyn|ダイン|エレノア……マリン……|Eleanor... Marlene...
+$C2630_MAIN_4300_3600_00_blt|バレット|ダイーーーン！|¡Dyneee!
+$C2630_MAIN_4400_0100_00_tif|ティファ|マリン？|¿Marlene?
+$C2630_MAIN_4400_0200_00_blt|バレット|オレは出血で朦朧としながら　なんとか逃げた|Yo había perdido mucha sangre y estaba mareado, pero logré huir.
+$C2630_MAIN_4400_0300_00_blt|バレット|で　倒れたところを　シロン先生に拾われた
+だから　こうして生きてる|Me desmayé, y el doctor Sheiran me encontró. Le debo la vida.
+$C2630_MAIN_4400_0400_00_blt|バレット|そして……|Por eso...
+$C2630_MAIN_4400_0500_00_blt|バレット|右腕を失ったオレは　義手じゃなく
+この復讐の道具を選んだ|elegí esto en lugar de una prótesis para mi brazo derecho. Quería vengarme.

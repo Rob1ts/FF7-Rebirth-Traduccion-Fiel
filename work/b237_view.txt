@@ -1,0 +1,16 @@
+$C3230_MAIN_4000_1900_00_cld|クラウド|おまえが　そう言ったんだ|Eso dijiste tú entonces.
+$C3230_MAIN_4000_2000_00_red|レッドXIII|そうだっけ……
+あいつらのことも忘れちゃうのかな？|No me acordaba... ¿Crees que acabaré olvidándome de que existen?
+$C3230_MAIN_4000_2100_00_cld|クラウド|べつにいいさ
+運命なんて気にしない|Da igual. El destino no importa.
+$C3230_MAIN_4000_2200_00_cld|クラウド|気にしようがない|Es mejor no darle vueltas.
+$C3230_MAIN_4000_2300_00_red|レッドXIII|そうだね|Tienes razón.
+$C3230_MAIN_4000_2310_00_red|レッドXIII|でも　ひとつだけ忘れないでほしいことがあるんだ|Pero hay una cosa que no quiero olvidar, pase lo que pase.
+$C3230_MAIN_4000_2400_00_red|レッドXIII|エアリスを……守ろう|Tenemos que proteger a Aeris.
+$C3230_MAIN_4000_2500_00_cld|クラウド||
+$C3230_MAIN_4000_2600_00_red|レッドXIII|エアリスを守ろう|Tenemos que proteger a Aeris.
+$C3230_MAIN_4000_2700_00_red|レッドXIII|このことを忘れちゃいけないってことしか
+覚えてないんだ|Solo recuerdo que eso es algo que no debo olvidar.
+$C3230_MAIN_4000_2700_03_cld|クラウド||
+$C3230_MAIN_4000_2700_05_red|レッドXIII||
+$C3230_MAIN_4000_2800_00_red|レッドXIII|じゃあ……|Así que...

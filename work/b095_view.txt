@@ -1,0 +1,15 @@
+$C2630_MAIN_0400_2800_00_ges|ロンリー・ゲス|っていうワケで|Hasta que lo logres...
+$C2630_MAIN_0400_2810_00_ges|ロンリー・ゲス|優勝できるまで　お仲間は預からせてもらう|tus amigos serán mis huéspedes.
+$C2630_MAIN_0400_2810_05_gas|ブラザー・ガス||¡Todo el mundo atrás! ¡Arreando!
+$C2630_MAIN_0400_2900_00_art|エアリス|クラウド！|¡Cloud!
+$C2630_MAIN_0400_3000_00_cat|ケット・シー|クラウドは～ん|¡Cloooud!
+$C2630_MAIN_0400_3000_05_cld|クラウド||
+$C2630_MAIN_0400_3100_00_cld|クラウド|待て！|Para el carro.
+$C2630_MAIN_0400_3200_00_ges|ロンリー・ゲス|おっと　心配するな
+丁重におもてなしするさ|No te ralles. Los trataré como si fueran de la realeza.
+$C2630_MAIN_0400_3200_05_gas|ブラザー・ガス||¡Venga, venga, venga!
+$C2630_MAIN_0400_3300_00_ges|ロンリー・ゲス|でも　もしおまえがカネを持ってこないなら
+彼女たちに稼いでもらうことになるかもな～？|Y si no me consigues el dinero, ya idearemos estas chicas y yo otra forma de hacer negocio.
+$C2630_MAIN_0400_3300_02_gas|ブラザー・ガス||
+$C2630_MAIN_0400_3300_05_ges|ロンリー・ゲス||
+$C2630_MAIN_0400_3400_00_ges|ロンリー・ゲス|動物好きも多いぞ？|Y tu perro seguro que también aporta algo.

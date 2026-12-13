@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_2100_0600_00_blt": "Pensé que algo así podía pasar,\r\nasí que menos mal que he practicado.",
+    "$C2120_MAIN_2100_0700_00_blt": "¿Quieres que te firme algo a ti también?",
+    "$C2120_MAIN_2100_0800_00_cld": "A lo mejor es que quiere entrar en Avalancha.",
+    "$C2120_MAIN_2100_0900_00_blt": "Me gustaría decir que cuantos más, mejor, pero...",
+    "$C2120_MAIN_2100_0910_00_blt": "ahora no estamos para hacer de niñeros.",
+    "$C2120_MAIN_2100_1000_00_blt": "No quedará otra que quitárnosla de encima con buenas palabras.",
+    "$C2120_MAIN_2100_1100_00_cld": "A lo mejor piensa delatarnos a Shinra.",
+    "$C2120_MAIN_2100_1200_00_blt": "Mmm... Esa posibilidad también existe.",
+    "$C2120_MAIN_2100_1300_00_blt": "Entonces sería una falsa admiradora.\r\nHabrá que darle un sermón.",
+    "$C2120_MAIN_2200_0100_00_blt": "Y mira que han repartido carteles con nuestra cara.",
+    "$C2120_MAIN_2200_0200_00_blt": "Si pasa algo, te aviso.\r\nTú descansa.",
+    "$C2120_MAIN_2300_0100_00_art": "Pensé «¡espera, no!», pero\r\nno pude hacer nada.",
+    "$C2120_MAIN_2300_0200_00_red": "Sí, algo así.\r\nMe lo quitaron por las bravas.",
+}

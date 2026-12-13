@@ -1,0 +1,18 @@
+$C2620_MAIN_3060_1200_00_mom|マム|ったく　せっかくのゴールドソーサーが泣いてるよ
+いまからでも　誰か誘ったらどうだい|¡Eso es una tragedia en el Gold Saucer! ¿Por qué no invitas a salir a alguien?
+$C2620_MAIN_3060_1300_00_cld|クラウド|ほっといてくれ|Déjame en paz.
+$C2620_MAIN_3070_0100_00_mom|マム|サムのやつ　レースで
+ずいぶんと儲かってるみたいだね|Sam estará forrándose con las carreras.
+$C2620_MAIN_3070_0200_00_mom|マム|あたしも　手揉み屋ゴールドソーサー店でも
+出そうかね|No estaría mal abrir un salón de masajes aquí en el Gold Saucer.
+$C2620_MAIN_3100_0100_00_mma|宇宙騎士|新兵の諸君　ようこそ宇宙騎士団へ！|Bienvenidos a las filas de los cadetes espaciales, reclutas.
+$C2620_MAIN_3100_0200_00_mma|宇宙騎士|早速だが　本作戦のブリーフィングを行う
+心して聞くように|A continuación, voy a explicar nuestra operación estratégica. Presten atención.
+$C2620_MAIN_3100_0200_05_mma|||¡Sí, señor!
+$C2620_MAIN_3100_0200_07_mma|||
+$C2620_MAIN_3100_0300_00_mmk|乗客||¡Sí, señor!
+$C2620_MAIN_3200_0100_00_art|エアリス|クラウドも　入団してみる？|¿Te apetece intentarlo?
+$C2620_MAIN_3200_0200_00_cld|クラウド|宇宙は専門外だ|El espacio exterior no es lo mío.
+$C2620_MAIN_3300_0000_05_tif|ティファ||
+$C2620_MAIN_3300_0100_00_tif|ティファ|クラウドも新人の時は　あんな感じ？|Me pregunto si también eras así en tu época de recluta...
+$C2620_MAIN_3300_0200_00_cld|クラウド|もうすこしマシだったと思う|Quiero pensar que un poco mejor.

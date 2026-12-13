@@ -1,0 +1,23 @@
+$GOLDS_BOS_18_7000_0600_00_soc|ソッチ|さあ　クラウド選手
+果敢に攻め込みます！|¡Cloud va a lo bestia, no hay quien lo pare!
+$GOLDS_BOS_18_7000_0700_00_soc|ソッチ|クラウド選手
+ソルジャーの技を見せます！|¡Así reparten hostias los Soldados, señoras y señores!
+$GOLDS_BOS_18_7000_0800_00_soc|ソッチ|ヒュ～
+クラウド選手　かっこいい～！|¡Qué arte tiene Cloud!
+$GOLDS_BOS_18_7000_0900_00_koc|コッチ|バレット選手の
+ヘビーな一撃が決まった～！|¡Barret nos demuestra que es un peso pesadísimo!
+$GOLDS_BOS_18_7000_10000_00_soc|ソッチ|ディオ軍団を襲う激しい攻撃～！|¡Menudo guantazo se ha llevado la tropa de Dio!
+$GOLDS_BOS_18_7000_1000_00_koc|コッチ|バレット選手
+一撃一撃が容赦ありません！|¡Barret pretende dejar a los rivales como un colador!
+$GOLDS_BOS_18_7000_10100_00_koc|コッチ|クラウド選手
+これは効いているようだ！|¡Eso ha tenido que picar, Cloud!
+$GOLDS_BOS_18_7000_10200_00_koc|コッチ|あ～っと
+クラウド選手　避けきれない！|¡Halaaa! ¡Cloud intenta escaparse, y no hay manera!
+$GOLDS_BOS_18_7000_10300_00_soc|ソッチ|さすがのクラウド選手も
+これは厳しい～！|¡A Cloud le está costando lo suyo!
+$GOLDS_BOS_18_7000_10400_00_soc|ソッチ|クラウド選手　大ダメージです！|¡Cloud se tambalea del golpe!
+$GOLDS_BOS_18_7000_10500_00_koc|コッチ|手痛い一撃をもらってしまった
+バレット選手！|¡Barret está saliendo bien escaldado de esta!
+$GOLDS_BOS_18_7000_10600_00_koc|コッチ|バレット選手　これは厳しい状況です！|¡No quisiera estar en tu situación, Barret!
+$GOLDS_BOS_18_7000_10700_00_soc|ソッチ|バレット選手
+ギリギリで持ちこたえたか？|Barret está que casi no se tiene en pie, ¿eh?

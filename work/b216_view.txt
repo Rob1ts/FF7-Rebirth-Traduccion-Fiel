@@ -1,0 +1,13 @@
+$C3230_MAIN_2800_0400_00_tif|ティファ|クラウド　ほら！|No, tú, venga...
+$C3230_MAIN_2800_0400_03_cld|クラウド||
+$C3230_MAIN_2800_0400_06_cld|クラウド||
+$C3230_MAIN_2800_0400_08_cld|クラウド||
+$C3230_MAIN_2800_0400_10_tif|ティファ||
+$C3230_MAIN_2900_0100_00_yfi|ユフィ||
+$C3230_MAIN_2900_0200_00_yfi|ユフィ|練習　れんしゅ～|¡Hora de entrenar!
+$C3230_MAIN_2900_0300_00_cld|クラウド|なんの練習だ|¿De entrenar para qué?
+$C3230_MAIN_2900_0300_05_yfi|ユフィ||
+$C3230_MAIN_2900_0400_00_yfi|ユフィ|やがて　来る日のために！|Para cuando llegue... ¡el día!
+$C3230_MAIN_2900_0400_03_yfi|ユフィ||
+$C3230_MAIN_2900_0400_06_yfi|ユフィ||
+$C3230_MAIN_2900_0500_00_yfi|ユフィ|おい　エスコート！|¡Oye, que las damas van primero!

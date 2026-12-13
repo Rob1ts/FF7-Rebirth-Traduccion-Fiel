@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_00_0800_0300_00_mma": {"text": "Además, podéis participar en el \"Desafío del Cactus Feliz\"\r\ny en el \"Concierto del Royal\".", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0800_0400_00_mma": {"text": "Acercaos a la sede del evento que os interese.\r\n¡Espero que os llevéis un bonito recuerdo!", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0800_0500_00_mma": {"text": "¡Disfruta de la Costa del Amor!", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_01_0100_0100_00_mma": {"text": "¡Bienvenidos a \"Pirata al Abordaje\"!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0100_0200_00_mma": {"text": "¿Por qué no os lleváis el blanco\r\ny también el corazón de esa persona que os gusta?", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_01_0200_0100_00_blt": {"text": "Oye, antes me han dado una entrada\r\npara el \"kilómetro del amor\" ese.", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_0200_00_blt": {"text": "Me han dicho que fuera aquí,\r\nasí que he venido.", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_0300_00_cld": {"text": "Parece que es un evento de la ciudad.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0200_0400_00_cld": {"text": "Es... un evento para hacer amigos,\r\ny por lo visto me han emparejado con vosotros.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0200_0500_00_blt": {"text": "¿Eh? ¿Tú también participas\r\nen una cosa de estas?", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_0600_00_cld": {"text": "Quiero las cartas de amor que dan de premio.", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_QST_01_0200_0700_00_blt": {"text": "Ah, ya decía yo...\r\n¡Pues déjamelo a mí!", "subs": {"ACTOR": "Barret"}},
+ "$COSTT_QST_01_0200_0800_00_mma": {"text": "¡Un momento!", "subs": {"ACTOR": "Personal"}}
+}

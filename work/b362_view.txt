@@ -1,0 +1,25 @@
+$GOLDS_NPC_10_0400_7700_00_sfa|ポイント交換所|クエッ　ポイントをお持ちですか？|¡Kué! ¿Tienes puntos?
+$GOLDS_NPC_10_0400_7800_00_sfa|ポイント交換所|クエクエッ　ポイントの交換ですか？|¡Kué, kué! ¿Deseas canjear tus puntos?
+$GOLDS_NPC_10_0400_8200_00_sfa|ポイント交換所|ありがとうございました　クエッ！|¡Muchísimas gracias, kué!
+$GOLDS_NPC_10_0400_8300_00_sfa|ポイント交換所|またお越しください　クエクエッ！|¡Vuelve a asomar el pico pronto! ¡Kué, kué!
+$GOLDS_NPC_10_0400_9000_00_sfa|チョコボショップ|ど～も　チョコボかわいがってる？|¡Hola! ¿Kué tal están tus chocobos?
+$GOLDS_NPC_10_0400_9100_00_sfa|チョコボショップ|チョッコボ　チョコチョコ　チョコボ～！|¡Kue vivan los chocobos!
+$GOLDS_NPC_10_0400_9200_00_sfa|チョコボショップ|まったね～！|¡Vuelve pronto!
+$GOLDS_NPC_10_0400_9300_00_sfa|チョコボショップ|チョコボはトモダチだよ|Los chocobos son los mejores amigos del hombre.
+$GOLDS_NPC_10_0500_0100_00_mma||よっしゃ　バンバン撃ち落とすぞ！|¡Juas! ¡Voy a derribarlas todas!
+$GOLDS_NPC_10_0500_0200_00_mma||宇宙騎士団の制服
+レプリカでいいから欲しいな～|Quiero el uniforme de los cadetes espaciales. Ya sé que es una réplica, pero ¡es muy chulo!
+$GOLDS_NPC_10_0500_0300_00_mma||ふむ　あの宇宙空母の推進システム
+詳細に科学的考察がなされているな！|¡Increíble! El sistema de propulsión del transbordador espacial es bastante preciso.
+$GOLDS_NPC_10_0500_0400_00_mma||ここ　宇宙旅行をしているような
+気分になれて好きなんだ|Me encanta venir aquí. Siento como si estuviera en el espacio de verdad.
+$GOLDS_NPC_10_0500_0500_00_mma||先手必勝　被弾するまえに倒す！
+それがシューティングゲームのコツさ|¡Hay que adelantarse al enemigo y aniquilarlo sin miramientos! Ahí está el secreto.
+$GOLDS_NPC_10_0500_0600_00_mfa||宇宙騎士団のキャプテン
+かっこいいな～|Adoro al capitán de los cadetes espaciales...
+$GOLDS_NPC_10_0500_0700_00_mfa||宇宙騎士団シリーズは　コミックも
+ノベライズも押さえておくといいわよ|Tienes que leer los cómics y la novela para enterarte bien del mundo de los cadetes.
+$GOLDS_NPC_10_0500_0800_00_mfa||敵にバンバン撃たれると
+パニックになっちゃうんだよね|Siempre entro en pánico cuando empiezan a dispararme.
+$GOLDS_NPC_10_0500_0900_00_mfa||神羅も昔は宇宙を目指してたんだよね？
+ロケットって　どうなったんだっけ|Creo que Shinra también tenía planes para el espacio. ¿Qué pasaría con aquel cohete?

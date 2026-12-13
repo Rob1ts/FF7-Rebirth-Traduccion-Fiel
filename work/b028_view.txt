@@ -1,0 +1,14 @@
+$C2610_MAIN_1500_0000_08_blt|バレット||
+$C2610_MAIN_1500_0000_10_blt|バレット||
+$C2610_MAIN_1500_0000_13_blt|バレット||
+$C2610_MAIN_1500_0000_16_blt|バレット||
+$C2610_MAIN_1500_0100_00_blt|バレット|くっだらねえ！|Qué huevazos.
+$C2610_MAIN_1500_0110_00_blt|バレット|こんな子供だましのために
+どんだけ　魔晄を使ってんだよ|La de mako que consumirán estas chorradas...
+$C2610_MAIN_1500_0110_05_blt|バレット||
+$C2610_MAIN_1500_0200_00_blt|バレット|これも|Por aquí...
+$C2610_MAIN_1500_0210_00_blt|バレット|あれも|por allá...
+$C2610_MAIN_1500_0220_00_blt|バレット|ぜんぶ　魔晄だ！|¡Todo consume mako!
+$C2610_MAIN_1500_0300_00_blt|バレット|つまり　ライフストリーム　星の血！|¡Que es la corriente vital, leñe! ¡La sangre del planeta!
+$C2610_MAIN_1500_0400_00_cld|クラウド|落ち着け　バレット|Tranqui, Barret.
+$C2610_MAIN_1500_0500_00_blt|バレット||

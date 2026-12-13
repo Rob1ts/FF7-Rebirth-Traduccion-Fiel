@@ -1,0 +1,21 @@
+{
+ "$COSTT_NPC_10_0100_15700_00_sfa": {"text": "¡Pues buen viaje!", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15800_00_sfa": {"text": "¡Esperamos que vuelva pronto!", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15890_00_sma": {"text": "¡Costa! El helicóptero está en mantenimiento ahora mismo.\r\nDisculpe las molestias.", "subs": {"ACTOR": "Personal del helipuerto"}},
+ "$COSTT_NPC_10_0100_15900_00_sma": {"text": "¡Costa! Este helicóptero va al Gold Saucer.\r\n¿Quiere subir?", "subs": {"ACTOR": "Personal del helipuerto"}},
+ "$COSTT_NPC_10_0100_15910_00_sys": {"text": "¿Quieres ir al Gold Saucer?"},
+ "$COSTT_NPC_10_0100_15920_00_sys": {"text": "Sí"},
+ "$COSTT_NPC_10_0100_15930_00_sys": {"text": "No"},
+ "$COSTT_NPC_10_0100_16000_00_sma": {"text": "¡Pues rumbo\r\nal paraíso dorado!", "subs": {"ACTOR": "Personal del helipuerto"}},
+ "$COSTT_NPC_10_0100_1600_00_mfa": {"text": "Antes que el mar,\r\n¡primero de compras!"},
+ "$COSTT_NPC_10_0100_16100_00_sma": {"text": "¡Aquí estaremos cuando quiera!", "subs": {"ACTOR": "Personal del helipuerto"}},
+ "$COSTT_NPC_10_0100_1700_00_mfa": {"text": "Ya llevo el bañador debajo de la ropa."},
+ "$COSTT_NPC_10_0100_1800_00_mfa": {"text": "Me doy una ducha\r\ny me voy a jugar a la playa."},
+ "$COSTT_NPC_10_0100_1900_00_mfa": {"text": "Buah... he dormido poco de tanto como he salido."},
+ "$COSTT_NPC_10_0100_3700_00_mma": {"text": "Uf, menos mal que hemos llegado sanos y salvos."},
+ "$COSTT_NPC_10_0100_3800_00_mma": {"text": "¿Qué fue\r\nlo de los monstruos de ayer?"},
+ "$COSTT_NPC_10_0100_3900_00_mma": {"text": "Quién lo diría: los monstruos\r\nhan atacado un barco."},
+ "$COSTT_NPC_10_0100_4200_00_mfa": {"text": "¿Los monstruos han venido\r\npor culpa de los de la túnica negra?"},
+ "$COSTT_NPC_10_0100_4300_00_mfa": {"text": "No he podido dormir nada\r\npor el lío de los monstruos."},
+ "$COSTT_NPC_10_0100_4400_00_mfa": {"text": "¿También habrá monstruos\r\nen el mar de Costa del Sol?"}
+}

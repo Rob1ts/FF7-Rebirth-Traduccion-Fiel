@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_1600_0800_00_mma": "¡Capitán, espere, capitán!",
+    "$CHADL_QST_02_1700_0100_00_blt": "Ese tío nos ha pagado con una traición.",
+    "$CHADL_QST_02_1700_0200_00_cld": "Parece que este extraño fenómeno\r\nempezó con la llegada de ese capitán.",
+    "$CHADL_QST_02_1700_0300_00_tif": "Los de dentro estaban contentos\r\nde poder moverse libremente, ¿no?",
+    "$CHADL_QST_02_1700_0400_00_chd": "Yo también recuerdo muy bien\r\nlo que sentí al alejarme de Hojo.",
+    "$CHADL_QST_02_1700_0500_00_chd": "Para ellos, el capitán es lo que ustedes,\r\nCloud, son para mí.",
+    "$CHADL_QST_02_1700_0600_00_chd": "Puede que simbolice la esperanza y las posibilidades.",
+    "$CHADL_QST_02_1700_0700_00_blt": "Aun así, ni ellos ni la materia de los ancestros\r\npueden quedarse ahí.",
+    "$CHADL_QST_02_1700_0800_00_chd": "Sí. Ya tengo localizada la materia de los ancestros.",
+    "$CHADL_QST_02_1700_0900_00_cld": "Bien, vamos.",
+    "$CHADL_QST_02_1800_0100_00_tif": "Si entramos allí, seguro que\r\nvolvemos a luchar contra el capitán.",
+    "$CHADL_QST_02_1800_0200_00_blt": "Esta vez le vamos a dar el finiquito.",
+    "$CHADL_QST_02_1800_0300_00_chd": "Observación preparada.\r\nEstoy listo cuando quieras, Cloud.",
+}

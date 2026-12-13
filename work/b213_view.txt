@@ -1,0 +1,19 @@
+$C3230_MAIN_2000_0080_05_tif|ティファ||
+$C3230_MAIN_2000_0090_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_2000_0100_00_tif|ティファ|まだ　時間あるね
+ゴンドラも乗っちゃう？|Bueno, la noche es joven. ¿Te apetece subir a la noria?
+$C3230_MAIN_2100_0060_00_yfi|ユフィ|おい　次回公演はアタシが主役だからね|¿Sabes qué? La próxima vez voy a salir a cantar yo.
+$C3230_MAIN_2100_0070_00_cld|クラウド|マテリアの歌で　デビューか|¿Vas a debutar con la canción de las materias?
+$C3230_MAIN_2100_0070_05_yfi|ユフィ||
+$C3230_MAIN_2100_0080_00_yfi|ユフィ|ままま～！|¡Ma-ma-ma-maaa!
+$C3230_MAIN_2100_0090_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_2100_0100_00_yfi|ユフィ|よ～し　次はゴンドラにシュシュシュ～！|¡Venga! ¡Ahora toca subir a la noria!
+$C3230_MAIN_2200_0080_00_blt|バレット|しんみりしちまったな……|Me he emocionado con la obra...
+$C3230_MAIN_2200_0090_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_2200_0100_00_blt|バレット|さてと　これからどうする
+仲良くゴンドラでも乗ってみるか？|Bueno, ¿qué te parece? ¿Nos subimos a la noria como buenos amigos?
+$C3230_MAIN_2300_0070_00_red|レッドXIII|すっごく面白かったね
+エアリスの歌　オイラ鼻水でちゃったよ|La obra ha estado genial. Y cuando ha cantado Aeris, me he puesto a moquear de la emoción...

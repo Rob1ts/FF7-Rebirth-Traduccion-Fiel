@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_4400_2710_00_cld": "¡A jugar!",
+    "$C2310_MAIN_4500_0100_00_red": "Venga, empecemos.",
+    "$C2310_MAIN_4500_0200_00_cld": "Tenías ganas de jugar, ¿eh?",
+    "$C2310_MAIN_4500_0300_00_red": "Pues claro.",
+    "$C2310_MAIN_4500_0400_00_red": "¡Vamos, a jugar!",
+    "$C2310_MAIN_4500_0500_00_red": "Voy a enseñarte lo que sé hacer.",
+    "$C2310_MAIN_4500_0600_00_red": "Mi instinto salvaje es mi mayor fortaleza.",
+    "$C2310_MAIN_4500_0700_00_red": "Como era de esperar, parece que voy por delante.",
+    "$C2310_MAIN_4500_0800_00_red": "Voy en cabeza. ¿Qué piensas hacer?",
+    "$C2310_MAIN_4500_0900_00_red": "¿Qué pasa? ¿Ya está?",
+    "$C2310_MAIN_4500_1000_00_red": "Parece que voy por detrás...\r\n¡pero aún puedo remontar!",
+    "$C2310_MAIN_4500_1100_00_red": "La cosa pinta mal,\r\npero no pienso rendirme hasta el final.",
+    "$C2310_MAIN_4500_1200_00_red": "Se me despierta el instinto de lucha. Ahora empieza lo bueno.",
+}

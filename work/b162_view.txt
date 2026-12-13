@@ -1,0 +1,16 @@
+$C3210_MAIN_2400_0100_00_cld|クラウド|手分けして　ディオを探そう|Separémonos para encontrar a Dio.
+$C3210_MAIN_2400_0200_00_yfi|ユフィ|りょーかい！|¡De acuerdo!
+$C3210_MAIN_2400_0300_00_blt|バレット|いいか　チャラチャラ遊ぶなよ|¡Nada de irse de picos pardos, ¿eh?!
+$C3210_MAIN_2400_0300_05_yfi|ユフィ|ギクッ！|Uy...
+$C3210_MAIN_2500_0100_00_cat|ケット・シー|クラウドさん　ちょっといいですか？|Cloud, ¿podemos hablar?
+$C3210_MAIN_2500_0200_00_cat|ケット・シー|古代種の神殿のことで
+みなさんに言ってないことがあるんです|Hay una cosita que no os he contado sobre el Templo de los Ancianos.
+$C3210_MAIN_2500_0300_00_cat|ケット・シー|実は　イヤ～な伝説が残ってまして|Una leyenda un tanto... prrrturbadora.
+$C3210_MAIN_2500_0400_00_cld|クラウド|なんだ？|Dispara.
+$C3210_MAIN_2500_0500_00_cat|ケット・シー|『神殿に入って生きて帰った者はいない』
+とかなんとか|Parece que nadie ha salido de allí con vida...
+$C3210_MAIN_2500_0510_00_cat|ケット・シー|そんなとこに
+みなさんをつれてって　ええんやろか？|Y me da miau mal rollo que entréis.
+$C3210_MAIN_2500_0510_05_cld|クラウド||
+$C3210_MAIN_2500_0600_00_cld|クラウド|気にするな　ただの伝説だ|Tranquilo. Solo es eso, una leyenda.
+$C3210_MAIN_2500_0700_00_cat|ケット・シー|それはそうなんやけど|Ya, perooo...

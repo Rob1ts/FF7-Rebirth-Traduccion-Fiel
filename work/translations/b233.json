@@ -1,0 +1,17 @@
+{
+ "$CORLE_QST_04_1200_1400_00_crn": {"text": "Ja, ja, ja. Bueno,\r\nsupongo que esperaré con paciencia.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0100_00_crn": {"text": "Vamos allá... A retomar las extracciones.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0200_00_crn": {"text": "Las túnicas negras no dejan de aumentar.\r\nTengo que recopilar datos ahora que puedo.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0300_00_crn": {"text": "Lo que daría por comparar la sangre de una túnica negra con la de un Soldado...", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0400_00_crn": {"text": "Me he enterado de lo del anuncio de Wutai.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0500_00_crn": {"text": "Aunque... en esta aldea no hay nadie\r\ncon arrestos para desafiar a Shinra.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1300_0600_00_crn": {"text": "Seguro que ni la organización esa del\r\ncomité anti-Shinra se molesta en reclutarnos.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_05_0100_0100_00_mmk": {"text": "¡Pío, pío! ¡Vooooolve!"},
+ "$CORLE_QST_05_0100_0200_00_mmk": {"text": "¡Pío, pío!"},
+ "$CORLE_QST_05_0100_0300_00_mfk": {"text": "¡Pajarito! ¡Es la hora de comer!"},
+ "$CORLE_QST_05_0100_0400_00_mfk": {"text": "¡Piojito! ¿Dónde estás?"},
+ "$CORLE_QST_05_0200_0100_00_blt": {"text": "¿Hay algún problema?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_0200_00_blt": {"text": "¿Eh?", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0200_0300_00_mfk": {"text": "¿Es que no podemos hablar con los señores mayores?", "subs": {"ACTOR": "Niña"}},
+ "$CORLE_QST_05_0200_0400_00_blt": {"text": "Ah... Ya veo.\r\nPues nada, habla con este señor mayor.", "subs": {"ACTOR": "Barret"}}
+}

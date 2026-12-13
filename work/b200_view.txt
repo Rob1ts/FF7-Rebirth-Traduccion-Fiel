@@ -1,0 +1,28 @@
+$C3230_MAIN_1735_1000_00_sys||<button=RS> なにを占いますか？|<button=RS> ¿Qué quieres preguntar al adivino?
+$C3230_MAIN_1735_1100_00_sys||悪竜王ヴァルヴァドスの弱点|¿Cuál es la debilidad de Varvados?
+$C3230_MAIN_1735_1200_00_sys||地獄の番犬ガルムの弱点|¿Cuál es la debilidad del sabueso Garm?
+$C3230_MAIN_1735_1300_00_sys||ルーザとの未来|¿Qué me depara el futuro junto a Rosa?
+$C3230_MAIN_1735_1400_00_cat|道化師|悪竜王の弱点
+それは　真実の愛でございます|Para vencer a Varvados,
+el amor será la clave.
+$C3230_MAIN_1735_1410_00_cat|道化師|愛しあうふたりこそが力|Los dos juntos, enamorados.
+$C3230_MAIN_1735_1420_00_blt|ヴァルヴァドス||
+$C3230_MAIN_1735_1500_00_cat|道化師|真実の愛だけが　悪竜王の邪悪なる牙に打ち勝つ
+ただひとつの武器となるでしょう|El amor de verdad corta, si cabe,
+más profundo que el acero
+en la piel del rey malvado.
+$C3230_MAIN_1735_1510_00_blt|ヴァルヴァドス|ぽわ～ん……|Mi corazón...
+$C3230_MAIN_1735_1600_00_cat|道化師|地獄の番犬の弱点
+それは　新鮮な骨でございます|Lo que anhela el vil sabueso
+es mordisquear un hueso.
+$C3230_MAIN_1735_1605_00_red|ガルム||
+$C3230_MAIN_1735_1610_00_cat|道化師|噛みごたえのある骨こそが力|Los colmillos se desgasta...
+$C3230_MAIN_1735_1700_00_cat|道化師|新鮮な骨だけが　地獄の番犬の鋭い牙を誘惑する
+ただひとつの武器となるでしょう|si mordisquea en exceso.
+Si queréis salir ileso,
+con este truquillo os basta.
+$C3230_MAIN_1735_1710_00_red|ガルム|ごちそうさま～
+オイラ　お腹いっぱいだ！|¡Ah, se me cae la baba
+de lo rico que estaba!
+$C3230_MAIN_1735_1800_00_cat|道化師|未来とは　選択の繰り返しでございます|El futuro es una senda
+que se bifurca al andar...

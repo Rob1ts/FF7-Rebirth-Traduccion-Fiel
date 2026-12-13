@@ -1,0 +1,12 @@
+0| Separémonos para encontrar a Dio.
+1| ¡De acuerdo!
+2| ¡Nada de irse de picos pardos, ¿eh?!
+3| Uy...
+4| Cloud, ¿podemos hablar?
+5| Hay una cosita que no os he contado\nsobre el Templo de los Ancianos.
+6| Una leyenda un tanto... prrrturbadora.
+7| Dispara.
+8| Parece que nadie ha salido de allí\ncon vida...
+9| Y me da miau mal rollo\nque entréis.
+11| Tranquilo. Solo es eso, una leyenda.
+12| Ya, perooo...

@@ -1,0 +1,11 @@
+1| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+2| Bueno, la noche es joven.\n¿Te apetece subir a la noria?
+3| ¿Sabes qué? La próxima vez voy a salir a cantar yo.
+4| ¿Vas a debutar con la canción de las materias?
+6| ¡Ma-ma-ma-maaa!
+7| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+8| ¡Venga! ¡Ahora toca subir a la noria!
+9| Me he emocionado con la obra...
+10| La noria cerrará pronto.\nSi piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+11| Bueno, ¿qué te parece?\n¿Nos subimos a la noria como buenos amigos?
+12| La obra ha estado genial. Y cuando ha cantado Aeris,\nme he puesto a moquear de la emoción...

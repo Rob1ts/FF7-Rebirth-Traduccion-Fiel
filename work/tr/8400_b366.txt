@@ -1,0 +1,21 @@
+0| ¡Qué bonitos!\n¡Los quiero todooos!
+1| ¡He comprado batido de proteínas para regalar!
+2| Ni hablar, que no tenemos tanto espacio.\nVenga, elige uno.
+3| Nooo. ¡Dos, porfi!
+4| ¡Quiero sí o sí al chocobo\ny al moguri supergorditos!
+5| He dicho que uno.
+6| Encima vas y eliges los más grandes...
+7| ¿Has visto al gato? Se ha movido.
+8| ¡Lo quiero! ¡Quiero a ese mininooo!
+9| Si ha venido a canjear sus puntos dorados,\nsea musculosamente bienvenido.
+10| ¿Desea canjear sus puntos?
+11| ¡Venga a visitarnos otro día!
+12| Qué ganas de admirar unos músculos bien sudados.
+13| Muchísimas gracias.\n¡Cuide bien de esos músculos!
+14| ¿Viste el noqueo de ayer?\nEl Musculiseo retumbaba de tanto alarido.
+15| Estoy sentado lejos, pero he traído prismáticos.\nSeguro que les veo hasta el sudor.
+16| Tenían una constitución muy diferente.\n¡Me parece increíble que haya ganado solo con una buena técnica!
+17| ¿También participan cactilios?
+18| ¡Quiero aprender ese movimiento tan guay!
+19| ¡¿Quién crees que va a ganar el próximo combate?!
+20| Me pregunto si entrenando podré estar a la altura.

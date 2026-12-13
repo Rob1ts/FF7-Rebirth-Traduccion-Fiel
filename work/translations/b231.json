@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_04_1100_1300_04_brw": {"text": "", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_1300_05_mnt": {"text": "", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1100_1300_06_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_04_1100_1400_00_brw": {"text": "¡Hala, haced buenas migas entre vosotros!", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_1500_00_ely": {"text": "¡Adioooós!", "subs": {"ACTOR": "Ellie"}},
+ "$CORLE_QST_04_1100_1500_05_red": {"text": "", "subs": {"ACTOR": "Red XIII"}},
+ "$CORLE_QST_04_1100_1600_00_cld": {"text": "No los persigas. Ya hemos cumplido.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_04_1100_1700_00_red": {"text": "", "subs": {"ACTOR": "Red XIII"}},
+ "$CORLE_QST_04_1100_1800_00_cld": {"text": "Volvamos con Sheiran.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_04_1200_0100_00_crn": {"text": "Buen trabajo. Me habéis sido de gran ayuda.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0200_00_crn": {"text": "Tiene alguna herida nueva, pero no creo que sea nada grave.", "subs": {"ACTOR": "Sheiran"}},
+ "$CORLE_QST_04_1200_0200_05_mnt": {"text": "", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1200_0300_00_red": {"text": "¿Es cierto que los Soldados se degeneran?", "subs": {"ACTOR": "Red XIII"}}
+}

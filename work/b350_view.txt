@@ -1,0 +1,20 @@
+$GOLDS_NPC_10_0200_4100_00_mfa|キャスト|コングラチュレーション！
+このステキなカップルに盛大な拍手を～|¡Felicidades! ¡Un gran aplauso para esta encantadora parejita!
+$GOLDS_NPC_10_0200_4200_00_mfa|キャスト|さあ　みんなでお祝いしましょう！|¡Venga, vamos a celebrarlo todos juntos!
+$GOLDS_NPC_10_0200_4300_00_mfa|チョコボ|クエクエ～！|¡Kué, kuééé!
+$GOLDS_NPC_10_0200_4400_00_mfa|チョコボ|ゴールドソーサーにようこそクエッ！|¡Kué feliz estoy de veros en el Gold Saucer!
+$GOLDS_NPC_10_0200_4500_00_mfa|チョコボ|写真は順番クエ～！|¡Poneos en fila para la foto, kué!
+$GOLDS_NPC_10_0200_4600_00_mma|サボテンダー|ヤッホー　サボテンダーだよ～！|¡Holiii! ¡Soy un cactilio!
+$GOLDS_NPC_10_0200_4700_00_mma|サボテンダー|みんなでいっしょに～
+サボテンポーズ！|¡Vamos a posar! ¡Espinaaas fuera!
+$GOLDS_NPC_10_0200_4800_00_mma|サボテンダー|今日は楽しんでいくサボ！|¡Hoy vamos a púa-sarlo genial!
+$GOLDS_NPC_10_0200_4900_00_cat|ケット・シー|それではみなさ～ん　ごいっしょに～
+踊らニャそんそん！|¡A mover la colita, ita! ¡Todos juntos a bailar!
+$GOLDS_NPC_10_0200_5000_00_cat|ケット・シー|みなさーん　心をひとつに
+踊らニャそんそん！|¡Todos a una! ¡Las siete vidas son para bailarlas!
+$GOLDS_NPC_10_0200_5100_00_cat|ケット・シー|ヘイ・ユー！　占いはどうですか？
+みなさんの未来　占うで～|¡Holitas! ¿Qué tal si os leo la patita? ¡Veamos ese futuro!
+$GOLDS_NPC_10_0200_5200_00_cat|ケット・シー|ヘイ・ユー！
+みなさんの未来　占うで～|¡Holitas! ¿Qué tal si os leo la patita?
+$GOLDS_NPC_10_0200_5300_00_cat|ケット・シー|んにゃ　んにゃ　にゃーん
+にゃにゃにゃにゃーん！|¡Miau, miau, marramiau!

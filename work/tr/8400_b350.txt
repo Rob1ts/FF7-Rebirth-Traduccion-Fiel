@@ -1,0 +1,13 @@
+0| ¡Felicidades!\n¡Un gran aplauso para esta encantadora parejita!
+1| ¡Venga, vamos a celebrarlo todos juntos!
+2| ¡Kué, kuééé!
+3| ¡Kué feliz estoy de veros en el Gold Saucer!
+4| ¡Poneos en fila para la foto, kué!
+5| ¡Holiii! ¡Soy un cactilio!
+6| ¡Vamos a posar!\n¡Espinaaas fuera!
+7| ¡Hoy vamos a púa-sarlo genial!
+8| ¡A mover la colita, miau! ¡Todos juntos a bailar!
+9| ¡Todos a una!\n¡Las siete vidas son para bailarlas!
+10| ¡Holitas! ¿Qué tal si os leo la patita?\n¡Veamos ese futuro!
+11| ¡Holitas!\n¿Qué tal si os leo la patita?
+12| ¡Miau, miau, marramiau!

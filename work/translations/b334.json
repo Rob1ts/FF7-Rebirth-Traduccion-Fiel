@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_04_0200_1400_07_jen": {"text": "", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1500_00_jen": {"text": "¿Y eso? ¿Ahora presume?", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1600_00_mma": {"text": "¡Oye, Jenny!\r\nDeja de holgazanear y recoge los birruedas ya.", "subs": {"ACTOR": "Responsable de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1700_00_jen": {"text": "¡No me grites!\r\nEs que todos me tratan por encima del hombro.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0200_1800_00_mma": {"text": "Eso no es verdad.", "subs": {"ACTOR": "Responsable de Rodando Voy"}},
+ "$COSTT_QST_04_0200_1900_00_jen": {"text": "¡Yo lo dejo!", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0200_1900_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0200_2000_00_mma": {"text": "Vaya, otra vez lo mismo...", "subs": {"ACTOR": "Responsable de Rodando Voy"}},
+ "$COSTT_QST_04_0200_2100_00_mma": {"text": "¿Sois amigas de Jenny?", "subs": {"ACTOR": "Responsable de Rodando Voy"}},
+ "$COSTT_QST_04_0200_2200_00_mma": {"text": "¿Qué os parece si, en su lugar,\r\nrecogéis vosotras los birruedas?", "subs": {"ACTOR": "Responsable de Rodando Voy"}},
+ "$COSTT_QST_04_0200_2300_00_tif": {"text": "De acuerdo, lo haremos.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0200_2400_00_red": {"text": "No hay límite para tu bondad.", "subs": {"ACTOR": "Red XIII"}},
+ "$COSTT_QST_04_0200_2500_00_tif": {"text": "Es que con Johnny me siento un poco responsable.", "subs": {"ACTOR": "Tifa"}}
+}

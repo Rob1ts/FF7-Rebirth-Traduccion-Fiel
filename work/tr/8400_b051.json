@@ -1,0 +1,13 @@
+{
+ "0": {"text": "Menuda decepción...\r\n¿De verdad fuiste tú quien aplastó a Shinra?", "subs": {"ACTOR": "Yuffie"}},
+ "1": {"text": "¡Cloud! Al final has venido.", "subs": {"ACTOR": "Yuffie"}},
+ "2": {"text": "Sabía que no podrías resistirte\r\nal encanto del Gold Saucer.", "subs": {"ACTOR": "Yuffie"}},
+ "3": {"text": "¿Qué haces sola?", "subs": {"ACTOR": "Cloud"}},
+ "4": {"text": "Buf...\r\nMe perdí con tanto trajín.", "subs": {"ACTOR": "Yuffie"}},
+ "5": {"text": "¿Nos haces compañía?", "subs": {"ACTOR": "Aeris"}},
+ "6": {"text": "Puedes venirte con nosotros.", "subs": {"ACTOR": "Tifa"}},
+ "7": {"text": "Anda ya, no pienso\r\nestar de sujetavelas...", "subs": {"ACTOR": "Yuffie"}}, "8": {"text": "Quiero descansar un pelín...", "subs": {"ACTOR": "Yuffie"}},
+ "10": {"text": "¡Vamos, vamos!", "subs": {"ACTOR": "Espectador"}},
+ "11": {"text": "¡Más te vale no perder!", "subs": {"ACTOR": "Espectador"}},
+ "12": {"text": "Bueeeno, hace años que no se ve una carrera así.\r\n¡Qué acontecimiento!", "subs": {"ACTOR": "Aeris"}}
+}

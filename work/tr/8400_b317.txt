@@ -1,0 +1,13 @@
+0| Se van a enterar.
+1| Vaya que sí.
+2| La venganza se sirve fría.
+3| No saben lo que se les viene encima.
+4| Se van a enterar...
+5| ¡de lo que valen los Turcos!
+6| ¿No queríais venganza?
+7| Mucho ruido y pocas nueces.
+8| Sois más bien un dúo cómico.
+9| ¡De eso nada!
+10| ¡Lo tenéis difícil!
+11| ¿Queréis más?
+12| ¡No me gusta la violencia!

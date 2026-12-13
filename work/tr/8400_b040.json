@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Elena"}},
+ "1": {"text": "El cuarto piso.", "subs": {"ACTOR": "Personal"}},
+ "2": {"text": "Esperamos que disfruten de una estancia agradable\r\nen nuestras suites.", "subs": {"ACTOR": "Personal"}},
+ "3": {"text": "HUMIDIFICAR... la... estancia.", "subs": {"ACTOR": "Tomberrobot"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "5": {"subs": {"ACTOR": "Cloud"}},
+ "6": {"subs": {"ACTOR": "Barret"}},
+ "7": {"text": "¡Es otro robot!", "subs": {"ACTOR": "Barret"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"subs": {"ACTOR": "Barret"}},
+ "10": {"subs": {"ACTOR": "Barret"}},
+ "11": {"subs": {"ACTOR": "Barret"}},
+ "12": {"text": "Ya echo de menos el antro de Johnny.", "subs": {"ACTOR": "Barret"}}
+}

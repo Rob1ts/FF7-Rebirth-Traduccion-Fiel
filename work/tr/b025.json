@@ -1,0 +1,14 @@
+[
+ {"t": "", "s": []},
+ {"t": "Ah, aquí estáis.", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Ya hablaremos luego. Ahora volved al hostal.", "s": ["Broden"]},
+ {"t": "Pero...", "s": ["Aeris"]}, {"t": "Vuestros compañeros ya se han puesto a salvo. Solo faltáis vosotros.", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "No se os ocurra pelear.\r\nLa ciudad pagaría las consecuencias.", "s": ["Broden"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Huyamos.", "s": ["Aeris"]}
+]

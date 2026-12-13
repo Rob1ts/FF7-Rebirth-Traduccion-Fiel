@@ -1,0 +1,8 @@
+0| ¡Llega un pirado y se pone a disparar\na las tropas de Shinra sin ton ni son!
+1| ¡Y aun así, la recompensa por entregarlo a las autoridades no me basta!
+3| ¡Para defender la prisión hace falta calderilla!\n¡Se necesitan fajos tochos!
+5| ¡Joder, joder, joder!\n¡Mierda!
+7| Joo...
+8| Vas a conseguirme ese dinero, don mercenario.\nTranquilo, que te voy a decir cómo.
+9| Escúchame muy atentamente.
+11| Vas a participar en una carrera de chocobos,\ndon mercenario. Y vas a ganar.

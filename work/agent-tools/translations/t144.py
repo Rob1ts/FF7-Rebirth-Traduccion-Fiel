@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_11800_00_ttv": "¡Derrota para Andreas!\r\nParece que no le afecta demasiado, tiene buena cara.",
+    "$C2310_MAIN_1100_11900_00_ttv": "¡Pierde Wize!\r\nParece que no ha podido dar lo mejor de sí.",
+    "$C2310_MAIN_1100_11910_00_ttv": "¡¿Cuándo va a ponerse\r\nserio de una vez?!",
+    "$C2310_MAIN_1100_12000_00_ttv": "Chadley y Regina...",
+    "$C2310_MAIN_1100_1200_00_ttv": "El jugador Cloud se da el do de pecho,\r\ncomo un lobo que va a por su presa.",
+    "$C2310_MAIN_1100_12010_00_ttv": "¡Estos dos se disputan\r\nel título palmo a palmo!",
+    "$C2310_MAIN_1100_12100_00_ttv": "¡Hacia dónde se inclinará la balanza!",
+    "$C2310_MAIN_1100_12200_00_ttv": "El jugador Cloud se cuela entre los mejores.\r\n¡El resultado aún puede cambiar!",
+    "$C2310_MAIN_1100_12900_00_ttv": "¡Cloud se queda corto!\r\nChadley es muy fuerte, ¡fortísimo!",
+    "$C2310_MAIN_1100_13000_00_ttv": "¡Victoria para Chadley!",
+    "$C2310_MAIN_1100_1300_00_ttv": "El jugador Cloud\r\nha hecho una jugada magnífica.",
+    "$C2310_MAIN_1100_13010_00_ttv": "¡El jugador Cloud\r\nsaborea el amargo sabor de la derrota!",
+    "$C2310_MAIN_1100_13100_00_ttv": "Ante la fortaleza de Regina,\r\n¡Cloud cae derrotado!",
+}

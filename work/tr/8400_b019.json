@@ -1,0 +1,14 @@
+{
+ "0": {"subs": {"ACTOR": "Tifa"}},
+ "1": {"subs": {"ACTOR": "Yuffie"}},
+ "2": {"subs": {"ACTOR": "Cloud"}},
+ "3": {"subs": {"ACTOR": "Cloud"}},
+ "4": {"subs": {"ACTOR": "Tifa"}},
+ "5": {"subs": {"ACTOR": "Dio"}},
+ "7": {"subs": {"ACTOR": "Dio"}},
+ "9": {"subs": {"ACTOR": "Dio"}},
+ "10": {"subs": {"ACTOR": "Dio"}},
+ "11": {"text": "¡Cloud, eres un máquina!", "subs": {"ACTOR": "Yuffie"}},
+ "12": {"subs": {"ACTOR": "Aeris"}},
+ "13": {"subs": {"ACTOR": "Dio"}}
+}

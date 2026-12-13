@@ -1,0 +1,13 @@
+$C3230_MAIN_3600_0800_07_cld|クラウド||
+$C3230_MAIN_3600_0900_00_tif|ティファ|近くで見ると　すごいね|Tiene que ser increíble estar ahí.
+$C3230_MAIN_3600_1000_00_cld|クラウド|チョコボの上は　こんなものじゃない|Desde allí abajo no es para tanto.
+$C3230_MAIN_3600_1100_00_tif|ティファ|今度　私も出てみようかな|Yo me apunto a la próxima.
+$C3230_MAIN_3600_1200_00_tif|ティファ|きれい……|Qué bonito...
+$C3230_MAIN_3600_1200_05_tif|ティファ||
+$C3230_MAIN_3600_1200_08_cld|クラウド||
+$C3230_MAIN_3600_1300_00_cld|クラウド|エアリスには　話したのか？|¿Has hablado con Aeris?
+$C3230_MAIN_3600_1400_00_tif|ティファ||
+$C3230_MAIN_3600_1500_00_tif|<i>ティファ</i>|<i>エアリス　あのね――</i>|<i>Oye, Aeris...</i>
+$C3230_MAIN_3700_0100_00_tif|ティファ|まだだよ|Aún no.
+$C3230_MAIN_3700_0200_00_cld|クラウド|そうか|Vale...
+$C3230_MAIN_3700_0210_00_cld|クラウド|まだ好きなのかな|Supongo que aún siente algo por él.

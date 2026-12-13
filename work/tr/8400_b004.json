@@ -1,0 +1,14 @@
+{
+ "0": {"subs": {"ACTOR": "Tifa"}},
+ "2": {"subs": {"ACTOR": "Andreas"}},
+ "3": {"subs": {"ACTOR": "Andreas"}},
+ "4": {"subs": {"ACTOR": "Andreas"}},
+ "5": {"subs": {"ACTOR": "Yuffie"}},
+ "6": {"subs": {"ACTOR": "Yuffie"}},
+ "7": {"subs": {"ACTOR": "Yuffie"}},
+ "8": {"text": "¡Espléndido!", "subs": {"ACTOR": "Andreas"}},
+ "9": {"subs": {"ACTOR": "Tifa"}},
+ "10": {"subs": {"ACTOR": "Aeris"}},
+ "11": {"subs": {"ACTOR": "Yuffie"}},
+ "12": {"subs": {"ACTOR": "Aeris"}}
+}

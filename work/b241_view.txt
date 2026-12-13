@@ -1,0 +1,15 @@
+$C3230_MAIN_4100_2500_00_cat|ケット・シー|最悪のメンバーやーーー！|¡Sois unos muermooos!
+$C3230_MAIN_4100_2600_00_cat|ケット・シー|なんで　こんな人らと乗ってしもたんや
+ぜんっぜん楽しない！|¡¿En qué estaba pensando cuando me miaunté con vosotros?! ¡Sois estatuas!
+$C3230_MAIN_4100_2700_00_cid|シド|にしても遅えな　拷問だぜこりゃ|¿Queda mucho? Eres como un grano en el culo.
+$C3230_MAIN_4100_2800_00_cat|ケット・シー|それは　こっちのセリフや！|¡Eso lo serás tú!
+$C3230_MAIN_4100_2800_05_vin|ヴィンセント||
+$C3230_MAIN_4100_2900_00_cld|クラウド|ケット・シー　静かにしてくれ|Cait, ¿quieres tranquilizarte?
+$C3230_MAIN_4100_3000_00_cat|ケット・シー|ええ～　なんでボクが怒られなアカンのですか！|¡¿Y a qué viene ese tono ahora?!
+$C3230_MAIN_4100_3000_05_cat|ケット・シー||
+$C3230_MAIN_4100_3100_00_cat|ケット・シー|もう　おろしてーーー！|¡Quiero bajarmeee!
+$C3230_MAIN_4200_0100_00_art|エアリス|ありがとう　クラウド|Gracias... Cloud.
+$C3230_MAIN_4200_0200_00_cld|クラウド|べつに　俺はなにもしていない|Anda, si no es nada.
+$C3230_MAIN_4200_0200_05_art|エアリス||
+$C3230_MAIN_4200_0300_00_art|エアリス|明日　がんばろうね
+スラムのときみたいに|Mañana a darlo todo, ¿eh? Como en la barriada.

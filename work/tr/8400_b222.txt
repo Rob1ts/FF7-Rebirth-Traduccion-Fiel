@@ -1,0 +1,5 @@
+0| ¿Y este volante?
+1| Gíralo y verás.
+7| ¿Y bien?
+8| Estoy impresionado.
+11| ¡Mira, Cloud! ¡Allí!

@@ -1,0 +1,15 @@
+[
+ {"t": "Estoy de vuestro lado. Tengo conocidos en la central.", "s": ["Broden"]},
+ {"t": "¿Tú también eres de Avalancha?", "s": ["Cloud"]},
+ {"t": "Algo así.", "s": ["Broden"]},
+ {"t": "¡Esperad!", "s": ["Broden"]},
+ {"t": "Yo distraigo a los soldados.", "s": ["Broden"]},
+ {"t": "Vosotros cruzad por la pasarela de arriba.", "s": ["Broden"]},
+ {"t": "¿Ha pasado algo?", "s": ["Broden"]},
+ {"t": "Estamos buscando a unos fugitivos.", "s": ["Soldado de búsqueda"]},
+ {"t": "¿Has visto a alguien sospechoso?", "s": ["Soldado de búsqueda"]},
+ {"t": "Pues sí, algo me sonaba haber visto...", "s": ["Broden"]},
+ {"t": "No, ese no era...\r\nAunque, espera...", "s": ["Broden"]},
+ {"t": "Ya vale. ¡Vete a tu casa!", "s": ["Soldado de búsqueda"]},
+ {"t": "Un momento, por favor.\r\nAhora mismo me acuerdo, es que...", "s": ["Broden"]}
+]

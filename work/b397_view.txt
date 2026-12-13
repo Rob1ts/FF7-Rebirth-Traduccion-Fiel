@@ -1,0 +1,32 @@
+$UNDRS_NPC_10_0200_15200_00_mfa|司会|では続いての商品です
+皆様　準備はよろしいでしょうか|Continuemos. ¿Todo listo para conocer nuestro siguiente artículo?
+$UNDRS_NPC_10_0200_15300_00_mfa|司会|１０００ギルからスタートです|Empezamos por 1000 guiles.
+$UNDRS_NPC_10_0200_16400_00_mma||金持ち連中の顔を覚えとけよ|Quédate con las caras de estos ricachones.
+$UNDRS_NPC_10_0200_16500_00_mma||おっ　やんのか？|¿Hablas en serio?
+$UNDRS_NPC_10_0200_16600_00_mma||金が余ってるみたいだからな
+いただいちまおうぜ|Les sobra el dinero, así que les estamos quitando un peso de encima.
+$UNDRS_NPC_10_0200_16700_00_mma||連中が競り勝ったブツを盗めねえかな|¿Y si robamos los artículos de la subasta?
+$UNDRS_NPC_10_0200_16800_00_mma||なるほど　そんでまた
+その盗品を――|Ah, pues mira. Y luego...
+$UNDRS_NPC_10_0200_16900_00_mma||オークションに出すってワケだ|¡Los volvemos a poner en subasta!
+$UNDRS_NPC_10_0200_17300_00_mma||出せ　出してくれ！|¡Sácame de aquí! ¡Por favor!
+$UNDRS_NPC_10_0200_17400_00_mma||金なら　盗んででも用意する！|¡Conseguiré el dinero! ¡Lo robaré!
+$UNDRS_NPC_10_0200_17500_00_mma||妻は　妻は無事なんだろうな？|¿Y mi mujer? ¿Está bien?
+$UNDRS_NPC_10_0200_17600_00_mma||なんでもいい
+食べ物をくれないか|Dame algo de comer. Lo que sea...
+$UNDRS_NPC_10_0200_17700_00_mma||俺は　だまされただけなんだよ！|¡Me han tendido una trampa!
+$UNDRS_NPC_10_0200_18300_00_mfa||終わりよ　なにもかも……|Voy a morir entre estos barrotes...
+$UNDRS_NPC_10_0200_18400_00_mfa||ちょっと　あんた助けてよ！|¡Ayúdame, por favooor!
+$UNDRS_NPC_10_0200_18500_00_mfa||やだ……やだ……|No... No puede ser...
+$UNDRS_NPC_10_0200_18600_00_mfa||助けて　なんでもするから！|¡Ayúdame! ¡Haré lo que quieras!
+$UNDRS_NPC_10_0200_18700_00_mfa||みず……水をちょうだい|Agua... Un poco de agua...
+$UNDRS_NPC_10_0200_19300_00_mma||静かにしろ！
+ったく　うるさいヤツらだ|¡Silencio! Qué jaqueca me está entrando.
+$UNDRS_NPC_10_0200_19600_00_mma||ゲヘヘ　こいつらを見るのが
+楽しくてさあ|Debería traerme unas palomitas.
+$UNDRS_NPC_10_0200_19700_00_mma||心配すんな　悪いようにはしねえからよ
+まあ　イイようにもしねえがな|No te preocupes, que no le pasará nada malo... pero tampoco nada bueno.
+$UNDRS_NPC_10_0200_19900_00_mma||あと３日の我慢だ　いや４日だったか？
+まあ　とにかく我慢だ|Venga, que solo tienes que aguantar tres días. ¿O eran cuatro? ¡Bah, un día más, un día menos!
+$UNDRS_NPC_10_0200_20700_00_mfa||しっかり反省するんだね
+反省したところで　出られないけどね|Deberías mostrar algo de arrepentimiento... Aunque tampoco es que te vaya a servir de nada.

@@ -1,0 +1,29 @@
+$GOLDS_BOS_18_7200_1900_00_soc|ソッチ|クラウド選手　相手が上司だろうと
+まったく容赦がありません！|¡A Cloud le da igual que su rival sea el presi! ¡Tira hostias como panes!
+$GOLDS_BOS_18_7200_2000_00_soc|ソッチ|ルーファウス選手　食らったー！
+ここは間合いを見誤ったか|¡Rufus se acaba de llevar un guantazo! ¡Parece que ha calculado mal!
+$GOLDS_BOS_18_7200_2100_00_dio|ディオ|ルーファウス君　やられたね
+ズシリと効いていそうだ|Ese golpe que se ha llevado Rufus ha debido de doler. Y bastante.
+$GOLDS_BOS_18_7200_2200_00_dio|ディオ|ルーファウス君　ここは耐えてほしいね|Espero que el presidente aguante.
+$GOLDS_BOS_18_7200_2300_00_koc|コッチ|ルーファウス選手　ピーーーンチ！
+神羅関係者のどよめきが
+聞こえてくるようです！|¡Rufus las está pasando canutas! ¡El personal de Shinra entre el público no respira!
+$GOLDS_BOS_18_7200_2400_00_soc|ソッチ|激しさを増すクラウド選手の猛攻！
+ルーファウス選手
+はたして立ち直せるか|¡Cloud cada vez se ensaña más! ¿Podrá Rufus remontar?
+$GOLDS_BOS_18_7200_2500_00_dio|ディオ|おおう　さすがのルーファウス君も
+内心穏やかではないだろうね|Lo disimula muy bien, pero Rufus debe de sentirse muy frustrado.
+$GOLDS_BOS_18_7200_2600_00_soc|ソッチ|ダークネイションの参戦に　観客席も
+更なる盛りあがりを見せております！|¡El público da palmas con las orejas! ¡Y es porque Tiniebla nos va a acompañar en el <i>ring</i>!
+$GOLDS_BOS_18_7200_2700_00_dio|ディオ|頼もしい相棒を得て
+ルーファウス君に勢いが戻ったようだね|Parece que la presencia de su fiel amigo le ha puesto las pilas a Rufus.
+$GOLDS_BOS_18_7200_2800_00_koc|コッチ|タイマン勝負から一転
+クラウド選手は
+厳しい戦いを強いられそうです！|¡Ya no hay igualdad de condiciones! ¡Dos contra uno! ¡Cloud lo tiene muy crudo!
+$GOLDS_BOS_18_7200_2900_00_dio|ディオ|いや　どうかな？
+彼は元ソルジャー　これでようやく
+五分といったところかもしれないよ|No sé yo... Cloud es ex-Soldado. Yo diría que ahora sí está más equilibrado.
+$GOLDS_BOS_18_7200_3000_00_koc|コッチ|飼い慣らした相棒との
+見事なコンビネーションが炸裂します！|¡No se me ocurre mejor dúo que el del hombre y su mejor amigo!
+$GOLDS_BOS_18_7200_3100_00_koc|コッチ|ルーファウス＆ダークネイション
+神羅カンパニーの未来は安泰だ～！|¡Rufus y Tiniebla conducirán a Shinra a un futuro flipante!

@@ -1,0 +1,15 @@
+{
+ "$COSTT_QST_04_0700_0300_00_jen": {"text": "Hay dos, así que usa una. Hasta luego.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0400_00_tif": {"text": "¡Espera!", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_0400_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0410_00_tif": {"text": "Una de las cartas de amor\r\nla usas tú.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_0500_00_jen": {"text": "¿Eh?", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0600_00_art": {"text": "¿Y si te pones una ropa bonita\ny te das un homenaje con Johnny?", "subs": {"ACTOR": "Aeris"}},
+ "$COSTT_QST_04_0700_0600_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0700_00_tif": {"text": "Parece que hay un malentendido.\r\nJohnny y yo solo somos amigos.", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_0800_00_jen": {"text": "¿En serio? Pues no coincide\r\ncon lo que cuenta Johnny.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0900_00_tif": {"text": "Es que él es así, ¿sabes?", "subs": {"ACTOR": "Tifa"}},
+ "$COSTT_QST_04_0700_0900_05_jen": {"text": "", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0910_00_jen": {"text": "Sí, sí.", "subs": {"ACTOR": "Jenny"}},
+ "$COSTT_QST_04_0700_0910_05_tif": {"text": "", "subs": {"ACTOR": "Tifa"}}
+}

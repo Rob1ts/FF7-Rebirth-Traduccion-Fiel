@@ -1,0 +1,22 @@
+$GOLDE_QST_03_0600_0400_00_sys||いいえ|No.
+$GOLDE_QST_03_0700_0100_00_snk|神羅課長|ようこそ　みなさん|¡Muy buenas!
+$GOLDE_QST_03_0700_0200_00_snk|神羅課長|それでは　あたしが叩きだした前人未踏の記録に
+挑戦してもらいましょうか！|¡¿Hay alguien que se atreva a batir mi extraordinario récord?!
+$GOLDE_QST_03_0700_0300_00_sys||<color=yellow>【Ｇバイク】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al desafío del gerente de Shinra?
+$GOLDE_QST_03_0700_0400_00_sys||はい|Sí.
+$GOLDE_QST_03_0700_0500_00_sys||いいえ|No.
+$GOLDE_QST_03_0800_0100_00_snk|神羅課長|さあ　続いては
+クイーンズ・ブラッドで勝負です|Continuemos con una partida del sangre de la reina.
+$GOLDE_QST_03_0800_0110_00_snk|神羅課長|あたしの最強カードデッキを　とくとご覧あれ！|¡Cuidadito con mi baraja de cartas, que viene cargadita!
+$GOLDE_QST_03_0800_0200_00_sys||<color=yellow>【クイーンズ・ブラッド】</color>
+神羅課長に挑戦しますか？|¿Quieres enfrentarte al desafío del gerente de Shinra?
+$GOLDE_QST_03_0800_0300_00_sys||はい|Sí.
+$GOLDE_QST_03_0800_0400_00_sys||いいえ|No.
+$GOLDE_QST_03_0900_0100_00_snk|神羅課長|第１関門クリア　おめでとう！|¡Enhorabuena por superar el primer reto!
+$GOLDE_QST_03_0900_0110_00_snk|神羅課長|これで君も　遊び人としての一歩目を
+踏み出したわけです|Ya has hecho tus primeros pinitos como jugón.
+$GOLDE_QST_03_0900_0200_00_snk|神羅課長|その調子で　ゴールドソーサーを遊び尽くし
+『究極の遊び人』を目指してください！|¡Arrasa en todos los juegos del Gold Saucer y consigue el título de don jugón!
+$GOLDE_QST_03_0900_0200_05_snk|神羅課長||
+$GOLDE_QST_03_1000_0100_00_snk|神羅課長|第２関門クリア　おめでとう！|¡Enhorabuena por superar el segundo reto!

@@ -1,0 +1,14 @@
+[
+ {"t": "Oye, señorita, ¿vienes de Midgar?", "s": ["Krin"]},
+ {"t": "Sí, de la barriada.", "s": ["Aeris"]},
+ {"t": "¿Conoces a Choco Sam?", "s": ["Krin"]},
+ {"t": "Más que conocerle...\r\nSí, le conozco.", "s": ["Aeris"]},
+ {"t": "¿Dónde está?", "s": ["Krin"]},
+ {"t": "Pues en la barriada del sector 6.", "s": ["Cloud"]},
+ {"t": "En el merca...", "s": ["Cloud"]},
+ {"t": "¿Quieres verle?", "s": ["Aeris"]},
+ {"t": "Mmm... no lo sé.", "s": ["Krin"]},
+ {"t": "Es que... es el \"enemigo\" de papá y mamá.", "s": ["Krin"]},
+ {"t": "Krin, no hables de eso con los clientes.", "s": ["Guringurin"]},
+ {"t": "Pero...", "s": ["Krin"]},
+ {"t": "Y no contéis nada de lo que habéis oído, ¿eh?", "s": ["Guringurin"]}]

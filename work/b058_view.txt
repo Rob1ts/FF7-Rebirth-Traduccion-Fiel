@@ -1,0 +1,20 @@
+$C2620_MAIN_3400_0100_00_yfi|ユフィ|アタシも　宇宙騎士団に入団したい！|¡Yo también me quiero unir a los cadetes espacialeees!
+$C2620_MAIN_3400_0200_00_cld|クラウド|勝手にしろ|Pues bienvenida.
+$C2620_MAIN_3500_0100_00_mma|宇宙騎士|新兵の諸君　ようこそ宇宙騎士団へ！|Bienvenidos a las filas de los cadetes espaciales, reclutas.
+$C2620_MAIN_3500_0200_00_mma|宇宙騎士|早速だが本作戦のブリーフィングを行う
+心して聞くように|A continuación, voy a explicar nuestra operación estratégica. Presten atención.
+$C2620_MAIN_3500_0300_00_mma|宇宙騎士|ギルガメッシュ軍の主力艦隊が
+第七衛星の影に展開しているという
+情報が入った|Nos han informado de que la flota principal del batallón Gilgamesh ha sido desplegada en la cara oculta del Satélite VII.
+$C2620_MAIN_3500_0400_00_mma|宇宙騎士|そこで諸君らには　先鋒として
+敵陣を攪乱してもらいたい|Su misión, reclutas espaciales, será liderar la ofensiva para dispersar el frente enemigo.
+$C2620_MAIN_3500_0500_00_mma|宇宙騎士|本作戦は敵軍にとっても我らにとっても
+最初で最後の総力戦である|Se trata de un único conflicto decisivo y sin cuartel para ambos bandos.
+$C2620_MAIN_3500_0600_00_mma|宇宙騎士|命運は　諸君らの働きにかかっている
+全身全霊で任務にあたるように|Nuestro destino queda en sus manos, por ello les pido que cumplan esta misión sin escatimar esfuerzos.
+$C2620_MAIN_3600_0100_00_sfa|受付|出撃の準備はよろしいですか？|¿Todo preparado para el despliegue?
+$C2620_MAIN_3600_0200_00_sys||シューティングコースターに乗りますか？|¿Quieres subirte a Locura Sideral?
+$C2620_MAIN_3600_0300_00_sys||乗る|Sí.
+$C2620_MAIN_3600_0400_00_sys||乗らない|No.
+$C2620_MAIN_3700_0100_00_art|エアリス|クラウド　宇宙も得意みたいだね|Eres el no va más incluso en el espacio.
+$C2620_MAIN_3700_0200_00_art|エアリス|どう　宇宙でもやっていけそう？|¿Qué tal una partidita junto a las estrellas?

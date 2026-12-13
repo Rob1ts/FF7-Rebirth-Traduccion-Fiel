@@ -1,0 +1,17 @@
+$C3230_MAIN_7100_0780_00_blt|バレット|やったな！|¡De lujo!
+$C3230_MAIN_7100_0780_05_yfi|ユフィ||
+$C3230_MAIN_7100_0790_00_cid|シド|よーし　オレは先行って準備しとくな|Ea. ¡Voy a ponerlo todo en marcha, colegas!
+$C3230_MAIN_7100_0800_00_cld|クラウド|なんとかなりそうだ
+俺たちも　神殿に向かおう|Nos las apañaremos como sea. Encontraremos el templo.
+$C3230_MAIN_7100_0900_00_cld|クラウド|黒マテリアは……|Y en cuanto a la materia negra...
+$C3230_MAIN_7100_1000_00_cld|クラウド|俺たちがもらう|será nuestra.
+$GOLDE_QST_01_0200_0100_00_rez|？？？？|よお　クラウド|Buenas, Cloud.
+$GOLDE_QST_01_0200_0200_00_cld|クラウド|あんたは……コルネオの|Tú trabajabas para Don Corneo...
+$GOLDE_QST_01_0200_0300_00_rez|レズリー|レズリーだ|Sí, soy Leslie.
+$GOLDE_QST_01_0200_0400_00_tif|ティファ|ここでなにしてるの？
+それに　そのケガ|¿Qué te trae por aquí? ¿Y esas heridas?
+$GOLDE_QST_01_0200_0500_00_rez|レズリー|別れた女を探しまわって
+その結果　ここに辿り着いたんだ|Estaba buscando a mi chica, y he acabado aquí.
+$GOLDE_QST_01_0200_0600_00_sys||なにを聞きますか？|¿Sobre qué quieres preguntar?
+$GOLDE_QST_01_0200_0700_00_sys||彼女について|Sobre la chica.
+$GOLDE_QST_01_0200_0800_00_sys||ウォール・マーケットについて|Sobre el mercado Muro.

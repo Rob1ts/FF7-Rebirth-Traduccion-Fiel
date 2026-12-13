@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_0700_1300_00_yfi": "¡Ja, ja!\r\nEn realidad acabo de aprender.",
+    "$CHADL_QST_02_0700_1310_00_yfi": "Pero ya sabes, tengo buen instinto.",
+    "$CHADL_QST_02_0700_1400_00_art": "¡Yo quiero probar!\r\n¿Crees que sabré...?",
+    "$CHADL_QST_02_0700_1500_00_yfi": "¡Es fácil, fácil!",
+    "$CHADL_QST_02_0700_1600_00_yfi": "Ah, pero... creo que Red\r\nse le daría mejor que a ti.",
+    "$CHADL_QST_02_0700_1700_00_art": "¿Qué dices, Red?",
+    "$CHADL_QST_02_0700_1800_00_red": "Hum. Acepto el reto.",
+    "$CHADL_QST_02_0700_1900_00_red": "Je, je... A ver si jugamos una partida uno de estos días.",
+    "$CHADL_QST_02_0700_2000_00_art": "Anda, pues prometido.\r\nNo te olvides, ¿eh?",
+    "$CHADL_QST_02_0700_2100_00_blt": "Qué pachorros sois todos, de verdad.",
+    "$CHADL_QST_02_0800_0100_00_chd": "¡Cloud!",
+    "$CHADL_QST_02_0800_0200_00_chd": "Ha pasado tiempo desde la última investigación,\r\nasí que te resumo la situación.",
+    "$CHADL_QST_02_0800_0300_00_chd": "Ahora mismo, la materia de los ancestros de la zona de Junon\r\nestá absorbida por el mundo de Fuerte Cóndor.",
+}

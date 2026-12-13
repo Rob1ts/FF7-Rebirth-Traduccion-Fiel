@@ -1,0 +1,17 @@
+$C3230_MAIN_4800_0600_00_ruf|ルーファウス||
+$C3230_MAIN_4800_0700_00_tsu|ツォン|キーストーンは　本日行われる
+特別興行の賞品になるようです|Al parecer, la piedra angular es el premio del encuentro especial que se libra hoy.
+$C3230_MAIN_4800_0800_00_tsu|ツォン|いかがされますか？|¿Qué desea que hagamos?
+$C3230_MAIN_4800_0900_00_ruf|ルーファウス|方法は考えてある|Tengo un plan en mente.
+$C3230_MAIN_4800_1000_00_cld|クラウド|勝つのは　俺たちだ|La victoria será nuestra.
+$C3230_MAIN_4850_0100_00_mma|スタッフ|さあ　いよいよスペシャルマッチ開幕です！
+準備は万全ですか？|¿Todo listo? ¡El encuentro especial está a punto de comenzar!
+$C3230_MAIN_4850_0200_00_mma|スタッフ|さあ　興奮した観客達が待ちかねております！|El público está esperando. ¡Escuche esos vítores!
+$C3230_MAIN_4850_0300_00_mma|スタッフ|コルネオファミリー vs ディオ軍団！
+出場ですよね？|¡El clan Corneo contra la tropa de Dio! Contamos con usted, ¿verdad?
+$C3230_MAIN_4850_0400_00_mma|スタッフ|さあ早く　早く出場を！|¡Vamos, dese prisa! ¡La competición aguarda!
+$C3230_MAIN_4850_0500_00_sys||スペシャルマッチに出場しますか？|¿Quieres competir en el encuentro especial?
+$C3230_MAIN_4850_0600_00_sys||はい|Sí.
+$C3230_MAIN_4850_0700_00_sys||いいえ|No.
+$C3230_MAIN_4850_0800_00_mma|スタッフ|では　ご健闘をお祈りしております！|¡Le deseamos la mejor de las suertes!
+$C3230_MAIN_4850_0900_00_mma|スタッフ|お～っと　準備が足りないようだ！|Vaaaya. Aún no está preparado, ¿verdad?

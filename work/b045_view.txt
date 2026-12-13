@@ -1,0 +1,14 @@
+$C2620_MAIN_0400_0700_00_yfi|ユフィ|スルッと入り込んで　いただき～みたいなの|Me infiltro, consigo lo que quiero, ¡y a correr!
+$C2620_MAIN_0400_0800_00_yfi|ユフィ|さあ　行こう！|Bueno, ¡vámonos!
+$C2620_MAIN_0450_0100_00_cld|クラウド|夢か……|¿Estoy soñando?
+$C2620_MAIN_0450_0200_00_cld|クラウド|気晴らしにでも行くか|Debería despejarme un poco.
+$C2620_MAIN_0500_0100_00_sma|スタッフ|１階のフロントでよろしいですか？|¿Desea ir a la recepción?
+$C2620_MAIN_0600_0000_02_mma|||
+$C2620_MAIN_0600_0000_03_blt|バレット||
+$C2620_MAIN_0600_0000_05_blt|バレット||
+$C2620_MAIN_0600_0000_07_blt|バレット||
+$C2620_MAIN_0600_0000_08_mma|||
+$C2620_MAIN_0600_0000_09_blt|バレット||
+$C2620_MAIN_0600_0000_11_blt|バレット||
+$C2620_MAIN_0600_0000_13_mma|||
+$C2620_MAIN_0600_0000_14_blt|バレット|すまねえ……|Perdón...

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_3400_0200_00_fre": "Vaya, ¿he perdido?\r\nPues sí, algo así me temía...",
+    "$C2310_MAIN_3500_0100_00_chd": "Señor Cloud, ¿me concede una partida?",
+    "$C2310_MAIN_3500_0200_00_cld": "¿Así que participas?",
+    "$C2310_MAIN_3500_0300_00_chd": "¡Sí!",
+    "$C2310_MAIN_3500_0400_00_chd": "Me he enterado de que va a participar un robot de última generación\r\ny he venido corriendo a ver de qué es capaz.",
+    "$C2310_MAIN_3500_0500_00_cld": "¿Es tu rival?",
+    "$C2310_MAIN_3500_0600_00_chd": "Mi rival es usted, señor Cloud.",
+    "$C2310_MAIN_3500_0610_00_chd": "Con el impulso de esta partida, ¡iré directo al título!",
+    "$C2310_MAIN_3500_0700_00_cld": "Primero tendrás que ganarme.",
+    "$C2310_MAIN_3500_0800_00_chd": "Por supuesto, ¡lo haré!\r\n¡Juguemos!",
+    "$C2310_MAIN_3500_0900_00_chd": "Señor Cloud, ¿juega una partida?",
+    "$C2310_MAIN_3500_0910_00_chd": "Señor Cloud, ¿juega una partida?",
+    "$C2310_MAIN_3600_0100_00_chd": "Consultando los datos... ¡Probabilidad de victoria: 100 %!",
+}

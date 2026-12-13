@@ -1,0 +1,15 @@
+T = {
+    "$C2120_MAIN_2500_0900_00_art": "¡Fue un regalo!",
+    "$C2120_MAIN_2500_1000_00_art": "Esa flor la pusiste en El Séptimo Cielo, ¿no?\r\nAunque supongo que fue Tifa quien la colocó.",
+    "$C2120_MAIN_2500_1100_00_cld": "Pues... no me acuerdo.",
+    "$C2120_MAIN_2500_1200_00_art": "Que le des a otra chica lo que te ha dado una chica...\r\nno me parece bien.",
+    "$C2120_MAIN_2500_1300_00_cld": "Ya...",
+    "$C2120_MAIN_2500_1400_00_art": "Tenlo en cuenta para la próxima.",
+    "$C2120_MAIN_2500_1500_00_cld": "¿Fue en la iglesia?",
+    "$C2120_MAIN_2500_1600_00_art": "¡Fuuu! No, esa fue la segunda vez.",
+    "$C2120_MAIN_2500_1700_00_cld": "Ah, ¿sí?",
+    "$C2120_MAIN_2500_1800_00_art": "Caminamos juntos por los tejados.\r\nQué bien lo pasamos.",
+    "$C2120_MAIN_2500_1900_00_cld": "No me acuerdo.",
+    "$C2120_MAIN_2500_2000_00_art": "¡¿Cómo?!\r\nQue te di una flor, ¿eh?",
+    "$C2120_MAIN_2500_2100_00_cld": "Ah... ¿sí?",
+}

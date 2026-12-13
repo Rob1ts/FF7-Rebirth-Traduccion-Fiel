@@ -1,0 +1,11 @@
+0| Tú y Tifa sois amigos desde niños, ¿no?
+1| Sí.
+2| ¿Y además fuiste su primer amor?
+3| Eso no lo sé.
+4| Por lo visto, como hasta de niño eras raro,\nal principio le pareciste antipático.
+5| Hasta que un día, de repente,\nse dio cuenta... ¡de que le gustabas!
+6| ¿Y tú qué?
+7| Ya no me acuerdo.
+9| Tifa también dijo que, cuando se mudó a Midgar,\nestaba tan liada que se olvidó de ti.
+11| Mi primer amor también fue un Soldado.
+12| Al menos, eso creo. Nos conocimos peleando.

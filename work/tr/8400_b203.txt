@@ -1,0 +1,11 @@
+0| Y al otro lado, va Alfredo a demostrarle su error.
+1| ¡Elige, Alfredo, a tu amor y dale un beso, sin miedo!
+2| Allá va Alfredo, corazón en mano.
+3| <button=RS> Elige a tu amor verdadero.
+4| Rosa
+5| Varvados, el rey dragón
+6| Garm, el can infernal
+9| Alfredo...
+10| Alfredo...
+11| Alfredo...
+13| ¡Qué burrada, qué esperpento! ¡El amor no es más que un cuento!

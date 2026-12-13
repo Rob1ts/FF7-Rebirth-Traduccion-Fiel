@@ -1,0 +1,17 @@
+{
+ "$COSTT_NPC_10_0200_7310_00_mma": {"text": "Te propongo participar\r\nen la Promoción Birrueda.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7400_00_mma": {"text": "Si te parece, escucha al menos de qué va.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7500_00_mma": {"text": "La promoción es muy fácil: solo hay que montarse en un birrueda\r\ny visitar distintos sitios.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7600_00_mma": {"text": "Y además, según los kilómetros que recorras\r\ncon el birrueda, puedes llevarte premios.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7700_00_mma": {"text": "¿Qué te parece?\r\n¿Te apuntas a la Promoción Birrueda?", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7800_00_mma": {"text": "¡Costa!\r\n¡Apúntate a la Promoción Birrueda!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_7900_00_mma": {"text": "¡Costa! Gracias por participar\r\nen la Promoción Birrueda.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8000_00_sys": {"text": "¿Participar en la Promoción Birrueda?"},
+ "$COSTT_NPC_10_0200_8010_00_sys": {"text": "¿Informar de los kilómetros recorridos en birrueda?"},
+ "$COSTT_NPC_10_0200_8100_00_sys": {"text": "Sí"},
+ "$COSTT_NPC_10_0200_8200_00_sys": {"text": "No"},
+ "$COSTT_NPC_10_0200_8300_00_mma": {"text": "Vaya, ¡qué pena!", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8400_00_mma": {"text": "Puedes apuntarte a la Promoción\r\nBirrueda cuando quieras.", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8410_00_mma": {"text": "Avísame si cambias de idea, ¿eh?", "subs": {"ACTOR": "Personal de Rodando Voy"}},
+ "$COSTT_NPC_10_0200_8500_00_mma": {"text": "¡Vale, muchas gracias!\r\nYa te he registrado en la Promoción Birrueda.", "subs": {"ACTOR": "Personal de Rodando Voy"}}
+}

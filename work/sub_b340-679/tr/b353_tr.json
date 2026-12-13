@@ -1,0 +1,15 @@
+{
+ "$WORLD_PCV_01_0400_0600_00_tif": {"text": "Más vale ir con cuidado.", "subs": ["Tifa"]},
+ "$WORLD_PCV_01_0400_0700_00_art": {"text": "Qué mala vibración, ¿eh?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0400_0800_00_art": {"text": "Mmm... ¿Luchamos?", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0400_0900_00_art": {"text": "Cuidado, hay monstruos.", "subs": ["Aeris"]},
+ "$WORLD_PCV_01_0400_1000_00_red": {"text": "Parece el territorio de un monstruo.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0400_1100_00_red": {"text": "Huele a monstruo.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0400_1200_00_red": {"text": "Noto la presencia de un monstruo. Ten cuidado.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0400_1300_00_red": {"text": "Por aquí tiene su guarida un monstruo.", "subs": ["Red XIII"]},
+ "$WORLD_PCV_01_0400_1400_00_yfi": {"text": "¡Atención: alerta de monstruos emitida!", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0400_1500_00_yfi": {"text": "Ajá... hay algún monstruo por aquí, ¿verdad?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0400_1600_00_yfi": {"text": "¿Nos cargamos a algún monstruo?", "subs": ["Yuffie"]},
+ "$WORLD_PCV_01_0400_1700_00_cat": {"text": "¿No hay un monstruo por ahí?", "subs": ["Cait Sith"]},
+ "$WORLD_PCV_01_0400_1800_00_cat": {"text": "Aquí cerca debe de haber un monstruo de lo más raro, ¿eh?", "subs": ["Cait Sith"]}
+}

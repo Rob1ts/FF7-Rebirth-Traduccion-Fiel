@@ -1,0 +1,12 @@
+0| Debemos tener de sobra para los chocobos que nos lleguen.
+1| Pues este es el último accesorio.
+2| Ahora solo te queda ganar la carrera. ¡Buena suerte!
+3| Piko está más que listo.\nEl resto ya depende de ti, Cloud.
+4| ¡Qué ganas de ver cómo corre un mercenario!
+5| ¡Ni se te ocurra decepcionar a Gas!
+6| No te quedes ahí plantado. ¡A por las verduritas!
+7| ¿Ya estás preparado?
+8| No tengo todo el día, ¿eh?
+9| Vamos arriba, te llevaré al chocobódromo.
+10| Oye, mejor voy yo con él.\nNo te importa, ¿no?
+11| ¿Ein? ¡Joer!\nSiempre estás igual cuando hay algún guaperas.

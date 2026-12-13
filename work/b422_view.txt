@@ -1,0 +1,24 @@
+$UNDRS_QST_03_0900_0100_00_mma|詐欺師のカリオス|う～ん残念　不正解です！|¡Se siente, t'has colao!
+$UNDRS_QST_03_0900_0110_00_mma|詐欺師のカリオス|みなさん　嘘がお上手ですねえ
+すばらしい！|¡Gente, ahí tenéis la prueba de que sois mentirosos de primera!
+$UNDRS_QST_03_0900_0200_00_mma|詐欺師のカリオス|では　シャッフルして　もういちどやりましょう
+今度こそ　しっかりと見極めてくださいね|Venga, cambiaos de sitio, que le vamos a dar otra oportunidá.
+$UNDRS_QST_03_0900_0300_00_mma|詐欺師のカリオス|またまた不正解
+はい　やり直し！|¡Otra vez te l'han dao con queso! ¡Vuelve a probar!
+$UNDRS_QST_03_1000_0100_00_mma|詐欺師のカリオス|大正解です
+なんという洞察力　すばらしい！|¡Has acertao! ¡No se te escapa una, chaval!
+$UNDRS_QST_03_1000_0200_00_mma|詐欺師のカリオス|みなさん　世の中には
+こういう鋭い方がいらっしゃるのです|Aprendices de mi corazón, el mundo está lleno de gente mu espabilá, como nuestro voluntario.
+$UNDRS_QST_03_1000_0300_00_mma|詐欺師のカリオス|そんな人も　しっかりだませるよう
+私といっしょに　勉強していきましょうね|Pero ojo, ¡que sus voy a enseñar a timar hasta al más listo del mundo!
+$UNDRS_QST_03_1000_0400_00_mma|受講者|はい！|¡Bieeen!
+$UNDRS_QST_03_1000_0410_00_mfa|||¡Bieeen!
+$UNDRS_QST_03_1000_0420_00_mma|||¡Bieeen!
+$UNDRS_QST_03_1000_0430_00_mfa|||¡Bieeen!
+$UNDRS_QST_03_1000_0440_00_mma|||¡Bieeen!
+$UNDRS_QST_03_1000_0500_00_mma|詐欺師のカリオス|では　これは
+お約束していた景品です|Pos na, aquí tienes el premio que te había prometío.
+$UNDRS_QST_03_1000_0600_00_mma|詐欺師のカリオス|砂漠で野菜は貴重品
+嘘はついてないですよね？|¡La verdura es un lujo de primera aquí en el desierto! De verdá de la buena, ¿eh?
+$UNDRS_QST_03_1100_0100_00_mma|詐欺師のカリオス|みなさん『嘘を隠すなら真実の中』
+という言葉をご存知でしょうか？|¿Sabíais que las mejores mentiras tienen un poquillo de verdá?

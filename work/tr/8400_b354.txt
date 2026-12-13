@@ -1,0 +1,25 @@
+0| ¿Por qué zona empezamos hoy?
+1| Yo elegiría solo una para disfrutarla al máximo.
+2| La moguía es la mar de apañada.
+3| ¿Qué plaza es la mejor?
+4| Necesito descansar un poco los pies...
+5| Me ha entrado un hambre atroz con tanta actividad.
+6| ¿Dónde está el director Dio?
+7| ¡Quiero ir allí! ¡Venga, va!
+8| ¡Quiero vivir en el Gold Saucer!
+9| Jooo, no quiero volver a casa.
+10| Se me ha soltado el globo...
+11| Cuando sea mayor, quiero trabajar aquí.
+12| Debería apostar de nuevo a las carreras de chocobos\nsi quiero recuperar lo perdido.
+13| ¡Le tengo muchas ganas a las carreras de chocobos!
+14| ¡Voy a desfogarme en Locura Sideral!
+15| Hoy me apetece mucho ir al espacio sideral.
+16| Si vas a la plaza de Combate, llévate algo de beber.\nEl aire está muy cargado allí.
+17| Antes de ir a la plaza de la Noria, debería buscarme\na alguien que quiera subirse conmigo.
+18| He reservado el hotel de la plaza Fantasma.\n¿Crees que podré dormir?
+19| He entrenado bastante en el combate 3D,\nasí que ya va siendo hora de luchar en el Musculiseo.
+20| Me voy a atiborrar de dulces antes del Sangre de Reina.
+21| Me lo he pasado genial en la plaza Chocobo.\n¡Ha sido una victoria flagrante!
+22| ¿Otra vez a la plaza Vórtice?
+23| ¡Qué tensión en la plaza de Combate!
+24| No podemos saltarnos el Musculiseo\nsi queremos vivir la experiencia completa.

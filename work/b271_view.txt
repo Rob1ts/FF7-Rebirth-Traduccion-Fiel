@@ -1,0 +1,14 @@
+$C3230_MAIN_7000_1200_00_cld|クラウド|裏切り者とは　いっしょにいられない|No pienso acoger a un traidor en nuestras filas.
+$C3230_MAIN_7000_1200_05_art|エアリス||
+$C3230_MAIN_7000_1300_00_cat|ケット・シー|クラウドさん……|¡Cloud!...
+$C3230_MAIN_7000_1300_05_art|エアリス||
+$C3230_MAIN_7000_1400_00_cat|ケット・シー||
+$C3230_MAIN_7000_1410_00_cat|ケット・シー|こうなるってことは　わかってたんやけどなあ|Esto iba pasar de una miaunera u otra...
+$C3230_MAIN_7000_1500_00_cat|ケット・シー|ちょっと　仲良くなりすぎましたわ|Nos estábamos llevando demasiado bien...
+$C3230_MAIN_7100_0030_00_yfi|ユフィ|ケット・シー　腹立つな～|¡Estoy mosqueadísima con Cait!
+$C3230_MAIN_7100_0040_00_blt|バレット|きっと　さっそく昇進してるぜ|Seguro que le darán un ascenso y todo.
+$C3230_MAIN_7100_0050_00_yfi|ユフィ|アタシたちを　ず～っと
+だましてたってことでしょ？|Se estaba quedando con nosotros desde el principio.
+$C3230_MAIN_7100_0060_00_yfi|ユフィ|思い出したら　またムカムカしてきた～！|¡Jolín! ¡Me hierve la sangre solo de pensarlo!
+$C3230_MAIN_7100_0070_00_tif|ティファ|エアリス　なにか気になる？|Aeris... ¿Te pasa algo?
+$C3230_MAIN_7100_0070_05_art|エアリス||

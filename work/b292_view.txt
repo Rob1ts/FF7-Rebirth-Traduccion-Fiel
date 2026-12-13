@@ -1,0 +1,19 @@
+$GOLDE_QST_02_1000_2000_08_cln|コルネオ||
+$GOLDE_QST_02_1000_2010_00_sum|サム|コルネオは当時　神羅のために
+怪しい実験の参加者を集めていたらしい|<i>Por aquel entonces, Don Corneo buscaba voluntarios para los turbios experimentos de Shinra.</i>
+$GOLDE_QST_02_1000_2010_08_cln|コルネオ||
+$GOLDE_QST_02_1000_2100_00_sum|サム|リングリンとチョイスは
+事業を守るために　体を差し出したんだ|<i>Will y Clara se ofrecieron con el fin de que su proyecto saliera a flote.</i>
+$GOLDE_QST_02_1000_2200_00_sum|サム|ある日　リングリンが来て
+事業を引き継いでくれと頭を下げた|Un día, Will vino a verme para implorarme que me encargara de su negocio.
+$GOLDE_QST_02_1000_2300_00_sum|サム|あいつのチョコボ愛は底なしだ|Nadie amaba a los chocobos tanto como él.
+$GOLDE_QST_02_1000_2400_00_sum|サム|俺も　その気になっちまって
+事業を買い取ったんだ|Quise ayudar y acepté, sin dudarlo ni un segundo.
+$GOLDE_QST_02_1000_2500_00_sum|サム|以来　おまえの両親には会っていない|Y ya no volví a saber de ellos.
+$GOLDE_QST_02_1000_2600_00_sum|サム|あとになって　コルネオやら神羅のことを聞いたが
+あの連中相手に俺ができることはなにもなかった|Más tarde me enteré de lo de Don Corneo y Shinra, pero con gentuza así poco se podía hacer.
+$GOLDE_QST_02_1000_2700_00_grb|グリングリン|ぼくと妹のことは　なにか言ってましたか|¿No te hablaron de mí ni de mi hermana?
+$GOLDE_QST_02_1000_2800_00_sum|サム|俺には　なにも|No que yo recuerde.
+$GOLDE_QST_02_1000_2800_05_grb|グリングリン||
+$GOLDE_QST_02_1000_2900_00_sum|サム|捨てられたとか思うなよ
+あいつらが守ったのは　おまえたちの未来だ|No os abandonaron, que os quede claro. Luchaban por un futuro mejor; miraban por vosotros.

@@ -1,0 +1,9 @@
+0| Cloud... Así se llamaba, ¿no?
+1| Eso es, jefe.
+2| A ver, que le ponga cara a ese Cloud...
+3| ¿Eres tú? ¿O tú? ¿O más bien tú?
+5| ¿No me digas que eres tú?
+7| ¡Ya sé, ya sé!\n¡Tú eres Cloud!
+9| ¿Nos conocemos?
+10| ¡Juas! ¡Te aseguro que nunca nos hemos visto!
+12| ¡Lo tendrías grabado\na fuego, créeme!

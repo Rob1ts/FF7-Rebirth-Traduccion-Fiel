@@ -1,0 +1,14 @@
+{
+ "0": {"subs": {"ACTOR": "Cloud"}},
+ "1": {"text": "¡Un aplauso\r\npara el contrincante de esta noche!", "subs": {"ACTOR": "Dio"}},
+ "3": {"subs": {"ACTOR": "Aeris"}},
+ "4": {"subs": {"ACTOR": "Yuffie"}},
+ "5": {"subs": {"ACTOR": "Tifa"}},
+ "6": {"subs": {"ACTOR": "Tifa"}},
+ "7": {"subs": {"ACTOR": "Cloud"}},
+ "8": {"subs": {"ACTOR": "Cloud"}},
+ "9": {"subs": {"ACTOR": "Cloud"}},
+ "10": {"subs": {"ACTOR": "Cloud"}},
+ "11": {"subs": {"ACTOR": "Aeris"}},
+ "12": {"subs": {"ACTOR": "Tifa"}}
+}

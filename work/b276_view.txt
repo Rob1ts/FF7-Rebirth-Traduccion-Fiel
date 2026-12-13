@@ -1,0 +1,13 @@
+$GOLDE_QST_01_0200_3200_00_rez|レズリー|そこで　あんたに仕事を頼みたい|Que, por cierto, de eso quería hablarte.
+$GOLDE_QST_01_0200_3210_00_rez|レズリー|パーティーに参加して　景品を勝ち取ってくれ|Tengo un trabajito para ti: quiero que vayas a la fiesta y ganes el "premio" del juego.
+$GOLDE_QST_01_0200_3210_05_cld|クラウド||
+$GOLDE_QST_01_0200_3300_00_rez|レズリー|いまでも　なんでも屋なんだろ？|Sigues siendo mercenario, ¿no?
+$GOLDE_QST_01_0200_3400_00_cld|クラウド|まあな|Pues sí.
+$GOLDE_QST_01_0200_3500_00_rez|レズリー|頼む|Contratado.
+$GOLDE_QST_01_0200_3500_05_tif|ティファ||Venga.
+$GOLDE_QST_01_0200_3600_00_cld|クラウド|引き受けよう|De acuerdo.
+$GOLDE_QST_01_0200_3600_05_rez|レズリー||
+$GOLDE_QST_01_0200_3700_00_rez|レズリー|パーティーは　５人１チームで参加できる|El juego es en equipos de cinco personas...
+$GOLDE_QST_01_0200_3710_00_rez|レズリー|モンスターと５戦　タイマンバトルだ|y son cinco combates cronometrados.
+$GOLDE_QST_01_0200_3710_05_red|レッドXIII||
+$GOLDE_QST_01_0200_3800_00_rez|レズリー|挑戦できるのは　人間だけだ|Los integrantes de los equipos deben ser humanos.

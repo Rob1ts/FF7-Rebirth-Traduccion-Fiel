@@ -1,0 +1,13 @@
+0| ¡Que aproveche el brebaje de Don Corneo!\n¡A ver si ayuda\ncon el contraataque!
+1| ¡El combate sigue a tope!\n¡Esto podría dar un vuelco en cualquier momento!
+2| Los equipos se echan miradas asesinas.\n¿Quién será el que tome la delantera?
+3| En esta segunda mitad,\n¡vamos con más ganas que nunca!
+4| Por ahora, la tropa de Dio lleva una ligera ventaja,\npero ¡aún queda mucho\ncombate por delante!
+5| Los combatientes siguen dale que te pego, ¡y nadie da su brazo a torcer!
+6| ¡Para ser fugitivo de Shinra, hay que tenerlos bien puestos,\ny ahí lo estamos viendo!\n¡Ojito con la tropa de Dio!
+7| ¡Esta ronda está llegando a su fin,\ny no hay quien quite ojo a los combatientes!
+8| ¡La tropa de Dio está dominando la pelea!\n¡Ahora mismo, son imparables!
+9| ¡¿Estamos a punto de declarar al ganador?!
+10| ¡La tropa de Dio no da\nni un respiro a sus contrincantes!
+11| ¡La tropa de Dio no se cansa de zurrar al rival!
+12| ¡Van a darlo todo hasta el final del combate!

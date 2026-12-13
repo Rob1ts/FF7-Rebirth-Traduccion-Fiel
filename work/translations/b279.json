@@ -1,0 +1,15 @@
+{
+ "$COSTT_BOS_06_1100_0110_00_hjo": {"text": "Ya veo. Así que todavía\r\nno quieres reunirte con ellos.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0200_00_hjo": {"text": "¿Qué pasa? No hay nada que temer.\r\nSi vienes conmigo, contribuirás a la evolución de la humanidad, ¿eh?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0300_00_hjo": {"text": "Tus compañeros están solitos sin ti.\r\nPuedo hacer que te llamen con sus gritos. ¡Jo, jo, jo!", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0400_00_hjo": {"text": "Jo, jo, jo. Muy interesante.\r\nTendré que abrirte y examinar hasta la última célula.", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0500_00_hjo": {"text": "¿Por qué no te dejas atrapar sin oponer resistencia,\r\nigual que tus pobres hermanos?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0600_00_hjo": {"text": "¿Qué se siente al verse acorralado\r\npoco a poco, eh?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0700_00_hjo": {"text": "¿Te mueves por tu propia voluntad?\r\n¡Jo, jo, jo!", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0800_00_hjo": {"text": "¿Tanto miedo te da venir conmigo?", "subs": {"ACTOR": "Hojo"}},
+ "$COSTT_BOS_06_1100_0900_00_cld": {"text": "Qué pesado...", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_BOS_06_1100_1000_00_cld": {"text": "¡Ahora, que se ha despistado!", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_BOS_06_1100_1100_00_cld": {"text": "¡Le doy de lleno!", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_BOS_06_1100_1200_00_cld": {"text": "¿Aguantaré...?", "subs": {"ACTOR": "Cloud"}},
+ "$COSTT_BOS_06_1100_1300_00_cld": {"text": "No me va a vencer.", "subs": {"ACTOR": "Cloud"}}
+}

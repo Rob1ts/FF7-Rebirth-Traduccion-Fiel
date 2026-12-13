@@ -1,0 +1,16 @@
+$C3230_MAIN_1553_0500_00_mfa|アナウンス|フラワー・キーパー様
+フラワー・キーパー様|<i>Llamando a... Flora de la Guardia... Flora de la Guardia...</i>
+$C3230_MAIN_1553_0500_07_cld|クラウド||
+$C3230_MAIN_1553_0500_09_art|エアリス||
+$C3230_MAIN_1553_0600_00_mfa|アナウンス|いらっしゃいましたら
+お近くの劇場スタッフまで　お声がけください|<i>Si está entre el público, por favor, avise al personal del teatro.</i>
+$C3230_MAIN_1553_0600_05_art|エアリス||
+$C3230_MAIN_1553_0600_07_art|エアリス||
+$C3230_MAIN_1553_0700_07_art|エアリス||
+$C3230_MAIN_1553_0730_00_mfa|アナウンス|お客様のお呼び出しをいたします|<i>Atención. Tenemos un mensaje para una espectadora.</i>
+$C3230_MAIN_1553_0740_00_mfa|アナウンス|フラワー・キーパー様
+フラワー・キーパー様|<i>Llamando a... Flora de la Guardia... Flora de la Guardia...</i>
+$C3230_MAIN_1553_0750_00_mma|スタッフ|おめでとうございます|¡Enhorabuena!
+$C3230_MAIN_1553_0800_00_mma|スタッフ|ご自分で歌われますか？|¿Va a cantarla usted?
+$C3230_MAIN_1553_0900_00_art|エアリス||¿Eh?
+$C3230_MAIN_1554_0050_07_cld|クラウド||

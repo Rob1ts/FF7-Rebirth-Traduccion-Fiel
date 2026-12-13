@@ -1,0 +1,14 @@
+$C2620_MAIN_0600_0000_17_blt|バレット||
+$C2620_MAIN_0600_0000_19_blt|バレット||
+$C2620_MAIN_0600_0000_21_mma|||
+$C2620_MAIN_0700_0100_00_sma|スタッフ|１階　フロントです|Planta baja: recepción.
+$C2620_MAIN_0800_0100_00_sma|スタッフ|上へまいります|Subiendo...
+$C2620_MAIN_0800_0200_00_sma|スタッフ|下へまいります|Bajando...
+$C2620_MAIN_0800_0300_00_sma|スタッフ|ごゆっくり　お過ごしください|Que tenga buen día.
+$C2620_MAIN_0800_0400_00_sma|スタッフ|いってらっしゃいませ|Hasta pronto.
+$C2620_MAIN_0910_0100_00_mfa|Ｇモーグリ|お客さま～|¡Muy buenas!
+$C2620_MAIN_0910_0110_00_mfa|Ｇモーグリ|おでかけでしたら　わたくし
+『Ｇモーグリ』がご案内するクポ！|¡Aquí estoy yo, la moguía, para llevarte a donde sea, kupó!
+$C2620_MAIN_0910_0200_00_mfa|Ｇモーグリ|どこまで行くクポか？|¿Adónde vamos, kupó?
+$C2620_MAIN_0910_0300_00_mfa|Ｇモーグリ|またのご利用を　お待ちしてるクポ|¡Hasta otra, kupó! Ha sido un placer.
+$C2620_MAIN_0910_0400_00_mfa|Ｇモーグリ|それでは　出発クポ～！|¡En marcha, kupó!

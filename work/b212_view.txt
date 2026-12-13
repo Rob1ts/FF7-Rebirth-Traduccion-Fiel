@@ -1,0 +1,18 @@
+$C3230_MAIN_1850_0100_00_mfa|アナウンス|本日の特別公演
+お楽しみいただけましたでしょうか|<i>Esperamos que hayan disfrutado de la actuación de hoy.</i>
+$C3230_MAIN_1850_0200_00_mfa|アナウンス|本公演のチケットをお持ちのお客様は|<i>Les animamos a que conserven sus entradas.</i>
+$C3230_MAIN_1850_0210_00_mfa|アナウンス|この後　スカイホイールスクエアの
+ゴンドラにもご乗車いただけます|<i>Podrán canjearlas por un viaje en la noria situada en la plaza.</i>
+$C3230_MAIN_1850_0300_00_mfa|アナウンス|どうぞ　ゴールドソーサーの
+星空の旅をお楽しみください|<i>No dejen pasar esta oportunidad de acercarse a las estrellas en el Gold Saucer.</i>
+$C3230_MAIN_1900_0200_00_art|エアリス|こんな体験　人生変わっちゃうね|Cantar delante de tanta gente me ha cambiado.
+$C3230_MAIN_1900_0300_00_cld|クラウド|だろうな　歌手になるのも悪くない|Ya me imagino... Podrías dedicarte a la música.
+$C3230_MAIN_1900_0400_00_art|エアリス|うん　いいかも！|¡No estaría mal!
+$C3230_MAIN_1900_0500_00_mma|スタッフ|本日のゴンドラの運転は　まもなく終了しまーす
+チケットをお持ちの方はお急ぎくださーい|La noria cerrará pronto. Si piensan canjear su entrada del teatro, rogamos que lo hagan cuanto antes.
+$C3230_MAIN_1900_0600_00_art|エアリス|急がなくちゃ！|¡Tenemos que darnos prisa!
+$C3230_MAIN_1900_0700_00_mma|スタッフ|お急ぎくださーい|¡Apresúrense!
+$C3230_MAIN_2000_0070_00_tif|ティファ|エアリス　最高だったね|¡Aeris ha estado estupenda!
+$C3230_MAIN_2000_0071_00_tif|ティファ|私の友達だよって
+みんなに自慢したくなっちゃう|Me daban ganas de decirle a todo el mundo: "¡Esa cantante es amiga mía!"...
+$C3230_MAIN_2000_0080_00_cld|クラウド|ティファの歌も　いつか聞かせてくれ|Algún día me gustaría oírte cantar a ti.

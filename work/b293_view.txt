@@ -1,0 +1,20 @@
+$GOLDE_QST_02_1000_3000_00_sum|サム|事業には失敗したが　その責任は
+自分の未来を捨てることで　きっちりと取った|El negocio no les fue bien, pero se sacrificaron tirando su propio futuro por la borda.
+$GOLDE_QST_02_1000_3100_00_sum|サム|だから　牧場と家と食い扶持が残っただろ|Gracias a ellos, tenéis el rancho, la casa y algo de dinero para vivir.
+$GOLDE_QST_02_1000_3200_00_grb|グリングリン|知らなかった……
+ぼくは　なにも知らなかった|Esto es nuevo para mí. No sabía nada...
+$GOLDE_QST_02_1000_3300_00_sum|サム|世界中で野生のチョコボが生き残っているのは
+間違いなく　おまえの両親の功績だ|Si hoy en día sigue habiendo chocobos salvajes, es gracias a tus padres. No lo dudes ni por un momento.
+$GOLDE_QST_02_1000_3300_06_grb|グリングリン||
+$GOLDE_QST_02_1000_3400_00_sum|サム|おまえにその気があるなら
+チョコボ保護事業は返してやる|Si estás interesado en continuar su labor de preservación, te cedo el negocio.
+$GOLDE_QST_02_1000_3500_00_sum|サム|ただし　万年赤字部門だ|Pero quiero que sepas que es deficitario.
+$GOLDE_QST_02_1000_3600_00_sum|サム|資金計画をしっかり立てないと
+なにもかもなくしてしまうぞ|Hay que tener un buen plan financiero o, de lo contrario, lo perderéis todo.
+$GOLDE_QST_02_1000_3700_00_sum|サム|じいさんと　しっかり相談するんだな|Háblalo largo y tendido con tu abuelo.
+$GOLDE_QST_02_1000_3800_00_sum|サム|賭けるか？|¿Cara o cruz?
+$GOLDE_QST_02_1000_3900_00_sum|サム|裏か表か　当てられたら
+運営資金をサポートしてやるよ|¿Cara o cruz? Si aciertas, te ayudaré con una pequeña inversión.
+$GOLDE_QST_02_1000_3900_05_grb|グリングリン||
+$GOLDE_QST_02_1000_4000_00_grb|グリングリン|結構です　自分でなんとかします
+妹と　じいちゃんといっしょに|No, gracias. Nos las arreglaremos entre Cloe, el abuelo y yo.

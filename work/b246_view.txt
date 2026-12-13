@@ -1,0 +1,20 @@
+$C3230_MAIN_4900_0603_00_cln|コルネオ||
+$C3230_MAIN_4900_0604_00_cln|コルネオ||
+$C3230_MAIN_4900_0700_00_koc|コッチ|マイクチェック　チェックチェック　ワンツー|Uno, dos. Uno, dos. ¿Se me oye?
+$C3230_MAIN_4900_0800_00_koc|コッチ|昔話なんて誰が聞きてえんだ　そんなの？
+ボケたオッサンはここで退場　あんがと|Aquí nadie ha venido a oír batallitas, ¿a que no? Anda, deja paso a la chavalada.
+$C3230_MAIN_4900_0800_05_dio|ディオ||
+$C3230_MAIN_4900_0900_00_koc|コッチ|こっから仕切るは　ソッチとコッチ
+盛りあげていくぜ　みんなといっしょに|Scotch y Kotch se quedan al frente de este tinglado. ¡Y con toda esta peña!
+$C3230_MAIN_4900_1000_00_koc|コッチ|名前とりあう　スペシャルマッチ！|¡A partir de ya, el nombre del parque está en juego!
+$C3230_MAIN_4900_1100_00_soc|ソッチ|ゴールドソーサー？
+ダセえ名前は　今日でおさらば！|¿Qué es eso del Gol Soso? ¡Ese nombre es de coña! ¡Hoy mismo lo tiramos a la basura!
+$C3230_MAIN_4900_1110_00_soc|ソッチ|オレたち勝てば　コルネオランド！|Si ganamos, ¡esto pasará a llamarse "Corneolandia"!
+$C3230_MAIN_4900_1200_00_soc|ソッチ|ドンと集めな　ビューティーガール
+ドンが開くぜ　嫁オーディション！|Tranquis, monadas. ¡Ya queda poco para las pruebas de chica de compañía de Don Corneo!
+$C3230_MAIN_4900_1300_00_koc|コッチ|ドンストップ！
+始めようか　バトルロイヤル|¡A tope! ¡Vamos a darle caña!
+$C3230_MAIN_4900_1400_00_koc|コッチ|マッシュアップ！
+混ぜてみな　危険承知で|Sin compasión, ¡solo riesgo y convulsión!
+$C3230_MAIN_4900_1500_00_koc|コッチ|拳あわせな　プライド賭けて
+火花散らせな　魂ぶつけて|¡Esos puños, a verlos arriba! ¡Y ese ánimo, que yo lo perciba!

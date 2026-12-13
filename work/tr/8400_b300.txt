@@ -1,0 +1,15 @@
+0| No.
+1| ¡Muy buenas!
+2| ¡¿Hay alguien que se atreva\na batir mi extraordinario récord?!
+3| <color=yellow>【G-BIKE】</color>\n¿Quieres enfrentarte al desafío del gerente de Shinra?
+4| Sí.
+5| No.
+6| Continuemos con una partida\ndel Sangre de Reina.
+7| ¡Cuidadito con mi baraja de cartas, que viene cargadita!
+8| <color=yellow>【SANGRE DE REINA】</color>\n¿Quieres enfrentarte al desafío del gerente de Shinra?
+9| Sí.
+10| No.
+11| ¡Enhorabuena por superar el primer reto!
+12| Ya has hecho tus primeros pinitos\ncomo jugón.
+13| ¡Arrasa en todos los juegos del Gold Saucer\ny consigue el título de Don Jugón!
+15| ¡Enhorabuena por superar el segundo reto!

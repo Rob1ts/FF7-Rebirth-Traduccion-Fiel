@@ -1,0 +1,10 @@
+0| Dyne...
+1| Confía en mí. ¡Quiero ayudarte!
+4| Vamos...
+5| Dyne, se acabó.
+6| ¿Qué? ¡¿Cómo que se acabó?!
+8| ¡Nada de esto ha acabado!
+9| Pues venga, mátame,\ny así le ponemos punto y final.
+10| ¡Barret!
+11| ¡No te acerques!
+12| Cobarde... Así, si mueres, no tendrás que sufrir más, ¿no?

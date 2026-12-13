@@ -1,0 +1,33 @@
+$C3230_MAIN_1735_1900_00_cat|道化師|そのたびに道は分かれ
+それらすべてを見通すことは叶いません|sin que el andante entienda
+lo que un lado u otro lado
+le podrían deparar.
+$C3230_MAIN_1735_2000_00_cat|道化師|しかしながら
+出会いで始まった物語が行く先はひとつ|Mas un "hola" en el camino
+siempre lleva al mismo sino:
+$C3230_MAIN_1735_2010_00_cat|道化師|別れでございます|un "adiós" asegurado.
+$C3230_MAIN_1735_2100_00_cat|道化師|さあ　戯言はここまで|Bien, no hablemos más en abstracto.
+$C3230_MAIN_1735_2200_00_cat|道化師|そろそろ　次の演目と参りましょう|¡Pasemos sin dilación al siguiente acto!
+$C3230_MAIN_1740_0100_00_red|ガルム|地獄の番犬の爪と牙　とくと味わうがいい！|¡En tus carnes sentirás
+mis infernales colmillos!
+$C3230_MAIN_1745_0100_00_cat|道化師|見る者すべてを魅了する見事な剣舞
+これぞまさに　英雄の立ちまわり|Tal destreza enamora
+a todo el que la presencia.
+$C3230_MAIN_1745_0200_00_cat|道化師|いちどは捕虜となり
+翼を折られたアルフリード|El héroe, que estuvo preso,
+abre sus alas ahora...
+$C3230_MAIN_1745_0210_00_cat|道化師|されど　彼はあきらめず
+ふたたび飛び立とうとしているのでございます|sin cejar su resistencia
+ante el rey y su sabueso.
+$C3230_MAIN_1745_0290_00_cat|道化師||
+$C3230_MAIN_1745_0300_00_cat|道化師|手に汗にぎる展開でございましたが
+どうにかこうにか　勇者の面目を保ったようです|Cuesta incluso respirar
+frente a tan dura victoria.
+$C3230_MAIN_1745_0400_00_cat|道化師|かつて道をたがえた友たちへの想いが
+彼をかろうじて　支えているのかもしれません|Quizá quienes compartieron su historia,
+perviviendo en su memoria,
+a Alfredo han logrado inspirar.
+$C3230_MAIN_1745_0500_00_cat|道化師|勇者とは名ばかりの野暮ったい剣さばき
+これでは　百年の恋も冷めてしまうというもの|Ante inepcia tan flagrante,
+incluso el amor eterno
+se marchita en un instante.

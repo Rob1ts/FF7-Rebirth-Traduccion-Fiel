@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_0500_1200_00_yfi": {"text": "Con lo caradura que es,\r\nhasta a mí me ha dejado de piedra.", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_0500_1300_00_yfi": {"text": "Pero así las cosas,\r\nla reputación de Cloud también se verá dañada, ¿no?", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_0500_1300_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0500_1400_00_kre": {"text": "¿A que sí?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1400_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1500_00_kre": {"text": "¡Y bien, vamos al lío!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1600_00_kre": {"text": "Como presidenta que soy, os he preparado\r\nla receta del cebo para atraer monstruos.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1610_00_kre": {"text": "Cloud, reúne los ingredientes y fabrícalo.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1610_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1700_00_kre": {"text": "Cuando tengas el cebo,\r\npruébalo en la playa donde no dejan bañarse.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_0500_1800_00_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0500_1900_00_cld": {"text": "No queda otra. Vamos allá.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0600_0100_00_kre": {"text": "Parece que para hacer el cebo\r\nhacen falta materiales de monstruos poco comunes.", "subs": {"ACTOR": "Kyrie"}}
+}

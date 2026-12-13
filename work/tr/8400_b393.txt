@@ -1,0 +1,13 @@
+0| ¡Os voy a dar!
+1| ¡Ahora veréis!
+2| ¡Cómo os ponéis!
+3| ¡Menudas rabietas!
+4| ¡Toma esta!
+5| ¡A comer!
+6| ¡Ñam, ñam!
+7| ¡Ay, ay, que me duele!
+8| ¡Ay, que me duele, por Dios!
+9| ¡Perdón, perdón, ya vale!
+10| Error de encuentro.
+11| Si estás viendo este mensaje, repórtalo.
+12| Soy el Sujeto 0, ¡encantado!

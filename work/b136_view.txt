@@ -1,0 +1,13 @@
+$C2630_MAIN_4700_3900_00_dyn|ダイン|俺の手は　もう血まみれじゃねえか！|¡¿No ves que tengo las manos manchadas de sangre?!
+$C2630_MAIN_4700_4000_00_dyn|ダイン|もう　どうしようもねえじゃねえか！|¡Está todo perdido!
+$C2630_MAIN_4700_4000_05_dyn|ダイン||
+$C2630_MAIN_4700_4000_07_blt|バレット||
+$C2630_MAIN_4700_4100_00_dyn|ダイン||
+$C2630_MAIN_4700_4200_00_blt|バレット|おい……ダイン|Dyne...
+$C2630_MAIN_4700_4300_00_dyn|ダイン|おまえは……生きて……苦しめ|Sigue... viviendo... y sufre...
+$C2630_MAIN_4700_4400_00_blt|バレット|おい……おい！|¡No! ¡Nooo!
+$C2630_MAIN_4700_4500_00_dyn|ダイン|帰ったよ　エレノア|Ya estoy aquí, Eleanor...
+$C2630_MAIN_4700_4600_00_dyn|ダイン|ただいま|Ya estoy en casa...
+$C2630_MAIN_4700_4700_00_blt|バレット||
+$C2630_MAIN_4800_0100_00_tif|ティファ|バレット！|¡Barret!
+$C2630_MAIN_4800_0200_07_cld|クラウド||

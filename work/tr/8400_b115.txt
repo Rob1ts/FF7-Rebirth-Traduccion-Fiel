@@ -1,0 +1,10 @@
+0| Cumple tu parte del trato.
+2| Que sí, ya voy. Soy un hombre honrado, ¿sabes?
+3| ¡Y odio que me metan prisa!
+4| Este paso subterráneo atraviesa el desierto.\nNo tendrás ni que preocuparte por las arenas movedizas.
+5| Una vez fuera, encontrarás\nun buitre muy simpaticón que conoce el camino.
+6| Síguelo.
+7| El fulano del arma\nestá preso en el desguace.
+10| Puedes entregárselo a Shinra,\ncortarle el pescuezo o lo que te venga en gana.
+11| ¿Se va, Cloud?
+12| ¿Y tú qué plan tienes?

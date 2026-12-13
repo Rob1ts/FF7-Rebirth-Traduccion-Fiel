@@ -1,0 +1,15 @@
+$C3230_MAIN_7000_0200_07_tsu|ツォン||
+$C3230_MAIN_7000_0300_00_tsu|ツォン|あなたこそ|Tú también.
+$C3230_MAIN_7000_0300_08_yfi|ユフィ||
+$C3230_MAIN_7000_0400_00_blt|バレット|てめえ　どういうつもりだ！|¡Te voy a despellejar vivo!
+$C3230_MAIN_7000_0400_05_cat|ケット・シー||
+$C3230_MAIN_7000_0500_00_cat|ケット・シー|カンニンやで|Prrrdoncito...
+$C3230_MAIN_7000_0600_00_blt|バレット|神羅にも真っ当なヤツがいる|Tonto de mí que confié en ti, aunque fueras de Shinra.
+$C3230_MAIN_7000_0700_00_blt|バレット|おまえと会って　そう思えたのによ
+やってくれるぜ|Me dejé engañar cuando nos conocimos. ¡Nos la has jugado!
+$C3230_MAIN_7000_0800_00_tif|ティファ|バレット　やめて！|¡Barret, no lo hagas!
+$C3230_MAIN_7000_0900_00_blt|バレット|たしかに　弾がもったいねえ|Tienes razón. No se merece ni mis balas.
+$C3230_MAIN_7000_1000_00_red|レッドXIII|オイラたちを裏切ったの？|¿Cómo has podido traicionarnos?
+$C3230_MAIN_7000_1100_00_yfi|ユフィ|サイッテー！
+神羅なんて　信じるんじゃなかった|¡Eres lo peor!... ¡Esto nos pasa por confiar en Shinra!
+$C3230_MAIN_7000_1100_05_art|エアリス||

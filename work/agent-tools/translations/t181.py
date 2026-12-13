@@ -1,0 +1,17 @@
+T = {
+    "$C2320_MAIN_0100_0300_00_cld": "¿Personal militar...? ¿Se refiere a nosotros?",
+    "$C2320_MAIN_0150_0100_00_ttv": "Les habla el capitán Titov.\r\n¡Ha ocurrido algo urgente!",
+    "$C2320_MAIN_0150_0200_00_ttv": "Los pasajeros, vuelvan a sus camarotes.",
+    "$C2320_MAIN_0150_0300_00_ttv": "El personal militar de Shinra debe\r\nreunirse en cubierta cuanto antes.",
+    "$C2320_MAIN_0160_0100_00_blt": "Grgr... Grgr...",
+    "$C2320_MAIN_0200_0100_00_mma": "¡Sube a cubierta!\r\n¡Por aquí se puede!",
+    "$C2320_MAIN_0300_0100_00_mma": "¡Esta zona está cortada!\r\nSube por esas escaleras.",
+    "$C2320_MAIN_0400_0100_00_mma": "¡¿Pero qué pasa aquí?!",
+    "$C2320_MAIN_0400_0200_00_mfa": "¡Eh, dejen de empujar!",
+    "$C2320_MAIN_0400_0300_00_mmk": "Mamá, ¿qué pasa?",
+    "$C2320_MAIN_0400_0400_00_mfa": "¡Nada, entra rápido!",
+    "$C2320_MAIN_0400_0500_00_ttv": "¡Por fin has venido! Rápido, por aquí.",
+    "$C2320_MAIN_0500_0100_00_ttv": "El barco está rodeado de monstruos.\r\n¡Hay una cantidad increíble!",
+    "$C2320_MAIN_0500_0200_00_ttv": "Por favor, haz algo.",
+    "$C2320_MAIN_0500_0300_00_cld": "Vale, entendido.",
+}

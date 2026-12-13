@@ -1,0 +1,32 @@
+$GOLDS_NPC_10_0100_5700_00_sma|バギースタッフ|黄金の楽園へ　ようこそ
+砂漠のドライブはいかがでしたか？|Le doy la bienvenida al paraíso dorado. ¿Cómo le fue en el desierto?
+$GOLDS_NPC_10_0100_5800_00_sys||ロープウェイに乗りますか？|¿Quieres montarte en el teleférico?
+$GOLDS_NPC_10_0100_5900_00_sys||はい|Sí.
+$GOLDS_NPC_10_0100_6000_00_sys||いいえ|No.
+$GOLDS_NPC_10_0200_0100_00_mma||ふう　楽しみすぎて
+苦しくなってきた|Me lo estoy pasando genial, pero ya me noto cansado.
+$GOLDS_NPC_10_0200_0200_00_mma||うおお　１日でまわりきるぞ～！|¡Tenemos que aprovechar el día!
+$GOLDS_NPC_10_0200_0300_00_mma||全部のアトラクションで遊びたいよな|Quiero probarlo todooo.
+$GOLDS_NPC_10_0200_0400_00_mma||ちゃ～らら～
+らららっら　ららららら～♪|
+$GOLDS_NPC_10_0200_0500_00_mma||今日もサボテンダーは元気だねえ|Veo a los cactilios de muy buen humor.
+$GOLDS_NPC_10_0200_0600_00_mma||可愛い子がいたら誘っちゃおっと|A ver si consigo alguna cita.
+$GOLDS_NPC_10_0200_0700_00_mma||いまのうちに
+まわる順番を決めておこうぜ|Debería decidir ya por dónde empezar.
+$GOLDS_NPC_10_0200_0800_00_mma||何度来てもワクワクするよな～|Me pongo supernervioso cada vez que vengo.
+$GOLDS_NPC_10_0200_0900_00_mma||行列に割り込むと
+トンベリに刺されるらしいぞ|Como te cueles, va a venir un tomberi a apuñalarte.
+$GOLDS_NPC_10_0200_1000_00_mma||ああ　どのスクエアで
+記念写真撮ろうかな～？|¿Dónde se hace la foto de recuerdo?
+$GOLDS_NPC_10_0200_1100_00_mfa||今回のパスも記念に持って帰ろっと|Pienso llevarme el pase a casa para enmarcarlo.
+$GOLDS_NPC_10_0200_1200_00_mfa||まずはグリーティングだよね！|¡Primero nos dan la bienvenida!
+$GOLDS_NPC_10_0200_1300_00_mfa||トンベリって　ちょっと怖くない？|¿No te dan un poco de yuyu los tomberis?
+$GOLDS_NPC_10_0200_1400_00_mfa||ちゃ～らら～
+らららっら　ららららら～♪|
+$GOLDS_NPC_10_0200_1500_00_mfa||ゴンドラには絶対乗りたいよね～|No me voy de aquí sin montarme en la noria.
+$GOLDS_NPC_10_0200_1600_00_mfa||今日こそ全スクエアを制覇するわよ|Hoy no pienso dejarme ni una zona.
+$GOLDS_NPC_10_0200_1700_00_mfa||すみずみまで遊びつくすわよ～！|¡Voy a montarme en todas las atracciones!
+$GOLDS_NPC_10_0200_1800_00_mfa||ああ　ガイドブック忘れてきちゃった！|Ayyy, ¡se me ha olvidado la guía!
+$GOLDS_NPC_10_0200_1900_00_mfa||チョコサボトンの中で
+どの子がいちばん好き？|De los cactobos, ¿cuál te gusta más?
+$GOLDS_NPC_10_0200_2000_00_mfa||ねえねえ　なにからまわる？|Oye, ¿por dónde empezamos?

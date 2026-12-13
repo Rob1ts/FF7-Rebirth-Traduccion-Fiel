@@ -1,0 +1,15 @@
+$C3230_MAIN_3800_3300_00_yfi|ユフィ|あ～あ　残念なアタシたちだね～|Pues vaya par de pardillos estamos hechos...
+$C3230_MAIN_3800_3300_05_cld|クラウド||
+$C3230_MAIN_3800_3400_00_yfi|ユフィ|いや～　その　なんか
+そ～ゆ～フンイキかな～？|Es que... no sé... esto está muy íntimo, ¿no?
+$C3230_MAIN_3800_3500_00_yfi|ユフィ|って思ったわけよ……|Ha sido un impulso...
+$C3230_MAIN_3800_3600_00_yfi|ユフィ|とくに　深い意味はないから|¡Que no se te suba a la cabeza!
+$C3230_MAIN_3800_3600_05_yfi|ユフィ||
+$C3230_MAIN_3800_3700_00_yfi|ユフィ|おい　なんとか言え～！|¡Venga! ¡Di algo!
+$C3230_MAIN_3800_3800_00_cld|クラウド|ナントカ|Algo.
+$C3230_MAIN_3800_3900_00_yfi|ユフィ|なんだ～それ！
+自分だって　よけなかったくせに|¡¿De qué vas?! ¡Si no querías el beso, podías haber quitado la cara!
+$C3230_MAIN_3800_3900_05_yfi|ユフィ||
+$C3230_MAIN_3800_3900_09_yfi|ユフィ||
+$C3230_MAIN_3800_4000_00_yfi|ユフィ|ああ　憎たらしい！|¡No te aguanto!
+$C3230_MAIN_3800_4000_05_yfi|ユフィ||

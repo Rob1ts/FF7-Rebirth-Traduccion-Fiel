@@ -1,0 +1,18 @@
+$C3230_MAIN_5400_0900_00_koc|コッチ|種族を越えた連携攻撃に
+コルネオファミリー　大大大ピーンチ！|<i>¡Lo están dando todo en un ataque coordinado interespecie! ¡El clan Corneo lo tiene crudísimo!</i>
+$C3230_MAIN_5400_1000_00_soc|ソッチ|これは　敵ながらアッパレ！
+我々も出し惜しみしている場合ではございません|<i>¡Estos sí que son adversarios! Si titubeas, estás muerto.</i>
+$C3230_MAIN_5400_1100_00_koc|コッチ|我がファミリーから
+最後の精鋭たちを送り込みましょう！|<i>¡Sujetaos, porque ahora llega la flor y nata de nuestro clan!</i>
+$C3230_MAIN_5400_1200_00_tif|ティファ||
+$C3230_MAIN_5400_1300_00_cld|クラウド|疲れたか？|¿Cansada?
+$C3230_MAIN_5400_1400_00_tif|ティファ|ううん　平気|Para nada.
+$C3230_MAIN_5400_1500_00_soc|ソッチ|お～っと　ドンの秘蔵っ子たちの登場だー！|<i>¡Hala! ¡Aquí están los hijos predilectos de Don Corneo!</i>
+$C3230_MAIN_5400_1600_00_koc|コッチ|コルネオファミリーのうらみを乗せた
+包丁の餌食となるのは　誰だ！|<i>¿Quién será la pobre víctima del rencor del clan Corneo?</i>
+$C3230_MAIN_5400_1700_00_soc|ソッチ|さあ　これがラストバトルです
+勝者には　喝采と名誉を！|<i>Vamos con la última ronda. ¡Que gane el mejor, y con la mejor ovación!</i>
+$C3230_MAIN_5400_1800_00_koc|コッチ|敗者には　侮辱と屈辱を！|<i>Y para el perdedor... ¡la peor humillación!</i>
+$C3230_MAIN_5400_1900_00_soc|ソッチ|ネーミングライツ争奪マッチ|<i>¡Sigamos con el combate por el nombre!</i>
+$C3230_MAIN_5400_1910_00_soc|ソッチ|ラウンド・スリー　かませ～！|<i>¡A darle caña a esa tercera ronda!</i>
+$C3230_MAIN_5600_0000_05_yfi|ユフィ||

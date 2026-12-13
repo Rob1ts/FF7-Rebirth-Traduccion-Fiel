@@ -1,0 +1,15 @@
+T = {
+    "$C2110_MAIN_3800_0200_00_red": "Un enorme cóndor anidó en el viejo reactor de mako\r\nde una isla solitaria.",
+    "$C2110_MAIN_3800_0300_00_red": "He oído esa historia.\r\nPero no hay forma de llegar a esa isla.",
+    "$C2110_MAIN_3800_0400_00_blt": "¡Bien les está a esos de Shinra!",
+    "$C2110_MAIN_3800_0500_00_tif": "¿Una isla...?\r\nEntonces no hay nada que hacer.",
+    "$C2110_MAIN_3800_0600_00_cld": "Sí. Vamos primero a Junon.",
+    "$C2110_MAIN_3900_0100_00_art": "¿Junon está más adelante?",
+    "$C2110_MAIN_3900_0200_00_cld": "No. Bajo la ciudad fortaleza hay un pueblo pequeño.",
+    "$C2110_MAIN_3900_0300_00_red": "Bajo Junon. Un pueblo pesquero en decadencia.",
+    "$C2110_MAIN_3900_0400_00_blt": "Todo lo que hace Shinra acaba cayendo sobre los de abajo.\r\nEn todas partes es igual.",
+    "$C2110_MAIN_4000_0100_00_skm": "Aquí no se puede pasar.",
+    "$C2110_MAIN_4000_0200_00_skm": "Si queréis descansar, id a Bajo Junon.",
+    "$C2110_MAIN_4000_0300_00_skm": "Prohibido el paso a los civiles.",
+    "$C2110_MAIN_4000_0400_00_skm": "Para ir a Bajo Junon, seguid la costa.",
+}

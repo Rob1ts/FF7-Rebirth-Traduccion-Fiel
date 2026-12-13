@@ -1,0 +1,15 @@
+$C3210_MAIN_1900_1200_00_tif|ティファ|あれ　ヴィンセントは？|Un segundo. ¿Y Vincent?
+$C3210_MAIN_1900_1300_00_red|レッドXIII|あっち|Allí.
+$C3210_MAIN_1900_1400_00_blt|バレット|めんどくせえやつだ
+いつぞやの誰かさんを思い出すぜ|Ese va por libre. No sé por qué, pero me recuerda a alguien...
+$C3210_MAIN_1900_1500_00_cld|クラウド|ああ　放っておこう|Sí, yo pasaría de él.
+$C3210_MAIN_1900_1500_03_tif|ティファ||
+$C3210_MAIN_1900_1500_05_cld|クラウド||
+$C3210_MAIN_1900_1600_00_cld|クラウド|俺のことか？|¿Me tengo que dar por aludido?
+$C3210_MAIN_1900_1600_05_cid|シド||
+$C3210_MAIN_1900_1600_07_blt|バレット||
+$C3210_MAIN_1900_1600_09_yfi|ユフィ||
+$C3210_MAIN_1900_1600_11_tif|ティファ||
+$C3210_MAIN_1900_1600_13_red|レッドXIII||
+$C3210_MAIN_2100_0100_00_blt|バレット|おい　シド
+あんたも神羅の関係者だったのか？|Eh, Cid. Antes trabajabas para Shinra, ¿no?

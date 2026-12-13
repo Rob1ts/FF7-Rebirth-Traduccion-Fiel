@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_1100_3300_00_yfi": {"text": "No te rindas.", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_3400_00_kre": {"text": "Claro, tú también, Yuffie.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_3400_05_yfi": {"text": "", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_3400_07_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_3500_00_mry": {"text": "Venga, vámonos.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_3500_05_kre": {"text": "¡Sí!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_3600_00_mry": {"text": "Bueno, ya que estamos aquí,\r\n¿por qué no hacemos un trabajito?", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_3700_00_kre": {"text": "¡Ah! ¡Yo tengo información de primera!\r\nEl alcalde de aquí...", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_3700_05_mry": {"text": "", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_3800_00_yfi": {"text": "¿Y ahora qué hacemos?", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_3900_00_cld": {"text": "La mercenaria ya no está.\r\nVamos a informar al alcalde Kapono.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1200_0100_00_kpn": {"text": "Ah, aquí estáis.\r\nParece que habéis echado a esa niñata.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_1200_0200_00_kpn": {"text": "Me habría gustado algo más contundente,\r\npero bueno, me doy por satisfecho.", "subs": {"ACTOR": "Alcalde Kapono"}}
+}

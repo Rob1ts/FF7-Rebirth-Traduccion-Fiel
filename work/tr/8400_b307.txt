@@ -1,0 +1,11 @@
+0| Pues parece que adiós a mis vacaciones.
+1| Debo volver al trabajo de inmediato.\nMi equipo está con el agua al cuello.
+2| ¿Vas a dejar los juegos?
+3| Fue bonito mientras duró.
+4| Mi gente me necesita.\nSoy el único que sabe manejar a los peces gordos.
+5| Shinra no descansa, ¿eh?
+6| Y los funcionarios, menos.
+8| Ya nos veremos por ahí.
+10| ¡Hasta otra!
+11| ¡Señoras y señores!\n¡Pronto dará comienzo un combate histórico entre colegas y rufianes!
+12| Por un lado, tenemos a la tropa de Dio,\nuna panda de lo más variopinta.

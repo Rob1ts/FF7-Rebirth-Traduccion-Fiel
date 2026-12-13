@@ -1,0 +1,17 @@
+$C3230_MAIN_0700_0400_05_cld|クラウド||
+$C3230_MAIN_0700_0500_00_cld|クラウド|神羅つながりか|¿Esto tiene algo que ver con Shinra?
+$C3230_MAIN_0700_0500_05_cat|ケット・シー||
+$C3230_MAIN_0700_0600_00_cat|ケット・シー|いえいえ　みなさん出かけてしもて
+つかまったのが　このおふたりだけなんです|Uy, no. Todo el mundo tenía planes, y solo quedaban estos dos.
+$C3230_MAIN_0700_0600_05_cid|シド||
+$C3230_MAIN_0700_0700_00_cid|シド|野郎どもで観るのも　オツじゃねえか
+楽しい思い出　作ろうぜぃ|Venga, en plan colegueo. ¡Seguro que lo pasamos de lujo!
+$C3230_MAIN_0700_0700_05_cld|クラウド||
+$C3230_MAIN_0800_0100_00_mma|スタッフ|特別公演『LOVELESS・Gエディション』
+まもなく開演となります|Bienvenidos a esta representación de <i>Loveless: G</i>. La función está a punto de comenzar.
+$C3230_MAIN_0800_0200_00_mma|スタッフ|観劇予定のお客様は
+劇場までお越しください|Rogamos a los espectadores que ocupen sus asientos.
+$C3230_MAIN_0800_0300_00_art|エアリス|クラウド　はやくいこ！|¡Cloud, deprisa!
+$C3230_MAIN_0900_0100_00_tif|ティファ|ちょうど始まるみたい|¡Justo a tiempo!
+$C3230_MAIN_1000_0100_00_yfi|ユフィ|グッドタイミング～！|¡Justo a tiempo!
+$C3230_MAIN_1100_0100_00_blt|バレット|トイレは大丈夫か？|¿Tienes que ir al baño?

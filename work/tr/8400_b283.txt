@@ -1,0 +1,10 @@
+0| Nos vamos; también estamos buscando algo.
+2| Siempre que nos cruzamos estamos igual, ¿eh?
+3| Buena suerte.
+5| Igualmente.
+7| ¡Cloud! ¡Le estaba esperando!
+8| ¿Sabe qué? ¡Nos hemos clasificado\npara participar en la Copa de Oro!
+9| Ya nos he inscrito.\nPor supuesto, ¡usted será el jinete!
+10| En la Copa de Oro, se corren tres carreras\ny gana quien más puntos consiga.
+11| Le aviso que esta competición no es moco de chocobo,\nasí que no se duerma en los laureles.
+12| Cuando se sienta preparado para competir con los mejores,\ndiríjase a la recepción.

@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Puede que lleve hasta la salida.", "s": ["Cloud"]},
+ {"t": "Vamos a ver.", "s": ["Aeris"]},
+ {"t": "Hemos perdido de vista a los de la capa negra.", "s": ["Aeris"]},
+ {"t": "Los alcanzaremos cuando queramos.", "s": ["Cloud"]},
+ {"t": "Espero que no se hayan caído otra vez.", "s": ["Tifa"]},
+ {"t": "¿Cómo sigue el señor Reno?", "s": ["????"]},
+ {"t": "Sus heridas no son tan graves.", "s": ["????"]},
+ {"t": "Es que últimamente no ha parado de trabajar.\r\nAhora descansa un poco, eso es todo.", "s": ["????"]},
+ {"t": "Más bien son las vacaciones soñadas, ¿no? ¡\"Va\"-caciones!", "s": ["????"]},
+ {"t": "", "s": ["????"]},
+ {"t": "Sí, algo así.", "s": ["????"]}
+]

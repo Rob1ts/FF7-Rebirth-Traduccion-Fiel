@@ -1,0 +1,12 @@
+0| ¿Alguna novedad?
+1| No encontraba a los demás\ny pensé que estarían aquí contigo.
+2| Solo estoy yo.
+3| Vaya...
+4| Quiero ir a ver un musical.\n¿Te importa acompañarme?
+5| He conseguido entradas, pero a lo mejor\nno me dejan entrar al teatro solo...
+6| Me apunto.
+7| ¡Genial!
+8| Prrr, te has quedado traspuesto.
+10| ¿Alguna novedad?
+11| Qué va. Aunque tengo entradas\npara ese musical tan chachi, LOVELESS.
+12| Pensé que te miaularía.

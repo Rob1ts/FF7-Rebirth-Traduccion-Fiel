@@ -1,0 +1,12 @@
+0| Bueno, gente.\n¡¿Todo listo para dejaros los pulmones?!
+1| Aquí entra mi as en la manga: ¡mi comodín!
+2| Ha jugado contra numerosos contrincantes... ¡y aún sigue invicto!
+3| Veremos si Cloud Tarifa consigue derrotar\na este arlequín sanguinario.
+4| ¿Se alzará con nuestro\npremio más irresistible?
+5| Va, ¡a desgañitarse!\n¡Que empiece la ronda finaaal!
+6| Qué paliza te han dado, ¿eh?
+7| No te desanimes; puedes volver a intentarlo.
+8| Además, da gracias por no haberla palmado.
+9| Qué espectáculo tan exquisito.
+10| Vales tu peso en oro, don Tarifa.
+11| Tú sí que estás hecho una bestia.

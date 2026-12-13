@@ -1,0 +1,17 @@
+$C3230_MAIN_7100_0080_00_art|エアリス|人を見る目　すこしだけ自信あったんだ|Es que siempre he pensado que se me daba bien calar a los demás.
+$C3230_MAIN_7100_0090_00_cld|クラウド|もう忘れよう|No le demos más vueltas.
+$C3230_MAIN_7100_0100_00_yfi|ユフィ|どうすんの？
+神羅も　黒マテリアを狙ってるってことでしょ|¿Y qué propones? ¡Shinra va a birlar la materia negra!
+$C3230_MAIN_7100_0200_00_yfi|ユフィ|急いで　追いかけないと！|¡No hay tiempo que perder!
+$C3230_MAIN_7100_0300_00_blt|バレット|追いかけるたって　どうすんだよ？|Pero ¿adónde vamos ahora?
+$C3230_MAIN_7100_0300_05_yfi|ユフィ||
+$C3230_MAIN_7100_0400_00_red|レッドXIII|神殿の場所を知ってるのは
+ケット・シーだよね|Solo Cait sabe dónde está el templo... ¿no?
+$C3230_MAIN_7100_0400_03_yfi|ユフィ||
+$C3230_MAIN_7100_0400_05_blt|バレット||
+$C3230_MAIN_7100_0500_00_vin|ヴィンセント|神殿は知らないが
+タークスのヘリなら追跡可能だ|Podríamos rastrear el helicóptero de los Turcos.
+$C3230_MAIN_7100_0600_00_art|エアリス|ほんと？|¡¿En serio?!
+$C3230_MAIN_7100_0700_00_vin|ヴィンセント|専用の周波数を知っている
+連中が無線を使えば　居場所がわかる|Conozco su frecuencia de onda, así que los localizaremos si utilizan la radio.
+$C3230_MAIN_7100_0770_00_cid|シド|無線機なら　タイニーブロンコについてるぜ|Pues el Potrillo tiene una.

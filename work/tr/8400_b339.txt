@@ -1,0 +1,13 @@
+0| Ese ataque de Elena ha sido grandioso.
+1| ¡Menudo leñazo por parte de Elena!
+2| ¡Ha sabido dar donde más duele!
+3| Formidable. ¡No se anda con rodeos!
+4| ¡Elena ha desatado toda su furia, que no es poca!
+5| ¡Elena no piensa dejar escapar al rival!
+6| Elena ha demostrado más habilidad en esa encrucijada.
+7| ¡Rude no aguanta más golpes y se derrumba!
+8| ¡Ahí lo han visto! ¡Rude queda fuera de combate!\n¡Mal asunto para los Turcos!
+9| Noquear a Rude no es moco de chocobo, ¿eh?
+10| ¡Han podido con Elena!
+11| ¡Elena muerde el polvo!
+12| Yo creo que a Elena aún le queda mucha guerra que dar.

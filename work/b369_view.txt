@@ -1,0 +1,29 @@
+$GOLDS_NPC_10_0600_4600_00_mma||またディオ軍団で出場してくれよ！|¡Ojalá vuelvas a luchar con la tropa de Dio!
+$GOLDS_NPC_10_0600_4700_00_mma||連戦連勝だったな　お疲れさん！|¡Una victoria tras otra! ¡Alucinante!
+$GOLDS_NPC_10_0600_4800_00_mma||あんたの剣さばき　シビれたよ！|¡No veas cómo manejas ese espadón!
+$GOLDS_NPC_10_0600_4900_00_mfa||ディオ軍団　最高だったわよ！|¡Viva la tropa de Dio!
+$GOLDS_NPC_10_0600_5000_00_mfa||コルネオをぶっ飛ばしてくれて
+ありがとね～！|Menuda lección le habéis dado a Don Corneo... Ya le tocaba.
+$GOLDS_NPC_10_0600_5100_00_mfa||ナイスファイト！
+最高の試合だったわ|¡Me ha encantado! Habéis estado fenomenales.
+$GOLDS_NPC_10_0600_5200_00_mfa||コルネオランドにならなくて
+ホントよかった|Menos mal que al final esto no se ha llamado Corneolandia.
+$GOLDS_NPC_10_0600_5300_00_mfa||ルーファウス社長が出てくるなんて
+スペシャルにもほどがあるでしょ|Con el presidente Rufus y todo... ¡Sí que ha sido un encuentro especial, sí!
+$GOLDS_NPC_10_0600_5400_00_mma|||<i>¡Cuánta valentía veo por aquí hoy!</i>
+$GOLDS_NPC_10_0600_5410_00_mma|||<i>Estáis en la plaza de Combate, ¡donde reina la fuerza!</i>
+$GOLDS_NPC_10_0600_5500_00_mma|||<i>Podéis dejaros los pulmones animando a los luchadores o participar en un encuentro.</i>
+$GOLDS_NPC_10_0600_5600_00_mma|||<i>Sea lo que sea, ¡la diversión está garantizada!</i>
+$GOLDS_NPC_10_0600_5700_00_mma|||<i>¡Hinchada de la plaza de Combate!</i>
+$GOLDS_NPC_10_0600_5800_00_mma|||<i>¿Estáis aquí para admirar el sudor de unos buenos músculos?</i>
+$GOLDS_NPC_10_0600_5810_00_mma|||<i>¿Para deleitaros con gritos y alaridos?</i>
+$GOLDS_NPC_10_0600_5900_00_mma|||<i>¡Pues el Musculiseo os dará todo eso y más!</i>
+$GOLDS_NPC_10_0600_5910_00_mma|||<i>¡Venga, que se os oiga en todo el parque!</i>
+$GOLDS_NPC_10_0600_6000_00_mma|||<i>¡Escuchadme bien, locos del cuadrilátero!</i>
+$GOLDS_NPC_10_0600_6100_00_mma|||<i>¡En el Musculiseo nos acompañan la tropa de nuestro director Dio y el feroz clan Corneo del mercado Muro! ¡Se enfrentarán para disputarse el nombre del Gold Saucer!</i>
+$GOLDS_NPC_10_0600_6300_00_mma|||<i>Se trata del encuentro especial más esperado. ¡No podéis perdéroslo!</i>
+$GOLDS_NPC_10_0600_6400_00_mma|スタッフ|明日　ここバトルスクエアにてネーミングライツを
+賭けた決戦　スペシャルマッチを開催いたします！|El encuentro especial por el nombramiento del Gold Saucer se celebrará mañana, aquí en la plaza de Combate.
+$GOLDS_NPC_10_0600_6500_00_mma|スタッフ|観戦希望の方はチケットをご購入ください！|¡Compre su entrada ya para este evento histórico!
+$GOLDS_NPC_10_0600_6600_00_mfa|スタッフ|我らがカリスマディオ園長が明日ゴールドソーサーを
+背負いスペシャルマッチに挑みます！|Mañana, nuestro carismático director participará en el encuentro especial para disputarse el nombre del Gold Saucer.

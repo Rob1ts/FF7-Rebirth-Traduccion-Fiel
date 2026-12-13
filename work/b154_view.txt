@@ -1,0 +1,13 @@
+$C3210_MAIN_1300_0400_17_cat|ケット・シー||
+$C3210_MAIN_1300_0400_19_tif|ティファ||
+$C3210_MAIN_1300_0500_00_blt|バレット|おい　エンジンが寝ちまったぞ！|¡Eh! ¡Que uno de los motores se ha escacharrao!
+$C3210_MAIN_1300_0600_00_cid|シド|うっせーな　ドーンとかまえてろって！|¡Chitóóón! ¡Que os agarréis, he dicho!
+$C3210_MAIN_1300_0700_00_cat|ケット・シー|高度が　さがってまっせ！|¡Estamos prrrdiendo alturaaa!
+$C3210_MAIN_1300_0800_00_yfi|ユフィ|グングンさがってるよ！|¡Y a toda leche!
+$C3210_MAIN_1300_0900_00_cid|シド|だから　ドーンと……|Pues por eso, agarraos...
+$C3210_MAIN_1300_1000_00_cld|クラウド|おい！|¡Cuidado!
+$C3210_MAIN_1300_1100_00_cid|シド|おっし　ドーンと着水だ！|¡Al agua, patosss!
+$C3210_MAIN_1400_0000_07_yfi|ユフィ||
+$C3210_MAIN_1400_0000_09_blt|バレット||
+$C3210_MAIN_1400_0000_11_art|エアリス||
+$C3210_MAIN_1400_0000_15_cid|シド||

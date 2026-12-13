@@ -1,0 +1,13 @@
+0| ¡Cait Sith queda fuera de combate!\n¡Se le han quedado ojitos de muñeco!
+1| ¿Habrá tenido Cait Sith un cortocircuito?\n¡Tapen los ojos a los más pequeños!
+2| ¡Cloud se pone en pie!\n¡Aún le queda mucha guerra que dar!
+3| ¡Cloud vuelve a la acción!\nVeamos si puede remontar.
+4| ¡Aeris sí que sabe lo que es apoyar a los colegas!
+5| Barret aún quiere dar caña.\n¿Vendrá con fuerzas renovadas?
+6| Barret vuelve a la acción.\n¡Vamos a ver si logra tomar la delantera a base de disparos!
+7| Tifa se levanta para seguir peleando.\n¡El público estalla de alegría!
+8| Tifa se alza de nuevo.\n¡Esta chica no se rinde mientras la victoria está en juego!
+9| Aeris está de vuelta con nosotros.\n¡Esta vez deberá ser más precavida!
+10| ¡Aeris se alza con la cabeza bien alta!\n¡Se palpa en el ambiente el alivio del público!
+11| ¡Red ha vuelto a sacar las garras!\n¡Y no está dispuesto a volver a caer redondo delante del público!
+12| ¡Red nos enseña los caninos!\n¡Volverá a poner en juego su orgullo!

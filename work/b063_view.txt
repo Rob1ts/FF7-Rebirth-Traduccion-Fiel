@@ -1,0 +1,15 @@
+$C2620_MAIN_4150_1200_00_art|エアリス|もうすこし　見る目
+あると思いますけど　わたし|Creo que me daría cuenta.
+$C2620_MAIN_4150_1300_00_cld|クラウド|そうか　それならいいんだ|Bueno, en ese caso...
+$C2620_MAIN_4150_1400_00_art|エアリス|でも　心配してくれてありがとう|Pero gracias por preocuparte.
+$C2620_MAIN_4200_0100_00_art|エアリス|わたしは　レッド探して遊ぼうかな|Quizá podría pasar el rato con Red.
+$C2620_MAIN_4300_0100_00_cld|クラウド|待て|Espera.
+$C2620_MAIN_4400_0100_00_art|エアリス|わたしたち　探してる？|¿Nos estarán buscando?
+$C2620_MAIN_4400_0200_00_cld|クラウド|捜索という感じじゃない|No creo.
+$C2620_MAIN_4400_0300_00_art|エアリス|でも　近づかないほうがいいね|Mejor no tentar a la suerte.
+$C2620_MAIN_4500_0100_00_tif|ティファ|私たちを探してるのかな|¿Crees que nos persiguen?
+$C2620_MAIN_4500_0200_00_cld|クラウド|捜索という感じじゃない|No creo.
+$C2620_MAIN_4500_0300_00_tif|ティファ|でも　離れたほうがよさそうだね|Será mejor que mantengamos las distancias.
+$C2620_MAIN_4600_0100_00_yfi|ユフィ|ゲッ　なんでこんなとこに！
+アタシたちを追ってきたのかな|¡¿Qué hacen aquí?! ¿Nos habrán seguido?...
+$C2620_MAIN_4600_0200_00_cld|クラウド|捜索という感じじゃない|No creo.

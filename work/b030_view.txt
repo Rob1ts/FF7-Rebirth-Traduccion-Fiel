@@ -1,0 +1,14 @@
+$C2610_MAIN_1500_1300_00_blt|バレット|ぬいぐるみのロボットか　よくできてんじゃねえか|¿Un robot de juguete? Pues sí que está currado, macho.
+$C2610_MAIN_1500_1400_00_cat|ケット・シー|お兄さん　スマ～イル！|¿Dónde está esa sonrisitaaa?
+$C2610_MAIN_1500_1500_00_cat|ケット・シー|ここは　日頃の面倒ごとを忘れて
+楽しむ場所やねんから|En este lugar las sardinas no tienen espinas. ¡Venga, que la vida son siete días!
+$C2610_MAIN_1500_1510_00_cat|ケット・シー|ほら　笑って笑って！|¡Qué alegría, qué alboroto!
+$C2610_MAIN_1500_1600_00_blt|バレット|うるせえ！|¡Chitón!
+$C2610_MAIN_1500_1600_05_blt|バレット||
+$C2610_MAIN_1500_1600_08_blt|バレット||
+$C2610_MAIN_1500_1610_00_blt|バレット|行くぞ　クラウド|Vámonos, Cloud.
+$C2610_MAIN_1600_0100_00_cat|ケット・シー|おお～　こわっ！|¡Aaay, que se me erizan los bigotes!
+$C2610_MAIN_1600_0200_00_cat|ケット・シー|ボク　けっこう人気モンなんやで？|Pues que sepas que soy megafamoso.
+$C2610_MAIN_1700_0000_05_cld|クラウド||
+$C2610_MAIN_1700_0100_00_blt|バレット||
+$C2610_MAIN_1700_0100_05_blt|バレット||

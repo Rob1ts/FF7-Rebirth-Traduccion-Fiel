@@ -1,0 +1,13 @@
+{
+ "0": {"subs": {"ACTOR": "Yuffie"}},
+ "1": {"subs": {"ACTOR": "Aeris"}},
+ "2": {"subs": {"ACTOR": "Tifa"}},
+ "3": {"subs": {"ACTOR": "Barret"}},
+ "4": {"subs": {"ACTOR": "Cloud"}},
+ "5": {"subs": {"ACTOR": "Aeris"}},
+ "6": {"subs": {"ACTOR": "Yuffie"}},
+ "8": {"subs": {"ACTOR": "Aeris"}},
+ "9": {"text": "Disculpe, voy a pasar.", "subs": {"ACTOR": "Tifa"}},
+ "12": {"subs": {"ACTOR": "Aeris"}},
+ "13": {"subs": {"ACTOR": "Yuffie"}}
+}

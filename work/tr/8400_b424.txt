@@ -1,0 +1,13 @@
+0| Pero estoy dispuesto a vendéroslas\npor un precio superbajo.
+1| ¡Bienvenidos, amantes de la violencia!
+2| ¡Aquí encontraréis las bestias más bestias,\nescogidas con saña!
+3| ¡En la arena, todos somos libres!
+4| ¡Vivir o morir está en vuestra mano!
+5| ¿Estáis preparados\npara una inyección de adrenalina?
+6| ¡Combates al rojo vivo, rivales que hielan la sangre!
+7| Bienvenido a la palestra de las bestias.
+8| ¿Te hace una dosis de emociones fuertes\nde las que no se encuentran en la superficie?
+9| El premio por derrotar a nuestros monstruos\nes verdura de la más fresca que hay.
+10| ¡Estás hecho un fiera!
+11| Tenemos más combates extremos preparados.\nSi tienes ganas de repartir más leña, eres más que bienvenido.
+12| Me han hablado de ti, mercenario. Buscas verdura, ¿no?

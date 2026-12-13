@@ -1,0 +1,23 @@
+0| Continuemos.\n¿Todo listo para conocer nuestro siguiente artículo?
+1| Empezamos por 1000 guiles.
+2| Quédate con las caras de estos ricachones.
+3| ¿Hablas en serio?
+4| Les sobra el dinero,\nasí que les estamos quitando un peso de encima.
+5| ¿Y si robamos los artículos de la subasta?
+6| Ah, pues mira. Y luego...
+7| ¡Los volvemos a poner en subasta!
+8| ¡Sácame de aquí! ¡Por favor!
+9| ¡Conseguiré el dinero! ¡Lo robaré!
+10| ¿Y mi mujer? ¿Está bien?
+11| Dame algo de comer. Lo que sea...
+12| ¡Me han tendido una trampa!
+13| Voy a morir entre estos barrotes...
+14| ¡Ayúdame, por favooor!
+15| No... No puede ser...
+16| ¡Ayúdame! ¡Haré lo que quieras!
+17| Agua... Un poco de agua...
+18| ¡Silencio!\nQué jaqueca me está entrando.
+19| Debería traerme unas palomitas.
+20| No te preocupes, que no le pasará nada malo...\npero tampoco nada bueno.
+21| Venga, que solo tienes que aguantar tres días.\n¿O eran cuatro? ¡Bah, un día más, un día menos!
+22| Deberías mostrar algo de arrepentimiento...\nAunque tampoco es que te vaya a servir de nada.

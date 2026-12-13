@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_04_1100_0500_05_mnt": {"text": "", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1100_0510_00_brw": {"text": "¿Q... qué?", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_0600_00_mnt": {"text": "Uf... aaah...", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1100_0700_00_brw": {"text": "¡Oye, no salgas por tu cuenta!", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_0800_00_ely": {"text": "Si siempre había estado tan tranquilo... ¿por qué?", "subs": {"ACTOR": "Ellie"}},
+ "$CORLE_QST_04_1100_0900_00_mnt": {"text": "Ah... Reu... nión...", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1100_1000_00_brw": {"text": "¿Y eso? ¿Lo conoces?", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_1100_00_ely": {"text": "Oye, Barry, ¿le has visto los ojos?", "subs": {"ACTOR": "Ellie"}},
+ "$CORLE_QST_04_1100_1110_00_ely": {"text": "Es un Soldado.", "subs": {"ACTOR": "Ellie"}},
+ "$CORLE_QST_04_1100_1200_00_brw": {"text": "Con razón es tan fuerte.\r\nPero ya lo había oído.", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_1300_00_brw": {"text": "Eso de la túnica negra es en lo que acaban los Soldados,\r\n¿no? En Soldados degenerados.", "subs": {"ACTOR": "Barry"}},
+ "$CORLE_QST_04_1100_1300_02_mnt": {"text": "", "subs": {"ACTOR": "Hombre de la túnica negra"}},
+ "$CORLE_QST_04_1100_1300_03_cld": {"text": "", "subs": {"ACTOR": "Cloud"}}
+}

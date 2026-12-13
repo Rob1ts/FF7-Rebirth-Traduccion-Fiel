@@ -1,0 +1,33 @@
+$GOLDS_NPC_10_0500_1000_00_mfa||私は　敵陣に突っ込んで
+星になりました……|Me precipité hacia la línea enemiga y me convertí en polvo de estrellas...
+$GOLDS_NPC_10_0500_1100_00_mmk||命令がきたときは
+『ラジャー！』って言うんだぞ|Las órdenes se responden con un "¡Recibido!".
+$GOLDS_NPC_10_0500_1200_00_mmk||オレたちも作戦会議しとこうぜ！|¡Deberíamos reunir al consejo para hablar de la estrategia a seguir!
+$GOLDS_NPC_10_0500_1300_00_mmk||宇宙騎士団の敬礼って
+かっこいいよな！|¡Me encanta el saludo de los cadetes espaciales!
+$GOLDS_NPC_10_0500_1400_00_mmk||宇宙の平和はボクが守る
+宇宙騎士団に　栄光あれ！|¡Defenderé la paz en el universo! ¡Vivan los cadetes espaciales!
+$GOLDS_NPC_10_0500_1500_00_mfk||宇宙騎士団の制服がほしいって言ったら
+ママが作ってくれるって！|Le dije a mamá que quería el uniforme de los cadetes y prometió hacerme uno.
+$GOLDS_NPC_10_0500_1600_00_mfk||宇宙騎士団が勝てるように
+みんなで　がんばらないとね！|¡Tenemos que darlo todo para que ganen los cadetes espaciales!
+$GOLDS_NPC_10_0500_1700_00_mfk||スコアを上げたいなら
+わたしが教えてあげようか？|¿Te enseño cómo conseguir más puntos?
+$GOLDS_NPC_10_0500_1800_00_mfk||宇宙騎士団とギルガメッシュ軍って
+なんでケンカしてるの？|¿Por qué los cadetes espaciales están enfrentados con el batallón Gilgamesh?
+$GOLDS_NPC_10_0500_1900_00_mma|||<i>En su día, los cadetes espaciales fueron reclutados por el batallón Gilgamesh para salvaguardar la paz en el universo.</i>
+$GOLDS_NPC_10_0500_2000_00_mma|||<i>No obstante, el gobierno militar fue corrompiéndose con el tiempo.</i>
+$GOLDS_NPC_10_0500_2100_00_mma|||<i>¡Y al ver sus abusos de poder, los cadetes se rebelaron en su contra!</i>
+$GOLDS_NPC_10_0500_2200_00_mma|||<i>Se inició una guerra espacial para luchar contra la tiranía, y pronto se vieron involucradas otras facciones galácticas.</i>
+$GOLDS_NPC_10_0500_2300_00_mma|||<i>Y así llegamos al día de hoy, en el que nuestros valerosos cadetes, al cabo de su lucha, se preparan para poner fin al conflicto de una vez por todas.</i>
+$GOLDS_NPC_10_0500_2400_00_mma|||<i>¡Reclutas espaciales! ¿Todo listo?</i>
+$GOLDS_NPC_10_0500_2500_00_mma|||<i>La paz del universo está en vuestras manos. ¡Gloria a los cadetes espaciales!</i>
+$GOLDS_NPC_10_0500_2600_00_mma|スタッフ|宇宙の平和は
+君たちにかかっています|La paz del universo queda en vuestras manos.
+$GOLDS_NPC_10_0500_2610_00_mma|スタッフ|宇宙騎士団の一員として
+ともに戦いましょう！|¡Luchemos juntos como cadetes espaciales!
+$GOLDS_NPC_10_0500_2700_00_mma|スタッフ|訓練の成果を発揮する時がきました
+宇宙騎士団に　栄光あれ！|¡Es hora de demostrar de lo que somos capaces! ¡Gloria a los cadetes espaciales!
+$GOLDS_NPC_10_0500_2800_00_mfa|スタッフ|敵は危険な宇宙生物を従えています|El enemigo cuenta con el apoyo de seres alienígenas muy peligrosos.
+$GOLDS_NPC_10_0500_2810_00_mfa|スタッフ|決して油断なさらぬよう
+お気をつけください|No bajéis la guardia y armaos de valor.

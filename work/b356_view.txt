@@ -1,0 +1,28 @@
+$GOLDS_NPC_10_0300_7300_00_mfa||入場規制で入れないんだって|Ya no se puede acceder.
+$GOLDS_NPC_10_0300_7400_00_mfa||うそ　ゴンドラに乗れないの？|¡Venga ya! ¿No me puedo subir a la noria?
+$GOLDS_NPC_10_0300_7500_00_mma||マッスルコロシアムで
+スペシャルマッチだってよ！|¡Parece ser que se celebra un encuentro especial en el Musculiseo!
+$GOLDS_NPC_10_0300_7600_00_mma||ディオ園長と誰が勝負するんだ？|¿Contra quién se enfrenta el director Dio?
+$GOLDS_NPC_10_0300_7700_00_mma||コルネオって
+ウォール・マーケットのコルネオか？|¿Corneo? ¿Don Corneo del mercado Muro?
+$GOLDS_NPC_10_0300_7800_00_mma||明日はバトルスクエアで決まりだな|Pues mañana voy a la plaza de Combate sí o sí.
+$GOLDS_NPC_10_0300_7900_00_mma||ゴールドソーサーの名前を賭けて
+園長とコルネオってヤツが戦うんだと|El director y Don Corneo se disputan cómo se llamará el Gold Saucer.
+$GOLDS_NPC_10_0300_8000_00_mfa||断然　ディオ園長を応援するわ！|¡Yo voy a animar a Dio seguro!
+$GOLDS_NPC_10_0300_8100_00_mfa||うわ～　バトルスクエア
+盛りあがりそうね|¡La plaza de Combate tiene pinta de ser la caña!
+$GOLDS_NPC_10_0300_8200_00_mfa||明日はコロシアムに行ってみよっか|Mañana deberíamos ir al Musculiseo.
+$GOLDS_NPC_10_0300_8300_00_mfa||えっ　なんでコルネオがここにいるの？|¡¿Qué hace Don Corneo aquí?!
+$GOLDS_NPC_10_0300_8400_00_mfa||え～　ゴールドソーサーの名前
+変わっちゃうの？|¿Qué? ¿Van a cambiarle el nombre al Gold Saucer?
+$GOLDS_NPC_10_0300_8500_00_mma|||<i>El archienemigo del Gold Saucer está aquí.</i>
+$GOLDS_NPC_10_0300_8600_00_mma|||<i>¡Llega Don Corneo del mercado Muro para retar a Dio, nuestro director, en un encuentro especial para disputarse el nombre del Gold Saucer!</i>
+$GOLDS_NPC_10_0300_8700_00_mma|||<i>El encuentro entre la tropa de Dio y el clan Corneo tendrá lugar en el Musculiseo.</i>
+$GOLDS_NPC_10_0300_8800_00_mma|||<i>¿Quién se alzará con la victoria?</i>
+$GOLDS_NPC_10_0300_8900_00_mma|||<i>Deprisa, ¡las entradas se están agotando! ¡No se pierdan este histórico encuentro!</i>
+$GOLDS_NPC_10_0300_9000_00_mma|スタッフ|ゴールドソーサーへ　ようこそ|Les doy la bienvenida al Gold Saucer.
+$GOLDS_NPC_10_0300_9100_00_mma|スタッフ|ここ　パークセントラルから皆様を
+お望みのスクエアへとご案内します|Esta es la plaza central, desde donde podrán llegar a las zonas que prefieran.
+$GOLDS_NPC_10_0300_9200_00_mma|スタッフ|なにか　お困りのことがございましたら
+お近くのスタッフへお声がけください|Si necesitan ayuda, el personal del parque les asistirá con gusto.
+$GOLDS_NPC_10_0300_9300_00_mfa|スタッフ|ようこそ　パークセントラルへ|Les doy la bienvenida a la plaza central.

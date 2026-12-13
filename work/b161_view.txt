@@ -1,0 +1,17 @@
+$C3210_MAIN_2200_0600_00_yfi|ユフィ|ゴールドソーサーにあるんじゃないの？|Pero ¿no era en el Gold Saucer?
+$C3210_MAIN_2200_0700_00_cat|ケット・シー|まあまあ　最後まで聞いてください|Dejad que acabe, prrr favor.
+$C3210_MAIN_2200_0800_00_cat|ケット・シー|その考古の館が　それはもう
+とんでもなく不人気で|El miauseo fue una boñiga bien gordota.
+$C3210_MAIN_2200_0900_00_cat|ケット・シー|すぐに　閉館になってしもて|Cerró al poco de abrir.
+$C3210_MAIN_2200_1000_00_cat|ケット・シー|で　その閉館のドサクサにまぎれて
+キーストーンが消えたっちゅうワケです|Y con tanto jaleo, la piedra desapareció.
+$C3210_MAIN_2200_1100_00_yfi|ユフィ|やっぱり　ないんじゃん！|¡Pues lo dicho!
+$C3210_MAIN_2200_1200_00_cld|クラウド|手がかりはないのか？|¿Sabes dónde podría estar?
+$C3210_MAIN_2200_1300_00_cat|ケット・シー|元館長に聞けば　なんか知ってるかもしれません|Puede que el exdirector conozca su paradero.
+$C3210_MAIN_2200_1400_00_vin|ヴィンセント|ディオか|Dio, entonces.
+$C3210_MAIN_2200_1500_00_cid|シド|やけに詳しいな　兄ちゃん|¿Y tú cómo sabes tanto, colega?
+$C3210_MAIN_2200_1600_00_vin|ヴィンセント|社歴は……そこそこ長い|Mi historia con Shinra se remonta a tiempo ha.
+$C3210_MAIN_2200_1700_00_cat|ケット・シー|館長からの降格で　ドン底やったディオはんが
+ゴールドソーサーを企画して|Dio creó el Gold Saucer para consolarse tras prrrder su puesto de director.
+$C3210_MAIN_2200_1800_00_cat|ケット・シー|園長にまで登りつめる復活劇
+これは神羅ドリームのひとつですわ|Renació de sus cenizas. ¡Los sueños se hacen realidad en Shinra!

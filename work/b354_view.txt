@@ -1,0 +1,36 @@
+$GOLDS_NPC_10_0300_2300_00_mfa||今日はどのスクエアから攻めようかな？|¿Por qué zona empezamos hoy?
+$GOLDS_NPC_10_0300_2400_00_mfa||ひとつのスクエアに絞って
+遊びつくすのも　オススメよ|Yo elegiría solo una para disfrutarla al máximo.
+$GOLDS_NPC_10_0300_2500_00_mmk||Ｇモーグリって便利だね！|La moguía es la mar de apañada.
+$GOLDS_NPC_10_0300_2600_00_mmk||ねえ　どのスクエアがオススメ？|¿Qué plaza es la mejor?
+$GOLDS_NPC_10_0300_2700_00_mmk||ちょっと休憩したいよ……|Necesito descansar un poco los pies...
+$GOLDS_NPC_10_0300_2800_00_mmk||遊びすぎて　お腹ペコペコ～|Me ha entrado un hambre atroz con tanta actividad.
+$GOLDS_NPC_10_0300_2900_00_mmk||ディオ園長って　どこにいるの？|¿Dónde está el director Dio?
+$GOLDS_NPC_10_0300_3000_00_mfk||次はあっち～　あっち行くの～！|¡Quiero ir allí! ¡Venga, va!
+$GOLDS_NPC_10_0300_3100_00_mfk||あたし　ゴールドソーサーで暮らしたい|¡Quiero vivir en el Gold Saucer!
+$GOLDS_NPC_10_0300_3200_00_mfk||やだ～　帰りたくない～|Jooo, no quiero volver a casa.
+$GOLDS_NPC_10_0300_3300_00_mfk||風船　どっかいっちゃった……|Se me ha soltado el globo...
+$GOLDS_NPC_10_0300_3400_00_mfk||大きくなったら　ここではたらくの！|Cuando sea mayor, quiero trabajar aquí.
+$GOLDS_NPC_10_0300_3500_00_mma||チョコボレースの負けを取り返さないと
+次は大穴が来る気がするんだ|Debería apostar de nuevo a las carreras de chocobos si quiero recuperar lo perdido.
+$GOLDS_NPC_10_0300_3600_00_mma||チョコボレースで盛りあがりに行くぞ！|¡Le tengo muchas ganas a las carreras de chocobos!
+$GOLDS_NPC_10_0300_3700_00_mma||シューティングコースターで
+ストレス解消といくか！|¡Voy a desfogarme en Locura Sideral!
+$GOLDS_NPC_10_0300_3800_00_mma||今日は宇宙へ行きたい気分だな～|Hoy me apetece mucho ir al espacio sideral.
+$GOLDS_NPC_10_0300_3900_00_mma||バトルスクエアに行くなら
+ドリンク忘れるな！
+あそこは熱気がすごいから|Si vas a la plaza de Combate, llévate algo de beber. El aire está muy cargado allí.
+$GOLDS_NPC_10_0300_4000_00_mma||スカイホイールへ行く前に　いっしょに
+ゴンドラに乗ってくれる子を探さないと|Antes de ir a la plaza de la Noria, debería buscarme a alguien que quiera subirse conmigo.
+$GOLDS_NPC_10_0300_4100_00_mma||ゴーストスクエアのホテルを
+予約したんだけど　ちゃんと眠れるかな|He reservado el hotel de la plaza Fantasma. ¿Crees que podré dormir?
+$GOLDS_NPC_10_0300_4200_00_mma||フフフ　３Ｄバトラーで修行した成果を
+マッスルコロシアムで試す時がきたな|He entrenado bastante en el combate 3D, así que ya va siendo hora de luchar en el Musculiseo.
+$GOLDS_NPC_10_0300_4300_00_mma||クイーンズ・ブラッドのまえは
+甘いものを食べることにしてるんだ|Me voy a atiborrar de dulces antes del sangre de la reina.
+$GOLDS_NPC_10_0300_4400_00_mfa||チョコボスクエア　最高だったね
+まさかあんなに勝てるなんて……|Me lo he pasado genial en la plaza Chocobo. ¡Ha sido una victoria flagrante!
+$GOLDS_NPC_10_0300_4500_00_mfa||え～　またスピードスクエアに行くの？|¿Otra vez a la plaza Vórtice?
+$GOLDS_NPC_10_0300_4600_00_mfa||バトルスクエアの迫力　ヤバかったね！|¡Qué tensión en la plaza de Combate!
+$GOLDS_NPC_10_0300_4700_00_mfa||アトラクションを制覇するなら
+コロシアムにも参戦しないとダメだよね|No podemos saltarnos el Musculiseo si queremos vivir la experiencia completa.

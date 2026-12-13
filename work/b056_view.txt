@@ -1,0 +1,19 @@
+$C2620_MAIN_3060_0300_00_mom|マム|また会うなんて　まさか
+あたしを追いかけてきたのかい？|Mira quién es. No me habrás seguido, ¿no?
+$C2620_MAIN_3060_0400_00_cld|クラウド|ここで　なにをしている？|¿Qué haces por aquí?
+$C2620_MAIN_3060_0500_00_mom|マム|コスタでの商談が　うまくいってね|Mis negocios en Costa del Sol fueron muy lucrativos.
+$C2620_MAIN_3060_0510_00_mom|マム|すこしぐらい羽を伸ばしても
+バチは当たらないだろ|Así que un poquito de derroche no hace daño, ¿no crees?
+$C2620_MAIN_3060_0600_00_mom|マム|あ～あ……負けちまったよ　ったく！|Ha vuelto a perder, el muy...
+$C2620_MAIN_3060_0700_00_mom|マム|なんだい　勝ったのは
+またサムのとこのチョコボかい？|No puede ser. ¿Ha vuelto a ganar un chocobo de Sam?
+$C2620_MAIN_3060_0710_00_mom|マム|インチキしてんじゃないだろうね　あのペテン師め|Más le vale que no haya amañado las carreras, el muy rufián.
+$C2620_MAIN_3060_0710_05_mom|マム||
+$C2620_MAIN_3060_0800_00_mom|マム|あんた　あたしになんか構ってないで
+ちゃんとエスコートしておやりよ|No tienes por qué hacerme compañía, ¿sabes? Céntrate en tu cita.
+$C2620_MAIN_3060_0900_00_mom|マム|せっかくのゴールドソーサーなんだ
+彼女を退屈させるんじゃないよ|Estás en el Gold Saucer. No dejes que tu novia se aburra.
+$C2620_MAIN_3060_1000_00_cld|クラウド|ほっといてくれ|Déjame en paz.
+$C2620_MAIN_3060_1000_05_mom|マム||
+$C2620_MAIN_3060_1100_00_mom|マム|あんた　ひとりかい
+誰にも誘われなかったのかい？|¿Estás solo? ¿Nadie se arrima a ti, mercenario?

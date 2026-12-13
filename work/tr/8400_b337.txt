@@ -1,0 +1,13 @@
+0| Solo los profesionales de la lucha\ntienen semejante presencia.
+1| En vista de todo eso,\n¿quién esperas que gane el enfrentamiento?
+2| Estoy seguro de que va a estar muy reñido.
+3| Confío en la destreza de mis favoritos,\npero luchar un combate tras otro es muy cansado.
+4| Tienen la superioridad numérica,\npero ¿serán capaces de aprovecharla?
+5| ¡Ojo! ¡Ojo, ojo!
+6| ¡Qué poderío tiene Rude!\n¡Ahí lo estamos viendo!
+7| ¡Rude está concentradísimo!
+8| Parece que Rude va muy en serio, ¿no?
+9| ¡Rude no deja títere con cabeza!
+10| ¡Rude pega hostias como panes!
+11| ¡Ese golpe va con premeditación y mala saña\ny directito a la tropa de Dio!
+12| Ahí va la unidad secreta de Shinra.\n¡Cumplen su misión cueste lo que cueste!

@@ -1,0 +1,13 @@
+$C2630_MAIN_5000_1400_21_yfi|ユフィ||
+$C2630_MAIN_5000_1500_00_tif|ティファ|でもこれ　運転できるかな|¿Sabré conducir yo esto?...
+$C2630_MAIN_5000_1500_05_yfi|ユフィ||
+$C2630_MAIN_5000_1600_00_cat|ケット・シー|ボクが教えます！|¡Yo te enseño!
+$C2630_MAIN_5000_1600_05_tif|ティファ||
+$C2630_MAIN_5000_1600_07_yfi|ユフィ||
+$C2630_MAIN_5000_1700_00_cld|クラウド|バレット|Barret...
+$C2630_MAIN_5000_1800_00_blt|バレット|生きて　苦しめだとよ|Que viva y sufra, ha dicho.
+$C2630_MAIN_5000_1900_00_cld|クラウド|ぜんぶ背負うんだろ|Otro problema con el que cargar.
+$C2630_MAIN_5000_1900_05_blt|バレット||
+$C2630_MAIN_5000_2000_00_blt|バレット|さすがに押し潰されそうだぜ|A este paso se me parte la espalda.
+$C2630_MAIN_5000_2100_00_cld|クラウド|俺たちを頼れ|Nos tienes a nosotros para apoyarte.
+$C2630_MAIN_5000_2100_05_blt|バレット||

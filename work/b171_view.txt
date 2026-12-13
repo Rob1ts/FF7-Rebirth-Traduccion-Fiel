@@ -1,0 +1,15 @@
+$C3210_MAIN_3400_0800_00_art|エアリス|わたし　セトラの末裔なんです|Yo soy descendiente de los Cetra.
+$C3210_MAIN_3400_0810_00_art|エアリス|キーストーンは　セトラのものですよね|Y esa piedra nos pertenece, ¿verdad?
+$C3210_MAIN_3400_0900_00_dio|ディオ|権利の主張か　そうか……なるほど|Vamos, que vienes a reclamarla, ¿no? Entiendo.
+$C3210_MAIN_3400_1000_00_dio|ディオ||
+$C3210_MAIN_3400_1010_00_dio|ディオ|お嬢さん　あなたがセトラの末裔だというのなら
+喜んで　キーストーンをお返ししましょう|Zagala, si lo que dices es cierto, estaré más que encantado de entregártela.
+$C3210_MAIN_3400_1100_00_dio|ディオ|ただし　条件つきでね|Aunque con una condición.
+$C3210_MAIN_3400_1200_00_dio|ディオ|マッスルコロシアム　スペシャルイベント！|¡El evento especial del Musculiseo!
+$C3210_MAIN_3400_1210_00_dio|ディオ|ネーミングライツ争奪マッチ！|¡El combate por el nombre del parque!
+$C3210_MAIN_3400_1300_00_dio|ディオ|ディオ軍団 vs コルネオファミリー！|¡La tropa de Dio contra el clan Corneo!
+$C3210_MAIN_3400_1400_00_dio|ディオ|私の軍団が負けると
+ここは『コルネオランド』になってしまうんだ|Si perdemos, el Gold Saucer se convertirá en Corneolandia.
+$C3210_MAIN_3400_1400_11_koc|コッチ|たのもー！|<i>¡¿Qué pasa, genteee?!</i>
+$C3210_MAIN_3400_1400_12_koc|コッチ|挑戦状だ！|<i>¡Se ha arrojado el guante!</i>
+$C3210_MAIN_3400_1400_14_soc|ソッチ||<i>¡¿Qué pasaaa?!</i>

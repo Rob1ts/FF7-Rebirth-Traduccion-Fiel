@@ -1,0 +1,26 @@
+$GOLDS_BOS_18_7100_5900_00_soc|ソッチ|さあ　遂に佳境を迎える
+ディオ軍団 vs タークスペアの１戦！|¡Hemos llegado al clímax de este enfrentamiento entre la tropa de Dio y los Turcos!
+$GOLDS_BOS_18_7100_6000_00_soc|ソッチ|実況は引き続き
+ソッチ＆コッチで盛りあげてまいります|Por supuesto, ¡nosotros dos seguiremos comentando las jugadas para que no se pierdan ni un detalle!
+$GOLDS_BOS_18_7100_6100_00_koc|コッチ|ルード選手　遂にダウーーーン！
+鉄壁要塞がいま崩れ落ちました|¡Rude cae al suelo! ¡Este luchador implacable de los Turcos se viene abajo!
+$GOLDS_BOS_18_7100_6200_00_soc|ソッチ|さあ　後を託されたイリーナ選手|¡Ahora todo queda en manos de Elena!
+$GOLDS_BOS_18_7100_6300_00_soc|ソッチ|期待のルーキーは　このピンチを
+乗り越えることができるのでしょうか！|¡¿Sabrá la joven promesa de los Turcos sacarse las castañas del fuego?!
+$GOLDS_BOS_18_7100_6400_00_soc|ソッチ|イリーナ選手
+ここで　あえなくダウーーーン！|¡Elena se ha caído de bruceees!
+$GOLDS_BOS_18_7100_6500_00_koc|コッチ|残るは　ルード選手のみ
+窮地を乗り越え
+輝ける勝利をつかむことができるのか！|¡Rude se ha quedado solo! ¿Podrá superar este bache y alzarse con la victoria?
+$GOLDS_BOS_18_7200_0100_00_koc|コッチ|ルーファウス　ルーファウス神羅～
+新しい～社長～♪|¡Rufus! ¡Rufus Shinra! ¡Nuestro nuevo presi!
+$GOLDS_BOS_18_7200_0200_00_koc|コッチ|いやはや　園長
+これはトンでもない事態になりました！|¡Menuda vuelta de tortilla, director! ¡Esto no se lo esperaba nadie!
+$GOLDS_BOS_18_7200_0300_00_dio|ディオ|フフフ　私も新社長から
+参戦の打診を受けた時はビックリしたよ|Para mí también fue una sorpresa que el presidente me pidiera participar.
+$GOLDS_BOS_18_7200_0400_00_soc|ソッチ|さっそくですが　園長は
+ルーファウス社長をどう分析されますか|Vamos al grano. ¿Qué podemos esperar del nuevo presidente, director?
+$GOLDS_BOS_18_7200_0500_00_dio|ディオ|神羅のトップだ
+ただものではないことは確かだが
+正直　バトラーしては未知数だね|Es el jefe de Shinra, así que no estamos ante un hombre corriente. Eso sí, desconocemos por completo su destreza en combate.
+$GOLDS_BOS_18_7200_0600_00_koc|コッチ|それは　ある意味恐ろしいですね|¡Eso es precisamente lo más acojonante del tema!

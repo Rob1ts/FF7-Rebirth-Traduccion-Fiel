@@ -1,0 +1,22 @@
+$GOLDS_NPC_10_0900_4000_00_mma||どっか行っちゃったじゃねえか！|¡Ha salido despavorida, y con razón!
+$GOLDS_NPC_10_0900_4100_00_mma||ふっ　素人が相手でも手を抜かないのが
+真の３Ｄバトラーってワケよ|Un verdadero apasionado de los combates 3D no se rebaja ante nadie.
+$GOLDS_NPC_10_0900_4200_00_mma||なあ　こいつをボコボコにしようぜ|Este se merece que le den una paliza.
+$GOLDS_NPC_10_0900_4300_00_mma|||<i>¡Muy buenas, entusiastas del sangre de la reina!</i>
+$GOLDS_NPC_10_0900_4400_00_mma|||<i>¿Ya tienen las barajas listas? ¿Y las estrategias más que interiorizadas?</i>
+$GOLDS_NPC_10_0900_4500_00_mma|||<i>Tomen asiento y prepárense para lo que viene.</i>
+$GOLDS_NPC_10_0900_4510_00_mma|||<i>Y recuerden: a los ganadores se les cubrirá de gloria y a los perdedores... ¡adiós muy buenas!</i>
+$GOLDS_NPC_10_0900_4520_00_mma|||<i>¿Empezamos con el juego?</i>
+$GOLDS_NPC_10_0900_4600_00_mma|||<i>Dejen el pacifismo a un lado, porque el sangre de la reina va de dar guerra.</i>
+$GOLDS_NPC_10_0900_4610_00_mma|||<i>Jugadores sin nombre: ¡ha llegado el momento que tanto ansiaban!</i>
+$GOLDS_NPC_10_0900_4700_00_mma|||<i>¡Aplasten a sus oponentes con sus mejores bazas y pasen a la historia!</i>
+$GOLDS_NPC_10_0900_4800_00_mma|||<i>¡Solo quien gane beberá de la sangre real! ¡Mucha suerte!</i>
+$GOLDS_NPC_10_0900_4900_00_sma|カードスタッフ|カードの用意はいいですか？
+さあ　レッツ・バウト！|¿Ya tiene la baraja lista? ¡Pues a jugar!
+$GOLDS_NPC_10_0900_5000_00_sma|カードスタッフ|凄腕のバウターたちがそろっていますよ
+さあ　レッツ・エンジョイ！|Participan los mejores jugadores habidos y por haber. Va ser un espectáculo.
+$GOLDS_NPC_10_0900_5100_00_sma|カードスタッフ|それじゃあ　ほかのゲームをレッツ・エンジョイ！|Bueno, ¡tiene muchísimos juegos más a su disposición!
+$GOLDS_NPC_10_0900_5200_00_sma|カードスタッフ|遊びたくなったら　またきてくださいね！|Aquí estaré si cambia de idea.
+$GOLDS_NPC_10_0900_5300_00_sfa|ポイント交換所|ハァ～イ　ゴールドポイントは貯まってる～？|¡Bueeenas! ¿Ya ha reunido suficientes puntos dorados?
+$GOLDS_NPC_10_0900_5400_00_sfa|ポイント交換所|ヤッホ～　ポイントの交換所はここだよ～！|Aquí podrá canjear todos los que quiera.
+$GOLDS_NPC_10_0900_5500_00_sfa|ポイント交換所|ポイントが貯まったら　またきてね～！|¡Vuelva pronto con más puntos!

@@ -1,0 +1,79 @@
+{
+ "0": {
+  "text": "Barret suele perder los estribos,\r\npero nunca haría algo así.",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "1": {
+  "text": "Me gustaría creerte, de veras...",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "2": {
+  "text": "Mirad, hoy nos ha llegado esto.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "3": {
+  "text": "Pero...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "4": {
+  "text": "No ha sido Barret.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "5": {
+  "text": "¿Puedes demostrarlo?",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "6": {
+  "text": "Para empezar, él no destruiría las cámaras de vigilancia.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "Suponiendo, hipotéticamente,\r\nque tuviera motivos para abrir fuego...",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "8": {
+  "text": "querría dejar constancia de esa motivación.\r\nNo destruiría las cámaras.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "Hermoso discurso.\r\nLa amistad es lo más sagrado que hay.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "11": {
+  "text": "Sin embargo, esto es muy grave.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "12": {
+  "text": "No puedo fiarme de vuestra palabra.",
+  "subs": {
+   "ACTOR": "Dio"
+  }
+ },
+ "9": {
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ }
+}

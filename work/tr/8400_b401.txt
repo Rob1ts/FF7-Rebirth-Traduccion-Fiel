@@ -1,0 +1,25 @@
+0| Como te despistes, te vacío los bolsillos.
+1| Y el botín de hoy asciende a...\npero ¡si aquí no hay ni un mísero guil!
+2| ¡Bienvenidos a Libertad Provisional,\nel mejor bar de la cárcel! ¡A trincar!
+3| ¡Shinra y el Gold Saucer pueden irse a la mierda!\n¡Nosotros cambiaremos el mundo desde el trullo!
+4| Vamos a darles caña a estas guitarras robadas.
+5| ¡¿Listos para liarla a lo grande?!
+6| ¡Destruyamos este estercolero de mundo!
+7| ¡Que se nos escuche!
+8| ¡Un, dos! ¡Un, dos, tres, cuatro!
+9| ¡A currar!\n¡Todo el mundo tiene que pagar su parte al señor Gas!
+10| ¡Y a tiempo!
+11| Gracias al señor Gas, podéis hacer negocios en paz.
+12| Deberíais estar más que agradecidos.
+13| No habrá ningún maleante por aquí, ¿no?\nQue hoy tengo la mano larga.
+14| Al que no le gusten las reglas, que venga por aquí,\nque tengo ganas de repartir hostias.
+15| Aquí tienes el pago de este mes y del mes pasado.
+16| Muy bien, pero aún falta el de hace dos meses.
+17| ¿Cómo? Si ese ya te lo pagué.
+18| Qué va, te estarás equivocando.
+19| No puede ser. Pregúntale al señor Gas.
+20| ¿Cómo? ¿Acaso nos estás acusando de algo?
+21| Para tener deudas, eres un tanto arrogante, ¿no?
+22| Sabes que podemos subirte el precio cuando queramos, ¿verdad?
+23| Olvídalo... Deja que te pague.
+24| A quien haga ruido en mi tienda lo mando a pastar.

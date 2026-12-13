@@ -1,0 +1,22 @@
+# Assets y datos del juego (nunca se suben)
+extract/
+tools/
+work/json/
+work/batches/
+work/raw_chunk*/
+work/import/
+work/build/
+work/legacy/
+work/repack_test/
+work/mod_raw/
+work/mod_out/
+work/out/probe/
+
+# Restos de pruebas
+screen.png
+testmod*/
+fakegame/
+
+# Python
+__pycache__/
+*.pyc

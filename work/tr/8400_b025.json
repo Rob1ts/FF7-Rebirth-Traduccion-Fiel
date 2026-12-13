@@ -1,0 +1,15 @@
+{
+ "0": {"text": "Quizá deberías descansar.", "subs": {"ACTOR": "Aeris"}},
+ "1": {"text": "No... Estoy bien.", "subs": {"ACTOR": "Cloud"}},
+ "2": {"text": "No te veo yo con muchas ganas de fiesta.\r\nDescansa un poco, anda.", "subs": {"ACTOR": "Barret"}},
+ "3": {"subs": {"ACTOR": "Aeris"}},
+ "4": {"subs": {"ACTOR": "Tifa"}},
+ "5": {"text": "De acuerdo.", "subs": {"ACTOR": "Cloud"}},
+ "6": {"text": "Muy bien, ¡pues andando!", "subs": {"ACTOR": "Yuffie"}},
+ "7": {"subs": {"ACTOR": "Yuffie"}},
+ "8": {"subs": {"ACTOR": "Aeris"}},
+ "9": {"subs": {"ACTOR": "Yuffie"}},
+ "10": {"text": "Tienes que descansar.", "subs": {"ACTOR": "Tifa"}},
+ "11": {"subs": {"ACTOR": "Barret"}},
+ "12": {"text": "El hotel está por ahí... ¿no?", "subs": {"ACTOR": "Barret"}}
+}

@@ -1,0 +1,38 @@
+$UNDRS_NPC_10_0200_20900_00_mfa||ピーチクパーチクうるさいよ
+いくら叫んでも　助けは来ないよ|¡Buaaa, buaaa! Llora todo lo que quieras, que no va a venir nadie a por ti.
+$UNDRS_NPC_10_0200_21300_00_mma||ゲス様の命令で　みんな釈放したよ|El señor Gas nos ha ordenado liberarlos.
+$UNDRS_NPC_10_0200_21400_00_mma||クソ　つまんねえな|¡Bah! Se acabó lo que se daba.
+$UNDRS_NPC_10_0200_21500_00_mma||ああ～　ヒマだ|A ver qué hago ahora...
+$UNDRS_NPC_10_0200_21600_00_mma||人を商品にするのはやめるってさ
+俺は　賛成だよ|A mí me parece bien que deje de tratar a las personas como mercancía.
+$UNDRS_NPC_10_0200_22000_00_mfa||なんだい？
+アタシらは反省なんてしないよ|¿Y esa cara? Yo no me arrepiento de nada, que lo sepas.
+$UNDRS_NPC_10_0200_22100_00_mfa||釈放はゲス様の命令だ　仕方ないね|Las órdenes del señor Gas hay que cumplirlas y punto.
+$UNDRS_NPC_10_0200_4900_00_mma||お兄さん　いまヒマ？|¿Nos divertimos un rato, tío?
+$UNDRS_NPC_10_0200_5000_00_mma||う～ん　お金は持ってなさそうだね|No tienes ni un guil, ¿eh?
+$UNDRS_NPC_10_0200_5100_00_mma||キレイな顔
+ねえ　いっしょに働かない？|Ándate con ojo. Una cara tan bonita como la tuya llama mucho la atención por aquí.
+$UNDRS_NPC_10_0200_5400_00_mfa||うん　遊んでく？|¿Vienes mucho por aquí?
+$UNDRS_NPC_10_0200_5500_00_mfa||ゴールドソーサーでは味わえないこと
+したくない？|Que le den al Gold Saucer. Aquí abajo es donde está la fiesta.
+$UNDRS_NPC_10_0200_5600_00_mfa||なに見てんの　お金とるわよ|Saca una foto, si tanto te gusta mirar.
+$UNDRS_NPC_10_0200_5900_00_mma||ヒャッハー！
+ならず者の楽園へ　ようこそ|¡Os damos la bienvenida al paraíso de los bellacos!
+$UNDRS_NPC_10_0200_6000_00_mma||へへへ　俺たちグリードが
+丁重におもてなしするぜ！|¡Vais a sentiros como en casa, ya veréis!
+$UNDRS_NPC_10_0200_6100_00_mma||金はあるか　腕っぷしに自信はあるか？
+ないならいますぐ帰んな|¿Tienes dinero? ¿Sabes valerte por ti mismo? Si no, será mejor que des media vuelta.
+$UNDRS_NPC_10_0200_6200_00_mma||グリードの街へ　よく来やがった|Estás en nuestro territorio.
+$UNDRS_NPC_10_0200_6210_00_mma||死にたくなけりゃ
+俺たちのルールに従うんだな|Si quieres conservar el pellejo, tendrás que seguir las reglas.
+$UNDRS_NPC_10_0200_6300_00_mma||ヒャッホー！|
+$UNDRS_NPC_10_0200_6400_00_mma||コレルプリズンによく来たな　ベイビー
+ここは地獄よりもヘビーな楽園だぜ|¡Bienvenido a la prisión de Corel, pipiolo! Te aviso que este paraíso no es para cagaos.
+$UNDRS_NPC_10_0200_6500_00_mma||お遊びのつもりなら
+ママのところに帰んな|Si te ha entrado el acojone, más vale que te vuelvas con tu mamaíta.
+$UNDRS_NPC_10_0200_6600_00_mma||あは　あははは……|
+$UNDRS_NPC_10_0200_6700_00_mfa||ほら見て　新しい人が来たよぉ|Anda, mira. ¡Carne fresca!
+$UNDRS_NPC_10_0200_6800_00_mma||あはははは　すご～い
+チョコボ人間だぁ|¿Estás viendo lo mismo que yo? ¡Es mitad chocobo, mitad humano!
+$UNDRS_NPC_10_0200_6900_00_mfa||新しい世界に新しい人
+最高だわぁ|¡Aquí siempre pasa algo nuevo! Flipante...

@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0700_0100_00_msg": {"text": "Cloud,\nhemos llegado al hábitat del rey zu.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0200_00_msg": {"text": "Es un monstruo muy peligroso.\n¡Preparaos con mucho cuidado!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0300_00_msg": {"text": "Hemos confirmado la aparición del rey zu.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0400_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0500_00_msg": {"text": "No es de extrañar del rey de los zu: menuda presencia impone, ¿eh?", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0600_00_msg": {"text": "Los zu tienen una jerarquía clara:\nel macho de mayor tamaño pasa a ser\nel individuo llamado «rey».", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0700_00_msg": {"text": "El elegido como rey abandona la manada\ny pasa el resto de su vida en solitario.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0800_00_msg": {"text": "Una teoría dice que es para preparar el terreno\ndonde crecerá el rey de la próxima generación,\npero el motivo exacto no está claro.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_0900_00_msg": {"text": "Para desentrañar el misterio de la ecología del zu,\nos pido que os ocupéis de su exterminio e investigación.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1100_00_msg": {"text": "Confirmada una variante rara de lobo de Nibel.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1200_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1300_00_msg": {"text": "Los lobos de Nibel forman una estricta sociedad jerárquica\ny, al parecer, solo los individuos reconocidos como fuertes\ndentro de la manada albergan la llama azul.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0700_1400_00_msg": {"text": "Dicen que el lobo de Nibel con la llama\natrae la atención de su presa\nmientras el resto de la manada ataca desde el ángulo muerto.", "subs": ["MAI"]}
+}

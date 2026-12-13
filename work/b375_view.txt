@@ -1,0 +1,39 @@
+$GOLDS_NPC_10_0800_1700_00_mma||友達から聞いた話なんだけど|Mira, esto me lo contó un colega.
+$GOLDS_NPC_10_0800_1800_00_mma||深夜零時ごろ
+部屋の外から物音がしたんだって|Hacia la medianoche, empezó a oír un ruido fuera de la habitación.
+$GOLDS_NPC_10_0800_1900_00_mma||それでドアスコープを覗いてみたら
+そこには　トンベリロボがいて|Miró a través de la mirilla y vio a un tomberrobot.
+$GOLDS_NPC_10_0800_2000_00_mma||血のしたたる包丁を握りしめながら
+ゆ～っくり　ゆ～っくり……
+廊下を歩いていたんだと|Caminaba leeentamente por el pasillo con un cuchillo ensangrentado...
+$GOLDS_NPC_10_0800_2100_00_mma||マジかよ……|Venga ya...
+$GOLDS_NPC_10_0800_2200_00_mma||むかし　心ない客に壊された
+トンベリロボがいたらしい|Es que hace mucho tiempo, un huésped muy cruel despedazó a un tomberrobot.
+$GOLDS_NPC_10_0800_2300_00_mma||そいつは　夜な夜なホテルを徘徊し
+マナーの悪い客を見つけ出しては
+グサッ……グサッ……グサッ！|Y ahora este deambula por los pasillos del hotel por la noche. Si se encuentra con huéspedes maleducados... ¡Ras, raaas!
+$GOLDS_NPC_10_0800_2400_00_mma||包丁を突き刺してるって話だ|Los apuñala sin piedad.
+$GOLDS_NPC_10_0800_2500_00_mma||トンベリロボのうらみ　おっかねえな|El rencor de un tomberrobot no conoce límites.
+$GOLDS_NPC_10_0800_2600_00_mfa||聞いて　モルボルの部屋が取れたの！
+ずっと泊ってみたかったんだ|¡Por fin tengo la habitación Molbol! Hacía mil que quería alojarme en ella.
+$GOLDS_NPC_10_0800_2700_00_mfa||アメニティが全部モルボルなんだよね
+たのしみ～！|Hasta los complementos de higiene del baño son temáticos.
+$GOLDS_NPC_10_0800_2800_00_mfa||いいな～
+私は今回もマンドラゴラ|Qué suerte. Yo vuelvo a quedarme en la habitación Mandrágora.
+$GOLDS_NPC_10_0800_2900_00_mfa||悲鳴の目覚ましで早起きして
+ゴールドソーサーを楽しむつもり|Voy a ponerme el estertador bien temprano para así aprovechar al máximo el Gold Saucer.
+$GOLDS_NPC_10_0800_3000_00_mfa||いいね！|¡Buena idea!
+$GOLDS_NPC_10_0800_3010_00_mfa||さて　モルボルも取れたし
+次はどの部屋に泊まろうかな～|Después de la habitación Molbol, ¿en cuál podría alojarme?
+$GOLDS_NPC_10_0800_3100_00_mfa||ベヒーモスルームを狙いたいけど
+ファミリータイプなんだよね|Está la Bégimo, pero es para familias y vale cara.
+$GOLDS_NPC_10_0800_3200_00_mfa||あっ　じゃあいっしょに泊まろうよ
+折半すれば安くなるし|Podríamos alojarnos juntas y que cada una pague la mitad.
+$GOLDS_NPC_10_0800_3300_00_mfa||いいの？　やった
+ベヒーモスで全ルーム制覇なんだよね|¿No te importa? ¡Genial! Pillamos la Bégimo, pues.
+$GOLDS_NPC_10_0800_3400_00_sfa|ポイント交換所|私　数日前にゾンビに噛まれたんです……
+ポイントを交換するなら　いまのうちですよ|El otro día me mordió un zombi. Si quiere que le canjee sus puntos, démelos ya, antes de que sea demasiado tarde.
+$GOLDS_NPC_10_0800_3500_00_sfa|ポイント交換所|はあはあ……もうダメかも
+ゴールドポイントを　はやく……！|Creo que me queda poco tiempo... Rápido... Deme los puntos dorados...
+$GOLDS_NPC_10_0800_3600_00_sfa|ポイント交換所|私の意識があるうちに　また来てくださいね|Aproveche y visíteme pronto, antes de que ya no sea yo misma...
+$GOLDS_NPC_10_0800_3700_00_sfa|ポイント交換所|いますぐ逃げて　私がゾンビになるまえに……|Váyase ya... Me está entrando hambre de materia gris...

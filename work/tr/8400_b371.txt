@@ -1,0 +1,14 @@
+0| Y después, ¡nos vamos de copas para celebrarlo!
+1| ¡Sí!
+3| Si ganamos, pienso pedirle matrimonio a mi novia.
+4| S-sí...
+6| No sé por qué tengo la sensación\nde que vamos a perder...
+7| Aquí se compran las entradas para el Musculiseo.
+8| ¿Quiere sudar la gota gorda con un evento histórico?
+9| Si desea participar en el Musculiseo,\ndiríjase al mostrador de inscripciones.
+10| ¡Las entradas para el encuentro especial se están agotando!
+11| ¡Dese prisa si quiere asistir a tan histórico encuentro!
+12| La camiseta del director solo está a la venta aquí.
+13| También ofrecemos vasos de musculitos\npara tomarse los batidos de proteínas en condiciones.
+14| ¡Acaban de llegarnos los peluches de Stamp!
+15| ¿Quiere comprar una pareja de gordis?\nIncluye un chocobo y un moguri supergorditos.

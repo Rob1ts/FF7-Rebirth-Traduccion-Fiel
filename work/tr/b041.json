@@ -1,0 +1,15 @@
+[
+ {"t": "Me llamo Gurin. Encantado.", "s": ["Gurin"]},
+ {"t": "Hoy, por desgracia, el camión no rueda bien.\r\nNo puedo llevaros.", "s": ["Gurin"]},
+ {"t": "No te preocupes, ¡gracias de todos modos!", "s": ["Aeris"]},
+ {"t": "¿Hay algún sitio cerca donde no haya gente?", "s": ["Cloud"]},
+ {"t": "¿Un sitio en el que no haya gente?", "s": ["Gurin"]},
+ {"t": "", "s": ["Gurin"]},
+ {"t": "Bueno, cuando uno es joven se deja llevar por la pasión.", "s": ["Gurin"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Pues no hay mejor sitio que el embarcadero del marjal:\r\nno hay nadie y está tranquilo, os lo aseguro.", "s": ["Gurin"]},
+ {"t": "Si queréis, pasaos luego por mi rancho.", "s": ["Gurin"]},
+ {"t": "Ahora no puedo atenderos. Lo siento.", "s": ["Gurin"]},
+ {"t": "¡Con lo cerca que está el rancho!\r\nMaldito cacharro.", "s": ["Gurin"]},
+ {"t": "", "s": ["Barret"]}
+]

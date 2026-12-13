@@ -1,0 +1,13 @@
+0| No se puede subir a la noria\nsin entrada.
+1| Veo que traen entradas para el espectáculo de esta noche.
+2| Podrán usarlas para subir a la noria tras la función de esta noche\nde LOVELESS en el teatro de la plaza de Eventos.
+3| Espero que disfruten de la actuación.
+4| ¿Desean subir a la noria?
+5| ¿Quieres subir a la noria?
+6| Sí.
+7| No.
+8| ¡Ven, corre!
+10| ¡Vamos, sube!
+11| Mira, Cloud.\nYa viene la noria.
+12| Cloud, adelante.
+13| Tú primero...

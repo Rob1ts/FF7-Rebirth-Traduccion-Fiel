@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_05_0800_0200_00_blt": {"text": "Vamos a colocar las otras dos.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0100_00_blt": {"text": "Cuando estaba en Midgar todo era más sencillo.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0200_00_blt": {"text": "Con cargarme al gran villano, Shinra,\r\nya me bastaba.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0300_00_cld": {"text": "¿Y ahora no?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_0900_0400_00_blt": {"text": "Lo de cargarme a Shinra sigue igual, por supuesto.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0500_00_blt": {"text": "Pero ahora pienso que tanto empeño en acabar con ellos\r\nquizá era solo una forma de mirar para otro lado.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0600_00_blt": {"text": "Aparte de lo de salvar el planeta,\r\nhay cosas que debo afrontar yo mismo.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_0900_0700_00_blt": {"text": "Hablar con la gente del pueblo y con Dyne\r\nme hizo verlo.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_0100_00_blt": {"text": "No sé cómo lo verás tú, pero aunque no lo parezca\r\nyo también he cambiado.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_0200_00_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1000_0300_00_blt": {"text": "Para empezar, me sirvió el sermón que me echó Tifa\r\ncuando nos conocimos en los suburbios, por lo de Marlene.", "subs": {"ACTOR": "Barret"}},
+ "$CORLE_QST_05_1000_0500_00_cld": {"text": "¿Tifa? Qué raro.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_05_1000_0600_00_blt": {"text": "Sí... Tuvo que ser algo gordo, ¿eh?", "subs": {"ACTOR": "Barret"}}
+}

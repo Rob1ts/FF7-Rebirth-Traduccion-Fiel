@@ -1,0 +1,16 @@
+$C3230_MAIN_6100_0400_15_lud|ルード||
+$C3230_MAIN_6100_0500_00_dio|ディオ|クライマックスをより熱くするため
+サプライズゲストをお呼びいたしました|<i>Tenemos un invitado sorpresa que hará las delicias de este encuentro.</i>
+$C3230_MAIN_6100_0600_00_dio|ディオ|さあ　盛大な拍手でお迎えください|<i>Un fuerte aplauso para...</i>
+$C3230_MAIN_6100_0700_00_dio|ディオ|神羅カンパニー新社長
+ルーファウス神羅の登場です！|<i>¡el nuevo presidente de la compañía Shinra! ¡Rufus Shinra!</i>
+$C3230_MAIN_6100_0700_06_ruf|ルーファウス||
+$C3230_MAIN_6100_0700_11_lud|ルード||P-p-presidente...
+$C3230_MAIN_6100_0800_00_koc|コッチ|なななななな　なんと～
+トンでもない事態になりましたー|<i>¡Inauditooo! ¡Esto no tiene precedentes!</i>
+$C3230_MAIN_6100_0900_00_soc|ソッチ|神羅の社長が　乱入してきましたー！|<i>¡El presidente de Shinra nos honra con su presencia!</i>
+$C3230_MAIN_6100_1000_00_eln|イリーナ|社長　なにやってんですか|¿Qué pretende, señor?
+$C3230_MAIN_6100_1000_05_lud|ルード||
+$C3230_MAIN_6100_1100_00_ruf|ルーファウス|手続き上　おまえはまだ神羅の一員だ|Oficialmente, sigues siendo miembro de Shinra.
+$C3230_MAIN_6100_1200_00_ruf|ルーファウス|私が直接　クビにしてやろうと思ってな|He venido a despedirte en persona.
+$C3230_MAIN_6100_1300_00_eln|イリーナ|だからって……|Pero bueno...

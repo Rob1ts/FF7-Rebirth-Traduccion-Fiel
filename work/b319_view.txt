@@ -1,0 +1,13 @@
+$GOLDS_BOS_18_1100_3500_00_eln|イリーナ|いきます！|¡Venga!
+$GOLDS_BOS_18_1100_3600_00_lud|ルード||Nada mal.
+$GOLDS_BOS_18_1100_3700_00_lud|ルード||Bien hecho.
+$GOLDS_BOS_18_1100_3800_00_lud|ルード||Buen trabajo.
+$GOLDS_BOS_18_1100_3900_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4000_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4100_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4200_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4300_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4400_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4500_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4600_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_4700_00_eln|イリーナ||

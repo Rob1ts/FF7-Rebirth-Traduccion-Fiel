@@ -1,0 +1,20 @@
+$GOLDS_BOS_18_7000_10800_00_soc|ソッチ|さあ　追い詰められるバレット選手！|¡Barret está entre la espada y la pared!
+$GOLDS_BOS_18_7000_10900_00_koc|コッチ|苦しげな表情を見せるティファ選手！|¡Las muecas de dolor de Tifa son más que visibles!
+$GOLDS_BOS_18_7000_11000_00_koc|コッチ|ティファ選手への強烈な一撃に
+会場からブーイングが降り注ぐ～！|¡Nuestro público está indignado con el duro revés que ha sufrido Tifa!
+$GOLDS_BOS_18_7000_1100_00_soc|ソッチ|バレット選手　気合いで押していく！|¡Este Barret es imparable!
+$GOLDS_BOS_18_7000_11100_00_soc|ソッチ|ティファ選手　これは大打撃です！|¡Eso ha tenido que doler, Tifa!
+$GOLDS_BOS_18_7000_11200_00_soc|ソッチ|ティファ選手
+このダメージは無視できない！|¡No sabemos cuánto más aguantará Tifa!
+$GOLDS_BOS_18_7000_11300_00_koc|コッチ|エアリス選手　すこし苦しい状況か？|¡Aeris se ha metido en un buen apuro!
+$GOLDS_BOS_18_7000_11400_00_koc|コッチ|エアリス選手への容赦ない攻撃
+これは会場のファンが黙っていません！|¡Me temo que nuestro público está abucheando ese duro golpe a Aeris!
+$GOLDS_BOS_18_7000_11500_00_soc|ソッチ|あ～っと　これはピンチか
+エアリス選手！|¡Halaaa! ¿Será el fin para Aeris?
+$GOLDS_BOS_18_7000_11600_00_soc|ソッチ|エアリス選手
+ここは避けきれなかった～！|¡Aeris no ha sido lo bastante rápida para esquivar ese ataque!
+$GOLDS_BOS_18_7000_11700_00_koc|コッチ|レッド選手
+これはまともに食らってしまった！|¡A Red le han devuelto el mordisco!
+$GOLDS_BOS_18_7000_11800_00_koc|コッチ|わずかな油断を突かれたレッド選手！|¡Parece que han pillado a Red con la guardia bien baja!
+$GOLDS_BOS_18_7000_11900_00_soc|ソッチ|レッド選手
+一瞬の油断が悔やまれます！|¡Un despiste lo tiene cualquiera, Red!

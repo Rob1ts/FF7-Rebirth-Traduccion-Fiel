@@ -1,0 +1,14 @@
+$C3230_MAIN_3800_4000_08_cld|クラウド||
+$C3230_MAIN_3800_4000_09_yfi|ユフィ||
+$C3230_MAIN_3800_4000_11_cld|クラウド||
+$C3230_MAIN_3800_4100_00_cld|クラウド||
+$C3230_MAIN_3800_4200_00_yfi|ユフィ||
+$C3230_MAIN_3800_4200_05_cld|クラウド||
+$C3230_MAIN_3800_4200_07_yfi|ユフィ||
+$C3230_MAIN_3800_4200_09_cld|クラウド||
+$C3230_MAIN_3800_4200_13_cld|クラウド||
+$C3230_MAIN_3800_4300_00_yfi|ユフィ|次　あいつと会ったら　どうするべき？|<i>Si le vuelvo a ver, ¿qué crees que debería hacer?</i>
+$C3230_MAIN_3800_4400_00_cld|クラウド|そのときはそのとき
+たぶん　それが正解だ|<i>Lo sabrás cuando llegue el momento. Mejor no darle muchas vueltas.</i>
+$C3230_MAIN_3800_4400_04_yfi|ユフィ||
+$C3230_MAIN_3800_4400_06_yfi|ユフィ||

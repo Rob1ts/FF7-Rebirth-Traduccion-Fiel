@@ -1,0 +1,13 @@
+0| Vamos, ¡que sepan lo que es bueno!
+1| Buen trabajo, ¡seguid así!
+2| No queda ninguna nave en pie. ¡Impresionante!
+3| ¡Tenéis una puntería excelente!
+4| Objetivos aniquilados. ¡Preparaos para el próximo asalto!
+5| Ha sido un trabajo encomiable.
+6| ¡Habéis diezmado las fuerzas enemigas!
+7| La victoria está al alcance de la mano.\n¡Pronto volveremos a casa!
+8| El universo es vasto y hermoso.\nEs nuestra responsabilidad protegerlo.
+9| ¡¿Estás bien?!
+10| ¡Nunca pierdas de vista al enemigo!
+11| ¿Puedes seguir adelante?
+12| El chasis ha sufrido graves daños. ¡Espabila!

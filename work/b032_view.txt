@@ -1,0 +1,15 @@
+$C2610_MAIN_1800_0700_00_blt|バレット|あと　動物１|Y un animal.
+$C2610_MAIN_1800_0700_05_sma|フロント||
+$C2610_MAIN_1800_0800_00_sma|フロント|ペット様は　どういった種類でしょうか？|¿De qué animal se trataría, si son tan amables?
+$C2610_MAIN_1800_0900_00_blt|バレット||
+$C2610_MAIN_1800_1000_00_cld|クラウド|男３　女３で頼む|Ha querido decir tres hombres y tres mujeres.
+$C2610_MAIN_1800_1100_00_sma|フロント|かしこまりました　それでは――|De acuerdo, como gusten...
+$C2610_MAIN_1800_1100_05_sma|フロント||
+$C2610_MAIN_1800_1200_00_sma|フロント|申し訳ございません
+本日　満室になっております|Vaya, siento comunicarles que hoy tenemos todo completo.
+$C2610_MAIN_1800_1200_05_cld|クラウド||
+$C2610_MAIN_1800_1300_00_blt|バレット|んだよ　ほかの宿は？|Vaya tela... ¿Hay más hoteles?
+$C2610_MAIN_1800_1400_00_sma|フロント|申し訳ありません|Por desgracia...
+$C2610_MAIN_1800_1410_00_sma|フロント|本日　ゴールドソーサーにある
+すべてのホテルが満室となっております|no hay ninguno disponible para hoy en el Gold Saucer.
+$C2610_MAIN_1800_1500_00_blt|バレット||¿Cómo?

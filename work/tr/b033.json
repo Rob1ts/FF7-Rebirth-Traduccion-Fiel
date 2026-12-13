@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Barret"]},
+ {"t": "¡Queda claro!", "s": ["Barret"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Red XIII"]},
+ {"t": "¡Bien, toca largarse!", "s": ["Barret"]},
+ {"t": "¿Es un callejón sin salida?", "s": ["Tifa"]},
+ {"t": "Corre el aire. Por aquí.", "s": ["Red XIII"]},
+ {"t": "Ahora me toca a mí.", "s": ["Barret"]}
+]

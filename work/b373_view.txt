@@ -1,0 +1,25 @@
+$GOLDS_NPC_10_0700_1800_00_mfa||ゴンドラ　楽しみだね|Tengo muchas ganas de subirme a la noria.
+$GOLDS_NPC_10_0700_1900_00_mfa||並びながら　おしゃべりしてる時が
+いっちばん楽しいかも|A mí lo que me gusta es la emoción de la espera.
+$GOLDS_NPC_10_0700_2000_00_mfa||やっぱり　カップルが多いね|¡Sabía que iba a haber un montón de parejas!
+$GOLDS_NPC_10_0700_2100_00_mfa||ドキドキしてきた……|Qué nervios me están entrando...
+$GOLDS_NPC_10_0700_2200_00_mfa||まあ　ゴンドラは外せないよね|La noria es parada obligatoria.
+$GOLDS_NPC_10_0700_2300_00_mfa|||<i>¡Les doy la bienvenida a la plaza de la Noria!</i>
+$GOLDS_NPC_10_0700_2400_00_mfa|||<i>Les llevaremos a lo más alto para ofrecerles unas vistas espectaculares.</i>
+$GOLDS_NPC_10_0700_2500_00_mfa|||<i>Será un viaje para el recuerdo. Uno a rebosar de colores y luces.</i>
+$GOLDS_NPC_10_0700_2600_00_mfa|||<i>En la noria pueden montarse con sus seres queridos, sus amigos, su familia...</i>
+$GOLDS_NPC_10_0700_2700_00_mfa|||<i>Tienen todo un mundo por descubrir en las alturas. ¡Uno dorado que podrán admirar junto a sus seres más queridos!</i>
+$GOLDS_NPC_10_0700_2800_00_mma|スタッフ|ゴンドラに揺られながら
+ステキな思い出を作ってみませんか？|La noria es una experiencia inolvidable; ¡el mejor de los recuerdos!
+$GOLDS_NPC_10_0700_2900_00_mma|スタッフ|さあ　恋人の手をとって
+黄金の景色を巡る旅に出かけましょう|Disfrutarán en compañía de un maravilloso viaje por paisajes dorados.
+$GOLDS_NPC_10_0700_3000_00_mfa|スタッフ|ゴンドラの旅に出る準備は
+整いましたか？|¿Todo listo para subir a la noria?
+$GOLDS_NPC_10_0700_3100_00_mfa|スタッフ|大切な人との特別な時間を
+お楽しみください|Vivirán momentos inolvidables junto a sus seres queridos.
+$GOLDS_NPC_10_0700_3200_00_sma|ポイント交換所|ポイントで　恋人へのプレゼントを
+購入されてみてはいかがでしょう？|Con estos puntos, puede comprarle un bonito regalo a esa persona tan especial.
+$GOLDS_NPC_10_0700_3300_00_sma|ポイント交換所|ゴールドポイントをご利用ですか？|¿Desea canjear sus puntos dorados?
+$GOLDS_NPC_10_0700_3400_00_sma|ポイント交換所|ゴンドラに乗って
+ステキな思い出を作ってくださいね|Dese una vuelta en la noria. Le aseguro que lo pasará de maravilla.
+$GOLDS_NPC_10_0700_3500_00_sma|ポイント交換所|引き続き　ゴールドソーサーをお楽しみください|Espero de corazón que esté disfrutando del Gold Saucer.

@@ -1,0 +1,15 @@
+[
+ {"t": "Muy bien, ahora brilla más, ¿eh?\r\nHasta el arma parece sonreír.", "s": ["Armero"]},
+ {"t": "De ahora en adelante, personalízala\r\ncon regularidad.", "s": ["Armero"]},
+ {"t": "Ya que estás,\r\néchale un ojo a mi mercancía.", "s": ["Armero"]},
+ {"t": "Y nada, cuida bien del arma.", "s": ["Armero"]},
+ {"t": "¡Hombre, muchacho! ¿Qué tal va todo?", "s": ["Armero"]},
+ {"t": "Bienvenido, tómate tu tiempo.", "s": ["Armero"]},
+ {"t": "Aquí tengo mercancía de la buena.", "s": ["Armero"]},
+ {"t": "Gracias.", "s": ["Armero"]},
+ {"t": "Vuelve cuando quieras.", "s": ["Armero"]},
+ {"t": "Pues nada, ve con cuidado.", "s": ["Armero"]},
+ {"t": "Lo siento, todavía estamos preparando la torre.", "s": ["Empleado"]},
+ {"t": "Vuelva dentro de un rato.", "s": ["Empleado"]},
+ {"t": "Dicen que aún no está lista.\r\nCloud, ¿por qué no vas a hacer tus cosas mientras?", "s": ["Aeris"]}
+]

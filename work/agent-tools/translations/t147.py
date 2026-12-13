@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1100_3700_00_ttv": "¡Madame M desmenuza al rival\r\ncon un manejo de cartas sensual!",
+    "$C2310_MAIN_1100_3800_00_ttv": "Andreas\r\n¡una destreza hermosa, excelente!",
+    "$C2310_MAIN_1100_3900_00_ttv": "¡Andreas esboza\r\nuna sonrisa desafiante!",
+    "$C2310_MAIN_1100_4000_00_ttv": "Andreas desconcierta\r\ncon unos pasos elegantes.",
+    "$C2310_MAIN_1100_4100_00_ttv": "Chadley\r\nsus precisos cálculos están dando frutos.",
+    "$C2310_MAIN_1100_4200_00_ttv": "Chadley\r\nno se le ve la mínima falta de atención.",
+    "$C2310_MAIN_1100_4300_00_ttv": "Chadley\r\n¡la simulación no tiene ni un error!",
+    "$C2310_MAIN_1100_4400_00_ttv": "Regina maneja a su rival a su antojo.",
+    "$C2310_MAIN_1100_4500_00_ttv": "¡Regina acaba de hacer una jugada asombrosa!",
+    "$C2310_MAIN_1100_4600_00_ttv": "Regina\r\n¡su actuación es tan buena como decían los rumores!",
+    "$C2310_MAIN_1100_4700_00_ttv": "La capacidad de Regina\r\nno tiene fondo.",
+    "$C2310_MAIN_1100_4800_00_ttv": "Regina\r\nya está segura de su victoria.",
+    "$C2310_MAIN_1100_4900_00_ttv": "Aeris está acorralada...",
+}

@@ -1,0 +1,24 @@
+$GOLDE_QST_01_0200_0900_00_sys||七番街について|Sobre el sector 7.
+$GOLDE_QST_01_0200_1000_00_sys||質問はない|No preguntar nada.
+$GOLDE_QST_01_0200_1100_00_rez|レズリー|彼女の名前は　マールっていうんだ|Se llama Mara.
+$GOLDE_QST_01_0200_1200_00_rez|レズリー|ウォール・マーケットであんたらと別れたあと
+俺はまず　マールの知り合いを当たってみたんだ|Después de dejaros en el mercado Muro, me puse a preguntar a sus conocidos por si sabían algo.
+$GOLDE_QST_01_0200_1300_00_rez|レズリー|ただ　当然
+コルネオから逃げた女の情報を|Pero ella había logrado escapar de Don Corneo...
+$GOLDE_QST_01_0200_1400_00_rez|レズリー|コルネオの手下だった男に
+教えてくれるワケもなくてね|y yo trabajaba para él, así que ni de coña iban a soltar prenda.
+$GOLDE_QST_01_0200_1500_00_rez|レズリー|なんとか　ミッドガルの外に出たって
+情報だけを手に入れて|Al final me enteré de que se había ido de Midgar.
+$GOLDE_QST_01_0200_1510_00_rez|レズリー|それからは　街を転々としながら
+地道な聞き込みさ|Y ahora me paso todo el día preguntando de sitio en sitio, a ver si doy con ella.
+$GOLDE_QST_01_0200_1600_00_rez|レズリー|ウォール・マーケットは　アニヤンたちが
+七番街の避難所として開放した結果|Andreas y compañía lo abrieron a los refugiados del sector 7.
+$GOLDE_QST_01_0200_1610_00_rez|レズリー|ずいぶんと人が増えて
+さらに騒がしい街になってるよ|Ahora hay mucha más gente y está todo un poco patas arriba.
+$GOLDE_QST_01_0200_1700_00_rez|レズリー|ただ　コルネオの力を失って
+神羅とのパイプもなくなったからな|Don Corneo ha caído en desgracia, y nadie más tiene enchufe con Shinra para conseguir favores.
+$GOLDE_QST_01_0200_1800_00_rez|レズリー|正直なところ
+いつ潰されてもおかしくない状態だ|Sinceramente, no sé cuánto tiempo aguantará.
+$GOLDE_QST_01_0200_1810_00_rez|レズリー|マムが動いてくれているらしいが
+どうなるかな|He oído que Madame M intenta poner orden, pero ¿quién sabe si podrá?
+$GOLDE_QST_01_0200_1900_00_rez|レズリー|七番街は……まだまだ先が見えない状態だ|El sector 7... Por ahora, la situación pinta bastante mal.

@@ -1,0 +1,13 @@
+$C2630_MAIN_4500_0100_00_blt|バレット|ここに　ダインがいんのか|¿Has dicho que Dyne está aquí?
+$C2630_MAIN_4500_0200_00_cld|クラウド|そのはずだ|Supuestamente.
+$C2630_MAIN_4500_0300_00_blt|バレット||
+$C2630_MAIN_4500_0400_00_blt|バレット|オレひとりで　話をさせてくれ|Creo que es mejor que vaya yo solo.
+$C2630_MAIN_4500_0500_00_tif|ティファ|でも……|Pero...
+$C2630_MAIN_4500_0600_00_cld|クラウド|わかった|Adelante.
+$C2630_MAIN_4600_0000_07_dyn|ダイン||
+$C2630_MAIN_4600_0100_00_blt|バレット|ダイン……なのか|Dyne... ¿eres tú?
+$C2630_MAIN_4600_0100_05_dyn|ダイン||
+$C2630_MAIN_4600_0200_00_dyn|ダイン|へえ　懐かしい声だ……|Reconozco esa voz...
+$C2630_MAIN_4600_0300_00_blt|バレット|ダイン！|¡Dyne!
+$C2630_MAIN_4600_0310_00_blt|バレット|待ってろ　いま助けてやる|Aguanta, voy a sacarte de ahí.
+$C2630_MAIN_4600_0310_05_blt|バレット||

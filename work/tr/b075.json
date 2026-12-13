@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Hombre de la capa negra"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "", "s": ["Barret"]},
+ {"t": "Espero que estén bien.", "s": ["Tifa"]},
+ {"t": "Ya.", "s": ["Cloud"]},
+ {"t": "Pero más vale no meterse demasiado.", "s": ["Cloud"]}
+]

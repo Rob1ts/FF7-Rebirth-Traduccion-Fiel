@@ -1,0 +1,14 @@
+{
+ "$CORLE_QST_06_1100_0600_03_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_0600_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1100_0700_00_mry": {"text": "El alcalde, aunque parezca inofensivo, es un veterano más malo que la tiña.", "subs": {"ACTOR": "Mireia"}}, "$CORLE_QST_06_1100_0800_00_mry": {"text": "Las he pasadas canutas, chica.\r\nHay que elegir bien a quién intentas timar.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_0900_00_kre": {"text": "¡Sí, sí, ya lo sé!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1000_00_mry": {"text": "Pues no lo sabes. No te enteras de nada.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_1100_00_kre": {"text": "¡Hago lo que puedo!\r\nYa sé que a veces no me sale bien...", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1200_00_kre": {"text": "Siempre igual, abuela.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1300_00_kre": {"text": "Me tratas como a una niña\r\ny no paras de criticar todo lo que hago.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_1400_00_mry": {"text": "", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_1410_00_mry": {"text": "Kyrie, te lo digo\r\npor tu bien.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_1500_00_mry": {"text": "Con el tiempo\r\nquiero que seas la sucesora del Ángel del Barrio.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_1600_00_yfi": {"text": "Yo entiendo cómo se siente Kyrie.", "subs": {"ACTOR": "Yuffie"}}
+}

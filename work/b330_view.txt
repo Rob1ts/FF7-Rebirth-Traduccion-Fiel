@@ -1,0 +1,23 @@
+$GOLDS_BOS_18_7000_2700_00_soc|ソッチ|ヒュ～
+ユフィ選手　軽やかに攻め込みます！|¡Yuffie ataca a toda velocidad, visto y no visto!
+$GOLDS_BOS_18_7000_2800_00_soc|ソッチ|ユフィ選手　爆発力を見せつけます！|¡No hay quien pare a Yuffie, y pobre del que lo intente!
+$GOLDS_BOS_18_7000_2900_00_koc|コッチ|ニャンと　ケット・シー選手
+渾身のネコパーンチ！|¡De miau en miau, y lucha porque le toca! ¡Allá va Cait Sith!
+$GOLDS_BOS_18_7000_3000_00_koc|コッチ|ケット・シー選手
+その一撃はホンモノです！|Cuando Cait Sith enseña las garras, ¡ya no hay tutía!
+$GOLDS_BOS_18_7000_3100_00_soc|ソッチ|ケット・シー選手
+ニャニャーンと襲いかかります！|Mal asunto: ¡a Cait Sith se le están empezando a erizar los bigotes!
+$GOLDS_BOS_18_7000_3200_00_soc|ソッチ|ケット・シー選手の
+強烈なツッコミが入ったー！|Cait Sith puede leer el futuro... ¡y el de su rival lo ve muy negro!
+$GOLDS_BOS_18_7000_3300_00_koc|コッチ|お～っと　これは効いているようだ！|¡Halaaa! ¡Eso ha tenido que picar!
+$GOLDS_BOS_18_7000_3400_00_koc|コッチ|相手の弱みにつけ込むディオ軍団！
+一撃一撃が　ぬかりありません|¡La tropa de Dio sabe de qué pie cojean sus rivales, y no tiene piedad!
+$GOLDS_BOS_18_7000_3500_00_soc|ソッチ|ディオ軍団
+相手の弱点にジャストミート！|¡La tropa de Dio se sabe los puntos débiles de sus rivales al dedillo!
+$GOLDS_BOS_18_7000_3600_00_soc|ソッチ|相手の弱みを的確に突いていく
+ディオ軍団！|¡La tropa de Dio sabe dar donde más duele!
+$GOLDS_BOS_18_7000_3700_00_dio|ディオ|ナイスヒット　これは計算の上だね|Un ataque excelente. Sin duda, muy bien calculado.
+$GOLDS_BOS_18_7000_3800_00_dio|ディオ|相手の弱点を見抜き　攻める
+実にスマートな戦い方だ|Atacar los puntos débiles del oponente es la mejor estrategia.
+$GOLDS_BOS_18_7000_3900_00_koc|コッチ|う～ん……
+これはイマイチ効いていないようです|Buf... Lo han intentado, pero ¡menudo batacazo!

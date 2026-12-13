@@ -1,0 +1,80 @@
+{
+ "0": {
+  "text": "Bueno, en ese caso...",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "1": {
+  "text": "Pero gracias por preocuparte.\r\n¡Divertíos!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "2": {
+  "text": "¡Cloud!",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "4": {
+  "text": "¿Qué?",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "5": {
+  "text": "Uy, ¿una cita?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "6": {
+  "text": "¡Qué va!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "7": {
+  "text": "Jolín, pues que un bellezón te saque a pasear...\r\n¡Yo en tu lugar, estaría rojo como un tomate!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "8": {
+  "text": "Yo sé que eres un buenazo y me vas a regalar\r\nuna materia o dos, ¿a que sí?",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "9": {
+  "text": "¡Ha sido a la fuerza!",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "10": {
+  "text": "Qué quejica. ¡Estás en la mejor compañía!",
+  "subs": {
+   "ACTOR": "Yuffie"
+  }
+ },
+ "11": {
+  "text": "Es que ya me tiene mareado.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "Yo os veo muy bien.",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "3": {
+  "text": "¿Mmm? ¿Nada? ¿Nadatita...?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ }
+}

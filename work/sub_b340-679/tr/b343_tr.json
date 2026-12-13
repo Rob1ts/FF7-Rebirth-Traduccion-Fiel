@@ -1,0 +1,15 @@
+{
+ "$WORLD_MGV_01_0600_4500_00_msg": {"text": "El basilisco cambia el color de su cuerpo,\nse vuelve invisible, se acerca a su presa y la devora.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4600_00_msg": {"text": "Por lo visto, Shinra también investiga\nesta capacidad de camuflaje.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4700_00_msg": {"text": "Además, la variante rara no solo se vuelve invisible:\ntambién adapta las propiedades de su piel\na la temperatura, la humedad y la luz,\ncomo si se amoldara a los cambios del entorno.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4800_00_msg": {"text": "¡Todo un ninja de Cosmo Canyon!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_4900_00_msg": {"text": "¡Aguzad la vista para que no os engañe\ny sigamos con la investigación!", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5000_00_msg": {"text": "Confirmada una variante rara de gólem.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5100_00_msg": {"text": "Empezamos con la guía.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5200_00_msg": {"text": "En realidad, el gólem\nno es un ser vivo.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5300_00_msg": {"text": "Es un muñeco de barro sin voluntad\nque se mueve gracias al flujo vital.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5400_00_msg": {"text": "Se cree que fue creado hace muchísimo tiempo\ncon la tecnología de los antiguos.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5500_00_msg": {"text": "Sin embargo, aún no está claro\npor qué los antiguos dejaron aquí\nsus gólems.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5600_00_msg": {"text": "Con los años, tras perder a su dueño,\nlas impurezas del flujo vital se acumularon\nen los gólems, que se han vuelto\nmás violentos cada año.", "subs": ["MAI"]},
+ "$WORLD_MGV_01_0600_5700_00_msg": {"text": "Los daños a los habitantes de la zona son graves.\nOs pido que os ocupéis de su exterminio e investigación.", "subs": ["MAI"]}
+}

@@ -1,0 +1,14 @@
+0| ¡Cloooud!
+1| ¡No me mires así!\nHe buscado a Dio por todas partes, pero nada.
+2| Bueno, ¿qué? ¿Una partidita?
+3| <color=yellow>【3D BATALLA】</color>\n¿Quieres jugar contra Yuffie?
+4| Sí.
+5| No.
+6| ¿Qué, quieres intentarlo?
+7| ¡Ya verás qué caña!
+8| No está naaada mal.
+9| ¡Jolín! Dame un respiro...
+10| Bueno, al menos lo has intentado.
+11| Te puedo enseñar si quieres.
+12| Damas y caballeros, ¿han visto ya\nel avance del encuentro especial?
+13| ¡¿Se alzará la tropa de Dio con la victoria?!

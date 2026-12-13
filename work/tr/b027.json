@@ -1,0 +1,15 @@
+[
+ {"t": "¡¿Alguien más ha visto a algún sospechoso?!\r\nQuien lo haya visto, que lo reporte de inmediato.", "s": ["Soldado de búsqueda"]},
+ {"t": "¡¿Todavía no los han encontrado?! ¡Dad prisa!", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Sí, señor!", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Tú! ¿Por qué has huido?", "s": ["Soldado de búsqueda"]},
+ {"t": "Es que me estabais persiguiendo...", "s": ["Vecino de Kalm"]},
+ {"t": "Muy sospechoso. ¡¿Qué escondes?!", "s": ["Soldado de búsqueda"]},
+ {"t": "En estos momentos estamos registrando el interior del local.", "s": ["Soldado de búsqueda"]},
+ {"t": "¡Que no entre nadie!", "s": ["Soldado de búsqueda"]},
+ {"t": "Lo sentimos, pero\r\nnecesitamos su colaboración.", "s": ["Soldado de búsqueda"]},
+ {"t": "¿Pero qué pasa ahora?", "s": ["Vecina de Kalm"]},
+ {"t": "¡No repliques y enséñame tu documentación de una vez!", "s": ["Soldado de búsqueda"]},
+ {"t": "Quienes reventaron los reactores de mako de Midgar\r\nfuisteis vosotros, ¿verdad?", "s": ["Broden"]},
+ {"t": "", "s": ["Cloud"]}
+]

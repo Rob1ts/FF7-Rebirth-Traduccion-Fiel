@@ -1,0 +1,14 @@
+$C3230_MAIN_6300_0700_00_cld|クラウド|放っておこう　それよりも|Es mejor así. Hay cosas más importantes...
+$C3230_MAIN_6300_0800_00_art|エアリス|ケット・シー　だよね|Como Cait, ¿no?
+$C3230_MAIN_6300_0900_00_cld|クラウド|捕まえるぞ|Eso es.
+$C3230_MAIN_6300_0900_07_art|エアリス||
+$C3230_MAIN_6300_1000_00_koc|コッチ|お～っと　これはまさかの展開だー！|<i>¡Hala! ¡Qué resultado más inesperado!</i>
+$C3230_MAIN_6300_1100_00_soc|ソッチ|なんと　両者試合放棄
+リングアウトで　試合終了となりました！|<i>Ambos luchadores han abandonado, ¡así que se acabó lo que se daba!</i>
+$C3230_MAIN_6300_1100_05_tif|ティファ||
+$C3230_MAIN_6300_1100_07_art|エアリス||
+$C3230_MAIN_6300_1200_00_tif|ティファ|みんな　どこに行ったんだろ|¿Dónde se habrán metido?
+$C3230_MAIN_6300_1300_00_art|エアリス|ケット・シー　探そう！|Centrémonos en Cait.
+$C3230_MAIN_6500_0090_00_art|エアリス|外はみんなにまかせて　このへん探そ|Ya se ocupan los demás del exterior. Busquemos por aquí.
+$C3230_MAIN_6500_0100_00_art|エアリス|ケット・シー　探そう？|Deberíamos buscar a Cait.
+$C3230_MAIN_6500_0200_00_tif|ティファ|キーストーンを取り戻さないと|Tenemos que recuperar la piedra como sea.

@@ -1,0 +1,17 @@
+$C2620_MAIN_6900_2000_00_tif|ティファ|バレットは　よく暴れるけど
+こんな　ひどいことはしません|Barret suele perder los estribos, pero nunca haría algo así.
+$C2620_MAIN_6900_2100_00_dio|ディオ|その言葉を信じたいが……|Me gustaría creerte, de veras...
+$C2620_MAIN_6900_2200_00_dio|ディオ|今日　こんなものが配られてね|Mirad, hoy nos ha llegado esto.
+$C2620_MAIN_6900_2300_00_tif|ティファ|それは……|Pero...
+$C2620_MAIN_6900_2400_00_cld|クラウド|犯人は　バレットじゃない|No ha sido Barret.
+$C2620_MAIN_6900_2500_00_dio|ディオ|ほう　根拠は？|¿Puedes demostrarlo?
+$C2620_MAIN_6900_2600_00_cld|クラウド|先に監視カメラを壊すなんて　らしくない|Para empezar, él no destruiría las cámaras de vigilancia.
+$C2620_MAIN_6900_2700_00_cld|クラウド|仮に　こんな事件を起こすなら
+なにか理由があるはずで|Suponiendo, hipotéticamente, que tuviera motivos para abrir fuego...
+$C2620_MAIN_6900_2710_00_cld|クラウド|それなら　やっぱり
+カメラを壊すなんて……しない|querría dejar constancia de esa motivación. No destruiría las cámaras.
+$C2620_MAIN_6900_2710_05_tif|ティファ||
+$C2620_MAIN_6900_2800_00_dio|ディオ|いい　いいぞ
+美しい友情は大好物だ！|Hermoso discurso. La amistad es lo más sagrado que hay.
+$C2620_MAIN_6900_2900_00_dio|ディオ|でも　これは大事件だ|Sin embargo, esto es muy grave.
+$C2620_MAIN_6900_2910_00_dio|ディオ|それだけで　無罪放免というわけにはいかない|No puedo fiarme de vuestra palabra.

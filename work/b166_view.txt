@@ -1,0 +1,18 @@
+$C3210_MAIN_2710_0300_00_mfa|スタッフ|観劇とあわせて
+体験してみてはいかがでしょう|Diría que, junto con el teatro, es el mayor espectáculo que ofrecemos.
+$C3210_MAIN_2800_0100_00_red|レッドXIII|クラウド
+このあたりにディオはいないよ|Ah, Cloud. No hay ni rastro de Dio.
+$C3210_MAIN_2800_0200_00_cld|クラウド|そうか|Vaya.
+$C3210_MAIN_2800_0210_00_cld|クラウド|レースか？|¿Te gustan las carreras?
+$C3210_MAIN_2800_0300_00_red|レッドXIII|うん　オイラも出てみたいなあ|Sí. ¡Me encantaría participar!...
+$C3210_MAIN_2800_0400_00_cld|クラウド|乗るのか？　走るのか？|¿Como jinete? ¿O haciendo de chocobo?
+$C3210_MAIN_2800_0500_00_red|レッドXIII|う～ん　どっちも！|Me da un poco igual.
+$C3210_MAIN_2800_0600_00_red|レッドXIII|みんなにあわせて歩くから
+最近　体がなまってるんだよね|Estoy desentrenado porque me he acostumbrado a ir a vuestro ritmo...
+$C3210_MAIN_2810_0100_00_mma|スタッフ|チョコボレースをお楽しみ中の皆様|¡Atención, entusiastas de las carreras de chocobos!
+$C3210_MAIN_2810_0200_00_mma|スタッフ|チョコボたちにも負けずとも劣らないホットな戦いが
+バトルスクエアで明日開催されます|Mañana se librará uno de los encuentros más emocionantes en la plaza de Combate.
+$C3210_MAIN_2810_0210_00_mma|スタッフ|プライドを懸けたこのスペシャルマッチ
+ぜひとも　お見逃しなく！|¡No se lo pierdan, pues está en juego cierto honor!
+$C3210_MAIN_2900_0100_00_yfi|ユフィ|忙しいから　あとにしてくれる？|¿No ves que estoy ocupada? Luego hablamos.
+$C3210_MAIN_2900_0200_00_cld|クラウド|そうか　悪かったな|Claro, perdona.

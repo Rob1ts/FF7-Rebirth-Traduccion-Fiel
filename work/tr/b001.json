@@ -1,0 +1,15 @@
+[
+ {"t": "La verdad de hace cinco años es lo de menos.\r\nNosotros hemos luchado contra Sephiroth en Midgar.", "s": ["Cloud"]},
+ {"t": "Ese tipo está vivo.", "s": ["Cloud"]},
+ {"t": "¿Vivo? ¿O simplemente está ahí?", "s": ["Aeris"]},
+ {"t": "¿Por qué habrá aparecido justo ahora?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "¿Qué habrá hecho durante estos cinco años?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Sephiroth ha retomado lo que empezó aquel día.", "s": ["Cloud"]},
+ {"t": "Sigue con su plan de recuperar el planeta junto a Jenova\r\ny convertirse en su amo y señor.", "s": ["Cloud"]},
+ {"t": "¿Después de cinco años?", "s": ["Tifa"]},
+ {"t": "Perdona que insista,\r\npero es que le doy vueltas...", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Barret"]}
+]

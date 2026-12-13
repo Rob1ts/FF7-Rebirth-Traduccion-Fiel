@@ -1,0 +1,34 @@
+$UNDRS_NPC_10_0400_1710_00_mma||でもよ　ゲスパーティーって
+５人組じゃないとダメだろ？|Oye, pero ¿no hay que estar en un equipo de cinco para participar?
+$UNDRS_NPC_10_0400_1800_00_mma||そうなのか？|¿De verdad?
+$UNDRS_NPC_10_0400_1810_00_mma||クソ　せっかくジョーカーと戦えると
+思ったけど　あきらめるしかないか|¡Joder, macho! Tenía muchas ganas de luchar contra el comodín de Gas.
+$UNDRS_NPC_10_0400_1900_00_mma||俺が５人　集めてやろうか|¿Te ayudo a encontrar equipo?
+$UNDRS_NPC_10_0400_2000_00_mma||大丈夫　大丈夫！
+すご～く残念だけどあきらめるよ|Nah, no te molestes. Me da pena, pero es un jaleo.
+$UNDRS_NPC_10_0400_3500_00_mma||あいつら　強すぎてやる気しねえ|Esta gente es muy fuerte. Creo que paso.
+$UNDRS_NPC_10_0400_3600_00_mma||流れ者のバウターらしいな|Parece que son tahúres ambulantes.
+$UNDRS_NPC_10_0400_3700_00_mma||誰かヤツらを負かしてくれねえかな|Ojalá alguien les diera una buena lección.
+$UNDRS_NPC_10_0400_4000_00_mfa||つまんないな～|Me aburro como una ostra...
+$UNDRS_NPC_10_0400_4100_00_mfa||あいつら　早く帰ってくれないかな|A ver si se largan ya de una vez.
+$UNDRS_NPC_10_0400_4200_00_mfa||強すぎると
+賭けが成立しないのよね|No me arriesgo a apostar con tahúres tan fuertes.
+$UNDRS_NPC_10_0400_8000_00_mma||今日は　どんなヤツが
+血祭りになるかな～！|¡A ver a quién muelen a palos hoy!
+$UNDRS_NPC_10_0400_8100_00_mma||悲鳴を聞いてると
+心が安らぐんだよな|Oír gritos de dolor me relaja que no veas.
+$UNDRS_NPC_10_0400_8200_00_mma||ここで育成されたモンスターを買いに
+世界中から　バイヤーが集まるって話だ|Vienen compradores de todo el mundo hasta aquí para adquirir bestias.
+$UNDRS_NPC_10_0400_8300_00_mma||ハハ　やっちまえ
+やられちまえ！|¡Dale ahí! ¡Dale fuerteee!
+$UNDRS_NPC_10_0400_8500_00_mfa||アタシ　モンスターの飼育員を
+目指してんの|¡Estoy formándome para ser criadora de bestias!
+$UNDRS_NPC_10_0400_8600_00_mfa||さあ　アンタの悲鳴を聞かせてよ|¡Grita más, que no te oigo bien!
+$UNDRS_NPC_10_0400_8700_00_mfa||骨は拾ってやるよ　残ってたらね|¡Yo me encargo de recoger tus huesos! ¡Si es que queda alguno!
+$UNDRS_NPC_10_0400_9000_00_mma||ゲスパーティー　イイぃ！|¡Un hurra por el equipo de Gas!
+$UNDRS_NPC_10_0400_9100_00_mma||フォウ！|
+$UNDRS_NPC_10_0400_9300_00_mma||ジョーカーを味わいな|¡Cómete ese comodín!
+$UNDRS_NPC_10_0400_9500_00_mfa||ゲスパーティーへ　ようこそ！|¡Ahí va el equipo de Gas!
+$UNDRS_NPC_10_0400_9600_00_mfa||フォウ！|
+$UNDRS_NPC_10_0400_9700_00_mfa||アハハハ　がんばってね！|¡Buena suerte!
+$UNDRS_NPC_10_0500_0100_00_mma||ヒャッハー！|

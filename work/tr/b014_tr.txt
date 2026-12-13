@@ -1,0 +1,13 @@
+L2: Sephiroth
+L4: Sephiroth
+L6: Sephiroth
+L8: Sephiroth
+L10: Sephiroth
+L12: Sephiroth
+L14: Sephiroth
+L16: Sephiroth
+L18: Sephiroth
+L20: Sephiroth
+L22: Sephiroth
+L24: Sephiroth
+L26: Sephiroth

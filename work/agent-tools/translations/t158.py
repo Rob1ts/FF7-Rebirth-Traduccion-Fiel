@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_2300_0600_00_mom": "Me gustaría decir que viajo, pero he venido por trabajo.",
+    "$C2310_MAIN_2300_0700_00_mom": "En Midgar los negocios ya no dan para más,\r\nasí que vengo a saludar a los empresarios de Costa del Sol.",
+    "$C2310_MAIN_2300_0800_00_cld": "Ya veo.",
+    "$C2310_MAIN_2300_0900_00_mom": "Y se acabó hablar de cosas deprimentes.\r\n¿Qué tal si nos animamos con una partida?",
+    "$C2310_MAIN_2300_1000_00_mom": "¿Te apetece jugar a las cartas?",
+    "$C2310_MAIN_2300_1010_00_mom": "¿Te apetece jugar a las cartas?",
+    "$C2310_MAIN_2400_0100_00_mom": "Bueno, ¿con qué empiezo?",
+    "$C2310_MAIN_2400_0200_00_mom": "Así, masajeando...",
+    "$C2310_MAIN_2400_0300_00_mom": "¿No notas algo aquí?",
+    "$C2310_MAIN_2400_0400_00_mom": "Oh, parece que no se te da nada bien.",
+    "$C2310_MAIN_2400_0500_00_mom": "Parece que la suerte ha venido a mí.",
+    "$C2310_MAIN_2400_0600_00_mom": "Esta la gano yo.",
+    "$C2310_MAIN_2400_0700_00_mom": "¿Me habrá abandonado la suerte?",
+}

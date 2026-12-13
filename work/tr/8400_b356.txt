@@ -1,0 +1,16 @@
+0| Ya no se puede acceder.
+1| ¡Venga ya! ¿No me puedo subir a la noria?
+2| ¡Parece ser que se celebra un encuentro especial\nen el Musculiseo!
+3| ¿Contra quién se enfrenta el director Dio?
+4| ¿Corneo? ¿Don Corneo del mercado Muro?
+5| Pues mañana voy a la plaza de Combate sí o sí.
+6| El director y Don Corneo se disputan\ncómo se llamará el Gold Saucer.
+7| ¡Yo voy a animar a Dio seguro!
+8| ¡La plaza de Combate tiene pinta de ser la caña!
+9| Mañana deberíamos ir al Musculiseo.
+10| ¡¿Qué hace Don Corneo aquí?!
+11| ¿Qué? ¿Van a cambiarle el nombre al Gold Saucer?
+17| Les doy la bienvenida al Gold Saucer.
+18| Esta es la plaza central, desde donde podrán llegar\na las zonas que prefieran.
+19| Si necesitan ayuda, el personal del parque les asistirá con gusto.
+20| Les doy la bienvenida a la plaza central.

@@ -1,0 +1,16 @@
+{
+ "$COSTT_QST_00_0500_0400_00_mma": {"text": "¡Se consiguen superando los juegos\r\ncon tu pareja!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_00_0500_0500_00_mma": {"text": "Gracias por vuestra visita.\r\n¡Que disfrutéis de las vacaciones!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_00_0500_0600_00_mma": {"text": "¡Volved cuando queráis!", "subs": {"ACTOR": "Personal"}},
+ "$COSTT_QST_00_0600_0100_00_mma": {"text": "Qué bien te sienta la ropa de resort.\r\n¿Entramos en la playa?", "subs": {"ACTOR": "Vigilante de la playa"}},
+ "$COSTT_QST_00_0600_0200_00_mma": {"text": "Ya estás listo para disfrutar del mar.\r\n¿Entramos en la playa?", "subs": {"ACTOR": "Vigilante de la playa"}},
+ "$COSTT_QST_00_0600_0300_00_sys": {"text": "¿Ir a la playa con esta ropa de resort?"},
+ "$COSTT_QST_00_0600_0400_00_sys": {"text": "Sí"},
+ "$COSTT_QST_00_0600_0500_00_sys": {"text": "No"},
+ "$COSTT_QST_00_0700_0100_00_mfa": {"text": "Con vuestra entrada podéis jugar a \"Carrera Salvaje\"\r\ny a \"Cita sobre Ruedas\".", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0700_0200_00_mfa": {"text": "También podéis participar en el \"Desafío del Cactus Feliz\"\r\ny en el \"Concierto del Royal\".", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0700_0300_00_mfa": {"text": "Disfrutad de vuestras vacaciones en Costa.", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0700_0400_00_mfa": {"text": "¿Qué tal? ¿Os lleváis bonitos recuerdos?", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0800_0100_00_mma": {"text": "¡Costa!\r\nTú participas en la Costa del Amor, ¿verdad?", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0800_0200_00_mma": {"text": "Con tu entrada, puedes jugar a \"Carrera Salvaje\"\r\ny a \"Cita sobre Ruedas\".", "subs": {"ACTOR": "Recepcionista del Amor"}}
+}

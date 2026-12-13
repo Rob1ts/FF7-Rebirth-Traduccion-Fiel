@@ -1,0 +1,40 @@
+$GOLDS_NPC_10_1000_6400_00_mma|スタッフ|ご希望のお客様は　お並びください|Por favor, póngase en la cola si quiere comprar una entrada.
+$GOLDS_NPC_10_1000_6500_00_mfa||同じ演目を何度も見てるけど
+毎回違うから　まったく飽きないよね|Cada función es diferente, así que nunca te aburres.
+$GOLDS_NPC_10_1000_6600_00_mma||内容は同じでも　役者の体を通すことで
+いい意味で揺らぎが生まれるんだよな|La trama es la misma, pero el elenco sabe darle mucha personalidad a cada interpretación.
+$GOLDS_NPC_10_1000_6700_00_mfa||そうそう　私ぐらいになると
+役者がミスしてくれたほうが嬉しいよ|Yo ya me sé la obra de memoria, así que me gusta cuando los actores meten la pata.
+$GOLDS_NPC_10_1000_6800_00_mma||わかる　アドリブが増えて面白いよな|A mí también. Es mucho mejor cuando se ponen a improvisar.
+$GOLDS_NPC_10_1000_6900_00_mfa||勉強になるかと思ったけど
+うちの劇団とはスケールが違いすぎたわ|Pensé que podría aprender algo que aplicar a las actuaciones de nuestra compañía de teatro, pero esto está a otro nivel.
+$GOLDS_NPC_10_1000_7000_00_mma||でも　脚本は負けてないと思いました|El libreto a mí me ha parecido inmejorable.
+$GOLDS_NPC_10_1000_7100_00_mma||劇場の大きさはどうしようもないとして|Pienso que el tamaño del teatro es lo de menos.
+$GOLDS_NPC_10_1000_7200_00_mma||問題は座長の脚本をうまく演じられない
+僕たち役者陣の実力不足かと|El problema es cuando los actores no estamos a la altura del libreto.
+$GOLDS_NPC_10_1000_7300_00_mfa||劇団員を導けていない時点で
+座長である私の力が足りてないのよ|Como no tengo experiencia dirigiendo teatro, no estoy lista para encabezar el elenco...
+$GOLDS_NPC_10_1000_7400_00_mfa||ただ　最高峰を確認したことで
+進むべき道が明確になったわね|Pero tras ver cómo actúan los grandes, siento que he descubierto el camino a seguir.
+$GOLDS_NPC_10_1000_7500_00_mma||ですね　さっそく帰って
+稽古をしましょう！|Eso es. ¡Hay que ensayar más!
+$GOLDS_NPC_10_1000_7600_00_mfa||ただいま　アルフリード様の
+メモリアルブックの予約を受付中です！|¡Muy buenas! Aquí pueden reservar el álbum de Alfredo.
+$GOLDS_NPC_10_1000_7700_00_mfa||初回限定版は　なんとサイン付き！|¡La primera edición vendrá firmada!
+$GOLDS_NPC_10_1000_7800_00_mfa||メモリアルブックをいま予約すると
+お渡し会の参加券がついてきます|Si lo reservan ahora, el mismo actor se lo entregará en persona en un encuentro con los fans.
+$GOLDS_NPC_10_1000_7900_00_mfa||この機会にぜひ　お買い求めください！|¡Se trata de una oportunidad única!
+$GOLDS_NPC_10_1000_8000_00_mma||今日見る『LOVELESS』は
+古来より伝わる叙事詩が原作の舞台だ|El musical que vamos a ver hoy, <i>Loveless</i>, está basado en un poema muy antiguo.
+$GOLDS_NPC_10_1000_8100_00_mma||社交界では必須の教養だから
+よく見ておくように|Presta mucha atención, porque en esta vida hay que tener cultura.
+$GOLDS_NPC_10_1000_8200_00_mmk||原作のほうなら読んだよ
+最後がよくわからなかったな|Si el poema lo he leído, pero no entendí muy bien el final.
+$GOLDS_NPC_10_1000_8300_00_mma||その感想は正しい　原作の最終章は
+いまだに発見されてないからな|Y con razón, hijo mío, porque el capítulo final aún no ha sido descubierto.
+$GOLDS_NPC_10_1000_8400_00_mma||その謎に多くの人間が魅了されてきた
+かくいう私も　そのひとりだ|Es un misterio que fascina a mucha gente. Yo me incluyo.
+$GOLDS_NPC_10_1000_8500_00_mmk||甘美な謎が不朽の名作にしたってワケか
+僕にはすこしロマンチックすぎるな|Un misterio que le da a la obra cierto halo de inmortalidad. Le va que ni pintado...
+$GOLDS_NPC_10_1000_8600_00_mma|キャスト|イベントスクエアにお越しの皆々さま
+これより『サボテン大王』を始めます！|¡Os doy la bienvenida a la plaza de Eventos! En breve comenzará <i>Cactilius Rex</i>.

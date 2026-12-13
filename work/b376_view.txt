@@ -1,0 +1,39 @@
+$GOLDS_NPC_10_0800_3800_00_sfa|ポイント交換所|はあはあ……
+ゴールドポイントを　はやく……|Puntooos doradooos... por favooor...
+$GOLDS_NPC_10_0800_3900_00_sfa|ポイント交換所|ありがとうございました……|Muuuchas gracias...
+$GOLDS_NPC_10_0800_4000_00_mfa||歌詞コンテストの結果　楽しみだよね|A ver qué canción gana el concurso...
+$GOLDS_NPC_10_0800_4100_00_mma||歌詞コンテストは俺がもらったぜ
+最高傑作を応募したからな！|Para mí que voy a ganar el concurso de letristas. Lo que les he enviado es una obra maestra.
+$GOLDS_NPC_10_0900_0100_00_mma||えっ　もうこんな時間？
+ワンダースクエアしか遊んでないのに|Pero ¡mira qué hora es! Solo hemos podido visitar la plaza Maravilla...
+$GOLDS_NPC_10_0900_0200_00_mma||子供がワンダースクエアから
+動こうとしないんです|Los niños están todo el día metidos en la plaza Maravilla.
+$GOLDS_NPC_10_0900_0300_00_mma||さてと　どのゲームで遊ぼっかな|A ver qué juegos hay...
+$GOLDS_NPC_10_0900_0400_00_mma||よし　負けたほうがおごりだぞ！|¡Quien pierda paga las bebidas!
+$GOLDS_NPC_10_0900_0500_00_mma||３Ｄバトラーこそ戦略を練らないと
+勢いで戦っても勝てないぜ？|Hay que tener mucha técnica para ganar en los combates 3D.
+$GOLDS_NPC_10_0900_0600_00_mma||ゴールドソーサーにきても
+やっぱりカードバウトしちまうんだよな|Mira que hay cosas para hacer en el Gold Saucer, pero al final siempre acabo jugando a las cartas...
+$GOLDS_NPC_10_0900_0700_00_mfa||興奮しすぎて　もう大変！|Este sitio es un no parar. Ay, ¡qué mareo tengo ya!
+$GOLDS_NPC_10_0900_0800_00_mfa||ちょっと休憩
+目がチカチカしてきちゃった|Debería descansar. Me está entrando hasta dolor de cabeza.
+$GOLDS_NPC_10_0900_0900_00_mfa||ふふふ……
+私の腕前を見せる時がきたわね|Vais a flipar cuando veáis lo bien que juego.
+$GOLDS_NPC_10_0900_1000_00_mfa||ねえ　どのゲームから勝負する？|¿Con qué empezamos?
+$GOLDS_NPC_10_0900_1100_00_mfa||ウェルカムショーで３Ｄバトラーを見て
+やってみたいと思ってたんだよね|Quiero probar el combate 3D desde que lo mencionaron en la bienvenida.
+$GOLDS_NPC_10_0900_1200_00_mfa||バイクゲームに熱中してたら
+友達に置いていかれたんだけど|Estaba tan metida en el juego de motos que he perdido de vista a mi compi.
+$GOLDS_NPC_10_0900_1300_00_mmk||ママはお芝居　パパはコロシアム
+僕はゲーム　自由時間サイコ～！|Mamá está en el teatro, papá en el coliseo ¡y yo aquí jugando sin nadie que me moleste!
+$GOLDS_NPC_10_0900_1400_00_mmk||３Ｄバトラーなら
+大人にだって負けないよ|¡Ningún adulto es capaz de ganarme en el combate 3D!
+$GOLDS_NPC_10_0900_1500_00_mmk||パパを３Ｄバトラーで
+コテンパンにしたら　すねちゃった|Mi padre se ha picado conmigo porque lo he machacado en el combate 3D.
+$GOLDS_NPC_10_0900_1600_00_mmk||神羅のバイク部隊に入るために
+いまからＧバイクで練習しとくんだ|Estoy ensayando con la G-Bike para poder unirme a la unidad motorizada de Shinra.
+$GOLDS_NPC_10_0900_1700_00_mfk||ねえねえ　なにして遊ぶ？|¿A qué jugamos?
+$GOLDS_NPC_10_0900_1800_00_mfk||わあ～　すごい
+おあそびの天国みたい！|¡Qué chulooo! Este es el paraíso de los juegos.
+$GOLDS_NPC_10_0900_1900_00_mfk||うちのママ　バイクに乗ると
+性格が変わるんだよね|Mi madre parece otra cuando va en moto.

@@ -1,0 +1,17 @@
+0| A mí me apetecía un montón participar.
+1| ¡Ya me estaba cansando de esperar!
+2| Bueno, ¡a ver si consigues batir los récords de Don Jugón!\n¡Al líooo!
+3| ¿Ya estás preparado?
+4| Verás de lo que somos capaces los funcionarios.
+5| <color=yellow>【LOCURA SIDERAL】</color>\n¿Quieres enfrentarte al desafío del gerente de Shinra?
+6| Sí.
+7| No.
+8| ¡Aquí estás!
+9| Veamos cómo te va con el programa de combates\nque he diseñado, ¿no?
+10| <color=yellow>【MUSCULISEO】</color>\n¿Quieres enfrentarte al desafío del gerente de Shinra?
+11| Sí.
+12| No.
+13| ¡Te estaba esperando!
+14| ¡A ver si puedes superarme\nen la carrera de chocobos!
+15| <color=yellow>【CARRERA DE CHOCOBOS】</color>\n¿Quieres enfrentarte al desafío del gerente de Shinra?
+16| Sí.

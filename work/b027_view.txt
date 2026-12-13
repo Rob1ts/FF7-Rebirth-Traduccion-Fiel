@@ -1,0 +1,14 @@
+$C2610_MAIN_1300_0200_05_plm|パルマー||
+$C2610_MAIN_1300_0300_00_plm|パルマー|見て　これ|Lo que hay que ver.
+$C2610_MAIN_1300_0400_00_plm|パルマー|お仲間は　スラムの花売り　実験サンプル|Y sus compinches: una ramilletera de la barriada y una rata de laboratorio.
+$C2610_MAIN_1300_0410_00_plm|パルマー|なんなの　こいつら？|¡Es de chiste, vamos!
+$C2610_MAIN_1300_0410_05_plm|パルマー||
+$C2610_MAIN_1300_0500_00_eln|イリーナ|いよいよ　本格的な指名手配ですね|Por fin los han declarado en busca y captura.
+$C2610_MAIN_1300_0510_00_eln|イリーナ|いいと思います|Ya era hora.
+$C2610_MAIN_1300_0600_00_plm|パルマー|そんなことじゃなくて
+どうして　わしが配達するの？|Pero ¿por qué tengo que ser yo quien distribuya los carteles?
+$C2610_MAIN_1300_0700_00_plm|パルマー|宇宙部門統括なのに|¡Que soy el director de exploración espacial!
+$C2610_MAIN_1300_0800_00_eln|イリーナ|信頼されてるってことじゃないすか|Pues porque confían en usted, supongo.
+$C2610_MAIN_1300_0800_05_plm|パルマー||
+$C2610_MAIN_1300_0900_00_red|レッドXIII|どうした　行くぞ|¿Qué ocurre? Espabila.
+$C2610_MAIN_1500_0000_05_blt|バレット||

@@ -1,0 +1,6 @@
+$UNDRS_QST_06_0600_0200_00_mma|マスター|１杯やってくか？
+味の保証はしねえがな|¿Te pongo una copita? A ver si te gusta.
+$UNDRS_QST_06_0600_0300_00_mma|マスター|ウスいって文句言いやがったら　ぶん殴るからな|Como te quejes de que casi no sabe a alcohol, te echo de una patada.
+$UNDRS_QST_06_0600_0400_00_mma|マスター|ウータイのことがあって
+酒をちょっと　濃くしたんだ|Tal y como están las cosas con Wutai, es hora de subir el contenido alcohólico del licor.
+$UNDRS_QST_06_0600_0500_00_mma|マスター|酔えるうちに　酔っとかねえとな|Tendremos que emborracharnos mientras podamos.

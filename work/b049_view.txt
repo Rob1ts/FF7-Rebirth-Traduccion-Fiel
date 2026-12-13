@@ -1,0 +1,17 @@
+$C2620_MAIN_1000_0050_25_dio|ディオ||
+$C2620_MAIN_1100_0100_00_art|エアリス|ほら　あそこ！
+クラウドの好きなバイクゲーム|¡Mira, un juego de carreras! Seguro que te gusta.
+$C2620_MAIN_1100_0200_00_art|エアリス|やってみる？|¿Una partida?
+$C2620_MAIN_1100_0300_00_cld|クラウド|はあ　ゲーム？|Pero es solo un juego...
+$C2620_MAIN_1100_0400_00_art|エアリス|じゃあ　やらない？|¿No te apetece?
+$C2620_MAIN_1100_0500_00_cld|クラウド|いや　本物との違いを確認してみよう|Bueno, a ver cómo de realista es.
+$C2620_MAIN_1200_0100_00_tif|ティファ|楽しそうなとこだね
+見て　バイクのゲームもある|¡Esto es genial! ¡Si tienen hasta un juego de motos!
+$C2620_MAIN_1200_0200_00_tif|ティファ|クラウド　好きそう|Parece hecho para ti.
+$C2620_MAIN_1200_0300_00_cld|クラウド|はあ　ゲーム？|Pero es solo un juego...
+$C2620_MAIN_1200_0400_00_tif|ティファ|あれ　興味ない？|Veo que no te interesa demasiado.
+$C2620_MAIN_1200_0500_00_cld|クラウド|いや　本物との違いを確認してみよう|Bueno, a ver cómo de realista es.
+$C2620_MAIN_1300_0100_00_yfi|ユフィ|ゲーム天国～！
+ねえねえ　どれで遊ぶ？|¡El paraíso de los juegooos! Va, va. ¿Cuál probamos?
+$C2620_MAIN_1300_0200_00_yfi|ユフィ|おっ　バイクに興味あり？
+エアリスとティファから聞いたよ～|Te gustan las motos, ¿eh? ¡Me lo chivaron Aeris y Tifa!

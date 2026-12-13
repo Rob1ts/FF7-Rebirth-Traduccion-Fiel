@@ -1,0 +1,15 @@
+$C3230_MAIN_4000_2900_00_cld|クラウド|なんだ？|¿Qué?
+$C3230_MAIN_4000_3000_00_red|レッドXIII|誓いの握手！|Juremos protegerla.
+$C3230_MAIN_4000_3000_05_red|レッドXIII||
+$C3230_MAIN_4000_3100_00_cld|クラウド|やわらかいんだな|Qué patas tan suaves...
+$C3230_MAIN_4000_3200_00_red|レッドXIII||
+$C3230_MAIN_4000_3300_00_cld|クラウド|いや　なんでもない|Nada. No he dicho nada.
+$C3230_MAIN_4100_0100_00_cid|シド|ただ乗るだけかよ
+つまんねえな～　操縦桿つけろい！|¿Sentarse y ya está? Menudo muermo, ¡no hay ni botones!
+$C3230_MAIN_4100_0200_00_cat|ケット・シー|ハンドルはあるみたいやけど|Bueno, ahí tienes un volante.
+$C3230_MAIN_4100_0300_00_cid|シド||
+$C3230_MAIN_4100_0300_05_cid|シド||
+$C3230_MAIN_4100_0400_00_cid|シド|子供だましじゃねえか|Pero si esto es para niñatos.
+$C3230_MAIN_4100_0500_00_cat|ケット・シー|まあまあ　景色を楽しみましょ！|Prrr, ¡pues disfruta de las vistas!
+$C3230_MAIN_4100_0600_00_cat|ケット・シー|ほらほら　こないに近くで
+宇宙戦争が見られるやなんて大興奮ですわ　ねえ？|Mirad, si tenemos una batalla espacial al ladito. ¡Felinástico!

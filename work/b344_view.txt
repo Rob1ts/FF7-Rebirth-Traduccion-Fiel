@@ -1,0 +1,28 @@
+$GOLDS_BOS_18_7200_3200_00_soc|ソッチ|固い絆で結ばれた主人と相棒
+どれだけ　しつければ
+この忠誠心が生まれるのか！|¡El perro y su amo son como uña y carne! ¡Ha entrenado muy bien al sabueso!
+$GOLDS_BOS_18_7200_3300_00_soc|ソッチ|相棒の助けを得て
+ルーファウス選手の猛攻が決まります！|¡Rufus lanza un ataque de infarto con la ayuda de su compañero de armas!
+$GOLDS_BOS_18_7200_3400_00_dio|ディオ|ふふ　『とっても仲良しで賞』を
+贈らせてもらうよ|Se les podría dar un premio por ser tan buenos amigos.
+$GOLDS_BOS_18_7200_3500_00_dio|ディオ|すばらしい！
+私は　イヌよりもネコ派なんだが
+考えをあらためるとするよ|¡Excelente! Siempre he preferido los gatos a los perros, pero este dúo me hace dudar.
+$GOLDS_BOS_18_7200_3600_00_koc|コッチ|ダークネイション　シットダウーン！|¡Tiniebla se acaba de sentar!
+$GOLDS_BOS_18_7200_3700_00_koc|コッチ|ダークネイション　這いつくばった～！|¡A Tiniebla solo le falta enseñar la panza!
+$GOLDS_BOS_18_7200_3800_00_soc|ソッチ|主人以外にひざまずかされる屈辱！
+ルーファウス選手も　動揺が隠せません|¡Se ha postrado ante el rival! ¡Rufus no logra disimular su inquietud!
+$GOLDS_BOS_18_7200_3900_00_soc|ソッチ|さあ　クラウド選手
+標的をダークネイションに絞るのか？|¿Qué tendrá Cloud planeado para Tiniebla?
+$GOLDS_BOS_18_7200_4000_00_dio|ディオ|伏せてしまったか……
+ルーファウス君たちの強固な連携も
+ここまでかな|Qué traspié... ¿Será el fin de este dúo imbatible?
+$GOLDS_BOS_18_7200_4100_00_dio|ディオ|う～む　ダークネイション
+もういちど　尻尾を立ててほしいね|Espero que Tiniebla consiga recuperarse.
+$GOLDS_BOS_18_7200_4200_00_soc|ソッチ|奮闘虚しく力尽きる
+ダークネイショーーーン！|¡Tiniebla no puede más con su cuerpo!
+$GOLDS_BOS_18_7200_4300_00_dio|ディオ|主人を守り切れず
+さぞ　無念なことだろう|Seguro que está rabioso por no poder proteger a su amo.
+$GOLDS_BOS_18_7200_4400_00_koc|コッチ|頼もしい相棒を失ったルーファウス選手
+この怒りをぶつけるべき相手は
+いま　まさに　目のまえにいます！|¡Rufus pierde a su mejor amigo! Que Cloud se agarre bien los machos, ¡porque el presidente va a desatar su ira contra él!

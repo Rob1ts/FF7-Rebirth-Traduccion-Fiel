@@ -1,0 +1,13 @@
+$GOLDS_BOS_18_1100_4800_00_eln|イリーナ||¡Así...
+$GOLDS_BOS_18_1100_4801_00_eln|イリーナ||luchamos...
+$GOLDS_BOS_18_1100_4802_00_eln|イリーナ||los Turcos!
+$GOLDS_BOS_18_1100_4900_00_eln|イリーナ||¡Rude!
+$GOLDS_BOS_18_1100_5000_00_eln|イリーナ||Se van a enterar.
+$GOLDS_BOS_18_1100_5100_00_eln|イリーナ||¡Yo te cubro!
+$GOLDS_BOS_18_1100_5200_00_lud|ルード||Estoy contigo.
+$GOLDS_BOS_18_1100_5300_00_lud|ルード||¿Todo bien?
+$GOLDS_BOS_18_1100_5400_00_lud|ルード||Te echo un cable.
+$GOLDS_BOS_18_1100_5500_00_eln|イリーナ||No... puede ser...
+$GOLDS_BOS_18_1100_5600_00_eln|イリーナ||
+$GOLDS_BOS_18_1100_5800_00_eln|イリーナ||¡A ver quién puede seguirme!
+$GOLDS_BOS_18_1100_5900_00_eln|イリーナ||¡Arreglémoslo por la vía rápida!

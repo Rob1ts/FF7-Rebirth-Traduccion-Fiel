@@ -1,0 +1,17 @@
+0| <color=yellow>【CHOQUE EN EL DESIERTO - MODO NORMAL】</color>\n¿Quieres jugar?
+1| <color=yellow>【CHOQUE EN EL DESIERTO - MODO DIFÍCIL】</color>\n¿Quieres jugar?
+2| Sí.
+3| No.
+4| ¿En qué dificultad quieres jugar?
+5| Normal.
+6| Difícil.
+7| No jugar.
+8| ¡Nada como una partidita para liberar estrés!
+9| ¡Este juego está en boca de todos!
+10| ¡Anímate, que es muy divertido!
+11| ¡Vuelve pronto!
+12| ¡Cuando quieras jugar más, ya sabes!
+13| ¿Seguro que no te apetece una partidita?
+14| ¡Peazo de choque que te has marcado!\nToma tus verduras de premio.
+15| Parece que te has dado de bruces esta vez...\nSe siente, pero no hay premio.
+16| ¡No me esperaba que fueras tan bueno!

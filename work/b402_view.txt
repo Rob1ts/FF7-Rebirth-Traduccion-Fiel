@@ -1,0 +1,19 @@
+$UNDRS_NPC_10_0300_3000_00_sma|武器屋|シィー……　静寂がこの店のルールだ|Aquí el silencio es sagrado.
+$UNDRS_NPC_10_0300_3200_00_sma|武器屋|武器は大切にな|Cuida bien de tus armas.
+$UNDRS_NPC_10_0300_3300_00_sma|武器屋|整備は欠かすなよ|Siempre tenlas a punto.
+$UNDRS_NPC_10_0300_3600_00_sma|武器屋|うるせえぞ！|¡Silencio, leñe!
+$UNDRS_NPC_10_0300_3700_00_sma|武器屋|ルール違反者には売らねえよ|No vendo a gentuza que se pasa las normas por el forro.
+$UNDRS_NPC_10_0300_3800_00_sma|武器屋|とっとと　出てけ！|¡Largo de aquí!
+$UNDRS_NPC_10_0300_3900_00_sma|武器屋|はん　油断したな|¡Mira que te lo tengo dicho!
+$UNDRS_NPC_10_0300_4100_00_mma||絶対　音を立てんなよ|No hay que hacer ningún ruido...
+$UNDRS_NPC_10_0300_4200_00_mma||そ～っと　そ～っと……|Con cuidado... Con cuidado...
+$UNDRS_NPC_10_0300_4300_00_mma||しっ　静かに
+ぶっ飛ばされっぞ|Nos va a mandar a paseo, ya verás...
+$UNDRS_NPC_10_0300_4600_00_mfa||この店……緊張する|Este sitio me pone de los nervios...
+$UNDRS_NPC_10_0300_4700_00_mfa||足音に注意|Mejor andar de puntillas...
+$UNDRS_NPC_10_0300_4800_00_mfa||騒いだら　追い出されるわよ？|Si haces algún ruido, te echa...
+$UNDRS_NPC_10_0300_5400_00_sfa|魔導書店員|いらっしゃいませ
+ワタシの　ワタシの店へようこそ|Bienvenido a mi humilde establecimiento.
+$UNDRS_NPC_10_0300_5600_00_sfa|魔導書店員|強くなりたいなら
+ワタシの店に　おまかせを|Si lo que busca es fortalecerse, ¡aquí encontrará lo que necesita!
+$UNDRS_NPC_10_0300_5700_00_sfa|魔導書店員|また　ワタシの店に来てくださいね！|¡Vuelva pronto!

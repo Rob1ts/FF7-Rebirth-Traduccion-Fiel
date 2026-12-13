@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_1100_2500_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2600_00_mry": {"text": "Así que, Kyrie...", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2610_00_mry": {"text": "vuelve a casa, anda.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2610_05_kre": {"text": "", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2700_00_kre": {"text": "Bueno, me voy.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_2800_00_mry": {"text": "Pues eso.\r\nGracias por todo, mercenario.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2810_00_mry": {"text": "Me llevo a mi nieta a casa.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_2900_00_cld": {"text": "Que no vuelva a salir del suburbio.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1100_3000_00_mry": {"text": "Eso no te lo puedo prometer.", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_3000_05_mry": {"text": "", "subs": {"ACTOR": "Mireia"}},
+ "$CORLE_QST_06_1100_3100_00_kre": {"text": "Gracias por lo de antes.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1100_3200_00_yfi": {"text": "Bueno, es que me has dado rabia.", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_1100_3200_05_yfi": {"text": "", "subs": {"ACTOR": "Yuffie"}}
+}

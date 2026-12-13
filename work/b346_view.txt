@@ -1,0 +1,24 @@
+$GOLDS_NPC_10_0100_2700_00_mfa|||<i>Además, les recuerdo que jugando y participando en nuestros eventos, no solo acumularán experiencias inolvidables, sino también puntos dorados.</i>
+$GOLDS_NPC_10_0100_2900_00_mfa|||<i>Podrán canjearlos por una gran variedad de artículos en los mostradores de puntos de cada zona.</i>
+$GOLDS_NPC_10_0100_3000_00_mfa|||<i>Y ahora, ¡a divertirse, a ganar puntos y a volver a casa con un fantástico botín!</i>
+$GOLDS_NPC_10_0100_3100_00_mfa|||<i>Hay muchas zonas, todas ellas diseñadas para ofrecerles la mejor experiencia posible.</i>
+$GOLDS_NPC_10_0100_3200_00_mfa|||<i>Esperamos que vivan momentos inolvidables, ¡y que sus sueños se hagan realidad!</i>
+$GOLDS_NPC_10_0100_3300_00_mfa|||<i>¿Se ha divertido en el Gold Saucer?</i>
+$GOLDS_NPC_10_0100_3400_00_mfa|||<i>Esperamos que se lleve unos bonitos recuerdos de su estancia.</i>
+$GOLDS_NPC_10_0100_3500_00_mfa|||<i>Agradecemos su visita y estamos deseando volver a verle pronto en el paraíso dorado.</i>
+$GOLDS_NPC_10_0100_3600_00_mma|スタッフ|ゴールドソーサーへ　ようこそ！|¡Les doy la bienvenida al Gold Saucer!
+$GOLDS_NPC_10_0100_3610_00_mma|スタッフ|さあ　夢のような体験が
+皆様を待っていますよ|¡Aquí les aguarda una experiencia de ensueño!
+$GOLDS_NPC_10_0100_3700_00_mma|スタッフ|ゴールドソーサーは　皆様のお越しを
+心よりお待ちしておりました|Les doy la más cálida bienvenida.
+$GOLDS_NPC_10_0100_3800_00_mma|スタッフ|世界一のテーマパークを
+存分にお楽しみください！|¡El mayor parque de atracciones del mundo está a su disposición!
+$GOLDS_NPC_10_0100_3900_00_mfa|スタッフ|ようこそ　ゴールドソーサーへ！|¡Les doy la bienvenida al Gold Saucer!
+$GOLDS_NPC_10_0100_3910_00_mfa|スタッフ|さあ　きらめく世界が
+皆様を待っていますよ|Aquí les espera un paraíso dorado. ¡Disfruten de él todo lo que puedan!
+$GOLDS_NPC_10_0100_4000_00_mfa|スタッフ|いま　ご来園の皆様に
+魔法をかけました|Parece que nuestra magia está surtiendo efecto.
+$GOLDS_NPC_10_0100_4010_00_mfa|スタッフ|これで皆様も
+ゴールドソーサーの住人です|¡Ya son parte de la familia del Gold Saucer!
+$GOLDS_NPC_10_0100_4100_00_mfa|スタッフ|どうぞ　夢の楽園を
+心ゆくまでお楽しみください|El paraíso dorado les espera para hacer realidad sus sueños.

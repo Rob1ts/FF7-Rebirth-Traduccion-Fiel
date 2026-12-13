@@ -1,0 +1,15 @@
+$C2610_MAIN_2300_0600_05_sma|フロント||
+$C2610_MAIN_2300_0700_00_sma|フロント|予約いただいておりました
+トンベリルームとエリゴルルームですが|En efecto, las <i>suites</i> Tomberi y Eligor estaban reservadas...
+$C2610_MAIN_2300_0800_00_sma|フロント|先ほど　パルマー様より
+キャンセルをうけたまわっております|pero el señor Palmer canceló hace un rato.
+$C2610_MAIN_2300_0900_00_eln|イリーナ|そんなはずは――|Tiene que haber un error.
+$C2610_MAIN_2300_0900_07_plm|パルマー||
+$C2610_MAIN_2300_1000_00_plm|パルマー|どうかした？|¿Pasa algo?
+$C2610_MAIN_2300_1100_00_lud|ルード|部屋が　ありません|No tenemos habitaciones.
+$C2610_MAIN_2300_1200_00_plm|パルマー||
+$C2610_MAIN_2300_1210_00_plm|パルマー|わしの名前　出した？|¿Mencionaste mi nombre?
+$C2610_MAIN_2300_1300_00_lud|ルード|もちろん|Claro.
+$C2610_MAIN_2300_1300_05_plm|パルマー||
+$C2610_MAIN_2300_1400_00_plm|パルマー|じゃあ　遊んでくる|¡Voy a darme un garbeo!
+$C2610_MAIN_2300_1410_00_plm|パルマー|オトナのコーナーは　どこ？|¿Dónde está la zona de adultos? ¡Oiga!

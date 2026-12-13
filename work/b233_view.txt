@@ -1,0 +1,19 @@
+$C3230_MAIN_3900_1400_00_blt|バレット|といっても　ここみたいなデカいとこじゃなくて
+こじんまりとした移動遊園地さ|No tan grande como este... Uno pequeño, que iba de aldea en aldea.
+$C3230_MAIN_3900_1500_00_blt|バレット|木でできたチョコボに乗ってグルグル回されてよ
+ゲラゲラ笑い合ったよ|Una atracción tenía chocobos de madera que daban vueltas... Nos reímos una barbaridad haciendo de jinetes.
+$C3230_MAIN_3900_1600_00_blt|バレット|オレの自分語りなんて　つまんねえよな|Seguro que te estoy aburriendo contándote todo esto.
+$C3230_MAIN_3900_1700_00_cld|クラウド|いまさら　あんたはいつもそんな感じだ|Tranquilo. Ya estoy acostumbrado a oírte divagar.
+$C3230_MAIN_3900_1700_05_blt|バレット||
+$C3230_MAIN_3900_1800_00_blt|バレット|とにかく　おまえも運命の相手を見つけたら
+ぜってえ逃すんじゃねえぞ|A lo que iba es que... cuando encuentres al amor de tu vida, no lo dejes escapar.
+$C3230_MAIN_3900_1900_00_blt|バレット|まあ　オレとこうしてるってことは
+すでに逃してるかもしんねーけどな|Claro, que has venido a la noria conmigo... así que a lo mejor tus amoríos ya no tienen arreglo.
+$C3230_MAIN_3900_2000_00_cld|クラウド|あんたが　誘ってきたんだろ？|¿Primero me invitas y ahora te quejas?
+$C3230_MAIN_3900_2100_00_blt|バレット|まず　おまえが動けって話だ
+待ってるだけじゃなくてよ|Escúchame. Tienes que dar el primer paso. Esperando no vas a conseguir nada.
+$C3230_MAIN_3900_2200_00_cld|クラウド|覚えておこう|Me apunto el consejo.
+$C3230_MAIN_3900_2300_00_blt|バレット|で　どっちだよ？|Bueno, ¿quién es?
+$C3230_MAIN_3900_2400_00_cld|クラウド|なんの話だ|¿Quién es qué?
+$C3230_MAIN_3900_2500_00_blt|バレット|おまえは考えすぎなんだよ
+そのうえ　うしろ向きときてやがる|Si es que piensas demasiado... Te pones a dudar cuando deberías actuar.

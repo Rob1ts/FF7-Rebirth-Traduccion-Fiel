@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_0200_2200_00_cld": {"text": "¿Kyrie...?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0200_2300_00_kpn": {"text": "Vaya, ¿la conocéis?\r\nPues mejor que mejor.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2310_00_kpn": {"text": "Resulta que unos monstruos salidos del mar\r\nhan atacado a unos turistas.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2400_00_kpn": {"text": "Contraté a la señorita mercenaria para que los eliminara...", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2500_00_kpn": {"text": "pero se ha dedicado a divertirse\r\ny no ha hecho nada del trabajo.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2600_00_kpn": {"text": "Le pagué un anticipo que no fue barato,\r\nasí que exijo que cumpla con su parte.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2700_00_kpn": {"text": "Ah, y otra cosa aparte de los monstruos:\r\ncuando terminéis de eliminarlos...", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2800_00_kpn": {"text": "me libraréis también de la mercenaria.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_2900_00_yfi": {"text": "¿Eh?", "subs": {"ACTOR": "Yuffie"}},
+ "$CORLE_QST_06_0200_3000_00_kpn": {"text": "Ha cobrado su dinero y, en vez de trabajar,\r\nno hace más que ir de fiesta.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_3100_00_kpn": {"text": "Hay que enseñarle a esa chavala lo que es el respeto a los mayores.", "subs": {"ACTOR": "Alcalde Kapono"}},
+ "$CORLE_QST_06_0200_3100_05_cld": {"text": "", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_0200_3200_00_cld": {"text": "Desde luego.", "subs": {"ACTOR": "Cloud"}}
+}

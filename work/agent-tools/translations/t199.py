@@ -1,0 +1,15 @@
+T = {
+    "$CHADL_QST_02_0600_1600_00_chd": "Para recuperarla, no parece haber otra opción\r\nque volver a entrar en el juego.",
+    "$CHADL_QST_02_0700_0100_00_art": "¿Fuerte Cóndor? ¡Qué interesante!",
+    "$CHADL_QST_02_0700_0200_00_tif": "En el sector 7 se jugaba muchísimo.",
+    "$CHADL_QST_02_0700_0300_00_art": "¡Yo quiero probar!\r\n¿Crees que sabré...?",
+    "$CHADL_QST_02_0700_0400_00_tif": "Claro. Oye,\r\n¿tú sabes jugar, Red? Se te daría bien.",
+    "$CHADL_QST_02_0700_0500_00_art": "¿Qué dices, Red?",
+    "$CHADL_QST_02_0700_0600_00_red": "Hum. Acepto el reto.",
+    "$CHADL_QST_02_0700_0700_00_red": "Je, je... A ver si jugamos una partida uno de estos días.",
+    "$CHADL_QST_02_0700_0800_00_art": "Anda, pues prometido.\r\nNo te olvides, ¿eh?",
+    "$CHADL_QST_02_0700_0900_00_blt": "Qué pachorros sois todos, de verdad.",
+    "$CHADL_QST_02_0700_1000_00_yfi": "Jo, yo también quería ir...",
+    "$CHADL_QST_02_0700_1100_00_yfi": "Es que se me da de maravilla\r\nel Fuerte Cóndor.",
+    "$CHADL_QST_02_0700_1200_00_tif": "¿También se juega en Wutai?",
+}

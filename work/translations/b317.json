@@ -1,0 +1,21 @@
+{
+ "$COSTT_NPC_10_1300_4600_00_mma": {"text": "¡El de hoy soy más fuerte que el de ayer!"},
+ "$COSTT_NPC_10_1300_4700_00_mma": {"text": "¡Vamos, ven si te atreves!"},
+ "$COSTT_NPC_10_1300_5100_00_mma": {"text": "No cedas, masa. ¡Vence a la gravedad!"},
+ "$COSTT_NPC_10_1300_5200_00_mma": {"text": "¡Me elevo al siguiente nivel!"},
+ "$COSTT_NPC_10_1300_5300_00_mma": {"text": "¡A volar!"},
+ "$COSTT_NPC_10_1300_5700_00_mma": {"text": "Je, je. ¡Lo estoy consiguiendo!"},
+ "$COSTT_NPC_10_1300_5800_00_mma": {"text": "¡Da miedo lo perfecto que soy!"},
+ "$COSTT_NPC_10_1300_5900_00_mma": {"text": "Venga, puedes tocarme."},
+ "$COSTT_NPC_10_1300_6300_00_mma": {"text": "¡Es el momento de aguantar!"},
+ "$COSTT_NPC_10_1300_6400_00_mma": {"text": "¡No te rindas, piensa en positivo!"},
+ "$COSTT_NPC_10_1300_6600_00_mma": {"text": "¡Venga, supera tus límites!"},
+ "$COSTT_NPC_10_1300_6700_00_mma": {"text": "¡Puedes, no te rindas!"},
+ "$COSTT_QST_00_0100_0100_00_mfa": {"text": "Ve a la sede de \"Pirata al Abordaje\"\r\ny de \"Carnaval de Cartas\".", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0100_0200_00_mfa": {"text": "Tu pareja debe de estar esperándote.", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0100_0300_00_mfa": {"text": "Je, je. ¿Has tenido algún encuentro bonito?", "subs": {"ACTOR": "Bailarina de hula"}},
+ "$COSTT_QST_00_0200_0100_00_mma": {"text": "¡La Costa del Amor está en marcha!\r\n¡Participad sin reparo!", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0200_0200_00_mma": {"text": "¡Participantes de la Costa del Amor!\r\n¿Ya habéis encontrado pareja?", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0300_0100_00_mma": {"text": "¡Costa!\r\nTú participas en la Costa del Amor, ¿verdad?", "subs": {"ACTOR": "Recepcionista del Amor"}},
+ "$COSTT_QST_00_0300_0200_00_mma": {"text": "Con tu entrada...", "subs": {"ACTOR": "Recepcionista del Amor"}}
+}

@@ -1,0 +1,29 @@
+$GOLDS_NPC_10_1000_4000_00_mma||最後に出てきた歌手って誰？|¿Cómo se llamaba la persona que ha cantado al final?
+$GOLDS_NPC_10_1000_4100_00_mma||エンディングの曲って
+歌詞コンテストのやつだろ？|La canción del final era del concurso de letristas, ¿verdad?
+$GOLDS_NPC_10_1000_4200_00_mma||女神役の役者が良かったな
+次の作品も絶対に見るよ|Me ha encantado la actriz que hacía de diosa. No pienso perderme ni una de sus actuaciones.
+$GOLDS_NPC_10_1000_4300_00_mma||うう……俺
+感動でなにも言えねえ|Estoy tan emocionado... Me he quedado sin... palabras...
+$GOLDS_NPC_10_1000_4400_00_mfa||こんな舞台　はじめて！|¡Nunca he visto un espectáculo tan bonito!
+$GOLDS_NPC_10_1000_4500_00_mfa||フラワー・キーパーさんの歌詞
+胸に染みたわ|La letra de Flora de la Guardia me ha emocionado sobremanera.
+$GOLDS_NPC_10_1000_4600_00_mfa||最後の曲　販売されたら絶対買う！|¡Pienso comprarme el single de la última canción cuando salga!
+$GOLDS_NPC_10_1000_4700_00_mfa||アルフリードのファンになっちゃった|Me he enamorado de Alfredo.
+$GOLDS_NPC_10_1000_4800_00_mfa||本当にお芝居の中にいるみたいだった|Me han hecho sentirme como una protagonista más.
+$GOLDS_NPC_10_1000_4900_00_mfa|||<i>Gracias por acompañarnos en la plaza de Eventos. Esperamos que pasen una velada agradable.</i>
+$GOLDS_NPC_10_1000_5000_00_mfa|||<i>Les recordamos que el Teatro Dorado representa varios espectáculos además de Loveless.</i>
+$GOLDS_NPC_10_1000_5100_00_mfa|||<i>Hay para todos los gustos.</i>
+$GOLDS_NPC_10_1000_5200_00_mfa|||<i>Nuestro teatro cuenta con un sistema acústico de última generación.</i>
+$GOLDS_NPC_10_1000_5300_00_mfa|||<i>Disfrutarán del sonido más puro en cualquier parte del teatro.</i>
+$GOLDS_NPC_10_1000_5400_00_mfa|||<i>Les animamos a que se vayan sentando en nuestros cómodos sillones.</i>
+$GOLDS_NPC_10_1000_5500_00_mfa|||<i>Déjense llevar por la orquesta y el elenco. ¡Les aseguramos que nunca han experimentado nada así!</i>
+$GOLDS_NPC_10_1000_5600_00_mfa|||<i>El Gold Saucer se complace en darles la bienvenida a la versión G de Loveless.</i>
+$GOLDS_NPC_10_1000_5700_00_mfa|||<i>Después de un parón por la retirada de la actriz principal, la representación está de vuelta con la tecnología más puntera.</i>
+$GOLDS_NPC_10_1000_5800_00_mfa|||<i>La sesión de hoy es muy especial, ya que ustedes podrán participar.</i>
+$GOLDS_NPC_10_1000_5900_00_mfa|||<i>Para evitar molestias, no estará permitido salir o entrar en el teatro una vez iniciado el espectáculo.</i>
+$GOLDS_NPC_10_1000_6000_00_mfa|||<i>Por favor, vayan ocupando sus asientos.</i>
+$GOLDS_NPC_10_1000_6200_00_mma|スタッフ|申し訳ございません
+本日の前売り券は完売となっております|Lo sentimos, las entradas anticipadas se han agotado.
+$GOLDS_NPC_10_1000_6300_00_mma|スタッフ|当日券は　開演の１時間前より
+先着順での販売となります|Las entradas restantes podrán adquirirse una hora antes de la función.

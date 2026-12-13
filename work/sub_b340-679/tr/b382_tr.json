@@ -1,0 +1,77 @@
+{
+ "$bt_CrownLance_PetrifactionBall": {
+  "text": "Proyectil petrificante"
+ },
+ "$bt_CrownLance_PetrifactionBeam": {
+  "text": "Rayo petrificante"
+ },
+ "$bt_DGZako_Barrier": {
+  "text": "Escudo"
+ },
+ "$bt_DGZako_Bite": {
+  "text": "Mordisco"
+ },
+ "$bt_DGZako_Crow": {
+  "text": "Garra"
+ },
+ "$bt_DGZako_Hold": {
+  "text": "Aferramiento"
+ },
+ "$bt_DGZako_Liquid": {
+  "text": "Líquido disolvente"
+ },
+ "$bt_DGZako_LiquidStun": {
+  "text": "Líquido paralizante"
+ },
+ "$bt_DGZako_Reflect": {
+  "text": "Espejo"
+ },
+ "$bt_DarkNation_Barrier": {
+  "text": "Barrera"
+ },
+ "$bt_DarkNation_Bite": {
+  "text": "Mordisco"
+ },
+ "$bt_DarkNation_Blizzard": {
+  "text": "Blizzard"
+ },
+ "$bt_DarkNation_Blow": {
+  "text": "Embestida giratoria"
+ },
+ "$bt_DarkNation_CombiA": {
+  "text": "Ataque en cadena"
+ },
+ "$bt_DarkNation_Cure": {
+  "text": "Curaga"
+ },
+ "$bt_DarkNation_Fire": {
+  "text": "Piro"
+ },
+ "$bt_DarkNation_Grapple": {
+  "text": "Embestida bestial"
+ },
+ "$bt_DarkNation_JumpBlow": {
+  "text": "Placaje de asalto"
+ },
+ "$bt_DarkNation_Thunder": {
+  "text": "Electro"
+ },
+ "$bt_DarkNation_WhipAround": {
+  "text": "Danza bestial"
+ },
+ "$bt_DarkNation_WhipSlap": {
+  "text": "Látigo chasqueante"
+ },
+ "$bt_DarkNation_WhipThurust": {
+  "text": "Látigo lanza"
+ },
+ "$bt_DeathClaw_DeathClaw": {
+  "text": "Zarpazo letal"
+ },
+ "$bt_DeathClaw_DiveAttack": {
+  "text": "Placaje en picado"
+ },
+ "$bt_DebuChoco_Boss_AtkBigBomb": {
+  "text": "Gran bomba"
+ }
+}

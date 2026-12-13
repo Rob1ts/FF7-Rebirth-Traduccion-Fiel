@@ -1,0 +1,13 @@
+$C2630_MAIN_5000_2200_00_blt|バレット|今日はやけに優しいじゃねえか|¿Qué mosca te ha picado hoy? Estás muy amable.
+$C2630_MAIN_5000_2200_05_cld|クラウド||
+$C2630_MAIN_5000_2300_00_cld|クラウド|行くぞ|Vámonos.
+$C2630_MAIN_5000_2300_05_blt|バレット||
+$C2630_MAIN_5000_2400_00_blt|バレット|じゃあな　ダイン|Hasta siempre, Dyne.
+$C2630_MAIN_5000_2400_04_yfi|ユフィ||
+$C2630_MAIN_5000_2400_06_tif|ティファ||
+$C2630_MAIN_5000_2400_08_lud|ルード||
+$C2630_MAIN_5000_2400_09_lud|ルード||
+$C2630_MAIN_5000_2400_11_cld|クラウド||
+$C2630_MAIN_5000_2500_00_dio|ディオ|若者よ　私の背中を見よ！|¡Zagales, aprended del mejor!
+$C2630_MAIN_5000_2600_00_dio|ディオ|人生は戦いだ！|¡La vida es un campo de batalla!
+$C2630_MAIN_5000_2700_00_dio|ディオ||

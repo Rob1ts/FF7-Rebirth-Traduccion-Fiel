@@ -1,0 +1,10 @@
+0| Es que siempre he pensado que se me daba bien calar a los demás.
+1| No le demos más vueltas.
+2| ¿Y qué propones?\n¡Shinra va a birlar la materia negra!
+3| ¡No hay tiempo que perder!
+4| Pero ¿adónde vamos ahora?
+6| Solo Cait sabe\ndónde está el templo... ¿no?
+9| Podríamos rastrear\nel helicóptero de los Turcos.
+10| ¡¿En serio?!
+11| Conozco su frecuencia de onda,\nasí que los localizaremos si utilizan la radio.
+12| Pues el Potrillo tiene una.

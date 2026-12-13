@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Barret"]},
+ {"t": "...Eso dice.", "s": ["Tifa"]},
+ {"t": "Pero a la velocidad de un chocobo no habrá problema.", "s": ["Aeris"]},
+ {"t": "Vamos, crucemos el pantano a lomos de un chocobo.", "s": ["Aeris"]},
+ {"t": "Para chocobos, diríjase al rancho de Gurin.", "s": ["Tifa"]},
+ {"t": "¡Eso pone!", "s": ["Tifa"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "", "s": ["Tifa"]},
+ {"t": "¿Qué hacemos?", "s": ["Aeris"]},
+ {"t": "¿Montamos en chocobo?", "s": ["Aeris"]},
+ {"t": "¿Qué me dices?", "s": ["Tifa"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "Vamos a verlo.", "s": ["Cloud"]}
+]

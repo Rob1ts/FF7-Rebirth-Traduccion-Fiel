@@ -1,0 +1,14 @@
+$C2610_MAIN_2000_0900_00_cld|クラウド|『周りの人の好意に甘えて　ひと頑張りしておくと
+　夏以降にドッキリな予感』？|"Déjate llevar por la amabilidad de quienes te rodean y te llevarás una sorpresa estival".
+$C2610_MAIN_2000_1000_00_cld|クラウド|これが　セフィロスの居場所か|¿Qué tiene esto que ver con Sefirot?
+$C2610_MAIN_2000_1100_00_cat|ケット・シー|ヘンやなあ|Miau raro, sí...
+$C2610_MAIN_2000_1110_00_cat|ケット・シー|ちょっと待ってや　ワンモア　カモン！|¡Voy a intentarlo otra vez!
+$C2610_MAIN_2000_1200_00_cld|クラウド|『忘れ物に注意　ラッキーカラーは黒』？|"Procura no olvidarte de las cosas. Tu color de la suerte es el negro".
+$C2610_MAIN_2000_1200_05_blt|バレット||
+$C2610_MAIN_2000_1210_00_cld|クラウド|もう　いい|Mira, déjalo.
+$C2610_MAIN_2000_1300_00_cat|ケット・シー|いやいや　もっぺんやらして|¡Ay, nooo! ¡Una vez más!
+$C2610_MAIN_2000_1310_00_cat|ケット・シー|ほら　がんばるんや！|¡Esta vez sí que sí!
+$C2610_MAIN_2000_1400_00_cld|クラウド||
+$C2610_MAIN_2000_1400_05_cld|クラウド||
+$C2610_MAIN_2000_1500_00_cat|ケット・シー|どないしました？|¿Y ahora?
+$C2610_MAIN_2000_1500_05_blt|バレット||

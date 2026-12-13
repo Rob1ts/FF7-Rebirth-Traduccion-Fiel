@@ -1,0 +1,6 @@
+2| Atención. Tenemos un mensaje para una espectadora.
+3| Llamando a... Guardiana de las Flores...\nGuardiana de las Flores...
+4| ¡Enhorabuena!
+5| ¿Va a cantarla usted?
+10| Atención. Tenemos un mensaje para una espectadora.
+11| Llamando a... Guardiana de las Flores...\nGuardiana de las Flores...

@@ -1,0 +1,14 @@
+$C3210_MAIN_3470_0100_00_cat|ケット・シー|エアリスはん　どうでっか？|¿Qué tal va eso, Aeris?
+$C3210_MAIN_3470_0200_00_art|エアリス|苦戦中……|De pena...
+$C3210_MAIN_3470_0300_00_cat|ケット・シー|だいたい　歌詞なんか作れるんですか？|¿No te ves capaz de componer letras?
+$C3210_MAIN_3470_0300_05_cat|ケット・シー||
+$C3210_MAIN_3470_0400_00_art|エアリス|わからないよ
+でも　やってみたいって思ったの|Yo qué sé... Quería intentarlo.
+$C3210_MAIN_3470_0500_00_cat|ケット・シー|チャレンジャーでんなあ　感心感心|Me parece felinástico. ¡Quien no arriesga, no gana!
+$C3210_MAIN_3470_0500_05_cat|ケット・シー||
+$C3210_MAIN_3470_0500_08_art|エアリス||
+$C3210_MAIN_3470_0600_00_art|エアリス||
+$C3210_MAIN_3470_0600_05_cat|ケット・シー||
+$C3210_MAIN_3470_0600_07_art|エアリス||
+$C3210_MAIN_3470_0600_08_cat|ケット・シー||
+$C3210_MAIN_3470_0700_00_art|エアリス|読む？　読むかなあ|¿No sabes que la curiosidad mató al gato?

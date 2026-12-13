@@ -1,0 +1,13 @@
+0| Te llevo a por el chocobo.\nSígueme.
+1| Vamos, aligera el paso.
+2| Como intentes escapar, acabas en un pozo de arena.
+3| Alto ahí, ¿adónde te crees que vas?
+4| Donde yo te vea, gallito.
+5| Ojalá Barret esté bien.
+6| Cloud, ten mucho cuidado.
+7| No te preocupes por nosotros. No va a pasarnos nada.
+8| ¡Mucha suerte en la carrera!
+9| Pero ¿qué pretenden estos apestosos?
+10| Como me cabreen, van a ver lo que vale una ninja...
+11| Otra vez encerrado...
+12| Aunque esta vez no estoy solo.

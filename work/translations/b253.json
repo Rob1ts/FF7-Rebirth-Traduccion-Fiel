@@ -1,0 +1,15 @@
+{
+ "$CORLE_QST_06_1000_1600_00_sys": {"text": "Piensa en frío y lo sabrás."},
+ "$CORLE_QST_06_1000_1700_00_kre": {"text": "Es que... cuando me ayudaste en Midgar\r\npensé que tu trabajo molaba mucho y que era un buen tío...", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1800_00_kre": {"text": "¡Yo también quería ser como tú, Cloud!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_1900_00_cld": {"text": "Usar mi nombre te convierte en ello, ¿no?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_2000_00_kre": {"text": "Ya sabes lo que dicen: primero la forma y luego el fondo.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2100_00_cld": {"text": "Te lo he dicho mil veces: eres un estorbo.", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_2200_00_kre": {"text": "¡Vale, ya no lo haré!\r\n¿Sí? ¡Andaaa, por favorcito!", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2300_00_kre": {"text": "Es que como viniste tú,\r\nme apoyé en ti... Me lo tomé a la ligera.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2400_00_cld": {"text": "¿Y si no hubiera venido?", "subs": {"ACTOR": "Cloud"}},
+ "$CORLE_QST_06_1000_2500_00_kre": {"text": "Pues... habría improvisado.\r\nAunque no lo parezca, tengo tablas de lo lindo.", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2600_00_kre": {"text": "A ver... ¿qué será?\r\n¿Será que soy demasiado mona?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2700_00_kre": {"text": "¿O que mi presencia te pone nervioso\r\ny no puedes concentrarte?", "subs": {"ACTOR": "Kyrie"}},
+ "$CORLE_QST_06_1000_2800_00_cld": {"text": "¿Eso es tu respuesta?", "subs": {"ACTOR": "Cloud"}}
+}

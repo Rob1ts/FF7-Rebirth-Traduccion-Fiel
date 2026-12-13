@@ -1,0 +1,13 @@
+0| Verás, ese casino lo llevo yo,\ny ya no sabía qué hacer con esos tres.
+1| Quiero que ganes a los tres.\nVas bien, así que sigue así. Me harás un favor enorme.
+2| Si los ganas a todos, te regalo verdura de premio, ¿va?\n¡Mucha suerte!
+3| Quiero que ganes a los tres.\nVas bien, así que sigue así. Me harás un favor enorme.
+4| ¡Mucha suerte!
+5| Echa un vistazo a mi colección.\nNo te vendría mal mejorar tu baraja.
+6| Me has ayudado un montón, así que toma un regalito.
+7| Hay cartas que serían idóneas\npara un jugador tan ducho como tú.
+8| Echa un vistazo.
+9| Muy buenas, mercenario.
+10| Gracias a tu racha de victorias...
+11| se está reavivando el interés por el Sangre de Reina.
+12| Así que el negocio va viento en popa.

@@ -1,0 +1,13 @@
+0| No.
+1| Están dando un musical que parece diver...
+2| y he sacado entradas. ¿Te apuntas a verlo?
+3| Mañana nos espera un día movidito, deberías descansar.
+4| Ya, pero es que...
+5| la última vez que estuvimos aquí no pudimos subir\na la noria, ¿no? Y me daría rabia irnos otra vez sin subir.
+6| ¿Tanto te apetece?
+7| estoy tan nerviosa que no voy a poder dormir.\n¡Tengo que salir y quemar energía para descansar mejor!
+8| ¡Quiero ver el musical y subir a la noria!
+9| ¿Tanto te apetece?
+10| ¡Ji, ji, ji!
+11| Cloud, últimamente estás muy mustio.\nPero ¡aquí está la gran Yuffie para arrancarte unas risas!
+12| ¡Venga, vamos!

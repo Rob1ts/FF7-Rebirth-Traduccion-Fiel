@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_2410_0500_00_skm": "¡Bien!",
+    "$C2210_MAIN_2410_0600_00_skm": "¡Eso es!",
+    "$C2210_MAIN_2410_0700_00_skm": "¡Nada mal!",
+    "$C2210_MAIN_2410_0800_00_skm": "¡Sigue así!",
+    "$C2210_MAIN_2410_0900_00_skm": "¡Por poco!",
+    "$C2210_MAIN_2410_1000_00_skm": "¡No está mal!",
+    "$C2210_MAIN_2410_1100_00_skm": "Ya veo...",
+    "$C2210_MAIN_2410_1200_00_skm": "¡Ánimo!",
+    "$C2210_MAIN_2410_1300_00_skm": "¡Qué falta de energías!",
+    "$C2210_MAIN_2410_1400_00_skm": "¡¿Estás de broma?!",
+    "$C2210_MAIN_2410_1500_00_skm": "¡Vosotros...!",
+    "$C2210_MAIN_2410_1600_00_skm": "¡¿Os lo tomáis a juego?!",
+    "$C2210_MAIN_2410_1900_00_skm": "¡Bien, vamos!",
+}

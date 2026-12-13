@@ -1,0 +1,10 @@
+0| Es mejor así. Hay cosas más importantes...
+1| Como Cait, ¿no?
+2| Eso es.
+4| ¡Hala! ¡Qué resultado más inesperado!
+5| Ambos luchadores han abandonado,\n¡así que se acabó lo que se daba!
+8| ¿Dónde se habrán metido?
+9| Centrémonos en Cait.
+10| Ya se ocupan los demás del exterior. Busquemos por aquí.
+11| Deberíamos buscar a Cait.
+12| Tenemos que recuperar la piedra como sea.

@@ -1,0 +1,15 @@
+[
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Cloud"]},
+ {"t": "", "s": ["Aeris"]},
+ {"t": "Seguidme.", "s": ["Broden"]},
+ {"t": "Vamos por el callejón.", "s": ["Broden"]},
+ {"t": "¿Adónde vas?", "s": ["Broden"]},
+ {"t": "¿Qué haces?", "s": ["Broden"]},
+ {"t": "Nunca se sabe lo que puede salir al paso. Ve bien preparado.", "s": ["Tendero de objetos"]},
+ {"t": "Ten cuidado.", "s": ["Tendero de objetos"]},
+ {"t": "Sin novedad.", "s": ["Soldado de búsqueda"]},
+ {"t": "Dónde se habrán escondido...", "s": ["Soldado de búsqueda"]},
+ {"t": "Oye, tú, el de ahí.\r\n¿Has visto a alguien sospechoso?", "s": ["Soldado de búsqueda"]},
+ {"t": "No, yo no he visto nada...", "s": ["Vecina de Kalm"]}
+]

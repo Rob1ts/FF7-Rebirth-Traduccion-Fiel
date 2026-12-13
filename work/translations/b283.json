@@ -1,0 +1,18 @@
+{
+ "$COSTT_NPC_10_0100_14900_00_skm": {"text": "La Costa del Amor... ¡maldita sea!"},
+ "$COSTT_NPC_10_0100_15000_00_skm": {"text": "Vaya, mi novia\r\nllevaba tiempo engañándome\r\ny aquí me la he encontrado\r\ncon otro tío."},
+ "$COSTT_NPC_10_0100_1500_00_mfa": {"text": "Uf, qué calorazo.\r\n¿Y si me lo quito todo?"},
+ "$COSTT_NPC_10_0100_15100_00_skm": {"text": "Ay, las relaciones a distancia son muy difíciles.\r\nTendré que buscarme a otra pareja."},
+ "$COSTT_NPC_10_0100_15200_00_mfa": {"text": "¡Oye, oye, vamos ya a la playa!"},
+ "$COSTT_NPC_10_0100_15300_00_mfa": {"text": "Yo quiero ir de compras."},
+ "$COSTT_NPC_10_0100_15400_00_mma": {"text": "Ay... no os pongáis tan animadas,\r\nque con el mareo me voy a echar a perder."},
+ "$COSTT_NPC_10_0100_15500_00_sfa": {"text": "¡Costa!", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15510_00_sfa": {"text": "Este transbordador sufrió el ataque de monstruos de anoche\r\ny está suspendido hasta que se confirme que la ruta es segura.", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15520_00_sfa": {"text": "Está previsto que se reanude mañana.", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15600_00_sfa": {"text": "¡Costa! Este es el servicio con destino\r\na Bajo Junon, vía el puerto de Junon.", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15610_00_sfa": {"text": "Una vez en el puerto de Junon,\r\nhabrá que cambiar del transbordador a una embarcación pequeña...", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15620_00_sfa": {"text": "Y le llevaremos a Bajo Junon sin problema.", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15630_00_sfa": {"text": "¿Va a embarcar?", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15640_00_sfa": {"text": "¡Costa! Este es el servicio con destino\r\na Bajo Junon, vía el puerto de Junon.", "subs": {"ACTOR": "Personal del puerto"}},
+ "$COSTT_NPC_10_0100_15650_00_sfa": {"text": "¿Va a embarcar?", "subs": {"ACTOR": "Personal del puerto"}}
+}

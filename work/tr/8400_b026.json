@@ -1,0 +1,14 @@
+{
+ "0": {"text": "¡Por ahí no se va al hotel!", "subs": {"ACTOR": "Barret"}},
+ "1": {"text": "Ya les vale. Solo piensan en la juerga.", "subs": {"ACTOR": "Barret"}},
+ "2": {"text": "Hay que aprovechar.", "subs": {"ACTOR": "Cloud"}},
+ "3": {"text": "¿Ah, sí?", "subs": {"ACTOR": "Barret"}}, "4": {"text": "Si el mako se agota... adiós a este sitio.", "subs": {"ACTOR": "Cloud"}},
+ "5": {"text": "¿Qué te ha entrado?", "subs": {"ACTOR": "Barret"}},
+ "6": {"text": "Me habrás pegado la cantinela.", "subs": {"ACTOR": "Cloud"}},
+ "7": {"text": "En fin, no te falta razón.", "subs": {"ACTOR": "Barret"}},
+ "8": {"text": "Supongo que sí...\r\nHay que aprovechar.", "subs": {"ACTOR": "Barret"}},
+ "9": {"subs": {"ACTOR": "Palmer"}},
+ "10": {"text": "Barret Wallace.", "subs": {"ACTOR": "Palmer"}},
+ "11": {"text": "Tifa Lockhart.", "subs": {"ACTOR": "Palmer"}},
+ "12": {"text": "Cloud Strife.", "subs": {"ACTOR": "Palmer"}}
+}

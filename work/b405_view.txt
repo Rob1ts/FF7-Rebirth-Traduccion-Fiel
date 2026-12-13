@@ -1,0 +1,37 @@
+$UNDRS_NPC_10_0400_0510_00_mma||おい　上に密告すんじゃねぞ
+捕まっちまうからな|Ni se te ocurra chivarte, o nos echarán a patadas.
+$UNDRS_NPC_10_0400_0600_00_mfa||さて　次は誰をカモろうかね|A ver, ¿a quién desplumo ahora?
+$UNDRS_NPC_10_0400_0700_00_mfa||お金に困ってない？
+うちは利息も安いわよ|¿Necesitas dinero? Yo te lo presto sin apenas intereses.
+$UNDRS_NPC_10_0400_0800_00_mfa||引き際を見失ったら終わりさ|Hay que saber cuándo retirarse.
+$UNDRS_NPC_10_0400_0910_00_mfa||素人が手を出すんじゃないよ
+捕まりたくないだろ？|Déjalo en manos de profesionales. No querrás que te pillen, ¿no?
+$UNDRS_NPC_10_0400_10000_00_mma||見たぞ　すげえパーティーだったな|¡Increíble! ¡Qué pedazo de equipo!
+$UNDRS_NPC_10_0400_10100_00_mma||まさか　ジョーカーを
+倒しちまうなんて|¡Has podido con su comodín!
+$UNDRS_NPC_10_0400_10300_00_mma||すげえ　やっちまったのかよ！|¡Qué palizón, tronco!
+$UNDRS_NPC_10_0400_10400_00_mma||マジかよ　生きて帰ったか|¡Flipo! ¡¿Cómo sigues con vida?!
+$UNDRS_NPC_10_0400_10500_00_mma||ジョーカーをいじめやがって|¡Pobre comodín!
+$UNDRS_NPC_10_0400_10700_00_mma||ヒュ～　盛りあがったな！|¡Qué nervios he pasado!
+$UNDRS_NPC_10_0400_10900_00_mma||ゲスパーティー　最高！|¡El equipo de Gas es el mejor!
+$UNDRS_NPC_10_0400_1100_00_mma||おまえ　ビーストバトルグラウンドに
+出たんだって？|Oye, ¿es cierto que luchaste en la palestra de las bestias?
+$UNDRS_NPC_10_0400_11100_00_mfa||あ～ん　ゾクゾクしたわ|Me he mordido las uñas hasta los dedos.
+$UNDRS_NPC_10_0400_11200_00_mfa||最高のパーティー！|¡No hay mejor equipo!
+$UNDRS_NPC_10_0400_11300_00_mfa||キャーーー！
+あたしの応援　聞こえた？|¡Lo he dado todo animándote! ¿Me has oído?
+$UNDRS_NPC_10_0400_11400_00_mfa||あんた　やるわね
+アタシとやらない？|Eres un tipo duro. ¿Quieres pelear conmigo?
+$UNDRS_NPC_10_0400_11500_00_mfa||フォーウ
+ゲスパーティー最高！|¡El equipo de Gas es lo más!
+$UNDRS_NPC_10_0400_11600_00_mfa||フォーフォーフォーウ！|
+$UNDRS_NPC_10_0400_1200_00_mma||まあな　あばらがイッちまったが
+なんとか生きて帰ってきたよ|Ajá. Me rompí algunas costillas, pero conseguí salir de una pieza.
+$UNDRS_NPC_10_0400_1300_00_mma||挑戦するだけでもすげえよ　尊敬する|Me pongo malo solo de pensarlo. ¡Eres un fenómeno!
+$UNDRS_NPC_10_0400_1400_00_mma||水をさして悪いが　そいつ
+死んだフリして踏まれただけだぞ|Bueno, siento decirte que se hacía el muerto mientras lo pisoteaban.
+$UNDRS_NPC_10_0400_1500_00_mma||おまえ　ゲスパーティーに出るって
+ホントか？|He oído que vas a enfrentarte al desafío de Gas. ¿Es cierto?
+$UNDRS_NPC_10_0400_1600_00_mma||ああ　ずっと挑戦したいって
+思ってたんだ|Pues sí. Le tenía ganas de hacía tiempo.
+$UNDRS_NPC_10_0400_1700_00_mma||すっげえなあ|Qué bravo...

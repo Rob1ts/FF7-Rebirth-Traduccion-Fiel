@@ -1,0 +1,13 @@
+0| ¡Tú! ¿No pretenderás escaparte?
+1| Por ahí se va al desierto. Te vas a quedar más seco que la mojama.
+2| ¿Y quién se ocupará de tus colegas?
+3| ¡Tú! Aquí no puedes entrar.
+4| Céntrate en el asunto de las carreras.
+5| No te preocupes por tus colegas.
+6| Bueeeno, bueno. Veo que traes algo.
+7| Oye, estas verduras parecen de buena calidad.
+8| A este paso, Piko se me va a comer a mí por los pies.
+9| Kuééé...
+10| Hm... Parece que sigue con hambre.
+11| ¡Kué!
+12| ¡Bien! Esto ya es otra cosa.\nAunque seguro que le entra un poquito más.

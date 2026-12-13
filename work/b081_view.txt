@@ -1,0 +1,20 @@
+$C2620_MAIN_6350_0700_00_cat|ケット・シー|目撃者によりますと
+犯人は『片腕が銃の男』やったそうです|Según los testigos, ¡ha sido un menda con un arma en vez de brazo!
+$C2620_MAIN_6350_0710_00_cld|クラウド|なに？|¡¿Qué?!
+$C2620_MAIN_6350_0800_00_cat|ケット・シー|お仲間には　ボクが伝えますから
+急いで　コロシアムへ～！|Yo se lo digo a tus compis. ¡Venga, dales caña a esas almohadillas!
+$C2620_MAIN_6400_0100_00_mma|スタッフ|ただいま　設備点検のため
+お客様を誘導しております|Vamos a llevar a cabo una inspección de las instalaciones. Sigan las instrucciones de evacuación.
+$C2620_MAIN_6400_0200_00_mma|スタッフ|トラブルの原因は　現在確認中です|Estamos investigando la causa de la avería.
+$C2620_MAIN_6400_0210_00_mma|スタッフ|スタッフの指示に従い
+ゆっくりとお進みください|Les ruego que sigan las instrucciones del personal y mantengan la calma.
+$C2620_MAIN_6400_0300_00_mfa|スタッフ|係員が誘導しております
+落ちついて　移動してください|El personal les dará las pautas a seguir. Por favor, continúen sin prisas.
+$C2620_MAIN_6400_0400_00_mfa|スタッフ|危険はございませんので　慌てずに
+前の人に続いてお進みください|No hay peligro, pero debemos pedirles que evacúen la zona ordenadamente.
+$C2620_MAIN_6500_0100_00_mma|警備員|申し訳ありません
+ただいま　通行禁止となっております|Lo siento, el acceso está restringido en estos momentos.
+$C2620_MAIN_6500_0200_00_cat|<i>ケット・シー</i>|<i>もしも～し</i>|<i>¡Miau buenas!</i>
+$C2620_MAIN_6500_0300_00_mma|警備員|ちょっと　お待ちください|Un momento, por favor.
+$C2620_MAIN_6500_0400_00_cat|<i>ケット・シー</i>|<i>その人らは　通してかまへんで～</i>|<i>Déjales pasar, prrr favor.</i>
+$C2620_MAIN_6500_0410_00_cat|<i>ケット・シー</i>|<i>通してかまへんで～</i>|<i>Déjale pasar, prrr favor.</i>

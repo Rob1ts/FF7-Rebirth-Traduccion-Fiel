@@ -1,0 +1,15 @@
+$GOLDE_QST_01_0800_0900_05_cld|クラウド||
+$GOLDE_QST_01_0800_1000_00_ges|ロンリー・ゲス|よし　特別に女をオマケしてやるぜ|Muy bien, será tuya. Enterita.
+$GOLDE_QST_01_0800_1010_00_ges|ロンリー・ゲス|な～に　なんでも屋とオレ様の仲だ
+遠慮すんな|Estamos en la misma onda, tú y yo. Podemos hablar sin tapujos.
+$GOLDE_QST_01_0800_1100_00_ges|ロンリー・ゲス|だから　専属になる件
+考え直してみねえか|Pero piensa en mi oferta, ¿me oyes?
+$GOLDE_QST_01_0800_1200_00_tif|ティファ|ねえ|Oye.
+$GOLDE_QST_01_0800_1300_00_ges|ロンリー・ゲス||
+$GOLDE_QST_01_0800_1310_00_ges|ロンリー・ゲス|おっ　ここにもカワイコちゃん|A este bombón también le haría un hueco.
+$GOLDE_QST_01_0800_1310_05_tif|ティファ||
+$GOLDE_QST_01_0800_1320_00_ges|ロンリー・ゲス|姉ちゃんも　オレ様の専属になるかい？|¿Te apuntas a mi panda, guapa?
+$GOLDE_QST_01_0800_1400_00_tif|ティファ||
+$GOLDE_QST_01_0800_1500_00_ges|ロンリー・ゲス||
+$GOLDE_QST_01_0800_1500_05_ges|ロンリー・ゲス||
+$GOLDE_QST_01_0800_1600_00_tif|ティファ|二度と人を景品にしないで|Que esto no vuelva a repetirse.

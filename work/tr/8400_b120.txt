@@ -1,0 +1,12 @@
+0| Ajá...
+1| No has sido tú, ¿verdad?
+2| Todo esto es culpa mía.
+3| Te escuchamos, Barret.
+5| El tirador se llama Dyne.
+6| Es amigo mío... Más bien, lo era.
+7| <i>Fue hace cuatro años,\ncuando explotó el reactor.</i>
+8| <i>Dyne y yo\nnos acercamos a echar un vistazo.</i>
+9| <i>Y a la vuelta...</i>
+10| Barret, ¡¿en qué cabeza cabe?!
+11| ¡El reactor peta a lo bestia\ny Shinra no manda a nadie a investigar!
+12| ¡¿Y a mí qué me cuentas?!

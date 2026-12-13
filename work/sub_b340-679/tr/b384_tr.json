@@ -1,0 +1,77 @@
+{
+ "$bt_DeepGroundCommander_Core": {
+  "text": "Corazón"
+ },
+ "$bt_DeepGroundCommander_Discharge": {
+  "text": "Descarga de plasma"
+ },
+ "$bt_DeepGroundCommander_Generating": {
+  "text": "Generación de energía"
+ },
+ "$bt_DeepGroundCommander_Hammer": {
+  "text": "Destrozar"
+ },
+ "$bt_DeepGroundCommander_OrderReflec": {
+  "text": "Orden: Espejo"
+ },
+ "$bt_DeepGroundCommander_OrderReinforce": {
+  "text": "Llamar a los compañeros"
+ },
+ "$bt_DeepGroundCommander_OrderShield": {
+  "text": "Orden: escudo"
+ },
+ "$bt_DeepGroundCommander_OrderThunder": {
+  "text": "Orden: Thundaga"
+ },
+ "$bt_DeepGroundCommander_Poison": {
+  "text": "Cañón tóxico"
+ },
+ "$bt_DeepGroundCommander_Rush": {
+  "text": "Paliza"
+ },
+ "$bt_DeepGroundCommander_Stab": {
+  "text": "Atrapar"
+ },
+ "$bt_DeepGroundCommander_Stan": {
+  "text": "Rugido aturdidor"
+ },
+ "$bt_DeepGroundCommander_Strike": {
+  "text": "Machaque terrestre"
+ },
+ "$bt_DeepGroundCommander_Tentacle": {
+  "text": "Tentáculo"
+ },
+ "$bt_DeepGroundCommander_TentacleAttack": {
+  "text": "Tajo amplio"
+ },
+ "$bt_DeepGroundCommander_Throw": {
+  "text": "Lanzamiento"
+ },
+ "$bt_DeepGroundCommander_ThrowNameless": {
+  "text": "Soltar"
+ },
+ "$bt_DeepGroundMonster_Fusion_AtkClawD": {
+  "text": "Desgarro"
+ },
+ "$bt_DeepGroundMonster_Fusion_AtksleepLiquid": {
+  "text": "Líquido somnífero"
+ },
+ "$bt_DeepGroundMonster_Fusion_Roar": {
+  "text": "Rugido"
+ },
+ "$bt_DemonsGate_Bind": {
+  "text": "Atrapamiento"
+ },
+ "$bt_DemonsGate_Clush": {
+  "text": "Choque demoníaco"
+ },
+ "$bt_DemonsGate_FinalAttack": {
+  "text": "Puerta final"
+ },
+ "$bt_DemonsGate_Homing": {
+  "text": "Esfera teledirigida"
+ },
+ "$bt_DemonsGate_Needle": {
+  "text": "Púas colosales"
+ }
+}

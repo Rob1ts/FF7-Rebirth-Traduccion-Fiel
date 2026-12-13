@@ -1,0 +1,10 @@
+0| Tú eres el de Shinra...
+1| ¡Eso es!
+3| ¿Te ha dado por el baile o qué?
+4| Pues sí. ¡Me chifla!
+5| Tras años de sacrificio por la empresa,\neste pobre esclavo por fin sabe lo que es divertirse.
+7| Quise tomarme un respiro después de lo de Costa del Sol.
+8| Estaba hasta la coronilla de todo,\n¡así que me he venido a este paraíso a tumbarme a la bartola!
+10| Quería soltar tanto estrés acumulado\ny me puse a darle al juego.
+11| Sin comerlo ni beberlo,\nhe batido todos los récords del Gold Saucer.
+12| Ahora me llaman Don Jugón.\nNo es un mote muy agradable, pero bueno...

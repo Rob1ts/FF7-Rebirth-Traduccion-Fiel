@@ -1,0 +1,13 @@
+0| Me han dicho que buscas verdura, ¿no?
+1| Sí.
+2| Pues estás de suerte. Tengo un huerto en el cabo; ve y coge lo que quieras.
+3| Hace tiempo que no subo a adecentarlo, pero algo habrá. Toma la llave.
+4| Suele haber monstruos por esos lares, así que estate atento.
+5| Siempre quise un huerto donde diera bien la luz del sol. Pero es una zona peligrosa, y lo tengo abandonado.
+6| No lo he cuidado como es debido, pero seguro que queda algo de verdura.
+7| No quiero estorbarle, así que le espero aquí. Suerte con la verdura.
+8| ¿Otra vez va a entrar? Le espero aquí.
+9| ¿No quedaba verdura?
+10| ¡Veo que trae un manojillo!
+11| Estupendo.
+12| Así que ¿todavía había verdura en buen estado? Quién iba a pensar que la tierra se trabaja sola...

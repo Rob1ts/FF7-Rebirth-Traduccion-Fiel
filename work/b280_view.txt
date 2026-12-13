@@ -1,0 +1,21 @@
+$GOLDE_QST_01_0800_0100_00_ges|ロンリー・ゲス|フォウ！　クラウドの熱いダンス
+堪能させてもらったぜ|¡Caray! Cómo lo petas, Cloud. Ha sido digno de ver.
+$GOLDE_QST_01_0800_0200_00_ges|ロンリー・ゲス|しかし　まさか
+オレ様の秘蔵っ子をやっちまうとはな|Aunque, sinceramente, no pensé que fueras a acabar con mi gran estrella.
+$GOLDE_QST_01_0800_0300_00_ges|ロンリー・ゲス|チキショウ！|¡Vete a la mierda!
+$GOLDE_QST_01_0800_0300_05_ges|ロンリー・ゲス||
+$GOLDE_QST_01_0800_0310_00_ges|ロンリー・ゲス|最悪だぜマジで！
+いくらかかったと思ってんだ　クソがーーー！|¿Sabes cuánto me ha costado? ¡Mejor ni te lo digo, para que te vayas ya a la mierda!
+$GOLDE_QST_01_0800_0400_00_ges|ロンリー・ゲス|ふん　まあいい
+過ぎたことだ|Bah, paso. Mañana será otro día.
+$GOLDE_QST_01_0800_0410_00_ges|ロンリー・ゲス|先を見ようぜ　オレ様とおまえの未来をよ|Miremos hacia el futuro. El tuyo y el mío.
+$GOLDE_QST_01_0800_0500_00_ges|ロンリー・ゲス|どうだ　クラウド
+オレ様の専属にならねえか？|¿No te gustaría trabajar para mí, Cloud? ¿Qué me dices?
+$GOLDE_QST_01_0800_0510_00_ges|ロンリー・ゲス|チョコボレースに　バトルグラウンド
+稼ぎまくれるぜ～？|Ganarías un buen dinero entre carreras y combates, ¿no?
+$GOLDE_QST_01_0800_0600_00_cld|クラウド|断る|No, gracias.
+$GOLDE_QST_01_0800_0700_00_ges|ロンリー・ゲス|ハハ　つれねえなあ！
+いまなら特別待遇で迎えてやるぞ　どうだ？|¡Qué tipo! Vivirías como un rey, te lo prometo. ¿De verdad no te interesa?
+$GOLDE_QST_01_0800_0800_00_cld|クラウド|女はどこだ？|Dime dónde está la chica.
+$GOLDE_QST_01_0800_0900_00_ges|ロンリー・ゲス|おっ　なんだカワイコちゃんが目当てか？
+おまえもスミにおけねえなあ|Ah, sabes bien a lo que vas, ¿eh? Y parecías tonto...

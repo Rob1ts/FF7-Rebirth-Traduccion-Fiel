@@ -1,0 +1,15 @@
+$C2630_MAIN_4300_2500_00_dyn|ダイン|バレット！|¡Barret!
+$C2630_MAIN_4300_2500_04_dyn|ダイン||
+$C2630_MAIN_4300_2500_05_blt|バレット||
+$C2630_MAIN_4300_2500_08_dyn|ダイン||
+$C2630_MAIN_4300_2600_00_blt|バレット|ダイン！|¡Dyne!
+$C2630_MAIN_4300_2600_05_blt|バレット||
+$C2630_MAIN_4300_2600_08_skm|||
+$C2630_MAIN_4300_2700_00_scr|スカーレット|なにやってんのよ　ヘタクソ！|¡¿Qué estáis haciendo, par de idiotas?!
+$C2630_MAIN_4300_2700_02_skm|||
+$C2630_MAIN_4300_2700_05_scr|スカーレット||
+$C2630_MAIN_4300_2800_00_blt|バレット||
+$C2630_MAIN_4300_2900_00_scr|スカーレット|魔晄炉が事故を起こしたなんて
+言い触らされたら　困るの|Nadie puede enterarse de lo que realmente ha ocurrido en el reactor. ¿Entendéis?
+$C2630_MAIN_4300_3000_00_scr|スカーレット|だから　ごめんなさいね|Perdonadme, ¿vale?
+$C2630_MAIN_4300_3100_00_blt|バレット||

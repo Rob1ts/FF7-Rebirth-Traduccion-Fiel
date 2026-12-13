@@ -1,0 +1,15 @@
+{
+ "0": {"text": "¡Acaban de cancelarme una reserva!", "subs": {"ACTOR": "Recepcionista"}},
+ "1": {"text": "Si les parece bien, puedo ofrecerles\r\nla habitación Tombery y la Eligor. ¿Qué me dicen?", "subs": {"ACTOR": "Recepcionista"}},
+ "2": {"subs": {"ACTOR": "Cloud"}},
+ "3": {"subs": {"ACTOR": "Barret"}},
+ "4": {"subs": {"ACTOR": "Barret"}},
+ "5": {"subs": {"ACTOR": "Cait Sith"}},
+ "6": {"subs": {"ACTOR": "Cloud"}},
+ "7": {"text": "¡Miauncantado de ayudaros!\r\nVenga, a disfrutar.", "subs": {"ACTOR": "Cait Sith"}},
+ "8": {"text": "¡Ciauuu!", "subs": {"ACTOR": "Cait Sith"}},
+ "9": {"subs": {"ACTOR": "Recepcionista"}},
+ "10": {"text": "Sus habitaciones están en el cuarto piso.", "subs": {"ACTOR": "Recepcionista"}},
+ "11": {"text": "Suban las escaleras y cojan\r\nel ascensor del rellano.", "subs": {"ACTOR": "Recepcionista"}},
+ "12": {"subs": {"ACTOR": "Cloud"}}
+}

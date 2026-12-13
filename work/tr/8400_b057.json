@@ -1,0 +1,72 @@
+{
+ "0": {
+  "text": "¡Eso es una tragedia en el Gold Saucer!\r\n¿Por qué no invitas a salir a alguien?",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "1": {
+  "text": "Déjame en paz.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "2": {
+  "text": "Sam estará forrándose\r\ncon las carreras.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "3": {
+  "text": "No estaría mal abrir un salón de masajes\r\naquí en el Gold Saucer.",
+  "subs": {
+   "ACTOR": "Madame M"
+  }
+ },
+ "4": {
+  "text": "Bienvenidos a las filas de los cadetes espaciales, reclutas.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "5": {
+  "text": "A continuación, voy a explicar nuestra operación estratégica.\r\nPresten atención.",
+  "subs": {
+   "ACTOR": "Cadete espacial"
+  }
+ },
+ "8": {
+  "subs": {
+   "ACTOR": "Pasajero"
+  }
+ },
+ "9": {
+  "text": "¿Te apetece intentarlo?",
+  "subs": {
+   "ACTOR": "Aeris"
+  }
+ },
+ "10": {
+  "text": "El espacio exterior no es lo mío.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "12": {
+  "text": "Me pregunto si también eras así en tu época de recluta...",
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ },
+ "13": {
+  "text": "Quiero pensar que un poco mejor.",
+  "subs": {
+   "ACTOR": "Cloud"
+  }
+ },
+ "11": {
+  "subs": {
+   "ACTOR": "Tifa"
+  }
+ }
+}

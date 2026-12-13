@@ -1,0 +1,23 @@
+$GOLDS_NPC_10_1000_0800_00_mfa||セットの作り込み　すごくなかった？|¿Y qué me dices de la escenografía? Menudo trabajazo.
+$GOLDS_NPC_10_1000_0900_00_mfa||始まってすぐに泣いちゃうんだよね|Nada más empezar la obra, ya estaba llorando.
+$GOLDS_NPC_10_1000_10000_00_mma|キャスト|その日から　サボテンダーを従えて
+砂漠の秘宝を守るようになりました|Desde ese día, y con la ayuda de los cactilios, el goblin se convirtió en el guardián de tan valiosa joya.
+$GOLDS_NPC_10_1000_1000_00_mfa||舞台に集中しすぎて疲れちゃった|La verdad es que se me ha hecho un poco largo.
+$GOLDS_NPC_10_1000_10100_00_mma|キャスト|もしかしたら　いまでも砂漠のどこかでは|Incluso ahora, en algún lugar del desierto...
+$GOLDS_NPC_10_1000_10200_00_mma|キャスト|秘宝を狙う盗賊とゴブリンたちが
+バトルを繰り広げているのかもしれませんね|sigue defendiendo la joya de los ladrones que la codician...
+$GOLDS_NPC_10_1000_10300_00_mma|キャスト|ご清聴　ありがとうございました|Colorín colorado, este cuento se ha acabado. ¡Muchas gracias por venir!
+$GOLDS_NPC_10_1000_10400_00_mma|キャスト|これより休憩タイムとなります
+次の公演まで　しばらくお待ちください|Vamos a hacer un pequeño descanso. Empezaremos de nuevo en un rato.
+$GOLDS_NPC_10_1000_10500_00_sfa|ポイント交換所|ご機嫌うるわしゅう　我がお客様
+ゴールドポイントはお持ちかな？|¿Qué tramáis por estos lares? ¿Quizá traéis unos puntos en esa bolsa bien juntos, exquisitos cual manjares?
+$GOLDS_NPC_10_1000_10600_00_sfa|ポイント交換所|お客様のゴールドポイントは
+我が命を懸けて　交換いたしましょう|No temáis; pues yo os prometo que los canjearé ipso facto, con el mimo y con el tacto con que escribiría un soneto.
+$GOLDS_NPC_10_1000_10700_00_sfa|ポイント交換所|お客様と再会できる日を　心待ちにしています|Que nuestro próximo encuentro en el futuro se apreste, siempre que nadie os arreste, que entonces me desentiendo.
+$GOLDS_NPC_10_1000_10800_00_sfa|ポイント交換所|またいつか　この僕に
+お客様のポイントを託してください|Mis deseos más propicios sean para vos; no tengáis duda en volver, si es que halláis que yo os hago buen servicio.
+$GOLDS_NPC_10_1000_1100_00_mmk||はやくワンダースクエアに行きたい～|¡Quiero ir ya a la plaza Maravilla!
+$GOLDS_NPC_10_1000_1200_00_mmk||役者って　歌っておどって
+楽しそうだね|Quiero dedicarme a la actuación... ¡para cantar y bailar todo el día!
+$GOLDS_NPC_10_1000_1300_00_mmk||ふわあ……寝ちゃった～|Pues yo me he quedado dormido.
+$GOLDS_NPC_10_1000_1400_00_mfk||拍手しすぎて　手がまっかっか！|Me duelen las manos de tanto aplaudir.

@@ -1,0 +1,15 @@
+{
+ "0": {"subs": {"ACTOR": "Aeris"}},
+ "1": {"subs": {"ACTOR": "Tifa"}},
+ "2": {"subs": {"ACTOR": "Red XIII"}},
+ "3": {"subs": {"ACTOR": "Yuffie"}},
+ "4": {"subs": {"ACTOR": "Yuffie"}},
+ "5": {"subs": {"ACTOR": "Aeris"}},
+ "6": {"subs": {"ACTOR": "Tifa"}},
+ "7": {"subs": {"ACTOR": "Yuffie"}},
+ "8": {"subs": {"ACTOR": "Aeris"}},
+ "9": {"subs": {"ACTOR": "Tifa"}},
+ "10": {"text": "¡Deprisa, deprisa!", "subs": {"ACTOR": "Yuffie"}},
+ "11": {"text": "¡Vamos!", "subs": {"ACTOR": "Aeris"}},
+ "12": {"subs": {"ACTOR": "Tifa"}}
+}

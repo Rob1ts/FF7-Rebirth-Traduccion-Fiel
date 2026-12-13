@@ -1,0 +1,25 @@
+0| Oye, pero ¿no hay que estar en un equipo de cinco para participar?
+1| ¿De verdad?
+2| ¡Joder, macho! Tenía muchas ganas de luchar contra el comodín de Gas.
+3| ¿Te ayudo a encontrar equipo?
+4| Nah, no te molestes. Me da pena, pero es un jaleo.
+5| Esta gente es muy fuerte. Creo que paso.
+6| Parece que son tahúres ambulantes.
+7| Ojalá alguien les diera una buena lección.
+8| Me aburro como una ostra...
+9| A ver si se largan ya de una vez.
+10| No me arriesgo a apostar con tahúres tan fuertes.
+11| ¡A ver a quién muelen a palos hoy!
+12| Oír gritos de dolor me relaja que no veas.
+13| Vienen compradores de todo el mundo hasta aquí para adquirir bestias.
+14| ¡Dale ahí! ¡Dale fuerteee!
+15| ¡Estoy formándome para ser criadora de bestias!
+16| ¡Grita más, que no te oigo bien!
+17| ¡Yo me encargo de recoger tus huesos! ¡Si es que queda alguno!
+18| ¡Un hurra por el equipo de Gas!
+19| ¡Fooou!
+20| ¡Cómete ese comodín!
+21| ¡Ahí va el equipo de Gas!
+22| ¡Fooou!
+23| ¡Buena suerte!
+24| ¡Jujuju!

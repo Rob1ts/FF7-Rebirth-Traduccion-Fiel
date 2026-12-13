@@ -1,0 +1,16 @@
+$C3210_MAIN_1100_0800_00_cat|ケット・シー|あのですね　みなさん|Prrr cierto...
+$C3210_MAIN_1100_0900_00_cat|ケット・シー|もし　本当に戦争ってことになったら
+移動が規制されてまいますからね|Habrá restricciones de viaje en caso de guerra, prrr.
+$C3210_MAIN_1100_1000_00_cat|ケット・シー|行きたいとこがあるんやったら
+いまのうちに行っといたほうがいいかもですね|Si queréis ir a algún sitio, ahora es cuando hay que mover esas almohadillas.
+$C3210_MAIN_1200_0100_00_blt|バレット|なんだ？|¿Qué pasa?
+$C3210_MAIN_1200_0200_00_tif|ティファ|ねえシド　これって……|Cid, creo que...
+$C3210_MAIN_1200_0300_00_cid|シド|わーってる　オレ様にまかせて
+ドーンとかまえてろ|Ya, no me marees. Agárrate bien, que sé lo que hago.
+$C3210_MAIN_1200_0300_05_yfi|ユフィ||
+$C3210_MAIN_1200_0300_07_red|レッドXIII||
+$C3210_MAIN_1200_0300_09_yfi|ユフィ||
+$C3210_MAIN_1200_0300_11_cat|ケット・シー||
+$C3210_MAIN_1200_0300_13_cat|ケット・シー||
+$C3210_MAIN_1200_0300_15_yfi|ユフィ||
+$C3210_MAIN_1200_0300_17_blt|バレット||

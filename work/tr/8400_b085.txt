@@ -1,0 +1,11 @@
+0| Os propongo un trato.
+1| Buscadme al tirador y demostrad así\nla inocencia de vuestro amigo.
+2| Os doy 24 horas.
+3| Si no lo encontráis, os arrestaremos a todos\ny os entregaremos a Shinra.
+5| Esto es un rastreador.
+6| Estaréis bajo vigilancia para que no huyáis.
+7| Nunca huimos.
+8| ¡Me alegro!
+9| No dejéis que los Turcos se os adelanten. Buena suerte.
+10| ¿Los Turcos están aquí?
+12| Tener competencia hace el reto un poco más estimulante, ¿no es así?

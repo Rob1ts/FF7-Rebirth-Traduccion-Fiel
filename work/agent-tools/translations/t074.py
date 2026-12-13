@@ -1,0 +1,15 @@
+T = {
+    "$C2210_MAIN_4220_1600_00_snk": "Es muchísimo más grande de lo que imaginaba.",
+    "$C2210_MAIN_4220_1610_00_snk": "Ojalá pudiera verlo\r\nen familia, con vosotras.",
+    "$C2210_MAIN_4220_1700_00_snk": "¡La próxima vez vendremos los tres de vacaciones,\r\nte lo prometo!",
+    "$C2210_MAIN_4220_1800_00_mfa": "Oiga...",
+    "$C2210_MAIN_4220_1900_00_snk": "¡Os voy a traer un montón de recuerdos!\r\nAsí que hazle caso a mamá\r\ny estudia mucho, ¿eh?",
+    "$C2210_MAIN_4220_2000_00_snk": "Y no juegues demasiado al Fuerte Cóndor.",
+    "$C2210_MAIN_4220_2100_00_mfa": "Oiga, que ya va tocando...",
+    "$C2210_MAIN_4220_2200_00_snk": "Un momentito más, por favor.",
+    "$C2210_MAIN_4220_2300_00_mfa": "En fin...",
+    "$C2210_MAIN_4230_0100_00_skm": "¡Vaya ciudad fortaleza, Junon!\r\nEstá llena de armas de verdad.",
+    "$C2210_MAIN_4230_0200_00_skm": "Pero lo nuestro es otra cosa... ¿eh?",
+    "$C2210_MAIN_4230_0300_00_skm": "¡Pues claro!\r\n¡La maqueta del cañón de mako!",
+    "$C2210_MAIN_4230_0400_00_skm": "¡Exacto! Es un kit de edición limitada\r\nque solo se vende aquí.",
+}

@@ -1,0 +1,15 @@
+T = {
+    "$C2310_MAIN_1700_0300_00_art": "¿Y contigo, hace falta?",
+    "$C2310_MAIN_1700_0400_00_cld": "De acuerdo. Jugaré en serio.",
+    "$C2310_MAIN_1700_0500_00_art": "Gracias.\r\n¡Pues empecemos la partida!",
+    "$C2310_MAIN_1700_0600_00_art": "¿Echamos otra?",
+    "$C2310_MAIN_1700_0610_00_art": "¡Vamos a echar otra!",
+    "$C2310_MAIN_1800_0100_00_art": "A ver... ¿Cuál elijo?",
+    "$C2310_MAIN_1800_0200_00_art": "¡Tengo la sensación de que gano!",
+    "$C2310_MAIN_1800_0300_00_art": "¡A jugaar!",
+    "$C2310_MAIN_1800_0400_00_art": "¿Será que... voy ganando?",
+    "$C2310_MAIN_1800_0500_00_art": "¡Bien, la cosa va bien!",
+    "$C2310_MAIN_1800_0600_00_art": "¿Qué tal? No se me da mal, ¿eh?",
+    "$C2310_MAIN_1800_0700_00_art": "Mmm... Esto no pinta bien.",
+    "$C2310_MAIN_1800_0800_00_art": "Se me está complicando. ¡Tengo que hacer algo!",
+}
