@@ -4,8 +4,6 @@ Retraducción del texto de FINAL FANTASY VII REBIRTH partiendo del **japonés or
 en lugar del inglés, usando el español oficial solo como referencia de terminología.
 Se distribuye como mod de texto para la versión de PC.
 
-> **Estado:** pre-release (v0.1.0-beta). Traducción completa, pendiente de prueba extensa
-> en el juego.
 
 ## Características
 
