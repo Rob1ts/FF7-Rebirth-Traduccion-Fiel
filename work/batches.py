@@ -75,6 +75,9 @@ def normalize(text):
 
 def merge(name, force=False):
     src = json.load(open(os.path.join(JP_DIR, name), encoding="utf-8"))
+    # The asset stores the language code: it must be the TARGET language (ES),
+    # not the Japanese of the source file, or the game treats the text as JP.
+    src["language"] = "ES"
     es_path = os.path.join(ES_REF_DIR, name)
     es_ref = {}
     if os.path.exists(es_path):

@@ -67,8 +67,8 @@ def qa_file(path):
     if os.path.exists(es_path):
         es_ref = {e["id"]: e for e in json.load(open(es_path, encoding="utf-8")).get("entries") or []}
 
-    if out.get("language") != src.get("language"):
-        errors.append(f"language field changed: {src.get('language')!r} -> {out.get('language')!r}")
+    if out.get("language") != "ES":
+        errors.append(f"language field is {out.get('language')!r}, must be 'ES' (the target)")
 
     src_entries = src.get("entries") or []
     out_entries = out.get("entries") or []
