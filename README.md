@@ -91,6 +91,12 @@ Proyecto de fans, sin ánimo de lucro y no afiliado a Square Enix. Requiere una 
 legítima del juego; no contiene assets del juego. FINAL FANTASY VII y todos los
 nombres y personajes relacionados son propiedad de Square Enix.
 
+## Licencia
+
+Este repositorio se distribuye bajo la [GNU General Public License v3.0](LICENSE)
+(GPL-3.0). Puedes usar, estudiar, modificar y redistribuir su contenido siempre que
+respetes los términos de esa licencia.
+
 ## Créditos
 
 - Traducción al español oficial: Square Enix (referencia de terminología).
